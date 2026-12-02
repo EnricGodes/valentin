@@ -174,6 +174,7 @@ Ver `design_system.md` para todos los detalles visuales. Resumen:
 3. **3,8 L / 355 CV / 400 Nm**: cifras de catálogo del Carrera 4S 997.1, no vienen en la ficha
 4. **Interior "cuero beige"**: sale de las fotos; la ficha solo dice tapicería delantera en cuero (983). Color exterior: la ficha da el código 041 sin nombre, en la web va como "Negro 041"
 5. **Sin opinión de Jordi**: la ficha no la trae y no se inventa
+6. **Reservado** (2026-12-02): badge y precio tachado en `index.html`, aviso en hero y cierre de la ficha, sin CTA; en `sitio/`, estado reservado en los seis JSON
 
 ### Porsche Boxster S 987 manual 2005 (boxster987.html)
 1. Añadido el 2026-11-20. Ficha fuente en `docs/porsche_boxster_s_987_manual.md`; fotos originales en `docs/Web/Boxster S 987 Manual/`. En `sitio/` tiene ficha en seis idiomas (slug `porsche-boxster-s-987-manual-2005`), traducida a mano. Sale en la landing del 987
