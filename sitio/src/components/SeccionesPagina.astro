@@ -58,7 +58,7 @@ const utiles = secciones.filter((s, i) =>
         )}
       </div>
       {s.imagenes.length > 0 && (
-        <div class={`bloque-fotos bloque-fotos--${Math.min(s.imagenes.length, 3)}`}>
+        <div class={`bloque-fotos bloque-fotos--${s.fotosGrandes ? 'grandes' : Math.min(s.imagenes.length, 3)}`}>
           {s.imagenes.map((im, j) => (
             <img src={im.url} alt={im.alt} loading={i === 0 && j === 0 ? 'eager' : 'lazy'}
                  decoding="async" class="reveal-scale">

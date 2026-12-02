@@ -89,7 +89,12 @@
         "Primero se decide qué información puede obtenerse sin mover el vehículo. Si la comprobación exige mediciones, desmontaje o utillaje específico, se plantea el traslado del conjunto necesario."
       ],
       "items": [],
-      "imagenes": []
+      "imagenes": [
+        {
+          "url": "/img/paginas/taller-recambios-despiece.jpg",
+          "alt": "Técnico consultando un despiece en pantalla para localizar una pieza"
+        }
+      ]
     },
     {
       "nivel": 2,

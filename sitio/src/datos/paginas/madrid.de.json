@@ -28,7 +28,8 @@
           "url": "/img/paginas/c5f42fd5-madrid_entrada.jpg",
           "alt": "Schaufenster des Standorts Madrid mit einem blauen Porsche 911 Cabriolet"
         }
-      ]
+      ],
+      "fotosGrandes": true
     },
     {
       "nivel": 2,
@@ -50,8 +51,13 @@
         {
           "url": "/img/paginas/madrid-elevador-carrera.jpg",
           "alt": "911 Carrera auf einer Zweisäulenhebebühne in der Werkstatt Madrid"
+        },
+        {
+          "url": "/img/paginas/madrid-elevador-930-turbo.jpg",
+          "alt": "Weißer 911 Turbo auf einer Hebebühne der Werkstatt in Madrid"
         }
-      ]
+      ],
+      "fotosGrandes": true
     },
     {
       "nivel": 2,
@@ -63,8 +69,8 @@
       "items": [],
       "imagenes": [
         {
-          "url": "/img/paginas/cf185986-DSC03460.jpeg",
-          "alt": "Das Team von Valentín Motors in der Werkstatt, vor dem Motorenraum"
+          "url": "/img/paginas/madrid-equipo-completo.jpg",
+          "alt": "Das gesamte Team von Valentin Motors in der Werkstatt"
         }
       ]
     },
@@ -77,7 +83,12 @@
         "Alle Produkte, die wir unseren Kunden anbieten, wurden vom Team von Valentin im Rahmen unserer Entwicklungsarbeit ausführlich geprüft und bewertet."
       ],
       "items": [],
-      "imagenes": []
+      "imagenes": [
+        {
+          "url": "/img/paginas/madrid-nave-964.jpg",
+          "alt": "Werkstatthalle in Madrid mit mehreren 911 in Arbeit und Werkbänken im Hintergrund"
+        }
+      ]
     },
     {
       "nivel": 2,
@@ -105,8 +116,13 @@
         {
           "url": "/img/paginas/e02a9316-madrid_entrada.jpg",
           "alt": "Schaufenster des Standorts Madrid mit einem blauen Porsche 911 Cabriolet"
+        },
+        {
+          "url": "/img/paginas/madrid-elevadores-991.jpg",
+          "alt": "Hebebühnen der Werkstatt in Madrid mit mehreren angehobenen modernen Porsche"
         }
-      ]
+      ],
+      "fotosGrandes": true
     },
     {
       "nivel": 2,
@@ -120,8 +136,13 @@
         {
           "url": "/img/paginas/madrid-zona-espera.jpg",
           "alt": "Empfangsbereich des Standorts Madrid mit Chesterfield-Sofas und zwei Porsche im Hintergrund"
+        },
+        {
+          "url": "/img/paginas/madrid-recepcion-storage.jpg",
+          "alt": "Empfang des Standorts Madrid mit Chesterfield-Sofas und der Storage-Säule"
         }
-      ]
+      ],
+      "fotosGrandes": true
     }
   ],
   "contacto": {

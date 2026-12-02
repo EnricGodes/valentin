@@ -89,7 +89,12 @@
         "Zunächst wird entschieden, welche Informationen ohne Fahrzeugbewegung gewonnen werden können. Erfordert die Prüfung Messungen, Demontage oder Spezialwerkzeug, wird der Transport der benötigten Baugruppe in Betracht gezogen."
       ],
       "items": [],
-      "imagenes": []
+      "imagenes": [
+        {
+          "url": "/img/paginas/taller-recambios-despiece.jpg",
+          "alt": "Techniker prüft eine Explosionszeichnung am Bildschirm, um ein Teil zu finden"
+        }
+      ]
     },
     {
       "nivel": 2,

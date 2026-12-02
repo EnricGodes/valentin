@@ -69,6 +69,14 @@
 }
 .nos-origenes .nos-dividido { align-items: center; }
 
+/* Parejas de retratos del equipo, grandes: mitad del contenedor cada una */
+.nos-par {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 96px;
+}
+.nos-par figure { margin: 0; overflow: hidden; }
+.nos-par img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+.nos-relacion .nos-dividido { align-items: center; }
+
 /* ── Segunda generacion ───────────────────────────────────────────────────── */
 .nos-generacion { background: var(--grafito); }
 .nos-personas {
@@ -198,6 +206,7 @@
   .nos-dividido--texto .cabecera-seccion { position: static; }
   .nos-dividido--foto-derecha .nos-pa10 { order: -1; }
   .nos-retrato { max-width: 420px; }
+  .nos-par { margin-top: 56px; }
   .nos-personas { margin-top: 72px; gap: 72px; }
   .persona:nth-child(2) { margin-top: 0; }
   .nos-equipo-texto { margin-top: 80px; padding-top: 56px; }
@@ -227,4 +236,8 @@
 /* Texto de lectura en movil: 17 px como minimo (ver system.css). */
 @media (max-width: 960px) {
   .persona-texto, .taller-lema, .taller-texto p, .especialidad-texto { font-size: var(--t-cuerpo); }
+}
+
+@media (max-width: 600px) {
+  .nos-par { grid-template-columns: 1fr; }
 }

@@ -27,9 +27,14 @@ const ESPECIALIDADES = ['taller', 'taller-motores', 'restauraciones-integrales',
   'competicion', 'coches'].map((id, i) => ({ ...x.especialidades.lista[i], href: url(id, idioma) }));
 
 const PERSONAS = [
-  { nombre: 'Jordi Edo', foto: 'jordi', ancho: 800, alto: 999, ...x.generacion.jordi },
+  { nombre: 'Jordi Edo', foto: 'jordi', ancho: 800, alto: 1000, ...x.generacion.jordi },
   { nombre: 'Olga Ibán', foto: 'olga', ancho: 900, alto: 1125, ...x.generacion.olga },
 ];
+
+/* Fotos del equipo (sesion mottatrece, 2026-12): retratos 4:5 en parejas, a
+   todo el ancho del contenedor, repartidos por la pagina. */
+const foto = (n: number) => ({ base: `equipo-0${n}`, alt: x.fotos.equipo[n - 1] });
+const PAREJAS = { equipo: [foto(1), foto(2)], talleres: [foto(3), foto(4)] };
 ---
 <article class="nos">
   <header class="nos-apertura">
@@ -42,7 +47,7 @@ const PERSONAS = [
   <figure class="nos-equipo reveal-foto">
     <img src="/img/nosotros/equipo-1280.webp"
          srcset="/img/nosotros/equipo-720.webp 720w, /img/nosotros/equipo-1280.webp 1280w, /img/nosotros/equipo-1920.webp 1920w"
-         sizes="100vw" width="1920" height="1279" alt={x.apertura.fotoAlt}
+         sizes="100vw" width="1920" height="1280" alt={x.apertura.fotoAlt}
          loading="eager" decoding="async" fetchpriority="high">
   </figure>
 
@@ -103,6 +108,16 @@ const PERSONAS = [
           {x.generacion.equipo.parrafos.map((p, i) => <p class={`reveal delay-${i + 1}`}>{p}</p>)}
         </div>
       </div>
+      <div class="nos-par">
+        {PAREJAS.equipo.map((f) => (
+          <figure class="reveal-foto">
+            <img src={`/img/nosotros/${f.base}-900.webp`}
+                 srcset={`/img/nosotros/${f.base}-480.webp 480w, /img/nosotros/${f.base}-900.webp 900w`}
+                 sizes="(max-width: 600px) 100vw, 50vw" width="900" height="1125"
+                 alt={f.alt} loading="lazy" decoding="async">
+          </figure>
+        ))}
+      </div>
     </div>
   </section>
 
@@ -127,6 +142,16 @@ const PERSONAS = [
           </li>
         ))}
       </ol>
+      <div class="nos-par">
+        {PAREJAS.talleres.map((f) => (
+          <figure class="reveal-foto">
+            <img src={`/img/nosotros/${f.base}-900.webp`}
+                 srcset={`/img/nosotros/${f.base}-480.webp 480w, /img/nosotros/${f.base}-900.webp 900w`}
+                 sizes="(max-width: 600px) 100vw, 50vw" width="900" height="1125"
+                 alt={f.alt} loading="lazy" decoding="async">
+          </figure>
+        ))}
+      </div>
       <p class="nos-sentencia nos-centro reveal" set:html={x.talleres.cierre} />
     </div>
   </section>
@@ -190,9 +215,15 @@ const PERSONAS = [
 
   {/* 07 · Relacion con el cliente */}
   <section class="seccion nos-relacion" id="relacion">
-    <div class="contenedor nos-dividido nos-dividido--texto">
-      <CabeceraSeccion etiqueta={`${num(7)} / ${x.relacion.etiqueta}`} titulo={x.relacion.titulo} />
+    <div class="contenedor nos-dividido">
+      <figure class="nos-retrato reveal-foto">
+        <img src="/img/nosotros/olga-jordi-900.webp"
+             srcset="/img/nosotros/olga-jordi-480.webp 480w, /img/nosotros/olga-jordi-900.webp 900w"
+             sizes="(max-width: 960px) 100vw, 40vw" width="900" height="1125"
+             alt={x.fotos.olgaJordi} loading="lazy" decoding="async">
+      </figure>
       <div class="nos-texto">
+        <CabeceraSeccion etiqueta={`${num(7)} / ${x.relacion.etiqueta}`} titulo={x.relacion.titulo} />
         {x.relacion.parrafos.map((p) => <p class="reveal">{p}</p>)}
       </div>
     </div>
@@ -200,7 +231,7 @@ const PERSONAS = [
 
   {/* 08 · Cierre */}
   <section class="closing nos-cierre" id="futuro">
-    <div class="closing-bg" data-fondo="/img/paginas/47048331-taller01.jpg"></div>
+    <div class="closing-bg" data-fondo="/img/paginas/taller-911-colores.jpg"></div>
     <div class="closing-overlay"></div>
     <div class="closing-content">
       <p class="section-label reveal">{num(8)}</p>

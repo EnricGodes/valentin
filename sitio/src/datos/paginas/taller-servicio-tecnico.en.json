@@ -89,7 +89,12 @@
         "First, we determine what information can be obtained without moving the vehicle. If the check requires measurements, disassembly, or specific tooling, we arrange for the necessary components to be transported."
       ],
       "items": [],
-      "imagenes": []
+      "imagenes": [
+        {
+          "url": "/img/paginas/taller-recambios-despiece.jpg",
+          "alt": "Technician checking an exploded parts diagram on screen to find a part"
+        }
+      ]
     },
     {
       "nivel": 2,

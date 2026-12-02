@@ -28,7 +28,8 @@
           "url": "/img/paginas/c5f42fd5-madrid_entrada.jpg",
           "alt": "Vitrine du centre de Madrid avec une Porsche 911 Cabriolet bleue à l'intérieur"
         }
-      ]
+      ],
+      "fotosGrandes": true
     },
     {
       "nivel": 2,
@@ -50,8 +51,13 @@
         {
           "url": "/img/paginas/madrid-elevador-carrera.jpg",
           "alt": "911 Carrera sur un pont à deux colonnes dans l'atelier de Madrid"
+        },
+        {
+          "url": "/img/paginas/madrid-elevador-930-turbo.jpg",
+          "alt": "911 Turbo blanche sur un pont élévateur de l’atelier de Madrid"
         }
-      ]
+      ],
+      "fotosGrandes": true
     },
     {
       "nivel": 2,
@@ -63,8 +69,8 @@
       "items": [],
       "imagenes": [
         {
-          "url": "/img/paginas/cf185986-DSC03460.jpeg",
-          "alt": "L'équipe de Valentín Motors dans l'atelier, devant la salle des moteurs"
+          "url": "/img/paginas/madrid-equipo-completo.jpg",
+          "alt": "L’équipe de Valentin Motors au complet, à l’atelier"
         }
       ]
     },
@@ -77,7 +83,12 @@
         "Tous les produits que nous proposons à nos clients ont été largement testés et évalués par l’équipe de Valentin dans le cadre de nos travaux de recherche et développement."
       ],
       "items": [],
-      "imagenes": []
+      "imagenes": [
+        {
+          "url": "/img/paginas/madrid-nave-964.jpg",
+          "alt": "Atelier de Madrid avec plusieurs 911 en intervention et les établis au fond"
+        }
+      ]
     },
     {
       "nivel": 2,
@@ -105,8 +116,13 @@
         {
           "url": "/img/paginas/e02a9316-madrid_entrada.jpg",
           "alt": "Vitrine du centre de Madrid avec une Porsche 911 Cabriolet bleue à l'intérieur"
+        },
+        {
+          "url": "/img/paginas/madrid-elevadores-991.jpg",
+          "alt": "Ponts élévateurs de l’atelier de Madrid avec plusieurs Porsche modernes levées"
         }
-      ]
+      ],
+      "fotosGrandes": true
     },
     {
       "nivel": 2,
@@ -120,8 +136,13 @@
         {
           "url": "/img/paginas/madrid-zona-espera.jpg",
           "alt": "Espace d'accueil du centre de Madrid, avec des canapés Chesterfield et deux Porsche au fond"
+        },
+        {
+          "url": "/img/paginas/madrid-recepcion-storage.jpg",
+          "alt": "Accueil du centre de Madrid, avec canapés Chesterfield et la colonne Storage"
         }
-      ]
+      ],
+      "fotosGrandes": true
     }
   ],
   "contacto": {

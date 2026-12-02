@@ -18,7 +18,7 @@ const es = {
       'Trabajamos desde <strong>Barcelona y Madrid</strong> con una idea muy clara: conocer cada coche en profundidad, cuidar cada detalle y ofrecer a sus propietarios un servicio a la altura de lo que conducen.',
       'Más de 45 años después, seguimos haciendo lo que mejor sabemos hacer. Y seguimos pensando en todo lo que está por venir.',
     ],
-    fotoAlt: 'El equipo de Valentin Motors frente a la sala de motores',
+    fotoAlt: 'El equipo de Valentin Motors al completo, en el taller',
   },
   origenes: {
     etiqueta: 'Nuestros orígenes',
@@ -29,7 +29,7 @@ const es = {
       'A partir de ahí, nuestro taller fue creciendo con los coches y con los clientes. Pasamos de preparar deportivos para carretera y circuito a atender nuevas generaciones de Porsche, incorporar más especialidades y abordar proyectos de restauración cada vez más completos.',
     ],
     cierre: 'Nuestro origen está en la mecánica. Nuestra manera de trabajar, en el conocimiento.',
-    fotoAlt: 'Valentín Ibán, fundador de Valentin Motors',
+    fotoAlt: 'Valentín Ibán, fundador de Valentin Motors, con una llave dinamométrica en el taller',
     fotoPie: 'Valentín Ibán · Fundador, 1979',
   },
   generacion: {
@@ -160,6 +160,10 @@ const es = {
       'Esa relación cercana es una parte esencial de Valentin Motors. Queremos que quien entre en cualquiera de nuestros talleres encuentre a personas que conocen su Porsche, escuchan lo que necesita y se responsabilizan del trabajo hasta el final.',
     ],
   },
+  fotos: {
+    olgaJordi: 'Olga Ibán y Jordi Edo',
+    equipo: ['Una compañera del equipo en la oficina del taller', 'El café de Valentín, la zona de descanso del taller', 'Olga Ibán y Jordi Edo en el despacho', 'Olga Ibán en su puesto de trabajo'],
+  },
   futuro: {
     titulo: 'Lo mejor de nuestra historia es lo que viene.',
     parrafos: [
@@ -185,7 +189,7 @@ const en: TextosNosotros = {
       'We work from <strong>Barcelona and Madrid</strong> with a very clear idea: to know every car in depth, to look after every detail and to give its owner a service that lives up to what they drive.',
       'More than 45 years on, we keep doing what we do best. And we keep thinking about everything that is still to come.',
     ],
-    fotoAlt: 'The Valentin Motors team in front of the engine room',
+    fotoAlt: 'The full Valentin Motors team in the workshop',
   },
   origenes: {
     etiqueta: 'Our origins',
@@ -196,7 +200,7 @@ const en: TextosNosotros = {
       'From there, our workshop grew with the cars and with our clients. We went from preparing sports cars for road and track to looking after new Porsche generations, adding more specialities and taking on ever more complete restoration projects.',
     ],
     cierre: 'Our origins lie in mechanics. Our way of working, in knowledge.',
-    fotoAlt: 'Valentín Ibán, founder of Valentin Motors',
+    fotoAlt: 'Valentín Ibán, founder of Valentin Motors, with a torque wrench in the workshop',
     fotoPie: 'Valentín Ibán · Founder, 1979',
   },
   generacion: {
@@ -327,6 +331,10 @@ const en: TextosNosotros = {
       'That close relationship is an essential part of Valentin Motors. We want anyone who walks into either of our workshops to find people who know their Porsche, listen to what it needs and take responsibility for the work until the very end.',
     ],
   },
+  fotos: {
+    olgaJordi: 'Olga Ibán and Jordi Edo',
+    equipo: ['A member of the team in the workshop office', 'El café de Valentín, the break area in the workshop', 'Olga Ibán and Jordi Edo in the office', 'Olga Ibán at her desk'],
+  },
   futuro: {
     titulo: 'The best part of our story is what comes next.',
     parrafos: [
@@ -350,7 +358,7 @@ const fr: TextosNosotros = {
       'Nous travaillons depuis <strong>Barcelone et Madrid</strong> avec une idée très claire : connaître chaque voiture en profondeur, soigner chaque détail et offrir à son propriétaire un service à la hauteur de ce qu’il conduit.',
       'Plus de 45 ans plus tard, nous continuons à faire ce que nous savons faire de mieux. Et nous continuons à penser à tout ce qui reste à venir.',
     ],
-    fotoAlt: 'L’équipe de Valentin Motors devant la salle des moteurs',
+    fotoAlt: 'L’équipe de Valentin Motors au complet, à l’atelier',
   },
   origenes: {
     etiqueta: 'Nos origines',
@@ -361,7 +369,7 @@ const fr: TextosNosotros = {
       'À partir de là, notre atelier a grandi avec les voitures et avec les clients. Nous sommes passés de la préparation de sportives pour la route et le circuit à l’entretien de nouvelles générations de Porsche, en ajoutant des spécialités et en abordant des projets de restauration toujours plus complets.',
     ],
     cierre: 'Notre origine est dans la mécanique. Notre façon de travailler, dans la connaissance.',
-    fotoAlt: 'Valentín Ibán, fondateur de Valentin Motors',
+    fotoAlt: 'Valentín Ibán, fondateur de Valentin Motors, une clé dynamométrique à la main, à l’atelier',
     fotoPie: 'Valentín Ibán · Fondateur, 1979',
   },
   generacion: {
@@ -492,6 +500,10 @@ const fr: TextosNosotros = {
       'Cette relation de proximité est une part essentielle de Valentin Motors. Nous voulons que quiconque entre dans l’un de nos ateliers y trouve des personnes qui connaissent sa Porsche, écoutent ce dont elle a besoin et assument le travail jusqu’au bout.',
     ],
   },
+  fotos: {
+    olgaJordi: 'Olga Ibán et Jordi Edo',
+    equipo: ['Une membre de l’équipe au bureau de l’atelier', 'El café de Valentín, l’espace de pause de l’atelier', 'Olga Ibán et Jordi Edo au bureau', 'Olga Ibán à son poste de travail'],
+  },
   futuro: {
     titulo: 'Le meilleur de notre histoire reste à venir.',
     parrafos: [
@@ -515,7 +527,7 @@ const it: TextosNosotros = {
       'Lavoriamo da <strong>Barcellona e Madrid</strong> con un’idea molto chiara: conoscere ogni auto a fondo, curare ogni dettaglio e offrire al suo proprietario un servizio all’altezza di ciò che guida.',
       'Più di 45 anni dopo, continuiamo a fare ciò che sappiamo fare meglio. E continuiamo a pensare a tutto ciò che deve ancora venire.',
     ],
-    fotoAlt: 'Il team di Valentin Motors davanti alla sala motori',
+    fotoAlt: 'Il team di Valentin Motors al completo, in officina',
   },
   origenes: {
     etiqueta: 'Le nostre origini',
@@ -526,7 +538,7 @@ const it: TextosNosotros = {
       'Da lì la nostra officina è cresciuta insieme alle auto e ai clienti. Siamo passati dal preparare sportive per strada e pista a seguire nuove generazioni di Porsche, aggiungendo specialità e affrontando progetti di restauro sempre più completi.',
     ],
     cierre: 'La nostra origine è nella meccanica. Il nostro modo di lavorare, nella conoscenza.',
-    fotoAlt: 'Valentín Ibán, fondatore di Valentin Motors',
+    fotoAlt: 'Valentín Ibán, fondatore di Valentin Motors, con una chiave dinamometrica in officina',
     fotoPie: 'Valentín Ibán · Fondatore, 1979',
   },
   generacion: {
@@ -657,6 +669,10 @@ const it: TextosNosotros = {
       'Questo rapporto di vicinanza è una parte essenziale di Valentin Motors. Vogliamo che chi entra in una delle nostre officine trovi persone che conoscono la sua Porsche, ascoltano ciò di cui ha bisogno e si assumono la responsabilità del lavoro fino alla fine.',
     ],
   },
+  fotos: {
+    olgaJordi: 'Olga Ibán e Jordi Edo',
+    equipo: ['Una collega del team nell’ufficio dell’officina', 'El café de Valentín, la zona relax dell’officina', 'Olga Ibán e Jordi Edo in ufficio', 'Olga Ibán alla sua postazione'],
+  },
   futuro: {
     titulo: 'Il meglio della nostra storia deve ancora venire.',
     parrafos: [
@@ -680,7 +696,7 @@ const de: TextosNosotros = {
       'Wir arbeiten in <strong>Barcelona und Madrid</strong> mit einer klaren Idee: jedes Fahrzeug genau zu kennen, auf jedes Detail zu achten und seinem Besitzer einen Service zu bieten, der dem gerecht wird, was er fährt.',
       'Mehr als 45 Jahre später tun wir weiterhin, was wir am besten können. Und wir denken weiter an alles, was noch kommt.',
     ],
-    fotoAlt: 'Das Team von Valentin Motors vor dem Motorenraum',
+    fotoAlt: 'Das gesamte Team von Valentin Motors in der Werkstatt',
   },
   origenes: {
     etiqueta: 'Unsere Anfänge',
@@ -691,7 +707,7 @@ const de: TextosNosotros = {
       'Von dort aus wuchs unsere Werkstatt mit den Fahrzeugen und mit den Kunden. Aus der Vorbereitung von Sportwagen für Straße und Rennstrecke wurde die Betreuung neuer Porsche-Generationen. Neue Fachbereiche kamen hinzu, und die Restaurierungsprojekte wurden immer umfassender.',
     ],
     cierre: 'Unser Ursprung liegt in der Technik. Unsere Arbeitsweise im Wissen.',
-    fotoAlt: 'Valentín Ibán, Gründer von Valentin Motors',
+    fotoAlt: 'Valentín Ibán, Gründer von Valentin Motors, mit einem Drehmomentschlüssel in der Werkstatt',
     fotoPie: 'Valentín Ibán · Gründer, 1979',
   },
   generacion: {
@@ -822,6 +838,10 @@ const de: TextosNosotros = {
       'Diese enge Beziehung ist ein wesentlicher Teil von Valentin Motors. Wer eine unserer Werkstätten betritt, soll Menschen finden, die seinen Porsche kennen, zuhören, was er braucht, und bis zum Schluss für die Arbeit einstehen.',
     ],
   },
+  fotos: {
+    olgaJordi: 'Olga Ibán und Jordi Edo',
+    equipo: ['Eine Mitarbeiterin im Büro der Werkstatt', 'El café de Valentín, der Pausenbereich der Werkstatt', 'Olga Ibán und Jordi Edo im Büro', 'Olga Ibán an ihrem Arbeitsplatz'],
+  },
   futuro: {
     titulo: 'Das Beste an unserer Geschichte ist das, was noch kommt.',
     parrafos: [
@@ -845,7 +865,7 @@ const ca: TextosNosotros = {
       'Treballem des de <strong>Barcelona i Madrid</strong> amb una idea molt clara: conèixer cada cotxe a fons, cuidar cada detall i oferir als seus propietaris un servei a l’altura del que condueixen.',
       'Més de 45 anys després, continuem fent el que millor sabem fer. I continuem pensant en tot el que ha de venir.',
     ],
-    fotoAlt: 'L’equip de Valentin Motors davant de la sala de motors',
+    fotoAlt: 'L’equip de Valentin Motors al complet, al taller',
   },
   origenes: {
     etiqueta: 'Els nostres orígens',
@@ -856,7 +876,7 @@ const ca: TextosNosotros = {
       'A partir d’aquí, el nostre taller va anar creixent amb els cotxes i amb els clients. Vam passar de preparar esportius per a carretera i circuit a atendre noves generacions de Porsche, incorporar més especialitats i abordar projectes de restauració cada vegada més complets.',
     ],
     cierre: 'El nostre origen és la mecànica. La nostra manera de treballar, el coneixement.',
-    fotoAlt: 'Valentín Ibán, fundador de Valentin Motors',
+    fotoAlt: 'Valentín Ibán, fundador de Valentin Motors, amb una clau dinamomètrica al taller',
     fotoPie: 'Valentín Ibán · Fundador, 1979',
   },
   generacion: {
@@ -986,6 +1006,10 @@ const ca: TextosNosotros = {
       'Creiem a explicar les coses amb claredat, compartir el que sabem i acompanyar el propietari en les decisions que afecten el seu cotxe. De vegades la millor solució és una intervenció important. D’altres vegades és fer menys, conservar més i esperar el moment adequat.',
       'Aquesta relació propera és una part essencial de Valentin Motors. Volem que qui entri a qualsevol dels nostres tallers hi trobi persones que coneixen el seu Porsche, escolten el que necessita i es responsabilitzen de la feina fins al final.',
     ],
+  },
+  fotos: {
+    olgaJordi: 'Olga Ibán i Jordi Edo',
+    equipo: ['Una companya de l’equip a l’oficina del taller', 'El café de Valentín, la zona de descans del taller', 'Olga Ibán i Jordi Edo al despatx', 'Olga Ibán al seu lloc de feina'],
   },
   futuro: {
     titulo: 'El millor de la nostra història és el que ha de venir.',

@@ -12,6 +12,9 @@ export interface SeccionPagina {
   /** Boton al final de la seccion, cuando el enlace es a lo que se viene y no
       una mencion de paso. */
   enlace?: { texto: string; href: string };
+  /** Varias fotos una debajo de otra, a todo el ancho, en vez de en rejilla
+      de 2 o 3 columnas (pagina de Madrid: Enric no quiere fotos pequenas). */
+  fotosGrandes?: boolean;
   /** Modulo interactivo que va detras de la seccion: "calculadora-ims". */
   modulo?: string;
 }

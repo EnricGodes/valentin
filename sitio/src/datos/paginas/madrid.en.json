@@ -28,7 +28,8 @@
           "url": "/img/paginas/c5f42fd5-madrid_entrada.jpg",
           "alt": "Window of the Madrid centre with a blue Porsche 911 Cabriolet inside"
         }
-      ]
+      ],
+      "fotosGrandes": true
     },
     {
       "nivel": 2,
@@ -50,8 +51,13 @@
         {
           "url": "/img/paginas/madrid-elevador-carrera.jpg",
           "alt": "911 Carrera on a two-post lift in the Madrid workshop"
+        },
+        {
+          "url": "/img/paginas/madrid-elevador-930-turbo.jpg",
+          "alt": "White 911 Turbo on a lift in the Madrid workshop"
         }
-      ]
+      ],
+      "fotosGrandes": true
     },
     {
       "nivel": 2,
@@ -63,8 +69,8 @@
       "items": [],
       "imagenes": [
         {
-          "url": "/img/paginas/cf185986-DSC03460.jpeg",
-          "alt": "The Valentín Motors team in the workshop, in front of the engine room"
+          "url": "/img/paginas/madrid-equipo-completo.jpg",
+          "alt": "The full Valentin Motors team in the workshop"
         }
       ]
     },
@@ -77,7 +83,12 @@
         "Everything we offer our customers has been thoroughly tested and assessed by the Valentin team as part of our research and development work."
       ],
       "items": [],
-      "imagenes": []
+      "imagenes": [
+        {
+          "url": "/img/paginas/madrid-nave-964.jpg",
+          "alt": "Madrid workshop floor with several 911s in for work and benches at the back"
+        }
+      ]
     },
     {
       "nivel": 2,
@@ -105,8 +116,13 @@
         {
           "url": "/img/paginas/e02a9316-madrid_entrada.jpg",
           "alt": "Window of the Madrid centre with a blue Porsche 911 Cabriolet inside"
+        },
+        {
+          "url": "/img/paginas/madrid-elevadores-991.jpg",
+          "alt": "Lifts in the Madrid workshop with several modern Porsches raised"
         }
-      ]
+      ],
+      "fotosGrandes": true
     },
     {
       "nivel": 2,
@@ -120,8 +136,13 @@
         {
           "url": "/img/paginas/madrid-zona-espera.jpg",
           "alt": "Reception area at the Madrid centre, with Chesterfield sofas and two Porsches behind"
+        },
+        {
+          "url": "/img/paginas/madrid-recepcion-storage.jpg",
+          "alt": "Reception at the Madrid centre, with Chesterfield sofas and the Storage column"
         }
-      ]
+      ],
+      "fotosGrandes": true
     }
   ],
   "contacto": {

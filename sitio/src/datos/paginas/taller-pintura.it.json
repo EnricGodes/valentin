@@ -80,6 +80,10 @@
         {
           "url": "/img/paginas/taller-pintura-colores.jpg",
           "alt": "Tecnico che sceglie i pigmenti alla parete del laboratorio colore della cabina di verniciatura"
+        },
+        {
+          "url": "/img/paginas/taller-cabina-pintura-exterior.jpg",
+          "alt": "La cabina di verniciatura dell’officina, a porte chiuse"
         }
       ]
     },
@@ -110,7 +114,12 @@
         "Come parte di un restauro completo, quando l'intera carrozzeria viene smontata, o come progetto a sé stante su un'auto che necessita solo di riverniciatura. Entrambi i processi sono descritti passo passo negli articoli seguenti."
       ],
       "items": [],
-      "imagenes": []
+      "imagenes": [
+        {
+          "url": "/img/paginas/taller-carroceria-chapa.jpg",
+          "alt": "Scocca di una 911 in lamiera nuda su un telaio, nel reparto carrozzeria"
+        }
+      ]
     },
     {
       "nivel": 2,
@@ -137,6 +146,10 @@
         {
           "url": "/img/paginas/madrid-cabina-pintura.jpg",
           "alt": "911 in preparazione accanto alla cabina di verniciatura dell'officina di Madrid"
+        },
+        {
+          "url": "/img/paginas/taller-pintor-pistola.jpg",
+          "alt": "Verniciatore con la pistola a spruzzo dentro la cabina di verniciatura"
         }
       ]
     },

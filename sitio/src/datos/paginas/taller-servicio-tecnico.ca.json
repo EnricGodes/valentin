@@ -89,7 +89,12 @@
         "Primer es decideix quina informació es pot obtenir sense moure el vehicle. Si la comprovació exigeix mesuraments, desmuntatge o utillatge específic, es planteja el trasllat del conjunt necessari."
       ],
       "items": [],
-      "imagenes": []
+      "imagenes": [
+        {
+          "url": "/img/paginas/taller-recambios-despiece.jpg",
+          "alt": "Tècnic consultant un especejament a la pantalla per localitzar una peça"
+        }
+      ]
     },
     {
       "nivel": 2,

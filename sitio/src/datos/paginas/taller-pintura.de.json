@@ -80,6 +80,10 @@
         {
           "url": "/img/paginas/taller-pintura-colores.jpg",
           "alt": "Techniker wählt Pigmente an der Farbmischwand der Lackierkabine"
+        },
+        {
+          "url": "/img/paginas/taller-cabina-pintura-exterior.jpg",
+          "alt": "Die Lackierkabine der Werkstatt mit geschlossenen Türen"
         }
       ]
     },
@@ -110,7 +114,12 @@
         "Ob im Rahmen einer Komplettrestaurierung, bei der die gesamte Karosserie zerlegt wird, oder als Einzelmaßnahme an einem Fahrzeug, das lediglich neu lackiert werden muss. Beide Verfahren werden in den folgenden Artikeln Schritt für Schritt beschrieben."
       ],
       "items": [],
-      "imagenes": []
+      "imagenes": [
+        {
+          "url": "/img/paginas/taller-carroceria-chapa.jpg",
+          "alt": "Blanke 911-Karosserie auf einem Richtrahmen in der Karosseriewerkstatt"
+        }
+      ]
     },
     {
       "nivel": 2,
@@ -137,6 +146,10 @@
         {
           "url": "/img/paginas/madrid-cabina-pintura.jpg",
           "alt": "911 in der Vorbereitung neben der Lackierkabine der Werkstatt Madrid"
+        },
+        {
+          "url": "/img/paginas/taller-pintor-pistola.jpg",
+          "alt": "Lackierer mit Spritzpistole in der Lackierkabine"
         }
       ]
     },

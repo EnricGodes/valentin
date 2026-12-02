@@ -1527,6 +1527,8 @@ section { position: relative; }
 }
 /* Una sola foto respira a lo ancho; varias forman rejilla */
 .bloque-fotos--1 img { aspect-ratio: 16 / 9; }
+/* fotosGrandes: cada foto a todo el ancho, una debajo de otra */
+.bloque-fotos--grandes { grid-template-columns: 1fr; }
 
 /* ── Acordeon de tarifas ──────────────────────────────────────────────────── */
 .acordeon { border-top: 1px solid var(--linea); margin-top: 8px; }

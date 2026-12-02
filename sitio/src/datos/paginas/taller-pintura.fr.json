@@ -80,6 +80,10 @@
         {
           "url": "/img/paginas/taller-pintura-colores.jpg",
           "alt": "Technicien choisissant des pigments au mur du laboratoire de teinte de la cabine de peinture"
+        },
+        {
+          "url": "/img/paginas/taller-cabina-pintura-exterior.jpg",
+          "alt": "La cabine de peinture de l’atelier, portes fermées"
         }
       ]
     },
@@ -110,7 +114,12 @@
         "Dans le cadre d'une restauration complète, lorsque toute la carrosserie est démontée, ou comme projet indépendant sur une voiture nécessitant uniquement une nouvelle peinture. Les deux processus sont décrits étape par étape dans les articles ci-dessous."
       ],
       "items": [],
-      "imagenes": []
+      "imagenes": [
+        {
+          "url": "/img/paginas/taller-carroceria-chapa.jpg",
+          "alt": "Caisse de 911 en tôle nue sur un châssis, à l’atelier de carrosserie"
+        }
+      ]
     },
     {
       "nivel": 2,
@@ -137,6 +146,10 @@
         {
           "url": "/img/paginas/madrid-cabina-pintura.jpg",
           "alt": "911 en préparation près de la cabine de peinture de l'atelier de Madrid"
+        },
+        {
+          "url": "/img/paginas/taller-pintor-pistola.jpg",
+          "alt": "Peintre au pistolet dans la cabine de peinture"
         }
       ]
     },

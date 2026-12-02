@@ -80,6 +80,10 @@
         {
           "url": "/img/paginas/taller-pintura-colores.jpg",
           "alt": "Technician choosing pigments at the colour-mixing wall of the paint booth"
+        },
+        {
+          "url": "/img/paginas/taller-cabina-pintura-exterior.jpg",
+          "alt": "The workshop paint booth with its doors closed"
         }
       ]
     },
@@ -110,7 +114,12 @@
         "As part of a comprehensive restoration—where the entire body is stripped down—or as a standalone job for a car that simply needs a fresh coat of paint. Both processes are detailed step-by-step in the articles below."
       ],
       "items": [],
-      "imagenes": []
+      "imagenes": [
+        {
+          "url": "/img/paginas/taller-carroceria-chapa.jpg",
+          "alt": "Bare-metal 911 body shell on a jig in the body shop"
+        }
+      ]
     },
     {
       "nivel": 2,
@@ -137,6 +146,10 @@
         {
           "url": "/img/paginas/madrid-cabina-pintura.jpg",
           "alt": "911 being prepared next to the paint booth of the Madrid workshop"
+        },
+        {
+          "url": "/img/paginas/taller-pintor-pistola.jpg",
+          "alt": "Painter with a spray gun inside the paint booth"
         }
       ]
     },

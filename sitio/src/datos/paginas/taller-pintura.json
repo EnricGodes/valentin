@@ -80,6 +80,10 @@
         {
           "url": "/img/paginas/taller-pintura-colores.jpg",
           "alt": "Técnico eligiendo pigmentos en la pared del laboratorio de color de la cabina de pintura"
+        },
+        {
+          "url": "/img/paginas/taller-cabina-pintura-exterior.jpg",
+          "alt": "Cabina de pintura del taller, con las puertas cerradas"
         }
       ]
     },
@@ -110,7 +114,12 @@
         "Como parte de una restauración integral, cuando la carrocería se desmonta entera, o como trabajo propio en un coche que solo necesita recuperar la pintura. Los dos procesos están contados paso a paso en los artículos de abajo."
       ],
       "items": [],
-      "imagenes": []
+      "imagenes": [
+        {
+          "url": "/img/paginas/taller-carroceria-chapa.jpg",
+          "alt": "Carrocería de un 911 en chapa desnuda sobre un bastidor, en el taller de carrocería"
+        }
+      ]
     },
     {
       "nivel": 2,
@@ -137,6 +146,10 @@
         {
           "url": "/img/paginas/madrid-cabina-pintura.jpg",
           "alt": "911 en preparación junto a la cabina de pintura del taller de Madrid"
+        },
+        {
+          "url": "/img/paginas/taller-pintor-pistola.jpg",
+          "alt": "Pintor con pistola aerográfica dentro de la cabina de pintura"
         }
       ]
     },
