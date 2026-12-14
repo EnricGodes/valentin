@@ -55,6 +55,10 @@ const LOCALE: Record<Idioma, string> = {
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{titulo}</title>
   <meta name="description" content={descripcion}>
+  {/* Verificacion de Search Console (propiedad https://www.valentinmotors.es/).
+      La de Squarespace (archivo HTML) se perdio con la migracion y GA4 ya no
+      sirve porque solo carga tras el consentimiento. No quitar. */}
+  <meta name="google-site-verification" content="_2ipoJ--ceHBQPdXRXQNIhM8l8O-69o01HvqtzR0ZKU">
   {/* El triangulo de Valentin en bronce, sobre transparente; el de Apple va
       sobre negro carbon porque iOS rellena de blanco la transparencia. */}
   <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
