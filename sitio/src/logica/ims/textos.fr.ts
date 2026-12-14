@@ -192,7 +192,7 @@ export const OPCIONES = {
 };
 
 export const PAGINA = {
-  titulo: 'Calculateur IMS Porsche : vérifiez modèle et année · Valentin Motors',
+  titulo: 'Calculateur IMS Porsche : vérifiez modèle et année',
   descripcion: 'Sélectionnez votre modèle et votre année pour savoir quel type d’IMS il peut monter, son niveau d’exposition et quelles vérifications il nécessite.',
   eyebrow: 'Outil',
   h1: 'Votre Porsche est-elle concernée par l’IMS ?',

@@ -1,5 +1,5 @@
 ---
-title: "997.1 turbo (Engine rehabilitation due to breakdown)"
+title: "997.1 Turbo (engine rehabilitation after a failure)"
 slugSquarespace: "porsche9971turbo"
 slugFinal: "9971-turbo-rehabilitacion-motor"
 slugOriginal: "porsche9971turbo"

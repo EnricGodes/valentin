@@ -1,5 +1,5 @@
 ---
-title: "Restaurierung abgeschlossen 964 turbo (965) 1991"
+title: "Restaurierung abgeschlossen 964 Turbo (965) 1991"
 slugSquarespace: "restauracion-porsche-964-turbo-1991"
 slugFinal: "restauracion-porsche-964-turbo-1991"
 slugOriginal: "restauracion-porsche-964-turbo-1991"

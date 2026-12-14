@@ -30,7 +30,7 @@ import Migas from '../components/seo/Migas.astro';
 import { cochesDe, idiomasDeCoche, idiomasConCatalogo, type Coche } from '../datos/coche';
 import { PAGINAS_CONTENIDO, idiomasDe, separarFaq, type Pagina } from '../datos/pagina';
 import PreguntasFrecuentes from '../components/PreguntasFrecuentes.astro';
-import { VENDIDOS, type Vendido } from '../datos/vendido';
+import { VENDIDOS, textoVendido, type Vendido } from '../datos/vendido';
 import FichaVendido from '../components/FichaVendido.astro';
 import Pa10 from '../components/Pa10.astro';
 import Nosotros from '../components/Nosotros.astro';
@@ -108,7 +108,7 @@ const titulo = coche?.meta.titulo
 // inventaba el texto del resultado a partir del contenido de la pagina.
 const descripcion = coche?.meta.descripcion
   ?? pagina?.meta.descripcion
-  ?? vendido?.descripcion
+  ?? (vendido ? textoVendido(vendido, idioma).descripcion : undefined)
   ?? t('catalogo.descripcion');
 
 /* Solo se declaran las alternantes que existen de verdad. Declarar un hreflang

@@ -1,4 +1,5 @@
 import datos from './vendidos.json';
+import type { Idioma } from '../i18n/config';
 
 /**
  * Coches vendidos sin ficha recuperable.
@@ -16,9 +17,17 @@ export interface Vendido {
   descripcion: string;
   /** Datos que faltan y que tiene que completar Valentin. */
   pendiente: string[];
+  /** Detalle y descripcion en los otros cinco idiomas, traducidos a mano. */
+  traducciones?: Partial<Record<Idioma, { detalle: string; descripcion: string }>>;
 }
 
 export const VENDIDOS: Vendido[] = datos.coches;
+
+/** Detalle y descripcion en el idioma de la pagina; el castellano si falta. */
+export const textoVendido = (v: Vendido, idioma: Idioma) => ({
+  detalle: v.traducciones?.[idioma]?.detalle ?? v.detalle,
+  descripcion: v.traducciones?.[idioma]?.descripcion ?? v.descripcion,
+});
 
 export const vendidoPorSlug = (slug: string): Vendido | undefined =>
   VENDIDOS.find((v) => v.slug === slug);

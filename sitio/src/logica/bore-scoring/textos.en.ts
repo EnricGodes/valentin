@@ -346,7 +346,7 @@ export const HISTORIAL: PreguntaSintoma = {
 };
 
 export const PAGINA = {
-  titulo: 'Porsche bore scoring calculator by model and year · Valentin Motors',
+  titulo: 'Porsche bore scoring calculator by model and year',
   descripcion: 'Select model, year and engine to learn its susceptibility to cylinder scoring and when a borescope inspection is worthwhile.',
   eyebrow: 'Tool',
   h1: 'Can your Porsche suffer bore scoring?',

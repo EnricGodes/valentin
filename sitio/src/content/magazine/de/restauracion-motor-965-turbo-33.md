@@ -1,5 +1,5 @@
 ---
-title: "Restaurierung kompletter Motor 965 (964 turbo 3.3)"
+title: "Restaurierung kompletter Motor 965 (964 Turbo 3.3)"
 slugSquarespace: "restauracion-motor-965-turbo-33"
 slugFinal: "restauracion-motor-965-turbo-33"
 slugOriginal: "restauracion-motor-965-turbo-33"

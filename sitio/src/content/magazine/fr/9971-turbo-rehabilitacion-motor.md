@@ -1,5 +1,5 @@
 ---
-title: "997.1 turbo (Réhabilitation moteur suite à panne)"
+title: "997.1 Turbo (réhabilitation moteur après une panne)"
 slugSquarespace: "porsche9971turbo"
 slugFinal: "9971-turbo-rehabilitacion-motor"
 slugOriginal: "porsche9971turbo"

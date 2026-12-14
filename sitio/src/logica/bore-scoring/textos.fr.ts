@@ -346,7 +346,7 @@ export const HISTORIAL: PreguntaSintoma = {
 };
 
 export const PAGINA = {
-  titulo: 'Calculateur de bore scoring Porsche par modèle et année · Valentin Motors',
+  titulo: 'Calculateur de bore scoring Porsche par modèle et année',
   descripcion: 'Sélectionnez modèle, année et moteur pour connaître sa susceptibilité au rayage des cylindres et savoir quand une endoscopie a du sens.',
   eyebrow: 'Outil',
   h1: 'Votre Porsche peut-elle souffrir de bore scoring ?',

@@ -1,5 +1,5 @@
 ---
-title: "Riabilitazione completa del motore 964 (M6401 3.6 ) "
+title: "Riabilitazione completa del motore 964 (M6401 3.6)"
 slugSquarespace: "restauracion-motor-964-36"
 slugFinal: "restauracion-motor-964-36"
 slugOriginal: "restauracion-motor-964-36"

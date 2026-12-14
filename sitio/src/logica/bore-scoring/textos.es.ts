@@ -574,7 +574,7 @@ export const HISTORIAL: PreguntaSintoma = {
 };
 
 export const PAGINA = {
-  titulo: 'Calculadora de bore scoring Porsche por modelo y año · Valentin Motors',
+  titulo: 'Calculadora de bore scoring Porsche por modelo y año',
   descripcion: 'Selecciona modelo, año y motor para conocer su susceptibilidad al rayado de cilindros y saber cuándo conviene realizar una boroscopia.',
   eyebrow: 'Herramienta',
   h1: '¿Tu Porsche puede sufrir bore scoring?',

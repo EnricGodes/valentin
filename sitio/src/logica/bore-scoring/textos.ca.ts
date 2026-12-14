@@ -346,7 +346,7 @@ export const HISTORIAL: PreguntaSintoma = {
 };
 
 export const PAGINA = {
-  titulo: 'Calculadora de bore scoring Porsche per model i any · Valentin Motors',
+  titulo: 'Calculadora de bore scoring Porsche per model i any',
   descripcion: 'Selecciona model, any i motor per conèixer la seva susceptibilitat al ratllat de cilindres i saber quan convé fer una boroscòpia.',
   eyebrow: 'Eina',
   h1: 'El teu Porsche pot patir bore scoring?',

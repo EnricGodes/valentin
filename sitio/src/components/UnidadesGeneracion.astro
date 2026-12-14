@@ -19,6 +19,7 @@ import { url } from '../i18n/routes';
 import { traductor } from '../i18n/ui';
 import { paginaPorRuta, idiomasDe } from '../datos/pagina';
 import { GENERACIONES_CON_LANDING, unidadesDeGeneracion } from '../datos/generacion';
+import { textoVendido } from '../datos/vendido';
 import TarjetaCoche from './TarjetaCoche.astro';
 
 interface Props {
@@ -90,7 +91,7 @@ const otras = GENERACIONES_CON_LANDING
             {sinFicha.map((v) => (
               <li>
                 <a href={url('coches', idioma, v.slug)}>{v.nombre}</a>
-                <span>{v.detalle}</span>
+                <span>{textoVendido(v, idioma).detalle}</span>
               </li>
             ))}
           </ul>

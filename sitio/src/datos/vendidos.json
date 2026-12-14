@@ -7,7 +7,33 @@
       "anio": "1966",
       "detalle": "1966 · Interior pepita",
       "descripcion": "Porsche 912 de 1966 con la característica tapicería de cuadro pepita, vendido por Valentín Motors.",
-      "pendiente": ["color exterior", "kilometraje", "historia"]
+      "pendiente": [
+        "color exterior",
+        "kilometraje",
+        "historia"
+      ],
+      "traducciones": {
+        "en": {
+          "detalle": "1966 · Pepita check interior",
+          "descripcion": "A 1966 Porsche 912 with the distinctive pepita check upholstery, sold by Valentín Motors."
+        },
+        "fr": {
+          "detalle": "1966 · Intérieur pied-de-poule",
+          "descripcion": "Porsche 912 de 1966 avec la sellerie pied-de-poule caractéristique, vendue par Valentín Motors."
+        },
+        "it": {
+          "detalle": "1966 · Interni pied de poule",
+          "descripcion": "Porsche 912 del 1966 con la caratteristica tappezzeria pied de poule, venduta da Valentín Motors."
+        },
+        "de": {
+          "detalle": "1966 · Interieur Pepita",
+          "descripcion": "Porsche 912 von 1966 mit der charakteristischen Pepita-Polsterung, verkauft von Valentín Motors."
+        },
+        "ca": {
+          "detalle": "1966 · Interior pepita",
+          "descripcion": "Porsche 912 de 1966 amb la característica tapisseria de quadre pepita, venut per Valentín Motors."
+        }
+      }
     },
     {
       "slug": "porsche996coupecarreratiptronic",
@@ -15,7 +41,33 @@
       "anio": "",
       "detalle": "Coupé · Tiptronic",
       "descripcion": "Porsche 996 Carrera Coupé con cambio Tiptronic, vendido por Valentín Motors.",
-      "pendiente": ["año", "color exterior", "kilometraje"]
+      "pendiente": [
+        "año",
+        "color exterior",
+        "kilometraje"
+      ],
+      "traducciones": {
+        "en": {
+          "detalle": "Coupé · Tiptronic",
+          "descripcion": "Porsche 996 Carrera Coupé with Tiptronic gearbox, sold by Valentín Motors."
+        },
+        "fr": {
+          "detalle": "Coupé · Tiptronic",
+          "descripcion": "Porsche 996 Carrera Coupé à boîte Tiptronic, vendue par Valentín Motors."
+        },
+        "it": {
+          "detalle": "Coupé · Tiptronic",
+          "descripcion": "Porsche 996 Carrera Coupé con cambio Tiptronic, venduta da Valentín Motors."
+        },
+        "de": {
+          "detalle": "Coupé · Tiptronic",
+          "descripcion": "Porsche 996 Carrera Coupé mit Tiptronic-Getriebe, verkauft von Valentín Motors."
+        },
+        "ca": {
+          "detalle": "Coupé · Tiptronic",
+          "descripcion": "Porsche 996 Carrera Coupé amb canvi Tiptronic, venut per Valentín Motors."
+        }
+      }
     },
     {
       "slug": "porsche986boxstersspeedgelb",
@@ -23,7 +75,32 @@
       "anio": "",
       "detalle": "Boxster S · Speed Yellow",
       "descripcion": "Porsche 986 Boxster S en Speed Yellow, vendido por Valentín Motors.",
-      "pendiente": ["año", "kilometraje"]
+      "pendiente": [
+        "año",
+        "kilometraje"
+      ],
+      "traducciones": {
+        "en": {
+          "detalle": "Boxster S · Speed Yellow",
+          "descripcion": "Porsche 986 Boxster S in Speed Yellow, sold by Valentín Motors."
+        },
+        "fr": {
+          "detalle": "Boxster S · Speed Yellow",
+          "descripcion": "Porsche 986 Boxster S en Speed Yellow, vendue par Valentín Motors."
+        },
+        "it": {
+          "detalle": "Boxster S · Speed Yellow",
+          "descripcion": "Porsche 986 Boxster S in Speed Yellow, venduta da Valentín Motors."
+        },
+        "de": {
+          "detalle": "Boxster S · Speedgelb",
+          "descripcion": "Porsche 986 Boxster S in Speedgelb, verkauft von Valentín Motors."
+        },
+        "ca": {
+          "detalle": "Boxster S · Speed Yellow",
+          "descripcion": "Porsche 986 Boxster S en Speed Yellow, venut per Valentín Motors."
+        }
+      }
     },
     {
       "slug": "porsche930turbo1977r4granprixwhite",
@@ -31,7 +108,32 @@
       "anio": "1977",
       "detalle": "1977 · Grand Prix White",
       "descripcion": "Porsche 930 Turbo de 1977 en Grand Prix White, vendido por Valentín Motors.",
-      "pendiente": ["kilometraje", "historia"]
+      "pendiente": [
+        "kilometraje",
+        "historia"
+      ],
+      "traducciones": {
+        "en": {
+          "detalle": "1977 · Grand Prix White",
+          "descripcion": "A 1977 Porsche 930 Turbo in Grand Prix White, sold by Valentín Motors."
+        },
+        "fr": {
+          "detalle": "1977 · Grand Prix White",
+          "descripcion": "Porsche 930 Turbo de 1977 en Grand Prix White, vendue par Valentín Motors."
+        },
+        "it": {
+          "detalle": "1977 · Grand Prix White",
+          "descripcion": "Porsche 930 Turbo del 1977 in Grand Prix White, venduta da Valentín Motors."
+        },
+        "de": {
+          "detalle": "1977 · Grand-Prix-Weiß",
+          "descripcion": "Porsche 930 Turbo von 1977 in Grand-Prix-Weiß, verkauft von Valentín Motors."
+        },
+        "ca": {
+          "detalle": "1977 · Grand Prix White",
+          "descripcion": "Porsche 930 Turbo de 1977 en Grand Prix White, venut per Valentín Motors."
+        }
+      }
     },
     {
       "slug": "porsche993carrerausa",
@@ -39,7 +141,33 @@
       "anio": "",
       "detalle": "Carrera · Versión USA",
       "descripcion": "Porsche 993 Carrera de especificación USA, vendido por Valentín Motors.",
-      "pendiente": ["año", "color exterior", "kilometraje"]
+      "pendiente": [
+        "año",
+        "color exterior",
+        "kilometraje"
+      ],
+      "traducciones": {
+        "en": {
+          "detalle": "Carrera · US-spec",
+          "descripcion": "A US-specification Porsche 993 Carrera, sold by Valentín Motors."
+        },
+        "fr": {
+          "detalle": "Carrera · Version USA",
+          "descripcion": "Porsche 993 Carrera en spécification américaine, vendue par Valentín Motors."
+        },
+        "it": {
+          "detalle": "Carrera · Versione USA",
+          "descripcion": "Porsche 993 Carrera in specifica USA, venduta da Valentín Motors."
+        },
+        "de": {
+          "detalle": "Carrera · US-Version",
+          "descripcion": "Porsche 993 Carrera in US-Spezifikation, verkauft von Valentín Motors."
+        },
+        "ca": {
+          "detalle": "Carrera · Versió USA",
+          "descripcion": "Porsche 993 Carrera d’especificació USA, venut per Valentín Motors."
+        }
+      }
     }
   ]
 }

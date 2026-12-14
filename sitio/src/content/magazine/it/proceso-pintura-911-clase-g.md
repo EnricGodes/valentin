@@ -1,5 +1,5 @@
 ---
-title: "Processo di verniciatura standard in 911 classe G."
+title: "Processo di verniciatura standard in 911 classe G"
 slugSquarespace: "porschepinturaclasica911"
 slugFinal: "proceso-pintura-911-clase-g"
 slugOriginal: "porschepinturaclasica911"

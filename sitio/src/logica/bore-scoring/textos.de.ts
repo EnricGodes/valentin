@@ -346,7 +346,7 @@ export const HISTORIAL: PreguntaSintoma = {
 };
 
 export const PAGINA = {
-  titulo: 'Bore-scoring-Rechner für Porsche nach Modell und Baujahr · Valentin Motors',
+  titulo: 'Bore-scoring-Rechner für Porsche nach Modell und Baujahr',
   descripcion: 'Wählen Sie Modell, Baujahr und Motor, um die Anfälligkeit für Zylinderriefen zu erfahren und zu wissen, wann eine Endoskopie sinnvoll ist.',
   eyebrow: 'Werkzeug',
   h1: 'Kann Ihr Porsche bore scoring bekommen?',
