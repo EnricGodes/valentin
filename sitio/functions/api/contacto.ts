@@ -105,6 +105,161 @@ const ORIGENES: Record<string, string> = {
 /** Tope del cuerpo de la peticion: el formulario mas largo no llega a 10 KB. */
 const MAX_BYTES = 64 * 1024;
 
+/* ── Correo interno ─────────────────────────────────────────────────────────
+   Lo leen Valentin, Olga y Jordi en Outlook (M365), asi que va en tablas y
+   estilos en linea: Outlook ignora <style>, flex, grid y las fuentes web.
+   Colores del design system: negro #0B0B0B, grafito #1C1C1A, blanco #F0EDE8,
+   concreto #A7A29A, bronce #B28A5B, ambar #D9A400. El logo es PNG porque
+   Outlook no muestra WebP. */
+const WEB = 'https://www.valentinmotors.es';
+const F_SANS  = "Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif";
+const F_MONO  = "'IBM Plex Mono',SFMono-Regular,Menlo,Consolas,'Courier New',monospace";
+const F_SERIF = "Newsreader,'Iowan Old Style','Palatino Linotype',Georgia,serif";
+
+const ASUNTO_TXT: Record<string, string> = {
+  taller: 'Taller', compra: 'Compra de un coche', venta: 'Venta de su coche',
+  restauracion: 'Restauración', otro: 'Consulta general',
+};
+const CENTRO_TXT: Record<string, string> = {
+  barcelona: 'Barcelona', madrid: 'Madrid', '': 'Sin preferencia',
+};
+const IDIOMA_TXT: Record<Idioma, string> = {
+  es: 'Castellano', en: 'Inglés', fr: 'Francés', it: 'Italiano', de: 'Alemán', ca: 'Catalán',
+};
+
+interface Lead {
+  nombre: string; email: string; telefono: string; mensaje: string;
+  asunto: string; modelo: string; centro: string; coche: string;
+  busca: string; origen: string; pagina: string; idioma: Idioma;
+}
+
+function fechaMadrid(): string {
+  return new Intl.DateTimeFormat('es-ES', {
+    timeZone: 'Europe/Madrid', day: 'numeric', month: 'long', year: 'numeric',
+    hour: '2-digit', minute: '2-digit',
+  }).format(new Date());
+}
+
+function correoHtml(l: Lead): string {
+  const e = escapar;
+  const etiqueta =
+    `font-family:${F_MONO};font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#A7A29A`;
+  const fila = (k: string, v: string, enlace = '') =>
+    `<tr><td style="padding:14px 0;border-top:1px solid #2A2824;width:150px;vertical-align:top;${etiqueta}">${k}</td>` +
+    `<td style="padding:12px 0;border-top:1px solid #2A2824;font-family:${F_SANS};font-size:15px;color:#F0EDE8">` +
+    (enlace ? `<a href="${enlace}" style="color:#F0EDE8;text-decoration:none">${e(v)}</a>` : e(v)) +
+    `</td></tr>`;
+  const boton = (href: string, txt: string, lleno: boolean) =>
+    `<td style="padding:0 10px 10px 0"><a href="${href}" style="display:inline-block;padding:13px 22px;` +
+    `font-family:${F_MONO};font-size:11px;letter-spacing:2px;text-transform:uppercase;text-decoration:none;` +
+    (lleno ? 'background:#B28A5B;color:#0B0B0B;border:1px solid #B28A5B'
+           : 'background:transparent;color:#F0EDE8;border:1px solid #3A3833') +
+    `">${txt}</a></td>`;
+
+  const tel = l.telefono.replace(/[^\d+]/g, '');
+  const urlPagina = l.pagina ? WEB + l.pagina : '';
+  const resumen = [ASUNTO_TXT[l.asunto], l.coche, l.modelo && `su ${l.modelo}`]
+    .filter(Boolean).join(' · ');
+  const primerNombre = l.nombre.split(/\s+/)[0];
+
+  const filas = [
+    fila('Email', l.email, `mailto:${e(l.email)}`),
+    l.telefono ? fila('Teléfono', l.telefono, `tel:${tel}`) : '',
+    fila('Motivo', ASUNTO_TXT[l.asunto]),
+    l.modelo ? fila('Su Porsche', l.modelo) : '',
+    l.coche ? fila('Ficha', l.coche) : '',
+    fila('Centro', CENTRO_TXT[l.centro] ?? 'Sin preferencia'),
+    fila('Idioma', `${IDIOMA_TXT[l.idioma]}${l.idioma === 'es' ? '' : ' · contestar en este idioma'}`),
+    l.origen ? fila('Viene de', l.origen) : '',
+    l.pagina ? fila('Página', l.pagina, e(urlPagina)) : '',
+  ].join('');
+
+  const busca = l.busca
+    ? `<tr><td style="padding:0 40px 28px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" ` +
+      `style="border:1px solid #D9A400"><tr><td style="padding:18px 22px">` +
+      `<div style="${etiqueta};color:#D9A400">Aviso de búsqueda · sin stock</div>` +
+      `<div style="font-family:${F_SERIF};font-size:24px;line-height:1.3;color:#F0EDE8;padding-top:6px">${e(l.busca)}</div>` +
+      `</td></tr></table></td></tr>`
+    : '';
+
+  return `<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">` +
+    `<meta name="viewport" content="width=device-width,initial-scale=1">` +
+    `<meta name="color-scheme" content="dark"><meta name="supported-color-schemes" content="dark">` +
+    `<title>${e(l.nombre)}</title></head>` +
+    `<body style="margin:0;padding:0;background:#0B0B0B">` +
+    `<div style="display:none;max-height:0;overflow:hidden;color:#0B0B0B">${e(resumen)} · ${e(l.mensaje.slice(0, 90))}</div>` +
+    `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#0B0B0B" style="background:#0B0B0B">` +
+    `<tr><td align="center" style="padding:32px 12px">` +
+    `<table role="presentation" width="600" cellpadding="0" cellspacing="0" style="width:100%;max-width:600px;background:#141413;border:1px solid #2A2824">` +
+
+    // Cabecera: marca y fecha
+    `<tr><td style="padding:28px 40px 24px;border-bottom:1px solid #2A2824">` +
+    `<table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr>` +
+    `<td style="vertical-align:middle"><img src="${WEB}/email/logo.png" width="26" height="13" alt="" style="display:inline-block;vertical-align:middle;border:0">` +
+    `<span style="font-family:${F_MONO};font-size:11px;letter-spacing:3px;text-transform:uppercase;color:#A7A29A;vertical-align:middle;padding-left:10px">Valentin <span style="color:#B28A5B">Motors</span></span></td>` +
+    `<td align="right" style="vertical-align:middle;font-family:${F_MONO};font-size:10px;letter-spacing:1px;color:#797971">${e(fechaMadrid())}</td>` +
+    `</tr></table></td></tr>` +
+
+    // Titular
+    `<tr><td style="padding:40px 40px 8px">` +
+    `<div style="width:40px;height:1px;background:#B28A5B;font-size:0;line-height:0">&nbsp;</div>` +
+    `<div style="${etiqueta};color:#B28A5B;padding-top:18px">Nuevo contacto desde la web</div>` +
+    `<h1 style="margin:10px 0 0;font-family:${F_SERIF};font-weight:400;font-size:34px;line-height:1.15;color:#F0EDE8">${e(l.nombre)}</h1>` +
+    `<div style="font-family:${F_SANS};font-size:15px;line-height:1.5;color:#A7A29A;padding-top:8px">${e(resumen)}</div>` +
+    `</td></tr>` +
+    `<tr><td style="height:28px;font-size:0;line-height:0">&nbsp;</td></tr>` +
+    busca +
+
+    // Mensaje
+    `<tr><td style="padding:0 40px">` +
+    `<div style="${etiqueta}">Mensaje</div>` +
+    `<div style="margin-top:12px;padding:4px 0 4px 20px;border-left:2px solid #B28A5B;font-family:${F_SERIF};` +
+    `font-size:18px;line-height:1.6;color:#F0EDE8;white-space:pre-wrap">${e(l.mensaje)}</div>` +
+    `</td></tr>` +
+
+    // Acciones
+    `<tr><td style="padding:32px 40px 8px"><table role="presentation" cellpadding="0" cellspacing="0"><tr>` +
+    boton(`mailto:${e(l.email)}`, `Responder a ${e(primerNombre)}`, true) +
+    (l.telefono ? boton(`tel:${tel}`, 'Llamar', false) : '') +
+    `</tr></table></td></tr>` +
+
+    // Datos
+    `<tr><td style="padding:24px 40px 36px">` +
+    `<table role="presentation" width="100%" cellpadding="0" cellspacing="0">${filas}</table>` +
+    `</td></tr>` +
+
+    // Pie
+    `<tr><td style="padding:22px 40px;border-top:1px solid #2A2824;background:#0F0F0E;font-family:${F_MONO};font-size:10px;letter-spacing:1px;line-height:1.7;color:#797971">` +
+    `Formulario de <a href="${WEB}" style="color:#A7A29A;text-decoration:none">valentinmotors.es</a> · ` +
+    `Responder a este correo contesta directamente a ${e(l.email)}` +
+    `</td></tr>` +
+
+    `</table></td></tr></table></body></html>`;
+}
+
+/** Version en texto plano: la miran los filtros de spam y algunos moviles. */
+function correoTexto(l: Lead): string {
+  return [
+    'NUEVO CONTACTO DESDE LA WEB · VALENTIN MOTORS',
+    fechaMadrid(),
+    '',
+    ...(l.busca ? [`AVISO DE BUSQUEDA: ${l.busca}`, ''] : []),
+    l.nombre,
+    `Email: ${l.email}`,
+    ...(l.telefono ? [`Teléfono: ${l.telefono}`] : []),
+    `Motivo: ${ASUNTO_TXT[l.asunto]}`,
+    ...(l.modelo ? [`Su Porsche: ${l.modelo}`] : []),
+    ...(l.coche ? [`Coche de la ficha: ${l.coche}`] : []),
+    `Centro: ${CENTRO_TXT[l.centro] ?? 'Sin preferencia'}`,
+    `Idioma: ${IDIOMA_TXT[l.idioma]}`,
+    ...(l.origen ? [`Viene de: ${l.origen}`] : []),
+    ...(l.pagina ? [`Página: ${WEB}${l.pagina}`] : []),
+    '',
+    'Mensaje:',
+    l.mensaje,
+  ].join('\n');
+}
+
 const escapar = (s: string) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
@@ -243,30 +398,10 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env, waitUnti
   const busca    = linea(datos.get('busca'), 120);
 
   // 2. Email. Es el paso que no puede fallar en silencio.
-  const filas: [string, string][] = [
-    ...(busca ? [['BUSCA', busca] as [string, string]] : []),
-    ['Nombre', nombre], ['Email', email], ['Telefono', telefono || '—'],
-    ['Motivo', asunto], ['Su Porsche', modelo || '—'],
-    ['Centro', centro || 'sin preferencia'],
-    ['Idioma', `${NOMBRE_IDIOMA[idioma]} — contestar en este idioma`],
-    ['Coche de la ficha', coche || '—'],
-    ...(origenLead ? [['Viene de', origenLead] as [string, string]] : []),
-    ['Pagina', pagina || '—'],
-  ];
-
-  const html =
-    `<div style="font:15px/1.6 -apple-system,system-ui,sans-serif;color:#111">` +
-    `<h2 style="font-weight:600;margin:0 0 4px">${escapar(nombre)}</h2>` +
-    `<p style="margin:0 0 20px;color:#666">${escapar(asunto)}` +
-    (busca ? ` · busca <strong>${escapar(busca)}</strong>` : '') +
-    (coche ? ` · ${escapar(coche)}` : '') + `</p>` +
-    `<table cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin-bottom:24px">` +
-    filas.map(([k, v]) =>
-      `<tr><td style="padding:5px 20px 5px 0;color:#888;white-space:nowrap">${k}</td>` +
-      `<td style="padding:5px 0">${escapar(v)}</td></tr>`).join('') +
-    `</table>` +
-    `<div style="border-left:3px solid #B28A5B;padding-left:16px;white-space:pre-wrap">` +
-    `${escapar(mensaje)}</div></div>`;
+  const lead: Lead = {
+    nombre, email, telefono, mensaje, asunto, modelo, centro, coche,
+    busca, origen: origenLead, pagina, idioma,
+  };
 
   const destinatarios = (env.DESTINATARIOS ??
     'info@valentinmotors.es,olga@valentinmotors.es,jordi@valentinmotors.es')
@@ -287,8 +422,9 @@ export const onRequestPost: PagesFunction<Env> = async ({ request, env, waitUnti
       reply_to: email,
       subject: busca
         ? `Web · BUSCA ${busca} · ${nombre}`
-        : `Web · ${asunto}${coche ? ` · ${coche}` : ''} · ${nombre}`,
-      html,
+        : `Web · ${ASUNTO_TXT[asunto]}${coche ? ` · ${coche}` : ''} · ${nombre}`,
+      html: correoHtml(lead),
+      text: correoTexto(lead),
     }),
   });
 
