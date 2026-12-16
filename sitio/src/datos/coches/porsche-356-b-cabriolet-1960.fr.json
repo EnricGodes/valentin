@@ -4,12 +4,12 @@
   "realce": "realce--356",
   "meta": {
     "titulo": "Porsche 356 B Cabriolet 1960 · Valentín Motors",
-    "descripcion": "Porsche 356 B T5 Cabriolet 1960. Restauration, carrosserie KAAN (Autriche). Argent, intérieur noir, flat-four 4 cylindres 1.582 cm³, 75 hp. Valentín Motors.",
+    "descripcion": "Porsche 356 B 1600 S Cabriolet 1960. Restauration, carrosserie KAAN (Autriche). Argent, intérieur noir, flat-four 4 cylindres 1.582 cm³, 75 hp. Valentín Motors.",
     "ogImagen": "https://valentin.up.railway.app/img/356/exterior1.jpg"
   },
   "hero": {
     "eyebrow": "Porsche · 356 B · 1960",
-    "subtitulo": "Porsche 356 B T5",
+    "subtitulo": "Porsche 356 B 1600 S",
     "titulo": "Cabriolet",
     "claim": "L'origine d'une légende, entièrement restaurée.",
     "imagen": "/img/356/hero.jpg",
@@ -28,7 +28,7 @@
     "datos": [
       {
         "clave": "Modèle",
-        "valor": "356 B T5 Cabriolet",
+        "valor": "356 B T5 1600 S Cabriolet",
         "acento": false
       },
       {
