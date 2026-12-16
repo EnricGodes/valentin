@@ -4,12 +4,12 @@
   "realce": "realce--356",
   "meta": {
     "titulo": "Porsche 356 B Cabriolet 1960 · Valentín Motors",
-    "descripcion": "Porsche 356 B Cabriolet 1960. Full restoration, KAAN body (Austria). Silver, black interior, 4-cylinder flat-four 1.582 cm³, 90 hp. Valentín Motors.",
+    "descripcion": "Porsche 356 B T5 Cabriolet 1960. Full restoration, KAAN body (Austria). Silver, black interior, 4-cylinder flat-four 1.582 cm³, 75 hp. Valentín Motors.",
     "ogImagen": "https://valentin.up.railway.app/img/356/exterior1.jpg"
   },
   "hero": {
     "eyebrow": "Porsche · 356 B · 1960",
-    "subtitulo": "Porsche 356 B",
+    "subtitulo": "Porsche 356 B T5",
     "titulo": "Cabriolet",
     "claim": "The origin of a legend, completely restored.",
     "imagen": "/img/356/hero.jpg",
@@ -21,14 +21,14 @@
     "etiqueta": "Vehicle history",
     "titulo": "A <br/><strong>foundational Porsche,<br/>fully restored.</strong>",
     "parrafos": [
-      "The <strong>Porsche 356 B</strong> was the evolution of the A series with several changes that the market welcomed with great success. This unit corresponds to the <strong>chassis 153.320</strong>, manufactured in <strong>1960</strong> and intended for the German market. It is equipped with a <strong>flat-six engine with 4 cylinders and 1.582 cm³</strong> that develops <strong>90 hp</strong>.",
+      "The <strong>Porsche 356 B</strong> was the evolution of the A series with several changes that the market welcomed with great success. This unit corresponds to the <strong>chassis 153.320</strong>, manufactured in <strong>1960</strong> and intended for the German market. It is equipped with a <strong>flat-four engine and 1.582 cm³</strong> that develops <strong>75 hp</strong>.",
       "The body has been made by the Austrians from <strong>KAAN</strong>, a reference in restoration of classic Porsche, with full fidelity to the original character of the model. The interior, in <strong>black</strong>, has been completely restored."
     ],
     "cita": "It's not just a restored classic. It is a faithful interpretation of the 356 B Cabriolet, with the body handcrafted by KAAN and the technical spirit of the founding stage of Porsche.",
     "datos": [
       {
         "clave": "Model",
-        "valor": "356 B Cabriolet",
+        "valor": "356 B T5 Cabriolet",
         "acento": false
       },
       {
@@ -48,7 +48,7 @@
       },
       {
         "clave": "Power",
-        "valor": "90 hp · 5.200 rpm",
+        "valor": "75 hp · 5.000 rpm",
         "acento": false
       },
       {
@@ -111,17 +111,17 @@
   },
   "ingenieria": {
     "etiqueta": "Engine and Mechanics",
-    "titulo": "Period <br/><strong>flat-six mechanics.</strong><br/>The essence.",
+    "titulo": "Period <br/><strong>flat-four mechanics.</strong><br/>The essence.",
     "stats": [
       {
-        "valor": 90,
+        "valor": 75,
         "animado": true,
         "unidad": "HP",
         "etiqueta": "Power",
         "destacada": true
       },
       {
-        "valor": 123,
+        "valor": 117,
         "animado": true,
         "unidad": "Nm",
         "etiqueta": "Torque",
@@ -143,12 +143,12 @@
       }
     ],
     "parrafos": [
-      "The <strong>flat-six with 4 cylinders</strong> with 1.582 cm³ and carburetion represents the original mechanics of Porsche: efficient, direct and without filters. At 5.200 rpm it delivers its <strong>90 hp</strong> with a natural response that defines the character of the brand's first sports cars.",
+      "The <strong>flat-four</strong> with 1.582 cm³ and carburetion represents the original mechanics of Porsche: efficient, direct and without filters. At 5.000 rpm it delivers its <strong>75 hp</strong> with a natural response that defines the character of the brand's first sports cars.",
       "The engine identified with the number <strong>800.350</strong> It corresponds to the period of the vehicle, although it is not the factory original. The <strong>4 speed manual transmission</strong> It connects the driver with the mechanics immediately, without intermediaries.",
       "Feeding: <strong>carburetion</strong>. Market of origin: <strong>Germany</strong>."
     ],
     "tags": [
-      "Flat-six 4 cyl.",
+      "Flat-four 4 cyl.",
       "Carburetion",
       "Manual",
       "vintage engine",
@@ -188,7 +188,7 @@
       {
         "titulo": "Mechanics",
         "items": [
-          "Engine flat-six 1.582 cm³ · number 800.350",
+          "Engine flat-four 1.582 cm³ · number 800.350",
           "Documented vintage engine",
           "Manual gearbox 4 speeds"
         ]
@@ -303,11 +303,11 @@
           },
           {
             "clave": "Power",
-            "valor": "90 hp · 5.200 rpm"
+            "valor": "75 hp · 5.000 rpm"
           },
           {
             "clave": "Torque",
-            "valor": "123 Nm · 3.500–3.800 rpm"
+            "valor": "117 Nm · 3.700 rpm"
           },
           {
             "clave": "Engine no.",
@@ -451,7 +451,7 @@
       "Restoration complete with body KAAN from Austria",
       "Pure Cabriolet: the most desired variant of the 356",
       "European configuration, original German market",
-      "Period flat-six mechanics, carburetion and manual transmission",
+      "Period flat-four mechanics, carburetion and manual transmission",
       "Warranty of 12 months included"
     ],
     "contrasTitulo": "To consider",
@@ -476,7 +476,7 @@
     "marca": "Porsche · KAAN",
     "nombre": "356 B Cabriolet",
     "detalle": "1960 · 100 km · Silver",
-    "descripcion": "Restoration by KAAN (Austria). Flat-six 4 cyl. 1.582 cm³, 90 hp. Chassis 153.320. Restored black interior. Warranty 12 months.",
+    "descripcion": "Restoration by KAAN (Austria). Flat-four 4 cyl. 1.582 cm³, 75 hp. Chassis 153.320. Restored black interior. Warranty 12 months.",
     "precio": "190.000 €",
     "precioPorConsultar": false,
     "imagen": "/img/356/exterior1.jpg",

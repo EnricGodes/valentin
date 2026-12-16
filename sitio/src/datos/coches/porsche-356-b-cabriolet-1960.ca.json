@@ -4,12 +4,12 @@
   "realce": "realce--356",
   "meta": {
     "titulo": "Porsche 356 B Cabriolet 1960 · Valentín Motors",
-    "descripcion": "Porsche 356 B Cabriolet 1960. Restauració amb carrosseria KAAN (Àustria). Plata, interior negre, bòxer de 4 cilindres 1.582 cm³, 90 hp. Valentín Motors.",
+    "descripcion": "Porsche 356 B T5 Cabriolet 1960. Restauració amb carrosseria KAAN (Àustria). Plata, interior negre, bòxer de 4 cilindres 1.582 cm³, 75 hp. Valentín Motors.",
     "ogImagen": "https://valentin.up.railway.app/img/356/exterior1.jpg"
   },
   "hero": {
     "eyebrow": "Porsche · 356 B · 1960",
-    "subtitulo": "Porsche 356 B",
+    "subtitulo": "Porsche 356 B T5",
     "titulo": "Cabriolet",
     "claim": "L'origen d'una llegenda, completament restaurat.",
     "imagen": "/img/356/hero.jpg",
@@ -21,14 +21,14 @@
     "etiqueta": "Història del vehicle",
     "titulo": "Un clàssic<br/><strong>fundacional de Porsche,<br/>íntegrament restaurat.</strong>",
     "parrafos": [
-      "El <strong>Porsche 356 B</strong> va ser l'evolució de la sèrie A amb diversos canvis que el mercat va acollir amb gran èxit. Aquesta unitat correspon al <strong>xassís 153.320</strong>, fabricada en <strong>1960</strong> i destinada al mercat alemany. Equipa una mecànica <strong>bòxer de 4 cilindres i 1.582 cm³</strong> que desenvolupa <strong>90 hp</strong>.",
+      "El <strong>Porsche 356 B</strong> va ser l'evolució de la sèrie A amb diversos canvis que el mercat va acollir amb gran èxit. Aquesta unitat correspon al <strong>xassís 153.320</strong>, fabricada en <strong>1960</strong> i destinada al mercat alemany. Equipa una mecànica <strong>bòxer de 4 cilindres i 1.582 cm³</strong> que desenvolupa <strong>75 hp</strong>.",
       "La carrosseria ha estat realitzada pels austríacs de <strong>KAAN</strong>, referència a restauració de clàssics Porsche, amb plena fidelitat al caràcter original del model. L'interior, a <strong>negre</strong>, ha estat restaurat completament."
     ],
     "cita": "No és simplement un clàssic restaurat. És una interpretació fidel del 356 B Cabriolet, amb la carrosseria artesanal de KAAN i l'esperit tècnic de l'etapa fundacional de Porsche.",
     "datos": [
       {
         "clave": "Model",
-        "valor": "356 B Cabriolet",
+        "valor": "356 B T5 Cabriolet",
         "acento": false
       },
       {
@@ -48,7 +48,7 @@
       },
       {
         "clave": "Potència",
-        "valor": "90 hp · 5.200 rpm",
+        "valor": "75 hp · 5.000 rpm",
         "acento": false
       },
       {
@@ -114,14 +114,14 @@
     "titulo": "Mecànica<br/><strong>bòxer d'època.</strong><br/>L'essència.",
     "stats": [
       {
-        "valor": 90,
+        "valor": 75,
         "animado": true,
         "unidad": "HP",
         "etiqueta": "Potència",
         "destacada": true
       },
       {
-        "valor": 123,
+        "valor": 117,
         "animado": true,
         "unidad": "Nm",
         "etiqueta": "Parell motor",
@@ -143,7 +143,7 @@
       }
     ],
     "parrafos": [
-      "El <strong>bòxer de 4 cilindres</strong> amb 1.582 cm³ i carburació representa la mecànica originària de Porsche: eficient, directa i sense filtres. A 5.200 rpm lliura els seus <strong>90 hp</strong> amb una resposta natural que defineix el caràcter dels primers esportius de la marca.",
+      "El <strong>bòxer de 4 cilindres</strong> amb 1.582 cm³ i carburació representa la mecànica originària de Porsche: eficient, directa i sense filtres. A 5.000 rpm lliura els seus <strong>75 hp</strong> amb una resposta natural que defineix el caràcter dels primers esportius de la marca.",
       "El motor identificat amb el número <strong>800.350</strong> correspon a l'època del vehicle, encara que no és l'original de fàbrica. La <strong>caixa manual de 4 velocitats</strong> connecta el conductor amb la mecànica de manera immediata, sense intermediaris.",
       "Alimentació: <strong>carburació</strong>. Mercat d'origen: <strong>Alemanya</strong>."
     ],
@@ -303,11 +303,11 @@
           },
           {
             "clave": "Potència",
-            "valor": "90 hp · 5.200 rpm"
+            "valor": "75 hp · 5.000 rpm"
           },
           {
             "clave": "Parell motor",
-            "valor": "123 Nm · 3.500–3.800 rpm"
+            "valor": "117 Nm · 3.700 rpm"
           },
           {
             "clave": "Núm. motor",
@@ -476,7 +476,7 @@
     "marca": "Porsche · KAAN",
     "nombre": "356 B Cabriolet",
     "detalle": "1960 · 100 km · Plata",
-    "descripcion": "Restauració completa per KAAN (Àustria). Bòxer 4 cil. 1.582 cm³, 90 hp. Xassís 153.320. Interior negre restaurat. Garantia 12 mesos.",
+    "descripcion": "Restauració completa per KAAN (Àustria). Bòxer 4 cil. 1.582 cm³, 75 hp. Xassís 153.320. Interior negre restaurat. Garantia 12 mesos.",
     "precio": "190.000 €",
     "precioPorConsultar": false,
     "imagen": "/img/356/exterior1.jpg",

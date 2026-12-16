@@ -154,6 +154,7 @@ Ver `design_system.md` para todos los detalles visuales. Resumen:
 3. **100 km**: aparece como kilómetros desde restauración — validar con Valentin si es el dato comercial correcto
 4. **Garantía**: unificada como "garantía mecánica de motor y caja de cambios, 12 meses"
 5. **Carrocería KAAN**: es KAAN, el especialista austriaco. No es Karmann. Confirmado por Enric el 2026-09-01; queda cerrado, no volver a plantearlo
+6. **356 B T5, 75 hp** (2026-12-16, rectificado por Enric; la web decía 90 hp). El régimen y el par (5.000 rpm, 117 Nm a 3.700) son cifras de catálogo del 1600 S. 75 hp confirmado de nuevo por Enric tras avisarle de que el n.º de motor 800.350 parece de la serie Super 90: queda cerrado
 
 ### Porsche 997 RUF Kompressor R (ruf.html)
 1. **Archivo fotográfico** (2026-10-06, ampliado 2026-10-14): 73 fotos extra (`docs/coches/ruf/extras` y `extras2`, sesión "mottatrece") en `img/ruf/extras/` (1400 px) y `img/ruf/extras/mini/` (900 px), en seis grupos: exterior, detalles, maletero, motor, interior, cabina. Están en `ruf.html` (sección `#fotografias`, con visor propio) y en `sitio/` (bloque `fotografias` del JSON, seis idiomas). Los textos de `ruf.html` se generaron desde el JSON en castellano: si se cambian, cambiar los dos

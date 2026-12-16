@@ -4,12 +4,12 @@
   "realce": "realce--356",
   "meta": {
     "titulo": "Porsche 356 B Cabriolet 1960 · Valentín Motors",
-    "descripcion": "Porsche 356 B Cabriolet 1960. Restauro con carrozzeria KAAN (Austria). Argento, interni neri, boxer 4 cilindri 1.582 cm³, 90 hp. Valentín Motors.",
+    "descripcion": "Porsche 356 B T5 Cabriolet 1960. Restauro con carrozzeria KAAN (Austria). Argento, interni neri, boxer 4 cilindri 1.582 cm³, 75 hp. Valentín Motors.",
     "ogImagen": "https://valentin.up.railway.app/img/356/exterior1.jpg"
   },
   "hero": {
     "eyebrow": "Porsche · 356 B · 1960",
-    "subtitulo": "Porsche 356 B",
+    "subtitulo": "Porsche 356 B T5",
     "titulo": "Cabriolet",
     "claim": "L'origine di una leggenda, completamente restaurata.",
     "imagen": "/img/356/hero.jpg",
@@ -21,14 +21,14 @@
     "etiqueta": "Storia del veicolo",
     "titulo": "Una <br/><strong>fondamentale Porsche,<br/>completamente restaurata.</strong>",
     "parrafos": [
-      "La <strong>Porsche 356 B</strong> fu l'evoluzione della serie A con diverse modifiche che il mercato accolse con grande successo. Questa unità corrisponde al <strong>telaio 153.320</strong>, prodotto nel <strong>1960</strong> e destinato al mercato tedesco. È equipaggiato con un motore <strong>boxer a 4 cilindri da 1.582 cm³</strong> che sviluppa <strong>90 hp</strong>.",
+      "La <strong>Porsche 356 B</strong> fu l'evoluzione della serie A con diverse modifiche che il mercato accolse con grande successo. Questa unità corrisponde al <strong>telaio 153.320</strong>, prodotto nel <strong>1960</strong> e destinato al mercato tedesco. È equipaggiato con un motore <strong>boxer a 4 cilindri da 1.582 cm³</strong> che sviluppa <strong>75 hp</strong>.",
       "La carrozzeria è stata realizzata dagli austriaci da <strong>KAAN</strong>, un riferimento nel restauro della classica Porsche, con piena fedeltà al carattere originale del modello. Gli interni, in <strong>nero</strong>, sono stati completamente restaurati."
     ],
     "cita": "Non è solo un classico restaurato. Si tratta di un'interpretazione fedele della 356 B Cabriolet, con la carrozzeria realizzata artigianalmente da KAAN e lo spirito tecnico della fase fondativa della Porsche.",
     "datos": [
       {
         "clave": "Modello",
-        "valor": "356 B Cabriolet",
+        "valor": "356 B T5 Cabriolet",
         "acento": false
       },
       {
@@ -48,7 +48,7 @@
       },
       {
         "clave": "Potenza",
-        "valor": "90 hp · 5.200 rpm",
+        "valor": "75 hp · 5.000 rpm",
         "acento": false
       },
       {
@@ -114,14 +114,14 @@
     "titulo": "Meccaniche <br/><strong>boxer del periodo.</strong><br/>L'essenza.",
     "stats": [
       {
-        "valor": 90,
+        "valor": 75,
         "animado": true,
         "unidad": "HP",
         "etiqueta": "Potenza",
         "destacada": true
       },
       {
-        "valor": 123,
+        "valor": 117,
         "animado": true,
         "unidad": "Nm",
         "etiqueta": "Coppia",
@@ -143,7 +143,7 @@
       }
     ],
     "parrafos": [
-      "Il <strong>boxer a 4 cilindri</strong> con 1.582 cm³ e carburazione rappresenta la meccanica originale della Porsche: efficiente, diretta e senza filtri. A 5.200 rpm eroga i suoi <strong>90 hp</strong> con una risposta naturale che definisce il carattere delle prime auto sportive del marchio.",
+      "Il <strong>boxer a 4 cilindri</strong> con 1.582 cm³ e carburazione rappresenta la meccanica originale della Porsche: efficiente, diretta e senza filtri. A 5.000 rpm eroga i suoi <strong>75 hp</strong> con una risposta naturale che definisce il carattere delle prime auto sportive del marchio.",
       "Il motore identificato con il numero <strong>800.350</strong> Corrisponde all'epoca del veicolo, anche se non è l'originale di fabbrica. Il <strong>Cambio manuale a 4 velocità</strong> Mette in contatto immediatamente l'autista con il meccanico, senza intermediari.",
       "Alimentazione: <strong>carburazione</strong>. Mercato di origine: <strong>Germania</strong>."
     ],
@@ -303,11 +303,11 @@
           },
           {
             "clave": "Potenza",
-            "valor": "90 hp · 5.200 rpm"
+            "valor": "75 hp · 5.000 rpm"
           },
           {
             "clave": "Coppia",
-            "valor": "123 Nm · 3.500–3.800 rpm"
+            "valor": "117 Nm · 3.700 rpm"
           },
           {
             "clave": "Motore n.",
@@ -476,7 +476,7 @@
     "marca": "Porsche · KAAN",
     "nombre": "356 B Cabriolet",
     "detalle": "1960 · 100 km · Argento",
-    "descripcion": "Restauro di KAAN (Austria). Boxer 4 cil. 1.582 cm³, 90 hp. Telaio 153.320. Interni neri restaurati. Garanzia 12 mesi.",
+    "descripcion": "Restauro di KAAN (Austria). Boxer 4 cil. 1.582 cm³, 75 hp. Telaio 153.320. Interni neri restaurati. Garanzia 12 mesi.",
     "precio": "190.000 €",
     "precioPorConsultar": false,
     "imagen": "/img/356/exterior1.jpg",
