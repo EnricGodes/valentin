@@ -317,9 +317,11 @@ const nota = GOOGLE_NOTA.media.toLocaleString(idioma);
             </span>
             <span class="resena-fecha">{haceCuanto(r.fecha, x.opiniones.hace)}</span>
           </div>
-          <p class="resena-texto" lang={r.idioma}>
-            {r.texto}{r.truncada && <>&hellip; <a class="resena-mas" href={GOOGLE_FICHA} target="_blank" rel="noopener">{x.opiniones.mas}</a></>}
+          <p class="resena-texto" lang={(idioma !== 'es' && r.traducciones?.[idioma]) ? idioma : r.idioma}>
+            {(idioma !== 'es' && r.traducciones?.[idioma]) || r.texto}{r.truncada && <>&hellip; <a class="resena-mas" href={GOOGLE_FICHA} target="_blank" rel="noopener">{x.opiniones.mas}</a></>}
           </p>
+          {idioma !== 'es' && r.traducciones?.[idioma] && <p class="resena-traducida">{x.opiniones.traducida}</p>}
+          {r.enlace && <a class="resena-mas resena-enlace" href={r.enlace} target="_blank" rel="noopener">{x.opiniones.verResena} &nearr;</a>}
           {r.respondida && <p class="resena-respuesta">{x.opiniones.respuesta}</p>}
         </article>
       ))}
