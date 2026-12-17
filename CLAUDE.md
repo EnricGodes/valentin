@@ -115,20 +115,8 @@ Ejemplos de mensajes de commit:
 
 El repositorio está en GitHub. Cada push actualiza la versión publicada. Hacer commit y push al terminar cada sesión de trabajo, no acumular cambios sin publicar.
 
-### 7. Alta en Squarespace (valentinmotors.es)
-Panel del blog «Porsche en venta»: `https://valentinmotors.squarespace.com/config/pages/61b091ed63390f1a1b618498`. Hacerlo después del push, cuando la ficha ya responda en Railway.
-
-1. Duplicar un post reciente (menú `···` > Duplicar)
-2. Configuración > Contenido: imagen destacada (`img/<slug>/hero.jpg`), extracto (línea de código `año · color en inglés · 📍ciudad` y un párrafo) y **URL de la publicación** = slug de `sitio/` (la copia trae la del post original con un sufijo aleatorio). La ciudad no está en las fichas: preguntarla. Guardar
-3. Editor > bloque de código: cambiar solo `VM_CAR_TITLE`, `VM_CAR_PAGE_TITLE`, `VM_CAR_IFRAME_URL` (`https://valentin.up.railway.app/<ficha>.html?embed=1`) y `VM_CAR_DESCRIPTION`. Guardar
-4. **Título del post (workaround)**: el propio bloque de código oculta la cabecera y el cambio de título no se guarda, aunque se fuerce a mostrarlo. Hay que desactivar el código:
-   - En el bloque de código, activar **Mostrar el código fuente** (queda como texto, no se ejecuta)
-   - Guardar, Salir, recargar la página y volver a Editar
-   - Cambiar el título, ya visible, y Guardar
-   - Desactivar **Mostrar el código fuente** y Guardar
-5. Publicar y comprobar `https://www.valentinmotors.es/porsche-en-venta/<slug>`
-
-No publicar nunca con «Mostrar el código fuente» activado.
+### 7. Publicar
+Desde el 2026-12-14 la web pública es `sitio/` en Cloudflare Pages: el alta en Squarespace y los microsites en Railway ya no se usan (el servicio `valentin` de Railway se borró el 2026-12-17). El push a GitHub no publica: hay que hacer `npm run build` y el deploy con wrangler desde `sitio/`.
 
 ---
 
@@ -201,7 +189,7 @@ Ver `design_system.md` para todos los detalles visuales. Resumen:
 - Vendido (2026-09-26). Fuera del catálogo; `997.html` se queda marcado como vendido. En `sitio/` sigue su ficha con estado vendido
 
 ### Coches vendidos: nunca borrar el HTML
-- Cada ficha está incrustada en su página de valentinmotors.es (`/porsche-en-venta/<slug>`) con un iframe a `valentin.up.railway.app/<ficha>.html?embed=1`. Borrar el HTML deja esa página en blanco (404)
+- Las URLs `/porsche-en-venta/<slug>` tienen tráfico y enlaces de cuando eran páginas de Squarespace: un vendido no se borra de `sitio/`, se marca como vendido (y si alguna vez desaparece, se redirige en `_redirects`)
 - Al vender: quitar la tarjeta de `index.html` y marcar la ficha como vendida (aviso «Vehículo vendido» en hero y cierre, precio tachado, nota y botón de contacto). Las fotos de `img/` tampoco se borran
 
 ---
