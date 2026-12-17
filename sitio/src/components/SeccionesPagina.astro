@@ -49,7 +49,7 @@ const utiles = secciones.filter((s, i) =>
           </div>
         )}
         {s.items.length > 0 && (
-          <ul class="bloque-lista reveal delay-1">{s.items.map((x) => <li>{x}</li>)}</ul>
+          <ul class="bloque-lista reveal delay-1">{s.items.map((x) => <li set:html={x} />)}</ul>
         )}
         {s.enlace && (
           <p class="bloque-enlace reveal delay-2">

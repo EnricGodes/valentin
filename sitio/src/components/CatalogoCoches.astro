@@ -29,6 +29,11 @@ const vender = publicadas.find((x) => x.pagina.rutaId === 'vende')?.pagina;
    patas del servicio de colecciones. */
 const colecciones = publicadas.find((x) => x.pagina.rutaId === 'colecciones')?.pagina;
 
+const VEHICULOS: Record<Idioma, [string, string]> = {
+  es: ['vehículo', 'vehículos'], en: ['vehicle', 'vehicles'], fr: ['véhicule', 'véhicules'],
+  it: ['veicolo', 'veicoli'], de: ['Fahrzeug', 'Fahrzeuge'], ca: ['vehicle', 'vehicles'],
+};
+
 const disponibles = coches.filter((c) => c.catalogo?.estado !== 'vendido').length;
 const actualizado = new Intl.DateTimeFormat(idioma, { month: 'long', year: 'numeric' })
   .format(new Date());
@@ -40,7 +45,7 @@ const actualizado = new Intl.DateTimeFormat(idioma, { month: 'long', year: 'nume
     {t('nav.coches')}
   </h1>
   <p class="catalog-meta reveal delay-1">
-    {disponibles} {disponibles === 1 ? 'vehiculo' : 'vehiculos'} &middot; {actualizado}
+    {disponibles} {VEHICULOS[idioma][disponibles === 1 ? 0 : 1]} &middot; {actualizado}
   </p>
 </header>
 

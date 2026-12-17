@@ -36,7 +36,7 @@ export interface Resena {
 
 /** Ficha del negocio en Google Maps (por CID, estable aunque cambie el nombre). */
 export const GOOGLE_FICHA = 'https://www.google.com/maps?cid=13602094847783077776';
-export const GOOGLE_NOTA = { media: 4.3, total: 106 };
+export const GOOGLE_NOTA = { media: 4.2, total: 108 };
 
 export const RESENAS: Resena[] = [
   // Ficha de Barcelona.

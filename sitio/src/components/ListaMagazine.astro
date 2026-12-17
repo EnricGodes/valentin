@@ -11,6 +11,7 @@
  * serif. Sin caja gris ni borde: la foto ya delimita, y una caja alrededor de
  * cada pieza convierte un archivo en un catalogo de producto.
  */
+import { nombreCategoria } from '../datos/magazine';
 import type { CollectionEntry } from 'astro:content';
 import type { Idioma } from '../i18n/config';
 import { url } from '../i18n/routes';
@@ -66,7 +67,7 @@ const resto = destacado ? posts.slice(1) : posts;
     <div class="mag-lider-texto">
       <p class="mag-meta">
         {fmt.format(lider.data.date)}
-        {lider.data.categories[0] && <> &middot; {lider.data.categories[0]}</>}
+        {lider.data.categories[0] && <> &middot; {nombreCategoria(lider.data.categories[0])}</>}
       </p>
       <h2 class="mag-lider-titulo">{lider.data.title}</h2>
       <p class="mag-lider-deck">{limpio(lider.data.excerpt).slice(0, 220)}</p>
@@ -92,7 +93,7 @@ const resto = destacado ? posts.slice(1) : posts;
       </div>
       <p class="mag-meta">
         {fmt.format(p.data.date)}
-        {p.data.categories[0] && <> &middot; {p.data.categories[0]}</>}
+        {p.data.categories[0] && <> &middot; {nombreCategoria(p.data.categories[0])}</>}
       </p>
       <h3 class="mag-card-titulo">{p.data.title}</h3>
       <p class="mag-card-deck">{limpio(p.data.excerpt).slice(0, 130)}</p>

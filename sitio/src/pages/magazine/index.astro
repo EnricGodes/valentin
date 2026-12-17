@@ -1,4 +1,5 @@
 ---
+import { nombreCategoria } from '../../datos/magazine';
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Nav from '../../components/Nav.astro';
@@ -36,7 +37,7 @@ const secciones = [...new Set(posts.flatMap((p) => p.data.categories))].sort();
     <nav class="mag-filtros ancha reveal delay-1">
       <span>{t('magazine.articulos').replace('{n}', String(posts.length))}</span>
       {secciones.map((c) => (
-        <a href={url('magazine', idioma, 'category', c)}>{c}</a>
+        <a href={url('magazine', idioma, 'category', c)}>{nombreCategoria(c)}</a>
       ))}
     </nav>
   </header>

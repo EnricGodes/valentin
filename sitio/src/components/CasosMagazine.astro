@@ -13,6 +13,7 @@
  * encima se levantan un poco mas. Es la gramatica de una ventana sobre un
  * escritorio, no la de un parrafo.
  */
+import { nombreCategoria } from '../datos/magazine';
 import type { CollectionEntry } from 'astro:content';
 import type { Idioma } from '../i18n/config';
 import { url } from '../i18n/routes';
@@ -78,7 +79,7 @@ const apaisado = posts.length === 1;
           <div class="caso-cuerpo">
             <p class="caso-meta">
               {fmt.format(p.data.date)}
-              {p.data.categories[0] && <> &middot; {p.data.categories[0]}</>}
+              {p.data.categories[0] && <> &middot; {nombreCategoria(p.data.categories[0])}</>}
             </p>
             <h3 class="caso-titulo">{p.data.title}</h3>
             <p class="caso-deck">{recortar(p.data.excerpt, apaisado ? 220 : 130)}</p>
