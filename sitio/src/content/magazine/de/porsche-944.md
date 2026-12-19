@@ -16,126 +16,126 @@ ctas: []
 
 *Porsche 944, Referenzprofil der Generation.*
 
-Der Porsche 944 verbindet Frontmotor und hinten liegendes Getriebe in einer transaxle-Anordnung. Sie sorgt für eine ausgewogene Gewichtsverteilung und ein deutlich anderes Fahrgefühl als beim 911. Die Baureihe entwickelt sich vom 2,5-Saugmotor zum Turbo und zum S2 mit drei Litern; Bremsen, Fahrwerk, Elektronik und Innenraum ändern sich je nach Serie.
+Der Porsche 944 verbindet Frontmotor und Getriebe an der Hinterachse in einer transaxle-Architektur, die das Gewicht gut verteilt und ein ganz anderes Fahrgefühl bietet als der 911. Die Baureihe entwickelte sich vom 2,5-Liter-Saugmotor bis zu Turbo und S2 mit drei Litern; Bremsen, Fahrwerk, Elektronik und Innenraum ändern sich je nach Phase.
 
-Der Anschaffungspreis mag erschwinglich erscheinen, aber ein Aggregat mit veralteten Riemen, Originalkupplung, Undichtigkeiten in der Lenkung und dazwischenliegender Elektrik macht die Differenz schnell wieder auf. Bei diesen Fahrzeugen ist vorbeugende Wartung kein allgemeiner Begriff: Ein Verlust der Verteilung kann die Ventile verbiegen und eine anstehende Inspektion in eine Zylinderkopfreparatur verwandeln.
+Der Kaufpreis mag erschwinglich wirken, doch ein Exemplar mit undatierten Riemen, Originalkupplung, undichter Servolenkung und verbastelter Elektrik verbraucht den Preisvorteil schnell. Vorbeugende Wartung ist bei diesen Autos keine Floskel: Reißt der Steuertrieb, können sich Ventile verbiegen, und aus einer fälligen Inspektion wird eine Zylinderkopfreparatur.
 
-Die Inspektion sollte mit dem Nachweis von Riemen, Rollen und Pumpe beginnen, mit Kraftstoff und Kühlung fortfahren und bei Hinterachse, Kupplung und Karosserie enden. Ein gut abgestimmter 944 ist stabil und präzise; Eines mit verschlissenen Silentblöcken, Reifen oder abgenutzter Geometrie kann ungeschickt aussehen, ohne dass das Design die Ursache dafür ist.
+Die Prüfung beginnt mit Belegen für Riemen, Rollen und Wasserpumpe, geht mit Kraftstoffanlage und Kühlung weiter und endet an Hinterachse, Kupplung und Karosserie. Ein gut eingestellter 944 ist stabil und präzise; einer mit verbrauchten Gummilagern, Reifen oder falscher Achsgeometrie kann unbeholfen wirken, ohne dass die Konstruktion schuld ist.
 
-## Datenblatt zum Porsche 944
+## Steckbrief Porsche 944
 
 :::ficha
 - **Baujahre** · 1982-1991
-- **Karosserievarianten** · Coupé und Cabriolet
-- **Motor** · Vierzylinder vorne, 2,5-3,0 l; atmosphärisch oder Turbo
-- **Leistung** · 150–250 CV in den wichtigsten europäischen Versionen
-- **Getriebe** · 5-Gang-Schaltgetriebe oder 3-Gang-Automatikgetriebe
-- **Produktion** · Mehr als 163.000 Einheiten
+- **Karosserien** · Coupé und Cabriolet
+- **Motor** · Vierzylinder-Frontmotor, 2,5-3,0 l; Saugmotor oder Turbo
+- **Leistung** · 150-250 PS bei den wichtigsten europäischen Versionen
+- **Getriebe** · 5-Gang-Schaltgetriebe oder 3-Gang-Automatik
+- **Produktion** · Über 163.000 Exemplare
 :::
 
-## Welche Version des Porsche 944 sollten Sie wählen?
+## Welcher Porsche 944 soll es sein?
 
 ### 944 2.5
 
-Erste Serie seit 1982, normalerweise 163 CV in Europa, mit Erstausstattung. Die spätere Phase übernimmt das ovale Armaturenbrett und mechanische Änderungen; Geben Sie das Jahr an, um das Motorsteuersystem und die Komponenten zu bestellen.
+Die erste Serie ab 1982, in Europa meist mit 163 PS und dem frühen Innenraum. Die spätere Phase bekommt das ovale Armaturenbrett und technische Änderungen; bestimmen Sie das Baujahr, bevor Sie Steuertrieb und Bauteile bestellen.
 
 ### 944 S
 
-2,5-Liter-Motor mit 16 Ventilen und 190 CV, Baujahr 1987 bis 1988. Zusätzlich zum Hauptmotorriemen eine Kette und einen Gleitschiene zwischen den Wellen hinzufügen, die überprüft werden müssen.
+2,5-Liter-Vierventiler mit 190 PS, von 1987 bis 1988. Dazu kommen eine Kette und eine Gleitschiene zwischen den Nockenwellen, die zusätzlich zum Hauptriemen geprüft werden müssen.
 
 ### 944 2.7
 
-Atmosphärische Version von 1989 mit 165 CV und kurzer Produktion. Erfüllt viele späte Anforderungen, aber die Verschiebung und einige spezifische Teile müssen bestätigt werden.
+Der Saugmotor von 1989 mit 165 PS und kurzer Bauzeit. Er teilt viele Anforderungen der späten Phase, aber Hubraum und einige spezifische Teile müssen bestätigt werden.
 
 ### 944 S2
 
-3,0 16-Ventil-Motor mit 211 CV seit 1989, erhältlich als Coupé und Cabriolet. Drehmoment, Bremsen und der tägliche Einsatz machen ihn attraktiv, wobei besonderes Augenmerk auf das Motorsteuersystem und die Nockenkette gelegt wird.
+3,0-Liter-Vierventiler mit 211 PS ab 1989, als Coupé und Cabriolet. Drehmoment, Bremsen und Alltagstauglichkeit machen ihn attraktiv, mit besonderem Augenmerk auf Steuertrieb und Nockenwellenkette.
 
 ### 944 Turbo
 
-Seit 1985 220 CV; Turbo S und spätere Versionen erreichen 250 CV. Turbo, Wastegate, Schläuche, Kühlung, Kupplung und Druckänderungen oder elektronisches Steuergerät prüfen.
+Ab 1985 mit 220 PS; Turbo S und späte Versionen erreichen 250 PS. Prüfen Sie Turbolader, Wastegate, Schläuche, Kühlung, Kupplung und Änderungen an Ladedruck oder Steuergerät.
 
-### Sondermodelle
+### Sondereditionen
 
-Turbo S-, Celebration- und Aftermarket-Serien können spezifische Aufhängungen, Differenziale, Farben oder Ausstattungen bieten. Bestätigen Sie Codes und Rechnungen, bevor Sie eine Prämie für später hinzugefügte Teile zahlen.
+Turbo S, Celebration und Marktserien können eigenes Fahrwerk, Sperrdifferenzial, Farbe oder Ausstattung haben. Bestätigen Sie Codes und Rechnungen, bevor Sie einen Aufpreis für nachträglich verbaute Teile zahlen.
 
 ![Porsche 944 mit Frontmotor](/img/magazine/guia-porsche-944-01.jpg)
 
 *Porsche 944 mit Frontmotor. Foto: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1990_Porsche_944_S2_(84139).jpg).*
 
-## Was sollten Sie vor dem Kauf eines Porsche 944 prüfen?
+## Was vor dem Kauf eines Porsche 944 zu prüfen ist
 
-Verlangen Sie eine Rechnung mit Datum und Kilometerstand für Zahnriemen, Ausgleichswellenriemen, Rollen, Spanner und Wasserpumpe. Eine Farbmarkierung belegt weder die eingebauten Teile noch die korrekte Spannung. Fehlt ein verlässlicher Nachweis, kalkulieren Sie die Wartung vor der weiteren Nutzung ein.
+Verlangen Sie eine Rechnung mit Datum und Kilometerstand für Zahnriemen, Ausgleichswellenriemen, Rollen, Spanner und Wasserpumpe. Eine Markierung mit Filzstift beweist weder Teile noch Spannung. Fehlt ein verlässlicher Nachweis, planen Sie den Service ein, bevor das Auto gefahren wird.
 
-Entfernen Sie bei 16-Ventil-Motoren die erforderliche Abdeckung, um die Kette, die Gleitschienen, den Spanner und die Wellenzähne zu beurteilen. Eine gebrochene Kufe oder Kette außerhalb der Toleranz kann den Zylinderkopf beschädigen. Gehen Sie nicht davon aus, dass der Austausch des Riemens diese Baugruppe erledigt.
+Bei den Vierventilern nehmen Sie den nötigen Deckel ab, um Kette, Gleitschienen, Spanner und Nockenwellenräder zu beurteilen. Eine gebrochene Gleitschiene oder eine Kette außerhalb der Toleranz kann den Zylinderkopf beschädigen. Gehen Sie nicht davon aus, dass der Riemenwechsel diese Baugruppe abdeckt.
 
-Kaltstart und Öldruck, Rauch, Vibrationen und Geräusche prüfen. Ein schlecht eingestellter oder gespannter Ausgleichswellenriemen verändert das Fahrgefühl. Öl im Kühlmittel und umgekehrt, Lecks im Kühlergehäuse und thermische Stabilität prüfen.
+Starten Sie kalt und prüfen Sie Öldruck, Rauch, Vibrationen und Geräusche. Ein falsch gesetzter oder gespannter Ausgleichswellenriemen verändert das Laufgefühl. Prüfen Sie auf Öl im Kühlmittel und umgekehrt, auf Undichtigkeiten am Ölkühlergehäuse und auf thermische Stabilität.
 
 ![Porsche 944 mit Frontmotor](/img/magazine/guia-porsche-944-02.jpg)
 
 *Porsche 944 mit Frontmotor. Foto: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1986_Porsche_944_(46751).jpg).*
 
-Überprüfen Sie die Kraftstoffleitungen, den Stoßdämpfer und den Regler im Innenraum, die Einspritzdüsen und die hinteren Schläuche. Geruch oder Feuchtigkeit erfordern eine Immobilisierung. Beim Turbo werden Druck, Ansauglecks, Turbo, Wastegate und dokumentierte Änderungen hinzugefügt.
+Prüfen Sie Kraftstoffleitungen, Dämpfer und Regler im Motorraum, Einspritzdüsen und die hinteren Schläuche. Geruch oder Feuchtigkeit heißt stilllegen. Beim Turbo kommen Ladedruck, Falschluft, Turbolader, Wastegate und dokumentierte Umbauten hinzu.
 
-Testen Sie die Kupplung unter Last und beim Rangieren. Achten Sie beim Beschleunigen und im Schubbetrieb auf Geräusche aus Zentralrohr und transaxle. Ein beschädigter Gummikern verursacht Spiel und Schläge. Grenzen Sie Lager, Gleichlaufgelenke, Differenzial und Schaltgestänge vor dem Kostenvoranschlag als mögliche Ursachen ein.
+Testen Sie die Kupplung unter Last und beim Rangieren und hören Sie beim Beschleunigen und im Schiebebetrieb auf Transaxle-Rohr und Getriebe. Eine zersetzte Gumminabe verursacht Spiel und Schläge. Trennen Sie Radlager, Gleichlaufgelenke, Differenzial und Schaltgestänge, bevor Sie einen Kostenvoranschlag machen.
 
-Überprüfen Sie Seitenschweller, Hebepunkte, Stufen, Batteriebereich, Dach, Abflüsse und Heckklappenrahmen. Die Heckscheibe kann sich vom Rahmen lösen und Geräusche oder Geräusche verursachen. Überprüfen Sie versenkbare Scheinwerfer, elektrische Fensterheber, Rahmen, Lüfter und Klimaanlage.
+Prüfen Sie Schweller, Wagenheberaufnahmen, Radhäuser, Batteriebereich, Dach, Abläufe und Heckklappenrahmen. Die Heckscheibe kann sich vom Rahmen lösen und Geräusche oder Wassereintritt verursachen. Prüfen Sie Klappscheinwerfer, Fensterheber, Kombiinstrument, Lüfter und Klimaanlage.
 
 ## Bekannte Schwachstellen des Porsche 944
 
 ### Steuertrieb, Ausgleichswellen und Wasserpumpe
 
-Pfeifen, Klopfen des Riemens, Undichtigkeit der Pumpe oder fehlende Historie rechtfertigen die Einstellung der Nutzung. Ein defektes Motorsteuersystem führt zu Ventilkontakt. Die Spannung sollte nach dem Einfahren und nicht nur während der Montage mit geeigneten Verfahren und Werkzeugen überprüft werden.
+Pfeifen, ein schlagender Riemen, eine undichte Wasserpumpe oder fehlende Historie rechtfertigen, das Auto stehen zu lassen. Ein gerissener Steuertrieb führt zu Ventilkontakt. Die Spannung muss mit dem richtigen Verfahren und Werkzeug nach dem Setzen geprüft werden, nicht nur bei der Montage.
 
-### Kette und Gleitschienen bei 16-Ventil-Motoren
+### Kette und Gleitschienen bei den Vierventilern
 
-Geräusche an der Oberseite, Plastiksplitter oder dünne Gleitschienen sind Signale zum Öffnen und Inspizieren. Wenn die Kette springt oder die Zähne am Baum beschädigt, wächst die Reparatur schnell. Ersetzen Sie den Zustand und die Spezifikation, nicht nur das Geräusch.
+Geräusche im oberen Bereich, Kunststoffspäne oder eine dünne Gleitschiene sind Signale, den Motor zu öffnen und zu prüfen. Springt die Kette über oder beschädigt sie die Nockenwellenräder, wächst die Reparatur schnell. Getauscht wird nach Zustand und Spezifikation, nicht allein wegen eines Geräuschs.
 
 ### Ölkühler und Dichtungen
 
-Öl im Ausgleichsbehälter, in der Emulsion oder ein externes Leck kann vom Kühlergehäuse, aber auch vom Zylinderkopf oder einer anderen Quelle stammen. Prüfen Sie den Druck und reinigen Sie den Kreislauf nach der Reparatur. Das Zirkulieren mit gemischten Flüssigkeiten beeinträchtigt die Lager, Hülsen und die Wärmekapazität.
+Öl im Ausgleichsbehälter, Emulsion oder ein äußeres Leck können vom Ölkühlergehäuse kommen, aber auch vom Zylinderkopf oder anderswo. Machen Sie eine Druckprüfung und spülen Sie den Kreislauf nach der Reparatur. Wer mit vermischten Flüssigkeiten fährt, schädigt Lager, Schläuche und Kühlleistung.
 
-### Kupplung mit Gummikern
+### Kupplung mit Gummiknabe
 
-Klopfen beim Öffnen oder Schließen des Gas- und Getriebespiels tritt normalerweise auf, wenn die Mitte nachlässt. Weiterhin bestraft Torque Tube und transaxle. Die Arbeit ist aufwändig, daher empfiehlt es sich, bei der Demontage Dichtung, Lager, Gabel und Zustand der Baugruppe zu überprüfen.
+Ein Schlag beim Gasgeben oder Gaswegnehmen und Spiel im Antrieb treten meist auf, wenn die Nabe sich zersetzt. Wer weiterfährt, belastet Transaxle-Rohr und Getriebe. Die Arbeit ist aufwendig, deshalb sollten beim Ausbau Dichtring, Ausrücklager, Gabel und die ganze Einheit geprüft werden.
 
-### Servolenkung und Kraftstoffsystem
+### Servolenkung und Kraftstoff
 
-Nasse Lenkschläuche, verschmutzte Buchsen und Lichtmaschine; Veraltete Kraftstoffleitungen können einen Brand verursachen. Normalisieren Sie nicht den Geruch oder das regelmäßige Nachfüllen. Suchen Sie den richtigen Druck, das richtige Material und die richtige Route und reinigen Sie, um sicherzustellen, dass die Reparatur trocken bleibt.
+Feuchte Servoschläuche verschmutzen Buchsen und Lichtmaschine; gealterte Kraftstoffleitungen können einen Brand auslösen. Nehmen Sie Geruch oder regelmäßiges Nachfüllen nicht als normal hin. Finden Sie den richtigen Druck, das richtige Material und die richtige Verlegung und reinigen Sie, um zu prüfen, ob die Reparatur trocken bleibt.
 
 ### Heckklappe, Dach und Elektrik
 
-Die Ablösung der Fenster, der Dachverzahnung, der Scheinwerfer oder der Anzeigetafel ist in der Regel auf Alter, Wasser und schlechte Massepunkte zurückzuführen. Durch Gewalteinwirkung auf das Dach werden Mechanismen zerstört. Überprüfen Sie Abflüsse, Anschlüsse und Strom, bevor Sie gebrauchte Motoren oder Einheiten kaufen.
+Gelöste Heckscheibe, Dachgetriebe, Scheinwerfer oder ein sporadisch ausfallendes Kombiinstrument haben oft dieselben Ursachen: Alter, Wasser und schlechte Masseverbindungen. Wer das Dach zwingt, zerstört die Mechanik. Prüfen Sie Abläufe, Stecker und Versorgung, bevor Sie gebrauchte Motoren oder Steuergeräte kaufen.
 
-Das sind die Werkstattbereiche, die eingreifen, sobald die Diagnose es bestätigt: [Motoren](/de/porsche-werkstatt/motoren) und [Getriebe](/de/porsche-werkstatt/getriebe).
+Das sind die Bereiche der Werkstatt, die eingreifen, wenn die Diagnose es bestätigt: [Motoren](/de/porsche-werkstatt/motoren) und [Getriebe](/de/porsche-werkstatt/getriebe).
 
 ## Wie wird ein Porsche 944 gewartet?
 
-Das Steuertrieb wird nach Datum und Kilometerstand verwaltet, wobei die Spannungsprüfung gemäß dem Verfahren erfolgt. Tauschen Sie Pumpe, Rollen oder Dichtungen aus, wenn Zustand und Umfang dies erfordern. Notieren Sie Teile und Maße, damit der nächste Besitzer nicht raten muss.
+Der Steuertrieb wird nach Datum und Kilometerstand gewechselt, mit Spannungsprüfung nach Verfahren. Tauschen Sie Wasserpumpe, Rollen oder Dichtringe, wenn Zustand und Arbeitsumfang es nahelegen. Notieren Sie Teile und Messwerte, damit der nächste Besitzer nicht raten muss.
 
-Jahresöl und Filter, richtiges Kühlmittel und abgestimmte Bremsflüssigkeit bilden die Basis. Kühler, Schläuche, Lüfter und Thermokontakt prüfen. Im Turbomodus ermöglicht es die Stabilisierung der Temperatur und kümmert sich je nach Last in Intervallen um Öl, Einlass und Auslass.
+Jährlich Öl und Filter, das richtige Kühlmittel und Bremsflüssigkeit nach Zeit bilden die Basis. Prüfen Sie Ölkühler, Schläuche, Lüfter und Thermoschalter. Beim Turbo lassen Sie die Temperatur sich einpendeln und kümmern sich um Öl, Ansaugung und Abgasanlage in Intervallen, die zur Belastung passen.
 
-Die Wartung von transaxle, Differenzial, Gleichlaufgelenken, Lagern und Gestänge verhindert, dass jedes Geräusch dem Getriebe zugeschrieben wird. Prüfen Sie Kupplung und Zentralrohr. Kontrollieren Sie bei Automatikmodellen das Öl, mögliche Lecks und die Schaltvorgänge bei Betriebstemperatur.
+Der Service von Getriebe und Differenzial, Gleichlaufgelenken, Radlagern und Schaltgestänge verhindert, dass jedes Geräusch dem Getriebe zugeschrieben wird. Prüfen Sie Kupplung und Transaxle-Rohr. Bei der Automatik bestätigen Sie Öl, Undichtigkeiten und Schaltvorgänge bei Betriebstemperatur.
 
-Behalten Sie Bremsen, Federung und Geometrie als System bei. Schützen Sie Seitenschweller und Hebepunkte, reinigen Sie Abflüsse und halten Sie Heckklappe und Dach dicht. Eine elektrische Massepunkte- und Belastungskontrolle vermeidet viele unnötige Austausche.
+Warten Sie Bremsen, Fahrwerk und Achsgeometrie als System. Schützen Sie Schweller und Wagenheberaufnahmen, reinigen Sie die Abläufe und halten Sie Heckklappe und Dach richtig eingestellt. Eine elektrische Prüfung von Masse und Ladung erspart viele unnötige Teiletausche.
 
-Vergleichen Sie bei hoher Laufleistung oder sportlicher Nutzung nach jeweils zwei Inspektionen Kompression, Verbrauch, Druck und Rückstände mit früheren Daten. Stabile Werte erlauben die weitere Nutzung intakter Teile; früh erkannte Veränderungen ermöglichen einen Eingriff, bevor Zylinderkopf oder transaxle Schaden nehmen.
+Vergleichen Sie bei hoher Laufleistung oder sportlicher Nutzung jede zweite Inspektion Kompression, Ölverbrauch, Öldruck und Rückstände mit den früheren Werten. Ein stabiler Verlauf erlaubt, gesunde Teile weiter zu nutzen; eine frühe Abweichung lässt Zeit zu handeln, bevor Zylinderkopf oder Getriebe Schaden nehmen.
 
-Nach allen Arbeiten am Steuertrieb nach Ablauf der angegebenen Zeit erneut auf Spannung und Undichtigkeiten prüfen. Behalten Sie Referenzen und Werte bei, denn eine Rechnung mit identifizierter Pumpe, Rollen und Riemen ermöglicht es Ihnen, den nächsten Service zu planen, ohne auseinanderzunehmen, um herauszufinden, was installiert wurde.
+Prüfen Sie nach jeder Arbeit am Steuertrieb Spannung und Dichtheit nach der vorgeschriebenen Zeit erneut. Bewahren Sie Teilenummern und Werte auf, denn eine Rechnung, auf der Wasserpumpe, Rollen und Riemen genau benannt sind, erlaubt, den nächsten Service zu planen, ohne zerlegen zu müssen, um herauszufinden, was verbaut wurde.
 
-Die [Wartungspreise für die transaxle Modelle](/de/porsche-transaxle-wartung) geben den Umfang jeder Inspektion vor. Der endgültige Kostenvoranschlag hängt davon ab, was sich am Fahrzeug zeigt.
+Die [Wartungspreise für die Transaxle-Modelle](/de/porsche-transaxle-wartung) zeigen den Umfang jeder Inspektion. Der endgültige Kostenvoranschlag hängt davon ab, was am Auto zum Vorschein kommt.
 
 ## Was wir bei Valentín Motors gemacht haben
 
-Die von Valentín Motors veröffentlichten Bremseninstandsetzungen und Prüfungen der wesentlichen Fahrzeugkomponenten zeigen die richtige Vorgehensweise bei einem Modell mit transaxle-Anordnung: vor dem Austausch messen und Sicherheit vor Optik prüfen.
+Die von Valentín Motors veröffentlichten Bremsenrestaurierungen und Grundinspektionen zeigen die richtige Methode für einen Transaxle: messen, bevor getauscht wird, und Sicherheit vor Optik.
 
-Wir verlinken die Restaurierung eines anderen Modells nicht so, als wäre es ein 944. Wenn ein konkreter Fall veröffentlicht wird, kann dieser eingearbeitet werden, ohne dass sich die Struktur des Leitfadens ändert.
+Die Restaurierung eines anderen Modells verlinken wir nicht, als sei sie ein 944. Sobald ein eigener Fall veröffentlicht ist, kann er ergänzt werden, ohne den Aufbau der Kaufberatung zu ändern.
 
 ## Für wen eignet sich ein Porsche 944?
 
-Es ist für diejenigen geeignet, die Fahrwerksbalance, Fließheck-Praktikabilität und einen klassischen Antrieb suchen, ohne den Aufpreis eines 911 zu zahlen. Ein einfacher 2.5 reduziert die Komplexität; S2 fügt gerade hinzu; Turbo bietet hohe Leistung bei Temperaturwechsel und mehr Systemen.
+Für alle, die ein ausgewogenes Fahrwerk, die Praktikabilität einer Heckklappe und klassisches Fahren suchen, ohne den Aufpreis eines 911 zu zahlen. Ein einfacher 2.5 hält die Komplexität gering; der S2 bringt Drehmoment; der Turbo bietet hohe Fahrleistungen um den Preis von mehr Hitze und mehr Systemen.
 
-Es ist nicht für diejenigen geeignet, die über den Preis kaufen und den Motor oder das Kraftstoffverteilungssystem ablehnen. Ein 924 ist einfacher und langsamer; ein 968 verfeinert die gleiche Idee mit höheren Teilekosten; ein Boxster 986 bietet einen Mittelmotor und ein Cabrio, mit einer anderen Liste von Risiken.
+Nicht für alle, die nach Preis kaufen und Steuertrieb oder Kraftstoffanlage aufschieben. Ein 924 ist einfacher und langsamer; ein 968 verfeinert dieselbe Idee mit teureren Teilen; ein Boxster 986 bietet Mittelmotor und offenes Fahren, mit einer anderen Liste von Risiken.
 
 ## Verwandte Arbeiten
 

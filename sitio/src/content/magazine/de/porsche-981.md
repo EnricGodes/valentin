@@ -8,7 +8,7 @@ slugOriginal: "porsche-981"
 date: 2026-09-05T09:44:00.000Z
 lang: de
 categories: ["iconos"]
-excerpt: "Was Sie vor dem Kauf eines Porsche 981 überprüfen sollten: Diagnose, PDK, Kühlung, dynamische Motorlager, Federung, Wassereintritt und Streckeneinsatz."
+excerpt: "Was Sie vor dem Kauf eines Porsche 981 prüfen sollten: Diagnose, PDK, Kühlung, dynamische Motorlager, Federung, Wassereintritt und Streckeneinsatz."
 author: "Enric Godes"
 ctas: []
 ---
@@ -16,128 +16,128 @@ ctas: []
 
 *Porsche 981, Referenzprofil der Generation.*
 
-Der Porsche 981 brachte den Boxster und den Cayman auf eine leichtere Plattform mit längerem Radstand und Sechszylinder-Saugmotoren in der gesamten Baureihe. Er bietet 2,7 bis 3,8 Liter Hubraum beim Spyder und GT4, Schalt- oder PDK-Getriebe und einen viel moderneren Innenraum als der 987. Er verwendet nicht das versiegelte IMS des ersten Boxster, aber das macht eine Motor- und Kühlungsinspektion nicht überflüssig.
+Der Porsche 981 stellte Boxster und Cayman auf eine leichtere Plattform mit längerem Radstand und Sechszylinder-Saugmotoren in der ganzen Baureihe. Er reicht von 2,7 Litern bis zum 3,8 von Spyder und GT4, mit Schaltgetriebe oder PDK und einem deutlich moderneren Innenraum als der 987. Das gekapselte IMS der ersten Boxster hat er nicht, eine Prüfung von Motor und Kühlung bleibt trotzdem nötig.
 
-Von der Werkstatt aus wird über den Kauf als Ganzes entschieden: Diagnose, Kühlpumpe und Ventile, Spulen, PDK, PADM-Halterungen, Stoßdämpfer, Bremsen und Abflüsse. Bei Fahrzeugen mit sportlichem Einsatz ist es notwendig, Betriebsstunden, Überdreher, Reifen und den unteren Teil der Karosserie in Beziehung zu setzen. Ein nachweislich auf der Rennstrecke eingesetztes Auto ist möglicherweise besser als ein scheinbar leises Auto mit beseitigten Mängeln.
+Aus Sicht der Werkstatt entscheidet das Gesamtbild: Diagnose, Wasserpumpe und Kühlventile, Zündspulen, PDK, PADM-Lager, Stoßdämpfer, Bremsen und Abläufe. Bei sportlich genutzten Autos sind Betriebsstunden, Überdrehzahlen, Reifen und Unterboden in Bezug zu setzen. Ein dokumentiertes Rennstreckenauto kann besser sein als ein scheinbar ruhig gefahrenes mit gelöschten Fehlern.
 
-Die Optionen verändern Kosten und Fahrgefühl: PASM, PTV, Sport Chrono, Auspuff, PCCB, Integralsitze und beim GT4 Fahrwerk und Zentralverschlussräder. Das Werksblatt vermeidet die Bezahlung einer ungenauen Beschreibung und hilft bei der Bestellung der richtigen Komponenten.
+Die Optionen verändern Kosten und Fahrgefühl: PASM, PTV, Sport Chrono, Abgasanlage, PCCB, Vollschalensitze und beim GT4 Fahrwerk und Zentralverschluss. Die Werksausstattung schützt davor, für eine ungenaue Beschreibung zu zahlen, und hilft, die richtigen Teile zu bestellen.
 
-## Datenblatt zum Porsche 981
+## Steckbrief Porsche 981
 
 :::ficha
-- **Baujahre** · 2012–2016
-- **Karosserievarianten** · Boxster-Cabrio und Cayman-Coupé
-- **Motor** · Zentraler Sechszylinder-Boxer-Saugmotor, 2,7-3,8 l
-- **Leistung** · 265-385 CV je nach europäischer Version
+- **Baujahre** · 2012-2016
+- **Karosserien** · Boxster Roadster und Cayman Coupé
+- **Motor** · Sechszylinder-Boxer als Mittelmotor, Saugmotor, 2,7-3,8 l
+- **Leistung** · 265-385 PS je nach europäischer Version
 - **Getriebe** · 6-Gang-Schaltgetriebe oder 7-Gang-PDK
-- **Produktion** · Gemeinschaftsproduktion nicht einheitlich veröffentlicht
+- **Produktion** · Gesamtproduktion nicht einheitlich veröffentlicht
 :::
 
-## Welche Version des Porsche 981 sollten Sie wählen?
+## Welcher Porsche 981 soll es sein?
 
 ### Boxster
 
-2,7-Liter-Motor mit 265 CV, Schaltgetriebe oder PDK. Weniger Drehmoment als beim S, aber gleiche Balance; Überprüfen Sie die Kühlung, das Stoffdach und die Ausrüstung, ohne geringfügige Wartungsarbeiten durchführen zu müssen.
+2,7-Liter-Motor mit 265 PS, Schaltgetriebe oder PDK. Weniger Drehmoment als der S, aber dieselbe Ausgewogenheit; prüfen Sie Kühlung, Verdeck und Ausstattung, ohne weniger Wartung vorauszusetzen.
 
 ### Boxster S
 
-3,4-Liter-Motor mit 315 CV. Bremsen und weitere Funktionen; Überprüfen Sie die Optionen bei PTV, PASM und Sport Chrono und messen Sie die Verbrauchsmaterialien, bevor Sie die Preise vergleichen.
+3,4-Liter-Motor mit 315 PS. Größere Bremsen und mehr Leistung; bestätigen Sie PTV, PASM und Sport Chrono über die Optionen und messen Sie die Verschleißteile, bevor Sie Preise vergleichen.
 
 ### Cayman
 
-2,7-Liter-Motor mit 275 CV und geschlossener Karosserie. Heckklappe, Dachhimmel und Dichtungen ersetzen einen Teil des überarbeiteten Stoffdachs, teilen sich jedoch Motor, Getriebe und Fahrwerk.
+2,7-Liter-Motor mit 275 PS und geschlossener Karosserie. Heckklappe, Dachhimmel und Dichtungen ersetzen einen Teil der Verdeckprüfung, Motor, Getriebe und Fahrwerk sind aber dieselben.
 
 ### Cayman S
 
-3,4-Liter-Motor mit 325 CV. Geeignet für die Straße und gelegentliche Rundstrecken, sofern Bremsen, Öl, Reifen und Geometrie entsprechend gepflegt wurden.
+3,4-Liter-Motor mit 325 PS. Geeignet für Straße und gelegentliche Rennstrecke, wenn Bremsen, Öl, Reifen und Achsgeometrie entsprechend gewartet wurden.
 
 ### GTS
 
-330 CV im Boxster und 340 CV im Cayman, mit eigener Sportausstattung und Ästhetik. Viele Optionen waren konfigurierbar; Überprüfen Sie das Originalblech und die Originalteile.
+330 PS im Boxster und 340 PS im Cayman, mit eigener sportlicher Ausstattung und Optik. Viele Optionen waren konfigurierbar; prüfen Sie Ausstattungsliste und Originalteile.
 
 ### Boxster Spyder und Cayman GT4
 
-3,8-Motoren mit 375 und 385 CV. Beim manuellen Verdeck des Spyder und beim GT-Chassis des Cayman müssen bestimmte Teile, Bremsen, Unterboden, Überdreher und Echtheit überprüft werden.
+3,8-Liter-Motoren mit 375 und 385 PS. Das manuelle Verdeck des Spyder und das GT-Fahrwerk des Cayman verlangen die Prüfung spezifischer Teile, Bremsen, Unterboden, Überdrehzahlen und Echtheit.
 
 ![Porsche Boxster der Generation 981](/img/magazine/guia-porsche-981-01.jpg)
 
 *Porsche Boxster der Generation 981. Foto: Charles from Port Chester, New York, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_Cayman_GTS_(2015)_(52228778732).jpg).*
 
-## Was sollten Sie vor dem Kauf eines Porsche 981 prüfen?
+## Was vor dem Kauf eines Porsche 981 zu prüfen ist
 
-Erhalten Sie die Ausrüstung anhand der VIN und vergleichen Sie PASM, PTV, Sport Chrono, Auspuff, Sitze, PCCB, Klimaanlage und Getriebe. Überprüfen Sie bei GTS, Spyder und GT4 Stoßstangen, Räder, Verdeck, Spoiler und Komponenten, die möglicherweise einem Basismodell hinzugefügt wurden.
+Lassen Sie die Ausstattung über die FIN auslesen und gleichen Sie PASM, PTV, Sport Chrono, Abgasanlage, Sitze, PCCB, Klimaanlage und Getriebe ab. Bei GTS, Spyder und GT4 prüfen Sie Stoßfänger, Felgen, Verdeck, Heckflügel und Teile, die an einem Basismodell nachgerüstet worden sein können.
 
-Führen Sie Diagnosen durch, ohne den Speicher zu löschen: Stunden, Kilometerstand, Aussetzer, Drücke, Temperaturen, PDK, PADM und Fahrwerkssysteme. Im Schaltgetriebe werden die Geschwindigkeitsüberschreitungen und das Alter des Ereignisses erfasst. Vergleichen Sie Daten mit Scheiben, Reifen, Sitz und Unterboden.
+Machen Sie eine Diagnose, ohne den Speicher zu löschen: Betriebsstunden, Kilometerstand, Zündaussetzer, Druckwerte, Temperaturen, PDK, PADM und Fahrwerkssysteme. Beim Schaltgetriebe notieren Sie Überdrehzahl-Bereiche und wie lange das Ereignis zurückliegt. Vergleichen Sie die Daten mit Bremsscheiben, Reifen, Sitz und Unterboden.
 
-Kaltstart und Rauch, Lärm und Druck bemerken. Testen Sie die Reaktion bei verschiedenen Geschwindigkeiten und suchen Sie nach Spulen- oder Einspritzdüsenfehlern. Verbrauch oder Rauch erfordern eine Messung; Verschieben Sie die Diagnose nicht automatisch von M96/M97 auf diese MA1-Familie.
+Starten Sie kalt und achten Sie auf Rauch, Geräusche und Öldruck. Testen Sie das Ansprechen in verschiedenen Drehzahlbereichen und suchen Sie nach Fehlern an Zündspulen oder Einspritzdüsen. Ölverbrauch oder Rauch verlangen eine Messung; übertragen Sie Diagnosen der M96/M97 nicht automatisch auf diese MA1-Familie.
 
 ![Porsche Boxster der Generation 981](/img/magazine/guia-porsche-981-02.jpg)
 
 *Porsche Boxster der Generation 981. Foto: Dinkun Chen, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PORSCHE_981_BOXSTER_SPYDER_China.jpg).*
 
-Überprüfen Sie Wasserpumpe, Schaltventile, Kühler, Kondensatoren, Schläuche und Schmutz in den Ansaugöffnungen. Süßer Geruch, Rückstände oder häufige Lüfter rechtfertigen eine Druckprüfung und Aktivierung durch Diagnose. Bestätigen Sie nach Reparaturen die korrekte Entlüftung.
+Prüfen Sie Wasserpumpe, Umschaltventile, Kühler, Kondensatoren, Schläuche und Rückstände in den Lufteinlässen. Süßlicher Geruch, Rückstände oder häufig laufende Lüfter rechtfertigen eine Druckprüfung und eine Ansteuerung per Diagnose. Bestätigen Sie die korrekte Entlüftung nach Reparaturen.
 
-Testen Sie PDK in Bezug auf Manöver, Abfahrt, sanftes Schalten und Temperatur; in Schaltgetriebe, Kupplung, Schwungrad und Auswahl. Überprüfen Sie PADM- und PASM-Stützen, Arme, Kugelgelenke und inneren Verschleiß. Erst ausrichten, nachdem das Spiel entfernt wurde.
+Testen Sie das PDK beim Rangieren, Anfahren, sanften Schalten und bei Betriebstemperatur; beim Schaltgetriebe Kupplung, Schwungrad und Schaltbarkeit. Prüfen Sie PADM-Lager, PASM, Querlenker, Kugelgelenke und Verschleiß an der Reifeninnenseite. Vermessen Sie erst, wenn das Spiel beseitigt ist.
 
-Aktivieren Sie beim Boxster und Spyder das Stoffdach und prüfen Sie die Entwässerung und Feuchtigkeit unter den Sitzen. Im GT4 Splitter, Diffusor, Stützpunkte, Scheiben, Zentralverschlussräder und Geometrie prüfen. Bitten Sie um eine Anmeldung zur Rennstrecke, wenn die Abnutzung dies vermuten lässt.
+Bei Boxster und Spyder betätigen Sie das Verdeck und prüfen Abläufe und Feuchtigkeit unter den Sitzen. Beim GT4 prüfen Sie Frontsplitter, Diffusor, Aufnahmepunkte, Bremsscheiben, Zentralverschluss und Achsgeometrie. Verlangen Sie Aufzeichnungen über Rennstreckentage, wenn der Verschleiß darauf hindeutet.
 
 ## Bekannte Schwachstellen des Porsche 981
 
-### Pumpe und Kühlkreislauf
+### Wasserpumpe und Kühlkreislauf
 
-Geruch, Leckagen, schwankende Temperaturen oder häufige Lüfter erfordern eine Druckprüfung und Aktivierung von Pumpen und Ventilen. Wenn Sie nur den Teil austauschen, der Spuren hinterlässt, können Sie einen verstopften Kühler oder eine schlechte Entlüftung übersehen.
+Geruch, Undichtigkeiten, schwankende Temperatur oder häufig laufende Lüfter verlangen eine Druckprüfung und die Ansteuerung von Pumpen und Ventilen. Wer nur das Teil tauscht, das eine Spur hinterlässt, übersieht womöglich einen verstopften Kühler oder eine mangelhafte Entlüftung.
 
 ### Zündspulen, Zündkerzen und Einspritzung
 
-Ruck, Fehlzündung oder unruhiger Leerlauf sollten je nach Zylinder und Zustand lokalisiert werden. Eine gerissene Spule, Zündkerze, Einspritzdüse oder Lufteinlass weist möglicherweise denselben Code auf. Beim Fahren mit Verbrennungsausfall gelangt Kraftstoff zum Katalysator und erhöht dessen Temperatur.
+Ruckeln, Zündaussetzer oder unruhiger Leerlauf müssen nach Zylinder und Bedingung lokalisiert werden. Eine gerissene Zündspule, eine Zündkerze, eine Einspritzdüse oder Falschluft können denselben Code erzeugen. Wer mit Verbrennungsaussetzern fährt, schickt Kraftstoff in den Katalysator und erhöht seine Temperatur.
 
-### Dynamische PADM-Motorlager
+### Dynamische Motorlager PADM
 
-Gelegentlich auftretende Warnungen oder Bewegungsänderungen der Baugruppe können von der Halterung, der Verkabelung oder der Steuerung herrühren. Lesen Sie beide Seiten und füttern Sie, vermeiden Sie das Ersetzen durch Intuition. Der Fehler führt normalerweise nicht zur Wegfahrsperre, sondern deaktiviert eine kostenpflichtige Funktion und beeinträchtigt das Fahrgefühl.
+Eine sporadische Warnung oder ein verändertes Bewegungsverhalten des Aggregats kann vom Lager, von der Verkabelung oder von der Steuerung kommen. Wer beide Seiten und die Versorgung ausliest, tauscht nicht nach Gefühl. Der Fehler legt das Auto meist nicht still, schaltet aber eine bezahlte Funktion ab und verändert das Fahrgefühl.
 
 ### PDK, Kupplung und Schwungrad
 
-Ruckeln beim Anfahren, Schläge beim Einlegen eines Gangs oder Geräusche beim Abstellen verlangen die Prüfung von Adaptionswerten und Lagern sowie Tests bei Betriebstemperatur. Ein PDK-Ölwechsel ist Wartung und keine universelle Reparatur. Beim Schaltgetriebe sind Schwungrad, Kupplungsscheibe, Hydraulik und Schaltung getrennt zu beurteilen.
+Rupfen beim Anfahren, ein Schlag beim Wählen oder Geräusche beim Abstellen verlangen Adaptionswerte, die Prüfung der Lager und einen Test bei verschiedenen Temperaturen. Das PDK-Öl ist Wartung, keine Universallösung. Beim Schaltgetriebe trennen Sie Schwungrad, Kupplungsscheibe, Hydraulik und Schaltung.
 
 ### Innenverkleidungen und Dachhimmel
 
-Eine verzogene Türverkleidung, ein abblätterndes Dach oder Knarren beschädigen den Motor nicht, sondern weisen auf Hitze, Kleber und Alter hin. Bei einer sauberen Reparatur sollten Airbags und Befestigungselemente erhalten bleiben. Berücksichtigen Sie die Kosten beim Kauf, anstatt sie mit Klammern oder Kleber zu verstecken.
+Verzogene Türverkleidungen, ein abgelöster Dachhimmel oder Knarzen schaden dem Motor nicht, zeigen aber Hitze, Kleber und Alter. Eine saubere Reparatur muss Airbags und Befestigungen erhalten. Rechnen Sie die Kosten in den Kauf ein, statt sie mit Clips oder Kleber zu verdecken.
 
-### Wasserabläufe und Verdeckmechanik
+### Abläufe und Verdeckmechanik
 
-Ungleichmäßige Bewegungen, nicht synchronisierte Kabel oder Wasser hinter den Sitzen erfordern ein Stoppen des Zyklus und eine Reinigung der Tabletts. Das Erzwingen von Übertragungen vervielfacht den Schaden. Feuchtigkeit erreicht die Module, bevor sie auf der Teppichoberfläche sichtbar wird.
+Ungleichmäßige Bewegung, ein nicht synchroner Seilzug oder Wasser hinter den Sitzen verlangen, den Ablauf zu stoppen und die Wannen zu reinigen. Wer die Antriebe zwingt, vervielfacht den Schaden. Die Feuchtigkeit erreicht die Steuergeräte, bevor sie an der Teppichoberfläche zu sehen ist.
 
-Das sind die Werkstattbereiche, die eingreifen, sobald die Diagnose es bestätigt: [Getriebe](/de/porsche-werkstatt/getriebe).
+Das ist der Bereich der Werkstatt, der eingreift, wenn die Diagnose es bestätigt: [Getriebe](/de/porsche-werkstatt/getriebe).
 
 ## Wie wird ein Porsche 981 gewartet?
 
-Ein jährlicher Öl- und Filterwechsel ist eine sinnvolle Referenz für den kurzen oder sportlichen Einsatz. Verbrauch und Temperatur aufzeichnen. Der umfassende Wartungsservice umfasst Zündkerzen, Filter, Riemen, Kühlung, Unterboden und Diagnose; Passen Sie die Intervalle an die tatsächliche Nutzung an.
+Jährlich Öl und Filter ist bei Kurzstrecken oder sportlicher Nutzung ein vorsichtiger Richtwert. Notieren Sie Ölverbrauch und Temperatur. Die große Inspektion umfasst zusätzlich Zündkerzen, Filter, Riemen, Kühlung, Unterboden und Diagnose; passen Sie die Intervalle an die tatsächliche Nutzung an.
 
-Warten Sie PDK oder Schaltgetriebe, Differenzial und PTV je nach Zeit und Kilometerstand. Bremsflüssigkeit erneuern und PCCB oder Eisenscheiben mit ordnungsgemäßer Messung prüfen. Für den Kreislauf prüfen Sie anschließend das Öl, die Bremsen, die Reifen und den unteren Teil der Karosserie.
+Warten Sie PDK oder Schaltgetriebe, Differenzial und PTV nach Zeit und Kilometerstand. Erneuern Sie die Bremsflüssigkeit und prüfen Sie PCCB- oder Graugussscheiben mit der passenden Messung. Nach der Rennstrecke prüfen Sie Öl, Bremsen, Reifen und Unterboden.
 
-Reinigen Sie Kühler, Kondensatoren und Abflüsse. Testen Sie Batterie und Last, bevor Sie mehrere Warnungen diagnostizieren. Überprüfen Sie beim Boxster das Stoffdach zumindest regelmäßig, auch wenn es nur selten genutzt wird; Auch im Stillstand altern die Mechanismen.
+Reinigen Sie Kühler, Kondensatoren und Abläufe. Prüfen Sie Batterie und Ladung, bevor Sie mehrere Warnungen diagnostizieren. Beim Boxster prüfen Sie das Verdeck regelmäßig, auch wenn er wenig gefahren wird; auch stehende Mechanik altert.
 
-Überprüfen Sie die Federung als System und richten Sie sie auf die richtigen Höhen und Reifen aus. Dokumentieren Sie Änderungen an Auspuff, Software oder GT-Teilen. Die Aktualisierung der technischen Wartung ist werterhaltender als das Hinzufügen von Komponenten ohne Rechnung.
+Prüfen Sie das Fahrwerk als System und vermessen Sie mit korrekten Höhen und Reifen. Dokumentieren Sie Änderungen an Abgasanlage, Software oder GT-Teilen. Eine technische Bestandsaufnahme erhält den Wert besser als Bauteile ohne Rechnung.
 
-Notieren Sie sich bei einem Auto, das abwechselnd Straße und Rennstrecke fährt, Daten, Temperaturen, Beläge, Flüssigkeit und Reifen für jeden Tag. Diese Aufzeichnung ermöglicht es Ihnen, die Intervalle sinnvoll zu verkürzen und zeigt, dass vor dem Verkauf auf eine starke Nutzung geachtet und nicht durch neue Lieferungen überdeckt wurde.
+Notieren Sie bei einem Auto, das zwischen Straße und Rennstrecke wechselt, Datum, Temperaturen, Beläge, Bremsflüssigkeit und Reifen jedes Tages. Diese Aufzeichnung erlaubt, Intervalle begründet zu verkürzen, und belegt, dass die harte Nutzung betreut wurde, statt sie vor dem Verkauf mit neuen Verschleißteilen zu verdecken.
 
-Halten Sie bei längeren Stopps die Batterie und den Druck aufrecht, bewegen Sie das Planendach und die Klimaanlage regelmäßig und vermeiden Sie das Starten für nur ein paar Minuten. Überprüfen Sie bei erneuter Verwendung vor schneller Fahrt das Fahrzeug auf Undichtigkeiten, Nester oder Rückstände in den Ansaugöffnungen und oberflächliche Korrosion an den Bremsen.
+Halten Sie bei langen Standzeiten Batterie und Reifendruck, bewegen Sie Verdeck und Klimaanlage regelmäßig und vermeiden Sie es, den Motor nur ein paar Minuten laufen zu lassen. Prüfen Sie vor der ersten schnellen Fahrt Undichtigkeiten, Nester oder Rückstände in den Lufteinlässen und Flugrost an den Bremsen.
 
-Speichern Sie beim Austausch von Batterie, Reifen oder Sensoren Datum, Referenz und Kalibrierung. Diese Informationen vereinfachen spätere Niederspannungs-, Druck- oder Geometriefehler und ermöglichen es dem Käufer zu überprüfen, ob eine Meldung verfahrenstechnisch gelöst und nicht einfach gelöscht wurde.
+Notieren Sie beim Tausch von Batterie, Reifen oder Sensoren Datum, Teilenummer und Kalibrierung. Diese Informationen vereinfachen spätere Fehler bei Unterspannung, Reifendruck oder Achsgeometrie und erlauben dem Käufer zu prüfen, dass eine Warnung nach Verfahren behoben und nicht einfach gelöscht wurde. Lesen Sie Fehler und Istwerte aus, bevor Sie eine Warnung einem bestimmten Teil zuschreiben.
 
-Die [Wartungspreise für Cayman und Boxster](/de/porsche-cayman-boxster-wartung) geben den Umfang jeder Inspektion vor. Der endgültige Kostenvoranschlag hängt davon ab, was sich am Fahrzeug zeigt.
+Die [Wartungspreise für Cayman und Boxster](/de/porsche-cayman-boxster-wartung) zeigen den Umfang jeder Inspektion. Der endgültige Kostenvoranschlag hängt davon ab, was am Auto zum Vorschein kommt.
 
 ## Was wir bei Valentín Motors gemacht haben
 
-Die im Magazin veröffentlichten Inspektionen der wesentlichen Elemente und Bremssattelrestaurierungen veranschaulichen den Prozess vor dem Eingriff an einem 981: Ablesen, Testen und Messen des Verschleißes.
+Die im Magazine veröffentlichten Grundinspektionen und Bremssattelrestaurierungen zeigen den Ablauf vor einem Eingriff an einem 981: auslesen, testen und Verschleiß messen.
 
-Ausfälle des 987 werden aufgrund einfacher Verwandtschaft nicht dem 981 zugeschrieben. Wenn Ihr eigener Fall veröffentlicht wird, kann er zur Artikelliste hinzugefügt werden.
+Schäden des 987 werden dem 981 nicht wegen der bloßen Verwandtschaft zugeschrieben. Sobald ein eigener Fall veröffentlicht ist, kann er in die Liste der Beiträge aufgenommen werden.
 
 ## Für wen eignet sich ein Porsche 981?
 
-Er eignet sich für alle, die sechs Saugzylinder, Mittelmotor-Balance und den täglichen Gebrauch suchen. Die 2.7 erfordert mehr Regime; S sorgt für Drehmoment; GTS fügt Ausrüstung hinzu; Spyder und GT4 rechtfertigen ihren Preis, wenn man ein Stoffdach oder ein anspruchsvolleres Fahrwerk in Kauf nimmt.
+Für alle, die sechs Zylinder ohne Turbo, die Ausgewogenheit des Mittelmotors und Alltagstauglichkeit suchen. Der 2.7 verlangt mehr Drehzahl; der S bringt Drehmoment; der GTS mehr Ausstattung; Spyder und GT4 rechtfertigen ihre Kosten, wenn Sie ein manuelles Verdeck oder ein anspruchsvolleres Fahrwerk akzeptieren.
 
-Es ist nicht für diejenigen geeignet, die Rücksitze benötigen oder keine aktiven Optionen beibehalten möchten. Ein 987.2 bietet eine ältere, günstigere Basis; ein 718 Turbo sorgt für Drehmoment und Konnektivität; ein 991 vereint sechs Zylinder, einen vorderen Kofferraum und gelegentliche Sitze.
+Nicht für alle, die Rücksitze brauchen oder aktive Optionen nicht warten wollen. Ein 987.2 bietet eine ältere und günstigere Basis; ein 718 mit Turbo bringt Drehmoment und Konnektivität; ein 991 verbindet sechs Zylinder, Frontkofferraum und Notsitze.
 
 ## Verwandte Arbeiten
 

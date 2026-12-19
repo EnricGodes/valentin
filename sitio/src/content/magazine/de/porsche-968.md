@@ -8,7 +8,7 @@ slugOriginal: "porsche-968"
 date: 2026-09-05T09:47:00.000Z
 lang: de
 categories: ["iconos"]
-excerpt: "Was beim Porsche 968 vor dem Kauf zu prüfen ist: Steuertrieb, Variocam-Gleitschienen, Wasserpumpe, Kupplung, transaxle, Karosserie und Club Sport-Originalität."
+excerpt: "Was beim Porsche 968 vor dem Kauf zu prüfen ist: Steuertrieb, Variocam-Gleitschienen, Wasserpumpe, Kupplung, transaxle, Karosserie und Originalität des Club Sport."
 author: "Enric Godes"
 ctas: []
 ---
@@ -16,126 +16,126 @@ ctas: []
 
 *Porsche 968, Referenzprofil der Generation.*
 
-Der Porsche 968 ist die letzte Entwicklungsstufe der Vierzylinder-transaxle-Familie. Sein Dreiliter-Motor leistet 240 CV und verbindet einen Zahnriementrieb mit Variocam, das über eine Kette zwischen den Nockenwellen betätigt wird. Zur Wahl stehen ein Sechsgang-Schaltgetriebe oder Tiptronic sowie Coupé, Cabriolet und Club Sport. Diese spezifischen Lösungen verlangen eine andere Prüfung als bei einem einfachen 944.
+Der Porsche 968 ist die letzte Entwicklungsstufe der transaxle-Familie mit vier Zylindern. Sein Dreiliter leistet 240 PS und verbindet einen Zahnriementrieb mit dem Variocam-System, das über eine Kette zwischen den Nockenwellen arbeitet. Dazu kommen ein Sechsgang-Schaltgetriebe oder Tiptronic und die Karosserien Coupé, Cabriolet und Club Sport. Diese Häufung eigener Lösungen verlangt eine andere Prüfung als ein einfacher 944.
 
-Kurze Produktionszeiten und steigender Wert haben ästhetische Umbauten zum Club Sport und Reparaturen mit Teilen anderer Varianten begünstigt. Bevor Sie eine Prämie zahlen, müssen Sie Optionscodes, Sitze, Fenster, Isolierung, Felgen, Federung und Farbe überprüfen. Eine spätere, leichtere Einheit mag zwar gut zu fahren sein, hat aber nicht die gleiche Identität.
+Die kurze Bauzeit und der steigende Wert haben optische Umbauten zum Club Sport und Reparaturen mit Teilen anderer Varianten begünstigt. Bevor man einen Aufpreis zahlt, müssen Optionscodes, Sitze, Fensterheber, Dämmung, Felgen, Fahrwerk und Farbe geprüft werden. Ein nachträglich erleichtertes Exemplar kann gut zu fahren sein, hat aber nicht dieselbe Identität.
 
-Aus Werkstattsicht werden Steuertrieb und Variocam vor einer längeren Probefahrt geprüft, wenn belastbare Rechnungen fehlen. Danach folgen Öl, Kühlung, Zweimassenschwungrad, Kupplung, Zentralrohr und transaxle. Ein intakter 968 muss sein Drehmoment gleichmäßig abgeben. Vibrationen, Klopfen im oberen Motorbereich oder Brummen von hinten verlangen eine Diagnose und lassen sich nicht allein mit der Laufleistung erklären.
+Aus Sicht der Werkstatt kommen Steuertrieb und Variocam vor einer langen Probefahrt, wenn es keine verlässlichen Rechnungen gibt. Danach werden Öl, Kühlung, Zweimassenschwungrad, Kupplung, Transaxle-Rohr und Getriebe bewertet. Ein gesunder 968 gibt sein Drehmoment sauber ab; Vibrationen, Klopfen im oberen Bereich oder Brummen von hinten brauchen eine Diagnose, keine Erklärung mit dem Kilometerstand.
 
-## Datenblatt zum Porsche 968
+## Steckbrief Porsche 968
 
 :::ficha
 - **Baujahre** · 1991-1995
-- **Karosserievarianten** · Coupé und Cabriolet
-- **Motor** · Vorderer Vierzylinder, 3,0 l, 16 Ventile und Variocam
-- **Leistung** · 240-305 CV in Serienversionen
+- **Karosserien** · Coupé und Cabriolet
+- **Motor** · Vierzylinder-Frontmotor, 3,0 l, 16 Ventile und Variocam
+- **Leistung** · 240-305 PS bei den Serienversionen
 - **Getriebe** · 6-Gang-Schaltgetriebe oder 4-Gang-Tiptronic
-- **Produktion** · 12.776 Einheiten
+- **Produktion** · 12.776 Exemplare
 :::
 
-## Welche Version des Porsche 968 sollten Sie wählen?
+## Welcher Porsche 968 soll es sein?
 
 ### 968 Coupé
 
-Die Hauptversion, 240 CV, Fließheck und 2+2-Konfiguration. Manuell und Tiptronic bieten unterschiedliche Charaktere; Motorsteuerung, Variocam und Getriebehistorie sind wichtiger als das gewählte Getriebe.
+Die Hauptversion, 240 PS, Heckklappe und 2+2-Konfiguration. Schaltgetriebe und Tiptronic haben einen unterschiedlichen Charakter; die Historie von Steuertrieb, Variocam und Antrieb ist wichtiger als die Wahl des Getriebes.
 
 ### 968 Cabriolet
 
-Gleicher 240-CV-Motor mit offener Karosserie. Überprüfen Sie das Segeltuchdach, die Motoren, die Mikroschalter, die Abflüsse, die Verstärkungen, die Türeinstellung und die Feuchtigkeit in den Modulen oder Teppichen.
+Derselbe Motor mit 240 PS und offener Karosserie. Prüfen Sie Verdeck, Motoren, Mikroschalter, Abläufe, Verstärkungen, Türsitz und Feuchtigkeit an Steuergeräten oder Teppichen.
 
 ### 968 Club Sport
 
-240 CV und Erleichterung durch Sitze, weniger Isolierung und vereinfachte Ausstattung je nach Markt. Optionen könnten den Komfort wiederherstellen, sodass die Authentizität durch Codes und nicht durch das Fehlen von Rücksitzen überprüft wird.
+240 PS und Gewichtsersparnis durch Sitze, weniger Dämmung und je nach Markt vereinfachte Ausstattung. Optionen konnten Komfort zurückbringen, deshalb wird die Echtheit über die Codes geprüft, nicht über fehlende Rücksitze.
 
 ### 968 Sport
 
-In einigen Märkten wird eine Version mit Club Sport-Elementen und größerer Ausstattung angeboten. Es sollte nicht mit einer informellen Bezeichnung für ein modifiziertes Coupé verwechselt werden.
+Eine in einigen Märkten angebotene Version mit Teilen des Club Sport und mehr Ausstattung. Nicht zu verwechseln mit einer inoffiziellen Bezeichnung für einen umgebauten Coupé.
 
 ### 968 Turbo S
 
-Sehr geringe Produktion, 305 CV Kompressormotor und spezielle Komponenten. Jede Einheit erfordert eine fachmännische Prüfung der Identität, Karosserie, des Motors, des Getriebes und der Herkunft.
+Sehr geringe Stückzahl, aufgeladener Motor mit 305 PS und eigene Bauteile. Jedes Exemplar verlangt ein Gutachten zu Identität, Karosserie, Motor, Antrieb und Herkunft.
 
 ### 968 Turbo RS
 
-In Mindeststückzahlen hergestellte Wettbewerbsvariante. Seine Einschätzung entspricht der eines Spezialisten für Rennwagen und historische Dokumentation, nicht einem herkömmlichen Straßenvorkauf.
+Eine Rennvariante in winziger Stückzahl. Ihre Bewertung gehört in die Hände von Spezialisten für Rennwagen und historische Dokumentation, nicht in eine übliche Ankaufsuntersuchung für die Straße.
 
 ![Porsche 968 Coupé](/img/magazine/guia-porsche-968-01.jpg)
 
 *Porsche 968 Coupé. Foto: Matti Blume, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en), über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_968_Sportcoupe,_TC_24,_Essen_(TCE43435).jpg).*
 
-## Was sollten Sie vor dem Kauf eines Porsche 968 prüfen?
+## Was vor dem Kauf eines Porsche 968 zu prüfen ist
 
-Verlangen Sie Rechnungen über Zahnriemen, Ausgleichswellenriemen, Rollen, Spanner und Wasserpumpe mit Datum und Kilometerstand. Fehlen sie, planen Sie eine sofortige Wartung ein und vermeiden Sie eine längere Probefahrt: Ein Riss kann zum Kontakt mit den Ventilen führen.
+Verlangen Sie Rechnungen für Zahnriemen, Ausgleichswellenriemen, Rollen, Spanner und Wasserpumpe, mit Datum und Kilometerstand. Fehlen sie, betrachten Sie die Arbeit als sofort fällig und vermeiden Sie eine lange Probefahrt, denn ein Riss kann zu Ventilkontakt führen.
 
-Öffnen Sie die obere Abdeckung, um Variocam-Kette, Gleitschienen, Spanner und Nockenwellenverzahnung zu prüfen. Die Stärke der Gleitschienen und der Zustand der Zähne zählen auch dann, wenn nichts zu hören ist. Kunststoffsplitter oder ungleichmäßige Spuren erhöhen die Dringlichkeit.
+Nehmen Sie den nötigen oberen Deckel ab, um Variocam-Kette, Gleitschienen, Spanner und Nockenwellenräder zu prüfen. Die Stärke der Gleitschiene und der Zustand der Zähne zählen auch ohne Geräusch. Kunststoffspäne oder unregelmäßige Spuren erhöhen die Dringlichkeit.
 
-Starten Sie den Motor kalt und prüfen Sie Druck, Rauch, Lecks und Vibrationen. Kontrollieren Sie das Kühlmittel auf Öl sowie Ölkühlergehäuse, Dichtungen und Motorvorderseite. Eine falsch eingestellte Ausgleichswelle oder ein fehlerhaft montierter Riemen kann einen intakten Motor rau laufen lassen.
+Starten Sie kalt und prüfen Sie Öldruck, Rauch, Undichtigkeiten und Vibrationen. Kontrollieren Sie Öl im Kühlmittel, Ölkühlergehäuse, Dichtringe und Motorfront. Eine falsch gesetzte Ausgleichswelle oder ein falscher Riemen können einen gesunden Motor rau wirken lassen.
 
 ![Porsche 968 Coupé](/img/magazine/guia-porsche-968-02.jpg)
 
 *Porsche 968 Coupé. Foto: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_968_(11994).jpg).*
 
-Prüfen Sie Kupplung, Zweimassenschwungrad und Sechsgang-Schaltgetriebe kalt und warm. Achten Sie bei konstanter Last und im Schubbetrieb auf Zentralrohr- und transaxle-Geräusche. Prüfen Sie bei der Tiptronic Gangwahl, Schaltvorgänge, Lecks und dokumentierte Wartung; betrachten Sie das Öl nicht als dauerhaft wartungsfrei.
+Testen Sie Kupplung, Zweimassenschwungrad und Sechsgang-Schaltgetriebe kalt und warm. Hören Sie bei konstanter Last und im Schiebebetrieb auf Transaxle-Rohr und Getriebe. Bei der Tiptronic prüfen Sie Wählen, Schaltvorgänge, Undichtigkeiten und dokumentierten Service, ohne das Öl als Lebensdauerfüllung zu betrachten.
 
-Überprüfen Sie Seitenschweller, Hebepunkte, Batterie, Böden, Stufen, Heckklappe und Fensterdichtung. Überprüfen Sie die Ausrichtung von Scheinwerfern, Motorhauben und Kotflügeln auf Dellen. Im Cabriolet sind Verstärkungen, ein Stoffdach, eine Entwässerung und die Betätigung von Mikroschaltern vorgesehen.
+Prüfen Sie Schweller, Wagenheberaufnahmen, Batteriebereich, Böden, Radhäuser, Heckklappe und Abdichtung der Heckscheibe. Kontrollieren Sie die Flucht von Scheinwerfern, Hauben und Kotflügeln, um Unfallschäden zu erkennen. Beim Cabriolet kommen Verstärkungen, Verdeck, Abläufe und die Funktion der Mikroschalter hinzu.
 
-Vergleichen Sie für Club Sport die VIN und die Optionscodes mit Sitzen, Felgen, Federung, Fenstern, Airbag, Isolierung und Farbe. Ein Nachbau lässt sich zwar gut fahren, aber sein Preis und seine Versicherung müssen die tatsächliche Identität und die angegebenen Änderungen widerspiegeln.
+Beim Club Sport gleichen Sie FIN und Optionscodes mit Sitzen, Felgen, Fahrwerk, Fensterhebern, Airbag, Dämmung und Farbe ab. Ein Nachbau kann gut fahren, aber Preis und Versicherung müssen die tatsächliche Identität und die angegebenen Umbauten widerspiegeln.
 
 ## Bekannte Schwachstellen des Porsche 968
 
 ### Riemen, Rollen und Wasserpumpe
 
-Pfeifen, Klopfen, Verlust oder abgelaufene Historie müssen vor der Fahrt überprüft werden. Der Zusammenbau erfordert präzises Spannen und Timing, einschließlich Ausgleichswellen. Eine blockierte Pumpe oder eine festsitzende Walze kann einen neu eingebauten Riemen zerstören.
+Pfeifen, Klopfen, Undichtigkeiten oder eine überfällige Historie verlangen eine Prüfung vor jeder Fahrt. Die Montage verlangt präzise Spannung und präzises Setzen der Steuerzeiten, einschließlich der Ausgleichswellen. Eine blockierte Wasserpumpe oder eine festgefressene Rolle kann einen frisch montierten Riemen zerstören.
 
-### Variocam-Gleitschienen und Kette
+### Gleitschienen und Variocam-Kette
 
-Geräusche oben am Motor, Kunststoff im Öl oder dünne Gleitschienen können Schäden an Kette und Nockenwellenverzahnung ankündigen. Springt die Kette über, kann es zu innerem Kontakt im Zylinderkopf kommen. Nur die Gleitschiene zu ersetzen, ohne Spanner, Kette und Kettenräder zu prüfen, kann die Ursache bestehen lassen.
+Geräusche im oberen Bereich, Kunststoff im Öl oder eine dünne Gleitschiene kündigen Schäden an Kette und Nockenwellenrädern an. Springt die Kette über, kann es im Zylinderkopf zu Kontakt kommen. Nur die Gleitschiene zu tauschen, ohne Spanner, Kette und Räder zu messen, kann die Ursache bestehen lassen.
 
 ### Ölkühler und Dichtungen
 
-Emulsion, Öl im Behälter oder externe Lecks erfordern Tests, um Gehäuse, Zylinderkopf und andere Quellen zu unterscheiden. Nach der Reparatur müssen beide Kreisläufe gereinigt und die Stabilität bestätigt werden. Gemischte Flüssigkeiten beschädigen Schläuche, Lager und Kühlleistung.
+Emulsion, Öl im Ausgleichsbehälter oder ein äußeres Leck verlangen eine Prüfung, um Gehäuse, Zylinderkopf und andere Quellen zu unterscheiden. Nach der Reparatur müssen beide Kreisläufe gespült und die Stabilität bestätigt werden. Vermischte Flüssigkeiten schädigen Schläuche, Lager und Kühlleistung.
 
 ### Zweimassenschwungrad und Kupplung
 
-Rasseln beim Abschalten, Vibrationen, ungleichmäßiges Pedalieren oder Durchrutschen unter Drehmoment weisen auf unterschiedliche Komponenten hin. Der Zugang ist mühsam; Bei der Demontage empfiehlt es sich, Schwungrad, Scheibe, Druckplatte, Lager, Gabel und Dichtungen zu messen, um wiederholte Arbeiten zu vermeiden.
+Klappern beim Abstellen, Vibrationen, ein ungleichmäßiges Pedal oder Rutschen unter Drehmoment deuten auf verschiedene Bauteile. Der Zugang ist aufwendig; beim Ausbau sollten Schwungrad, Scheibe, Druckplatte, Ausrücklager, Gabel und Dichtringe gemessen werden, damit die Arbeitszeit nicht doppelt anfällt.
 
-### Transaxle und Ritzellager
+### Getriebe und Ritzellager
 
-Brummen, das je nach Last, Spiel oder Partikeln im Öl variiert, erfordert die Lokalisierung von Differential, Ritzel, Zentralrohr oder Lagern. Wenn Sie weiterfahren, können wiederverwendbare Zahnräder beschädigt werden. Reifengeräusche sollten durch Test und Anheben ausgeschlossen werden.
+Ein Brummen, das sich mit der Last ändert, Spiel oder Späne im Öl verlangen, Differenzial, Ritzel, Transaxle-Rohr oder Lager zu lokalisieren. Wer weiterfährt, kann wiederverwendbare Zahnräder beschädigen. Reifengeräusche müssen durch Probefahrt und auf der Hebebühne ausgeschlossen werden.
 
 ### Heckklappe, Scheinwerfer und Elektrik
 
-Eine gelöste Heckscheibe, Feuchtigkeit, unvollständig ausfahrende Scheinwerfer oder ein zeitweise ausfallendes Kombiinstrument hängen oft mit Wasserabläufen, Masseverbindungen und gealterter Mechanik zusammen. Die Heckklappe abzudichten, ohne Rahmen und Abläufe zu prüfen, verlagert den Wassereintritt und beseitigt weder Verspannungen noch Geräusche.
+Eine gelöste Heckscheibe, Feuchtigkeit, Scheinwerfer, die nicht ganz ausfahren, oder ein sporadisch ausfallendes Kombiinstrument hängen meist mit Abläufen, Masseverbindungen und gealterter Mechanik zusammen. Wer die Heckklappe abdichtet, ohne Rahmen und Abläufe einzustellen, lenkt das Wasser nur um und beseitigt weder Verwindung noch Geräusche.
 
-Das sind die Werkstattbereiche, die eingreifen, sobald die Diagnose es bestätigt: [Motoren](/de/porsche-werkstatt/motoren) und [Getriebe](/de/porsche-werkstatt/getriebe).
+Das sind die Bereiche der Werkstatt, die eingreifen, wenn die Diagnose es bestätigt: [Motoren](/de/porsche-werkstatt/motoren) und [Getriebe](/de/porsche-werkstatt/getriebe).
 
 ## Wie wird ein Porsche 968 gewartet?
 
-Verwalten Sie Riemen nach Zeit und Kilometerstand mit anschließender Spannungsprüfung. Überprüfen Sie die Variocam bei jedem relevanten Eingriff und protokollieren Sie die Dicke von Gleitschienen, Kette und Zähnen. Eine detaillierte Rechnung schützt den Motor und den Wert des Autos.
+Wechseln Sie die Riemen nach Zeit und Kilometerstand und prüfen Sie die Spannung danach erneut. Kontrollieren Sie Variocam bei jedem größeren Eingriff und notieren Sie die Stärke der Gleitschienen, den Zustand von Kette und Zähnen. Eine detaillierte Rechnung schützt den Motor und den Wert des Autos.
 
-Jährliches Öl und Filter, richtiges Kühlmittel und abgestimmte Bremsflüssigkeit bilden eine Basis. Kühler, Kraftstoffleitungen, Pumpe, Lüfter und Thermostat prüfen. Halten Sie die Vorderseite sauber, um den Wärmespielraum zu erhalten.
+Jährlich Öl und Filter, das richtige Kühlmittel und Bremsflüssigkeit nach Zeit bilden die Basis. Prüfen Sie Ölkühler, Kraftstoffleitungen, Pumpe, Lüfter und Thermostat. Halten Sie die Front sauber, damit die Kühlung Reserven behält.
 
-Wechseln Sie das Öl in Schaltgetriebe oder Tiptronic und Differenzial nach Wartungsplan und Nutzung; prüfen Sie dabei Partikel und Undichtigkeiten. Kontrollieren Sie Kupplung, Schwungrad, Zentralrohr und Dichtungen. Stellen Sie die Achsgeometrie nach Arbeiten an Fahrwerk oder Reifen erst ein, wenn Querlenker und Fahrzeughöhe geprüft sind.
+Wechseln Sie das Öl von Schaltgetriebe oder Tiptronic und Differenzial nach Plan und Nutzung und kontrollieren Sie Späne und Undichtigkeiten. Prüfen Sie Kupplung, Schwungrad, Transaxle-Rohr und Gelenke. Nach Arbeiten an Fahrwerk oder Reifen vermessen Sie erst, wenn Querlenker und Höhen geprüft sind.
 
-Reinigen Sie Dach-, Heckklappen- und Cabriolet-Abflüsse, testen Sie Batterien und Massepunkte und nutzen Sie das Auto bei kompletten Touren. Bevor Sie die Oberflächen wiederherstellen, klären Sie das Wasser-, Kraftstoff- und Steuertrieb. Dies sind die Bereiche, die aus einer eingelagerten Einheit eine größere Reparatur machen.
+Reinigen Sie die Abläufe von Dach, Heckklappe und Cabriolet, prüfen Sie Batterie und Masseverbindungen und fahren Sie das Auto auf vollständigen Strecken. Bevor Sie Oberflächen restaurieren, lösen Sie die Themen Wasser, Kraftstoff und Steuertrieb; sie machen aus einem eingelagerten Exemplar eine große Reparatur.
 
-Erstellen Sie für einen neu gekauften Wagen ohne Historie ein Referenzblatt mit Öldruck, gegebenenfalls Kompression oder Druckverlust, Riemenspannung, Variocam-Zustand, Temperatur, Rückständen in den Flüssigkeiten und transaxle-Geräuschen. Wiederholte Kontrollen machen Veränderungen sichtbar, bevor ein Schaden offensichtlich wird.
+Legen Sie bei einem frisch gekauften Exemplar ohne Historie ein Referenzblatt an: Öldruck, gegebenenfalls Kompression oder Druckverlust, Riemenspannung, Zustand von Variocam, Temperatur, Rückstände in den Flüssigkeiten und Getriebegeräusch. Wer diese Beobachtungen wiederholt, erkennt Veränderungen, bevor ein offener Schaden auftritt.
 
-Überprüfen Sie nach dem Anheben des Fahrzeugs, ob die vier Stützpunkte ihre Form und ihren Schutz behalten. Hebeschäden öffnen den Lack und beginnen mit Korrosion dort, wo sie von oben nicht sichtbar ist. Vor der Rückgabe der Beschichtungen korrigieren und versiegeln.
+Prüfen Sie nach dem Anheben, ob die vier Aufnahmepunkte Form und Schutz behalten haben. Schäden durch falsches Anheben öffnen den Lack und lassen Rost dort entstehen, wo man von oben nicht hinsieht. Richten und versiegeln Sie, bevor die Verkleidungen wieder montiert werden.
 
-Die [Wartungspreise für die transaxle Modelle](/de/porsche-transaxle-wartung) geben den Umfang jeder Inspektion vor. Der endgültige Kostenvoranschlag hängt davon ab, was sich am Fahrzeug zeigt.
+Die [Wartungspreise für die Transaxle-Modelle](/de/porsche-transaxle-wartung) zeigen den Umfang jeder Inspektion. Der endgültige Kostenvoranschlag hängt davon ab, was am Auto zum Vorschein kommt.
 
 ## Was wir bei Valentín Motors gemacht haben
 
-Valentín Motors hat den Umbau eines 968-Motors und andere Arbeiten an Einheiten dieser Familie dokumentiert und dabei Messungen, Bearbeitung und Montage gezeigt, anstatt sich auf das äußere Ergebnis zu beschränken.
+Valentín Motors hat die Überholung eines 968-Motors und weitere Arbeiten an Exemplaren dieser Familie dokumentiert, mit Vermessung, Bearbeitung und Montage statt nur dem äußeren Ergebnis.
 
-Dieser Prozess ist insbesondere für Variocam und Zylinder relevant: Der Umfang wird nach der Demontage und Vermessung festgelegt, nicht durch eine geschlossene Stückliste.
+Dieses Vorgehen ist bei Variocam und Zylindern besonders wichtig: Der Umfang wird nach Zerlegen und Messen festgelegt, nicht nach einer festen Teileliste.
 
 ## Für wen eignet sich ein Porsche 968?
 
-Geeignet für Fahrer, die die ausgereifteste Vierzylinder-Baureihe mit transaxle-Anordnung, gutem Drehmoment, Alltagstauglichkeit und geringer Stückzahl suchen. Das Coupé mit Schaltgetriebe bietet das direkteste Fahrerlebnis; die Tiptronic erleichtert entspanntes Fahren. Der Club Sport passt, wenn Originalität und geringerer Komfort den eigenen Ansprüchen entsprechen.
+Für alle, die den am weitesten entwickelten Vierzylinder-Transaxle suchen, mit Drehmoment, Alltagstauglichkeit und überschaubarer Stückzahl. Der Coupé mit Schaltgetriebe bietet das direkteste Erlebnis; die Tiptronic erleichtert entspanntes Fahren; der Club Sport lohnt sich, wenn Echtheit und weniger Komfort wirklich passen.
 
-Es ist nicht für diejenigen geeignet, die durch das Aufschieben von Gurten oder Variocam sparen möchten, und auch nicht für diejenigen, die eine Club Sport-Prämie zahlen, ohne Codes zu sehen. Ein 944 S2 ist in der Architektur ähnlich und hat einen anderen Preis; ein 928 fügt V8 und Komplexität hinzu; ein 986 bietet einen moderneren Mittelmotor und Fahrgefühle.
+Nicht für alle, die sparen wollen, indem sie Riemen oder Variocam aufschieben, oder einen Club-Sport-Aufpreis zahlen, ohne die Codes gesehen zu haben. Ein 944 S2 kommt der Architektur nahe und kostet anders; ein 928 bringt V8 und mehr Komplexität; ein 986 bietet Mittelmotor und ein moderneres Fahrgefühl.
 
 ## Verwandte Arbeiten
 
