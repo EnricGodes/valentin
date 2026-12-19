@@ -1,5 +1,5 @@
 ---
-title: "Presentation of the Event PA10/01 in Madrid"
+title: "Presentation of the PA10/01 in Madrid"
 slugSquarespace: "presentacionpa10-01/madrid"
 slugFinal: "presentacion-pa10-01-madrid"
 slugOriginal: "presentacionpa10-01/madrid"
@@ -15,7 +15,7 @@ ctas: []
 ---
 ![The car under a red cover as the PA10/01 is introduced to the guests](/img/magazine/3994734b-DSC03536.jpg)
 
-**Valentin Motors Madrid** presents the **PA10/01** in its new event: A **unique** masterpiece, the first **Porsche 911** Comprehensively Reimagined in the capital. Representing the fusion between the iconic heritage of the **911** and the contemporary vision of **Valentin**, each element has been designed and executed with a single purpose: To offer an unrepeatable experience reserved for those who understand that true exclusivity is not bought, it is **created**.
+**Valentin Motors Madrid** presents the **PA10/01** at a new event. It is a **singular** car, the first **Porsche 911** fully reimagined in the capital. The project combines the heritage of the **911** with **Valentin**'s contemporary vision. Every element has been designed and built with one purpose: a coherent, made-to-measure experience that is not simply bought, but **created**.
 
 :::galeria{diseno="cuadricula" porFila="4" proporcion="three-four-vertical" lightbox}
 ![Two 911s parked at night under a terrace's string lights](/img/magazine/a530bcb4-DSC03509.jpg)
@@ -38,8 +38,8 @@ ctas: []
 ![A guest posing beside the PA10/01, the racing poster behind](/img/magazine/c5de310e-DSC03597.jpg)
 :::
 
-The **PA10/01** was presented at our private event at the **Madrid Facilities**, reserved for select clients, specialized press and motor enthusiasts who share our vision of excellence.
+The **PA10/01** was presented at a private event at our **Madrid premises**, with clients, specialist press and motoring enthusiasts.
 
-For more information we have a specialized article in our **Magazine** section.
+For more information, read the in-depth article in our **Magazine**.
 
 ![Rear of the PA10/01 with the 01|PA10 lettering and the doors open](/img/magazine/007e1dae-DSC03555.jpg)

@@ -1,42 +1,42 @@
 ---
-title: "Restoration 3.0 SC Targa 1979"
+title: "Restoration of a 1979 3.0 SC Targa"
 slugSquarespace: "restauracion-sctarga1979oakgreen"
 slugFinal: "restauracion-sctarga1979oakgreen"
 slugOriginal: "restauracion-sctarga1979oakgreen"
 date: 2023-03-31T08:34:36.240000Z
 lang: en
 categories: ["restauraciones"]
-excerpt: "Follow the restoration of this SC Targa from 1979 that we are preparing for sale."
+excerpt: "Follow the restoration of this 1979 SC Targa, which we are preparing for sale."
 author: "Enric Godes"
 squarespaceId: "642696dfdbc15c2921d768d5"
 originalUrl: "https://www.valentinmotors.es/magazine/restauracion-sctarga1979oakgreen"
 ctas: []
 ---
-## The initial state
+## The initial condition
 
-This 1979 SC attracted us for its body Targa and especially for its beautiful original Oak Green color.
+This 1979 SC caught our eye for its Targa body and, above all, its original Oak Green paint.
 
-It maintained a never-restored status, original patina and all engine components needed urgent work.
+It was unrestored with its original patina, but every part of the engine needed urgent work.
 
-We decided to carry out a restoration in all sections of the vehicle.
+We decided on a complete restoration of every area of the car.
 
 ![Appearance of the unit just outside the paint booth](/img/magazine/3ba88f8b-efa871d3-06cd-4c03-ad1e-94aa3ed556e6.jpg)
 
-*Appearance of the unit just outside the paint booth*
+*The car fresh out of the paint booth*
 
 ![At the wheel of a Porsche on the motorway, late in the afternoon](/img/magazine/49e62d8d-IMG_5792.JPG)
 
-### Jordi's opinion
+### Jordi's view
 
-Returning these units to their initial state are always motivating challenges.
+Bringing these cars back to their original condition is always a motivating challenge.
 
-You can discern what the life of the vehicle has been like, even if there have been periods of little servicing or partial work.
+You can read how the car has lived, including periods of little maintenance or partial work.
 
-The first phase of disassembly is important to verify the status of all components and plan the restoration.
+The first phase, the strip-down, is important to check the condition of every component and plan the restoration.
 
-## Initial state of the process
+## The project at the start
 
-Here we show some images of the initial state of the project and its magnitude.
+Here are some images of the project at the outset and of its scope.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Restoration 3.0 SC Targa 1979, 3](/img/magazine/a74f02ce-6a3183d6-9711-45bd-9285-a64b611047fc.jpg)
@@ -53,9 +53,9 @@ Here we show some images of the initial state of the project and its magnitude.
 ![Restoration 3.0 SC Targa 1979, 14](/img/magazine/9f1177c6-b253df4f-8bb2-404d-a3d2-79390b52cc35.jpg)
 :::
 
-## Mechanics: restoration of the engine
+## Mechanicals: engine restoration
 
-Jobs associated with the engine restoration process
+Work carried out as part of the engine restoration.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
 ![Restoration 3.0 SC Targa 1979, 15](/img/magazine/a7ef1889-9a8ffddc-84d0-40cb-bec5-6e729aba9693.jpg)
@@ -66,9 +66,9 @@ Jobs associated with the engine restoration process
 ![Restoration 3.0 SC Targa 1979, 20](/img/magazine/5fc64c52-dfa3adf3-19da-4859-8e75-c3cf086432cd.jpg)
 :::
 
-## Body
+## Bodywork
 
-Result of painting work
+The result of the paintwork.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
 ![Restoration 3.0 SC Targa 1979, 21](/img/magazine/d593e747-1a5482c8-c31b-4f14-ac74-5c676b4fe9e5.jpg)

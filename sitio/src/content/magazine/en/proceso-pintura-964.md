@@ -1,12 +1,12 @@
 ---
-title: "Standard painting process in 964 "
+title: "Standard paint process on a 964"
 slugSquarespace: "porschepinturaclasica964-9fcrx"
 slugFinal: "proceso-pintura-964"
 slugOriginal: "porschepinturaclasica964-9fcrx"
 date: 2025-03-27T08:37:05.012000Z
 lang: en
 categories: ["articulos"]
-excerpt: "standard painting process in 964"
+excerpt: "Standard paint process on a 964"
 metaDescripcion: "The standard bodywork and paint process on a 964 RS shell, stage by stage, exactly as it is done in the workshop."
 author: "Jordi Edo"
 squarespaceId: "67ac64971d833a36f15f5734"
@@ -17,19 +17,19 @@ ctas:
 ---
 ![Body 964 RS](/img/magazine/7061f8b9-b08f513e-3f0d-41cf-ad82-6494a7d35e92.jpg)
 
-*Body 964 RS*
+*964 RS bodyshell*
 
-Standard process of body and painting in classic 911
+Standard bodywork and paint process on a classic 911.
 
-## Main reasons?
+## What were the main reasons?
 
-Restorations or complete paint refresh on classic 911 that already require these works.
+Restorations or complete repaints of classic 911s that need this work.
 
-## When to do it?
+## When should it be done?
 
-It is possibly one of the most complex decisions to make when undertaking external paint refreshment on classic 911.
+It is one of the hardest decisions when tackling an exterior repaint on a classic 911.
 
-Complete vehicle disassembly work for proper preparation of the body and anchoring.
+The job means stripping the car completely so that the body and the base can be prepared properly.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Freshly painted red 964 parts: headlight rings, mirrors and brackets](/img/magazine/923a7e89-0d15c0ac-e405-46c2-a4c7-069b9e51c8bd.jpg)

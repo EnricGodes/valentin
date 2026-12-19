@@ -1,12 +1,12 @@
 ---
-title: "996 M96 3.4 engine repair due to broken intermediate shaft IMS"
+title: "996 M96 3.4: engine repair after an IMS intermediate shaft failure"
 slugSquarespace: "porscheroturasmotorm96valentin"
 slugFinal: "996-m96-34-rotura-arbol-intermedio-ims"
 slugOriginal: "porscheroturasmotorm96valentin"
 date: 2024-01-23T18:02:45.751000Z
 lang: en
 categories: ["articulos"]
-excerpt: "Engine repair 3.4"
+excerpt: "3.4 engine repair"
 metaDescripcion: "M96 3.4 rebuild after intermediate shaft failure and IMS bearing separation: symptoms, solutions and the complete repair process."
 metaTitulo: "IMS intermediate shaft failure on a 996 M96 3.4"
 author: "Jordi Edo"
@@ -18,31 +18,31 @@ ctas:
 ---
 ![engine block already closed](/img/magazine/ca4830fe-motor-1-7-.jpg)
 
-*engine block already closed*
+*The engine block, already closed*
 
-There are several solutions to the breakage of the intermediate shaft with detachment of the balls from the bearing IMS
+There are several ways to deal with an intermediate shaft failure in which the balls of the IMS bearing break loose.
 
-The first symptom may be finding metallic particles in the oil.
+The first symptom can be metal particles in the oil.
 
-At Valentin Motors we will repair the M96 and M97 engines with the best solution and warranty.
+At Valentin Motors we repair M96 and M97 engines with our own solution, backed by a warranty.
 
-## Which symptom is clear?
+## What is the clearest symptom?
 
-Finding metallic particles in the oil is a warning sign to physically verify the area.
+Metal particles in the oil are a warning sign: the area has to be checked physically.
 
-Disassemble box and see RMS zone + IMS
+Remove the gearbox and inspect the RMS and IMS area.
 
-## Noises?
+## Are there any noises?
 
-Listen to the area between the engine and the box to verify any additional friction noise.
+Listen to the area between engine and gearbox for any additional friction noise.
 
-## The importance of cylinder heads
+## Why the cylinder heads matter
 
-In 3.4 engines the cylinder heads suffer especially.
+On the 3.4 engines the cylinder heads suffer in particular.
 
-We must take special care in the guidelines of servicing with the verification and cleaning of the radiators, especially between the condenser and the radiator to be able to have a normal air flow and prevent the water temperature from exceeding 82 degrees in slow circulation conditions.
+Maintenance deserves special attention: check and clean the radiators, above all the gap between condenser and radiator, so that enough air flows through and the coolant stays below 82 degrees in slow traffic.
 
-Completely disassembling cylinder heads and making valve seats and guides is key to the process.
+Stripping the heads completely and machining the valve seats and guides are key steps in the process.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![M96 3.4 engine block on the stand, with the bores exposed](/img/magazine/fd76012d-foto-2.jpg)
@@ -62,16 +62,16 @@ Completely disassembling cylinder heads and making valve seats and guides is key
 ![M96 block with the oil cooler fitted, on the workshop stand](/img/magazine/3c3f99a1-PHOTO-2024-01-24-18-08-04.jpg)
 :::
 
-## Servicing of the IMS
+## Preventive IMS maintenance
 
-- Highest quality motor oil.
-- check every 2 years or 20.000 kms the reinforced IMS
-- Know the quality of the inserted IMS and manufacturer
-- Seal servicing with date and intervention.
-- Change the oil regularly **every 12 months.**
+- Use top-quality engine oil.
+- Check the reinforced IMS every 2 years or 20,000 km.
+- Know the quality and the maker of the IMS fitted.
+- Have the service book stamped with the date and the work done.
+- Change the oil regularly, **every 12 months.**
 
-## What IMS I have in a new lightened engine block.
+## Which IMS does a new lightweight engine block have?
 
-Although the unit is from 1998 to 2004 with first and second IMS generations, a new lightened engine will come to us with the third generation IMS solution.
+Even if the car dates from 1998 to 2004 and has a first- or second-generation IMS, a new lightweight engine comes with the third-generation IMS solution.
 
-If you want [more information](/contacto), contact us.
+For [more information](/en/contact), get in touch with us.

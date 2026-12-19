@@ -1,12 +1,12 @@
 ---
-title: "Restoration complete CIS injection system (911 from 1975 to 1982)"
+title: "Complete restoration of the CIS injection system (911, 1975 to 1982)"
 slugSquarespace: "restauracionsistemacis"
 slugFinal: "restauracion-sistema-inyeccion-cis"
 slugOriginal: "restauracionsistemacis"
 date: 2025-03-27T08:50:45.705000Z
 lang: en
 categories: ["articulos"]
-excerpt: "Restoration CIS"
+excerpt: "CIS restoration"
 metaDescripcion: "Full restoration of the CIS injection system in a 911 from 1975 to 1982: why it matters as much as the mechanicals in an engine rebuild."
 metaTitulo: "Restoring the CIS injection system of a 911"
 author: "Jordi Edo"
@@ -18,19 +18,19 @@ ctas:
 ---
 ![Probe Dish before and after](/img/magazine/3c2d72f2-b4bd5275-558c-4eae-ba55-99ab322981e6.jpg)
 
-*Probe Dish before and after*
+*The sensor plate, before and after*
 
-Complete restoration complete CIS system
+The complete restoration of a CIS system.
 
-## Main reasons?
+## What were the main reasons?
 
-When we rebuild a complete engine, it is not just the mechanical parts, the injection plays a main role in the entire process and in the final operation of the job.
+When we rebuild a complete engine, the mechanical parts are not all that matters: the injection plays a leading role in the process and in how the engine runs at the end.
 
-**WE PERFORM SYSTEM RESTORATIONS FOR OTHER WORKSHOPS**
+**We also restore these systems for other workshops**
 
 ## Components
 
-Work on the probe plate, check the cold injector, clean up and rebuild the distributor, replace membranes, gaskets, clean up the internal cylinder, rebuild the regulator, regulator resistance, filter, throttle before starting, auxiliary air valve, and bench check.
+We work on the sensor plate and carry out a cold injector check, clean and rebuild the fuel distributor, replace diaphragms and seals, clean the internal plunger, rebuild the warm-up regulator, check the regulator resistance and the filter, check the throttle and the auxiliary air valve, and test everything on the bench.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Restoration complete CIS injection system (911 from 1975 to 1982), 2](/img/magazine/3fc47bb8-9be26eb6-ca12-4ddb-9216-7d8916899168.jpg)

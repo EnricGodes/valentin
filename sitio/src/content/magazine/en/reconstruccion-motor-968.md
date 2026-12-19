@@ -1,12 +1,12 @@
 ---
-title: "Engine rebuild 968"
+title: "968 engine rebuild"
 slugSquarespace: "porsche968"
 slugFinal: "reconstruccion-motor-968"
 slugOriginal: "porsche968"
 date: 2026-01-23T14:38:06.787000Z
 lang: en
 categories: ["articulos"]
-excerpt: "engine 968"
+excerpt: "968 engine"
 metaDescripcion: "Engine rebuild of a Porsche 968 that lost oil pressure due to a pump failure: diagnosis and the complete repair process."
 author: "Jordi Edo"
 squarespaceId: "697386404e017262ea3e3595"
@@ -17,13 +17,13 @@ ctas:
 ---
 ![Finished 968 engine on its pallet, with the dual-mass flywheel and intake manifold fitted](/img/magazine/387b36ed-d328efb7-553e-456e-9f8c-43ec749a173b.jpg)
 
-*Finished engine ready for delivery*
+*The finished engine, ready for delivery*
 
-Complete process of engine rebuild of 968 due to lack of oil pressure
+The complete rebuild of the engine of a 968 after a loss of oil pressure.
 
-## Main reasons?
+## What were the main reasons?
 
-Lack of engine oil pressure due to pump failure
+Loss of engine oil pressure caused by a pump failure.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![The 968's engine block opened up, bores and bearings exposed](/img/magazine/6e767ff7-0bbaf15e-eebb-456c-85f6-4d60cbe1fc13.jpg)

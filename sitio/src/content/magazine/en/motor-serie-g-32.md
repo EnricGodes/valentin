@@ -1,12 +1,12 @@
 ---
-title: "G series engine 3.2"
+title: "G-series 3.2 engine"
 slugSquarespace: "porschem9738a40-y4b85"
 slugFinal: "motor-serie-g-32"
 slugOriginal: "porschem9738a40-y4b85"
 date: 2025-09-18T11:03:04.182000Z
 lang: en
 categories: ["articulos"]
-excerpt: "3.2 complete rehabilitation"
+excerpt: "Complete rebuild of a 3.2"
 metaDescripcion: "Complete rebuild of a 911 G-series 3.2 engine: strip-down, inspection of every component and reconstruction, step by step."
 author: "Jordi Edo"
 squarespaceId: "68cbbfc5f6f39476e82c54de"
@@ -17,7 +17,7 @@ ctas:
 ---
 ![Finished turbocharged 3.2 G-series engine, ivory cooling fan and red cone filter](/img/magazine/6da1e3ca-WhatsApp-Image-2025-09-10-at-18.05.26-1-.jpeg)
 
-Complete engine rebuild 3.2
+The complete rebuild of a 3.2 engine.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Closed 3.2 G-series crankcase, with the timing chains hanging](/img/magazine/32fa31a1-WhatsApp-Image-2025-06-07-at-08.20.55.jpeg)

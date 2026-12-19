@@ -1,12 +1,12 @@
 ---
-title: "Engine 1971 2.2"
+title: "1971 2.2 engine"
 slugSquarespace: "restauracion-motor-1971-22"
 slugFinal: "restauracion-motor-1971-22"
 slugOriginal: "restauracion-motor-1971-22"
 date: 2022-10-10T12:52:17.712000Z
 lang: en
 categories: ["restauraciones"]
-excerpt: "Engine 2.2"
+excerpt: "2.2 engine"
 metaDescripcion: "Complete rebuild of the 2.2 engine of a 1971 Porsche 911, from strip-down to the final set-up."
 author: "Enric Godes"
 squarespaceId: "634414dcb1e88a6180c8ebef"
@@ -15,11 +15,11 @@ ctas: []
 ---
 ![Final appearance of the finished engine](/img/magazine/3f3f8ed2-motor-1.jpg)
 
-*Final engine appearance already finished*
+*The finished engine*
 
-## Engine 2.2 1971
+## 1971 2.2 engine
 
-Total engine rebuild 2.2 1971
+A complete rebuild of a 1971 2.2 engine.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Flat-six with twin-choke carburettors and orange tinware, finished on the bench](/img/magazine/9a95c90f-motor-3.jpg)

@@ -1,12 +1,12 @@
 ---
-title: "Engine 930 turbo 3.0 1988"
+title: "1988 930 Turbo 3.0 engine"
 slugSquarespace: "restauracion-motor-930-turbo-30-1988"
 slugFinal: "restauracion-motor-930-turbo-30-1988"
 slugOriginal: "restauracion-motor-930-turbo-30-1988"
 date: 2022-10-10T12:39:22.451000Z
 lang: en
 categories: ["restauraciones"]
-excerpt: "Engine 930 turbo 3.0 1988"
+excerpt: "1988 930 Turbo 3.0 engine"
 metaDescripcion: "Restoration of the engine of a 1988 930 Turbo 3.0 intercooler at Valentín Motors, with Jordi's view on the result."
 author: "Enric Godes"
 squarespaceId: "63441166ef6080482674180b"
@@ -15,27 +15,27 @@ ctas: []
 ---
 ![Almost final engine appearance](/img/magazine/db271d14-mot-1.jpg)
 
-*Almost final engine appearance*
+*The engine, almost finished*
 
 ## Turbo intercooler
 
-Example of restoration of engine 930 turbo 3.0 at Valentin Motors
+An example of a 930 Turbo 3.0 engine restoration at Valentin Motors.
 
 ![At the wheel of a Porsche on the motorway, late in the afternoon](/img/magazine/49e62d8d-IMG_5792.JPG)
 
-### Jordi's opinion
+### Jordi's view
 
-Key to the restoration of these engines is analyzing piece by piece, decarbonizing, weighing and balancing.
+With these engines the key is to analyse every part, decarbonise it, weigh it and balance it.
 
-The first phase of disassembly is always important to verify the condition of all the components and be able to diagnose any hidden problems.
+The first phase, the strip-down, is always important to check the condition of every component and diagnose any hidden problems.
 
-## Engine Rehabilitation
+## Engine rebuild
 
-It is worth distinguishing two different concepts:
+Two different things need to be told apart:
 
--Engine rebuild is when we carry out complete disassembly of all engine components, screw by screw and piece by piece for subsequent measurement, cleaning and weighing and assembly to obtain an engine with maximum compression and km 0.
+- Engine rebuild: we strip every component, screw by screw and part by part, to measure, clean and weigh it. The engine is then reassembled to give maximum compression, as good as new.
 
--Major overhaul: here at Valentin Motors we call major overhaul the intervention process of engine and gearbox decoupling and complete systems review protocol but without disassembling the complete engine.
+- Major service: at Valentin Motors this is what we call separating engine and gearbox and then following a complete inspection protocol for every system, without fully stripping the engine.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Flat-six with mechanical injection and gold fan, on the stand](/img/magazine/362b9dd8-mot-2.jpg)

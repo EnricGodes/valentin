@@ -15,22 +15,22 @@ ctas: []
 ---
 ![Finished caliper in BREMBO red](/img/magazine/3f98310e-pinzas-2.jpg)
 
-*Finished caliper in BREMBO red*
+*A finished brake caliper in BREMBO red*
 
 ## The process
 
-The brake system is stripped completely, then the parts are blasted with every orifice properly sealed.
+The process begins with the complete strip-down of the brake system. The parts are then blasted, with every opening properly sealed.
 
-The part is prepared for paint and the decals are applied. In some cases it is worth replacing the piston repair kit, so that fluid flow through the system is exactly right.
+Next, each part is prepared for painting and the decals are applied. Where necessary, it is worth replacing the piston repair kit to keep the fluid flowing correctly through the system.
 
 ![At the wheel of a Porsche on the motorway, late in the afternoon](/img/magazine/49e62d8d-IMG_5792.JPG)
 
-### Jordi’s view
+### Jordi's view
 
-Calipers are one of the parts you actually see through the wheels.
+Brake calipers are one of the most visible parts of a car, seen through the wheels.
 
-Many of them suffer with the years, with damage around the caliper body.
+Many have suffered over the years and show damage at the base.
 
-Having them in proper condition is a visible detail, and a satisfying one.
+Keeping them in good condition improves the look of the car.
 
-Assembly process
+The assembly.

@@ -1,12 +1,12 @@
 ---
-title: "Nose lift system for 997.1 (front axle lift system)"
+title: "Nose lift for the 997.1 (front axle lift system)"
 slugSquarespace: "porsche9971noselift-f3whn-trwdw"
 slugFinal: "nose-lift-997-1"
 slugOriginal: "porsche9971noselift-f3whn-trwdw"
 date: 2023-12-11T18:12:47.621000Z
 lang: en
 categories: ["articulos"]
-excerpt: "Nose lift front system"
+excerpt: "Front axle lift system"
 metaDescripcion: "Front axle lift for the 997.1: raise it in two seconds at the touch of a button to avoid scraping the bumper or front lip. Benefits and installation."
 metaTitulo: "Nose lift for the Porsche 997.1: raising the front axle"
 author: "Jordi Edo"
@@ -18,23 +18,23 @@ ctas:
 ---
 ![electric front axle lifting system](/img/magazine/5366029a-IMG_9767.jpg)
 
-*electric front axle lifting system*
+*Electric front axle lift system*
 
-For vehicles with coilover suspension or low springs
+For cars with coilover suspension or lowered springs.
 
-If we want to preserve the front lips or simply not damage the lower parts of the front bumper, this system using an internal button raises the front axle in 2 seconds.
+To avoid damaging the front lip or the lower edge of the front bumper, this system raises the front axle in 2 seconds at the press of a button inside the car.
 
 ## What do we gain?
 
-Above all, peace of mind if we are one of those who are constantly suffering from causing some damage to our Porsche since we increased the ground clearance by 100 mm.
+Above all, peace of mind for anyone worried about damaging their Porsche, as it adds 100 mm of ground clearance.
 
-## Why do it?
+## Why fit it?
 
-In the s991 and 992 variant the manufacturer offers it as a factory option and above all, highly recommended in the GT, S
+On the 991 and 992, Porsche offers it as a factory option, and it is especially advisable on the GT models.
 
-## Does it affect the value of the unit?
+## Does it affect the value of the car?
 
-We are convinced that it is an upgrade that does not affect the originality and does affect the comfort of the system.
+We are convinced it is an upgrade that does not compromise originality and makes the car easier to live with.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Adjustable KW dampers in their case, for the 997.1 nose lift](/img/magazine/a9e48a52-099977DF-48D2-4AAB-9D23-F30138669EED.JPG)

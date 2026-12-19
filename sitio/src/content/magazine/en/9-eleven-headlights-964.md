@@ -1,33 +1,33 @@
 ---
-title: "9 eleven headlights for 964"
+title: "9 eleven lights for the 964"
 slugSquarespace: "porscheclassicseries2023-z4gbf"
 slugFinal: "9-eleven-headlights-964"
 slugOriginal: "porscheclassicseries2023-z4gbf"
 date: 2023-05-10T07:07:15.135000Z
 lang: en
 categories: ["eventos"]
-excerpt: "9 eleven headlights"
+excerpt: "9 eleven lights"
 metaDescripcion: "9 eleven headlights and rear lights for the 911 G series and 964: updated lighting that retains the original lines. Fitting at Valentín Motors."
 author: "Jordi Edo"
 squarespaceId: "645b3f4038fec05748ef15b6"
 originalUrl: "https://www.valentinmotors.es/magazine/porscheclassicseries2023-z4gbf"
 ctas: []
 ---
-## Available in G series and 964 range
+## Available for the G series and the 964
 
-### Beauty, efficiency and updating.
+### Looks, performance and an update
 
-9 eleven presented its range of tail laights for the entire G series and 964.
+9 eleven has presented its range of tail lights for the whole G series and the 964.
 
-The result in terms of product quality and look is spectacular.
+The product offers a good level of quality and a more up-to-date look.
 
 ![LED tail light lit on a white 964, with the PORSCHE bar illuminated](/img/magazine/31da80de-6d1eca3b-32a4-4a41-adff-b30c183d1cf0.jpg)
 
-### Installation and assembly
+### Fitting
 
-At Valentin Motors we have the installation and product kits.
+At Valentin Motors we stock the product and the fitting kits.
 
-## Change of look for 964
+## A new look for the 964
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Detail of the white 964's LED tail light seen from behind, with wing and bumper](/img/magazine/fb8eae21-6d1eca3b-32a4-4a41-adff-b30c183d1cf0.jpg)

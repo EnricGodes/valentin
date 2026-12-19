@@ -1,12 +1,12 @@
 ---
-title: "Complete engine rehabilitation 2.2 1970 F series"
+title: "Complete rebuild of a 1970 F-series 2.2 engine"
 slugSquarespace: "rehabilitacion-motor-22-1970-serief"
 slugFinal: "rehabilitacion-motor-22-1970-serief"
 slugOriginal: "rehabilitacion-motor-22-1970-serief"
 date: 2022-10-10T12:48:20.445000Z
 lang: en
 categories: ["restauraciones"]
-excerpt: "engine 2.2 1970"
+excerpt: "1970 2.2 engine"
 metaDescripcion: "Full rebuild of the 2.2 engine of a 1970 911 F series: strip-down, inspection of every component and reconstruction."
 metaTitulo: "Rebuild of the 2.2 engine of a 1970 911 F series"
 author: "Enric Godes"
@@ -16,21 +16,21 @@ ctas: []
 ---
 ![Final appearance of the motor already attached](/img/magazine/4507843c-motor-1.jpg)
 
-*Final appearance of the engine already attached*
+*The finished engine, installed*
 
-## Engine 2.2
+## 2.2 engine
 
-Complete engine rehabilitation 1970
+A complete rebuild of a 1970 engine.
 
-The first phase of disassembly is always important to verify the condition of all the components and be able to diagnose any hidden problems.
+The first phase, the strip-down, is always important to check the condition of every component and diagnose any hidden problems.
 
-## Engine Rehabilitation
+## Engine rebuild
 
-It is worth distinguishing two different concepts:
+Two different things need to be told apart:
 
--Engine rebuild is when we carry out complete disassembly of all engine components, screw by screw and piece by piece for subsequent measurement, cleaning and weighing and assembly to obtain an engine with maximum compression and km 0.
+- Engine rebuild: we strip every component, screw by screw and part by part, to measure, clean and weigh it. The engine is then reassembled to give maximum compression, as good as new.
 
--Major overhaul: here at Valentin Motors we call major overhaul the intervention process of engine and gearbox decoupling and complete systems review protocol but without disassembling the complete engine.
+- Major service: at Valentin Motors this is what we call separating engine and gearbox and then following a complete inspection protocol for every system, without fully stripping the engine.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Engine bay of the red F-series 911 with the 2.2 fitted and the gold fan](/img/magazine/d4e57210-motor-1.jpg)

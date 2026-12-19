@@ -1,12 +1,12 @@
 ---
-title: "Complete engine rehabilitation 3.2 G series coupe 1985"
+title: "Complete rebuild of the 3.2 engine of a 1985 G-series coupé"
 slugSquarespace: "porscheroturasmotorm96valentin-ey2wg"
 slugFinal: "rehabilitacion-motor-32-serie-g-1985"
 slugOriginal: "porscheroturasmotorm96valentin-ey2wg"
 date: 2024-10-21T15:43:36.532000Z
 lang: en
 categories: ["articulos"]
-excerpt: "Engine repair 3.2"
+excerpt: "3.2 engine rebuild"
 metaDescripcion: "Rebuild of the 3.2 engine of a 1985 911 G-series coupé after low compression readings and oil leaks from the engine block."
 metaTitulo: "Rebuild of the 3.2 engine of a 1985 911 G series"
 author: "Jordi Edo"
@@ -18,23 +18,23 @@ ctas:
 ---
 ![3.2 G-series engine rebuild, 1](/img/magazine/f2e62726-20240809_143706.jpg)
 
-*engine block already closed*
+*The engine block, already closed*
 
-Complete process of engine rebuild of a 3.2 G series.
+The complete rebuild of a G-series 3.2 engine.
 
-## Main reasons?
+## What were the main reasons?
 
-Mainly due to non-optimal engine compression testing and oil leaks from engine block.
+Mainly, below-par compression test results and oil leaks from the engine block.
 
-## Tests?
+## What tests are carried out?
 
-We perform engine compression tests.
+We carry out a compression test.
 
 ## Oil leaks
 
-The most likely are the timing and lower part rocker covers, although the upper part is made together.
+The most leak-prone areas are the timing covers and the lower rocker covers, although the upper ones are checked at the same time.
 
-If the oil leaks are from the block, it forces us to carry out a complete engine repair.
+If the oil is coming from the block, the engine needs a complete rebuild.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![The 3.2 G-series engine as it arrived at the workshop, on the stand](/img/magazine/be4e380c-20240328_084511.jpg)

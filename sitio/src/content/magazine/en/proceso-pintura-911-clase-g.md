@@ -1,12 +1,12 @@
 ---
-title: "Standard painting process in 911 class G."
+title: "Standard paint process on a 911 G series"
 slugSquarespace: "porschepinturaclasica911"
 slugFinal: "proceso-pintura-911-clase-g"
 slugOriginal: "porschepinturaclasica911"
 date: 2025-02-12T09:09:51.840000Z
 lang: en
 categories: ["articulos"]
-excerpt: "standard painting process in 911 G"
+excerpt: "Standard paint process on a 911 G series"
 metaDescripcion: "The standard bodywork and paint process on a 911 G series, from preparation to the final colour, documented in photographs at every stage."
 author: "Jordi Edo"
 squarespaceId: "6761b49781b18979ffb114a9"
@@ -15,21 +15,21 @@ ctas:
   - texto: "Talk to the workshop"
     href: "/contacto"
 ---
-![911 G](/img/magazine/6cec3ac3-dbe2351b-b7fc-4273-9b35-78f76f439dc0.jpg)
+![911 G series](/img/magazine/6cec3ac3-dbe2351b-b7fc-4273-9b35-78f76f439dc0.jpg)
 
-*911 G*
+*911 G series*
 
-Standard process of body and painting in classic 911
+Standard bodywork and paint process on a classic 911.
 
-## Main reasons?
+## What were the main reasons?
 
-Restorations or complete paint refresh on classic 911 that already require these works.
+Restorations or complete repaints of classic 911s that need this work.
 
-## When to do it?
+## When should it be done?
 
-It is possibly one of the most complex decisions to make when undertaking external paint refreshment on classic 911.
+It is one of the hardest decisions when tackling an exterior repaint on a classic 911.
 
-Complete vehicle disassembly work for proper preparation of the body and anchoring.
+The job means stripping the car completely so that the body and the base can be prepared properly.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Bodyshell of a G-series 911 masked up in the bodywork and paint shop](/img/magazine/586a0656-3d27e9c7-2364-4e70-87d9-3c02b3fff360.jpg)

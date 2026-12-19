@@ -1,12 +1,12 @@
 ---
-title: "997.1 Turbo (engine rehabilitation after a failure)"
+title: "997.1 Turbo: engine rebuild after a failure"
 slugSquarespace: "porsche9971turbo"
 slugFinal: "9971-turbo-rehabilitacion-motor"
 slugOriginal: "porsche9971turbo"
 date: 2024-10-22T12:34:45.654000Z
 lang: en
 categories: ["articulos"]
-excerpt: "Engine repair 997.1 turbo"
+excerpt: "997.1 Turbo engine rebuild"
 metaDescripcion: "Complete engine rebuild for a 997.1 Turbo with internal noise: diagnostics, strip-down and reconstruction in our engine workshop."
 author: "Jordi Edo"
 squarespaceId: "671772daf31416031694012b"
@@ -17,15 +17,15 @@ ctas:
 ---
 ![The 997.1 Turbo engine crated on a pallet, inside the van](/img/magazine/d42ebe6b-IMG-20240702-WA0005.jpeg)
 
-Complete process of engine rebuild of 997.1 turbo
+The complete rebuild of the engine of a 997.1 Turbo.
 
-## Main reasons?
+## What were the main reasons?
 
-Internal engine noise
+Internal engine noise.
 
-## Tests?
+## What tests are carried out?
 
-Engine and endoscope cylinder compression.
+A compression test and an endoscopy of the cylinders.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![997.1 Turbo engine just unloaded, with the airbox on top](/img/magazine/8ca378e5-20240315_143644.jpg)

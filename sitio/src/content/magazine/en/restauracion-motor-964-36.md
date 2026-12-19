@@ -1,12 +1,12 @@
 ---
-title: "Complete engine rehabilitation 964 (M6401 3.6)"
+title: "Complete rebuild of a 964 engine (M64/01 3.6)"
 slugSquarespace: "restauracion-motor-964-36"
 slugFinal: "restauracion-motor-964-36"
 slugOriginal: "restauracion-motor-964-36"
 date: 2022-05-09T16:56:46.117000Z
 lang: en
 categories: ["restauraciones"]
-excerpt: "The annoying thing about being with the 964 idling hot and observing the white smoke that appears through the rear wheel well with its specific smell of oil.."
+excerpt: "Nothing is more annoying than idling a hot 964 and watching white smoke, with that unmistakable smell of oil, rise from the rear wheel arch."
 author: "Enric Godes"
 squarespaceId: "62794409e5ff7861bb8fefde"
 originalUrl: "https://www.valentinmotors.es/magazine/restauracion-motor-964-36"
@@ -14,43 +14,43 @@ ctas: []
 ---
 ![Final appearance of the engine already attached](/img/magazine/0aad4e31-foto-14.jpg)
 
-*Final appearance of the engine already attached*
+*The finished engine, installed*
 
-## M6401
+## M64/01
 
-Throughout the 964 generation Porsche used the 3.600 cc that has provided so much reliability and satisfaction to its owners.
+In the whole 964 generation Porsche used the 3,600 cc engine, which has given its owners reliability and good results.
 
-Boxer layout engine with 6 cylinders with 2 valves per head and double ignition.
+A six-cylinder boxer with two valves per cylinder and twin ignition.
 
-The Mezger block is the standard of design and reliability both used on the street and in competition.
+The Mezger block is a benchmark for design and reliability, on the road and in racing.
 
-## The initial state
+## The initial condition
 
-Here we have a common example of massive oil leaks from engine block which forces us to open the entire engine.
+A typical example of heavy oil leaks from the engine block, which means it has to be opened up completely.
 
 ![At the wheel of a Porsche on the motorway, late in the afternoon](/img/magazine/49e62d8d-IMG_5792.JPG)
 
-### Jordi's opinion
+### Jordi's view
 
-If our 964 is already leaking oil through the block, we have no choice but to complete rehabilitation.
+If our 964 is already leaking oil from the block, a complete rebuild is needed.
 
-This requires complete disassembly of the engine and replacement of internal wear parts such as piston rings, connecting rod bearings, main bearings, pump half-bearings, chains and a complete set of upper and lower gaskets.
+That means stripping the engine entirely and replacing the internal wear parts: piston rings, rod and main bearings, oil pump bearing shells, chains and the complete gasket set for the top and bottom end.
 
-We recommend replacing the 24 block studs with the “dilavar” ones to avoid an unexpected breakage of one of them.
+We recommend replacing the 24 cylinder studs with Dilavar studs so that none of them breaks unexpectedly.
 
-Nicasil cylinders give us an almost unlimited life.
+Nikasil cylinders have a very long service life.
 
-In our case, the process of cleaning, decarbonization, verification and weighing of pieces is key.
+For us, cleaning, decarbonising, checking and weighing the parts is key.
 
-The first phase of disassembly is always important to verify the condition of all the components and be able to diagnose any hidden problems.
+The first phase, the strip-down, is always important to check the condition of every component and diagnose any hidden problems.
 
-## Engine Rehabilitation
+## Engine rebuild
 
-It is worth distinguishing two different concepts:
+Two different things need to be told apart:
 
--Engine rebuild is when we carry out complete disassembly of all engine components, screw by screw and piece by piece for subsequent measurement, cleaning and weighing and assembly to obtain an engine with maximum compression and km 0.
+- Engine rebuild: we strip every component, screw by screw and part by part, to measure, clean and weigh it. The engine is then reassembled to give maximum compression, as good as new.
 
--Major overhaul: here at Valentin Motors we call major overhaul the intervention process of engine and gearbox decoupling and complete systems review protocol but without disassembling the complete engine.
+- Major service: at Valentin Motors this is what we call separating engine and gearbox and then following a complete inspection protocol for every system, without fully stripping the engine.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Flat-six stripped on its subframe, manifold and exhaust exposed](/img/magazine/ce5c9824-foto-1.jpg)
@@ -69,18 +69,18 @@ It is worth distinguishing two different concepts:
 ![Complete engine rehabilitation 964 (M6401 3.6 ), 16](/img/magazine/1d0df587-foto-14.jpg)
 :::
 
-Assembly process
+The assembly.
 
 ![Moment of motor coupling](/img/magazine/ead23d0d-foto-12.jpg)
 
-*Motor coupling moment*
+*The moment the engine goes back in*
 
 ![Complete engine rehabilitation 964 (M6401 3.6 ), 18](/img/magazine/776aa0e5-foto-jordi-2.jpg)
 
 ### Jordi's technical tip
 
-We recommend always replacing the delco belt that distributes the two ignitions.
+We recommend always replacing the belt of the twin distributor that drives both ignitions.
 
-To date it is not supplied originally but can be easily found aftermarket.
+It is still not available as a genuine part, but it is easy to find in the aftermarket.
 
-Always make valve guides and seats and especially nock lines.
+Valve guides and seats should always be machined, and the oil lines to the cylinder heads deserve a careful check.

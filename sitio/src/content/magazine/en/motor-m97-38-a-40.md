@@ -1,12 +1,12 @@
 ---
-title: "Engine M97 3.8 to 4.0"
+title: "M97 engine: from 3.8 to 4.0"
 slugSquarespace: "porschem9738a40"
 slugFinal: "motor-m97-38-a-40"
 slugOriginal: "porschem9738a40"
 date: 2024-11-26T16:01:14.563000Z
 lang: en
 categories: ["articulos"]
-excerpt: "3.8 to 4.0 M97"
+excerpt: "M97: 3.8 to 4.0"
 metaDescripcion: "Rebuilding an M97 3.8 engine with bore scoring and increasing it to 4.0 litres: diagnosis, repair process and complete reconstruction."
 author: "Jordi Edo"
 squarespaceId: "6740b22b8f9098290aa92659"
@@ -17,17 +17,17 @@ ctas:
 ---
 ![Finished engine ready for](/img/magazine/144374fd-ba3af457-d7d0-44c2-93c4-f9f1f38289b4.jpg)
 
-*Finished engine ready for*
+*The finished engine, ready to be fitted*
 
-Complete engine rebuild M97
+The complete rebuild of an M97 engine.
 
-## Main reasons?
+## What were the main reasons?
 
-Bore Scoring
+Bore scoring.
 
-## Tests?
+## What tests are carried out?
 
-Engine compression and BS
+A compression test and a bore scoring check.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![One crankcase half of the M97 3.8 with three bores and the chain fitted](/img/magazine/9de21a34-2bbded00-2bc8-458e-95de-ca890ea35ef4.jpg)

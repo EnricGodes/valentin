@@ -1,5 +1,5 @@
 ---
-title: "Original upholstery of 911 series F"
+title: "Original upholstery for an F-series 911"
 slugSquarespace: "tapicera-original-de-911-serie-f"
 slugFinal: "tapicera-original-de-911-serie-f"
 slugOriginal: "tapicera-original-de-911-serie-f"
@@ -15,19 +15,19 @@ ctas: []
 ---
 ![Final appearance of the engine already attached](/img/magazine/a9f21c0f-tap-8.jpg)
 
-*Final appearance of the engine already attached*
+*The finished interior*
 
 ## Classic interiors
 
-The work on the interiors of the classic 911 is complete in terms of research and quality.
+Work on the interiors of classic 911s demands thorough research and quality materials.
 
-The choice of materials and their placement is key and affects the value of the unit to a high degree.
+The choice of materials and how they are fitted is key, and has a major effect on the value of the car.
 
 ![At the wheel of a Porsche on the motorway, late in the afternoon](/img/magazine/49e62d8d-IMG_5792.JPG)
 
-### Jordi's opinion
+### Jordi's view
 
-One of the most delicate moments in restoration are the interiors. Choosing the fabrics, quality and work well is a key process in any restoration.
+Interiors are one of the most delicate parts of a restoration. Choosing the right fabrics, making sure of their quality and taking care over the work are key in any project.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Original upholstery of 911 series F, 3](/img/magazine/e26cff74-tap-2.jpg)
@@ -40,4 +40,4 @@ One of the most delicate moments in restoration are the interiors. Choosing the 
 ![Original upholstery of 911 series F, 10](/img/magazine/c8547faf-tap-9.jpg)
 :::
 
-Assembly process
+The assembly.
