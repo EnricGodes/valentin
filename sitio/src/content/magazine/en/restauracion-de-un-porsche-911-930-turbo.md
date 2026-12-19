@@ -1,12 +1,12 @@
 ---
-title: "Restoration of Porsche 911 930 Turbo"
+title: "Full restoration of a Porsche 911 930 Turbo"
 slugSquarespace: "restauracion-de-un-porsche-911-930-turbo"
 slugFinal: "restauracion-de-un-porsche-911-930-turbo"
 slugOriginal: "restauracion-de-un-porsche-911-930-turbo"
 date: 2022-01-08T10:21:45.070000Z
 lang: en
 categories: ["restauraciones"]
-excerpt: "Restoration of a 911 Turbo 930 from 1988. In this intervention we made the major overhaul of the engine, the transmission, the body and interiors"
+excerpt: "Restoration of a 1988 911 Turbo 930: a major overhaul of the engine and gearbox, plus the bodywork and interior."
 metaDescripcion: "Full restoration of a 1988 911 Turbo 930: major engine and transmission overhaul, plus bodywork and interior restored in full."
 author: "Enric Godes"
 squarespaceId: "61d561368ce7d244c37cdc55"
@@ -15,45 +15,45 @@ ctas: []
 ---
 ![Restoration Porsche 911 930 Turbo](/img/magazine/353f5822-WhatsApp-Image-2019-05-06-at-16.38.40-3.jpeg)
 
-*body parts prepared for installation*
+*Body parts ready to be fitted*
 
-## 911 Turbo an icon Porsche
+## The 911 Turbo, a Porsche icon
 
-In the year 1975 Porsche launched the 930 model, a vehicle turbocharged with exhaust gases. The 930 had a rear spoiler that gave it its characteristic silhouette.
+In 1975 Porsche launched the 930, a car turbocharged by its exhaust gases. The 930 had a rear spoiler that gave it its characteristic silhouette.
 
-Since then, various engines have emerged, from the original 3.0 of 260 CV to the 3.3 of 300 CV, becoming an object of desire for lovers of *aircooled* classics.
+Several engines followed, from the original 3.0 with 260 hp to the 3.3 with 300 hp, and the model became an object of desire for lovers of *air-cooled* classics.
 
-## The initial state
+## The initial condition
 
-This project came to us through a new client who had just purchased this unit at a used classic vehicle fair and was looking for a complete, totally original restoration of the vehicle.
+The project came from a new client who had just bought the car at a classic car fair and wanted a complete restoration that respected its original specification.
 
-Its first owner was a model from Tenerife who won the Miss Spain contest back in the 80 and we were able to verify that its mileage was real and maintained many important aspects of investment and future value.
+Its first owner was a model from Tenerife who had won the Miss Spain title in the 1980s. We were able to confirm that the mileage was genuine and that the car retained important elements for its valuation and future investment.
 
 ![Olga Delgado](/img/magazine/8edb2bd6-olga.jpg)
 
-### Olga's opinion
+### Olga's view
 
-After several phone calls and conversations, the unit arrived at the workshop and we were able to verify that it was in an original state but with some work done half-heartedly and that it had the defects and damage of units that had been around for many years without servicing or care.
+After several phone calls and conversations, the car arrived at the workshop. We could see that it kept its original specification, but it had some half-finished work and the typical faults of a car that had gone many years without maintenance or care.
 
-The first phase is always testing, testing the unit in its current state and seeing the points that really need in-depth work or that have stopped being operational over time.
+The first phase is always testing: we drive the car as it arrives and work out which areas need thorough work or have stopped working over time.
 
-Subsequently we proceed to uncouple the engine/gearbox capsule and take it to the engine room.
+We then separate the engine and gearbox unit and take it to the engine room.
 
-This part of the vehicle went to the restoration to carefully begin to be disassembled, keeping all the hardware well and with maximum order and neatness.
+The rest of the car went to the restoration area, where it was carefully dismantled, with every screw stored and everything kept in strict order.
 
-The body was left completely naked and the sheet metal and paint sanitation processes began.
+The body was stripped bare to begin the metalwork and paint.
 
-Meanwhile, in the engine room work began on complete engine disassembly, complete overhaul of gearbox and transmission and clutch kit.
+Meanwhile, in the engine room, the team stripped the engine completely, inspected the gearbox and checked the drivetrain and clutch kit.
 
-The assembly of the engine was carried out under the highest standards of quality and originality.
+The engine was assembled to strict standards of quality and originality.
 
-## Engine Rehabilitation
+## Engine rebuild
 
-It is worth distinguishing two different concepts:
+Two different things need to be told apart:
 
--Engine rebuild is when we carry out complete disassembly of all engine components, screw by screw and piece by piece for subsequent measurement, cleaning and weighing and assembly to obtain an engine with maximum compression and km 0.
+- Engine rebuild: we strip every component, screw by screw and part by part, to measure, clean and weigh it. The engine is then reassembled to give maximum compression, as good as new.
 
--Major overhaul: here at Valentin Motors we call major overhaul the intervention process of engine and gearbox decoupling and complete systems review protocol but without disassembling the complete engine.
+- Major service: at Valentin Motors this is what we call separating engine and gearbox and then following a complete inspection protocol for every system, without fully stripping the engine.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![The 930 Turbo's engine fitted in the red car, with the turbo and intake](/img/magazine/ed0e7f8d-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.40.32-6.jpeg)
@@ -70,11 +70,11 @@ It is worth distinguishing two different concepts:
 ![The 930 Turbo engine on the stand, with the turbo and pipework](/img/magazine/f3c9e0fa-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.40.32-5.jpeg)
 :::
 
-Finally the engine was in impeccable condition, we have a before/after comparison:
+In the end the engine was in immaculate condition. The comparison below shows before and after:
 
 ![Comparison of the initial state of the engine with the final result](/img/magazine/7e1e7c4a-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.38.37-1.jpg)
 
-*Comparison of the initial state of the engine with the final result*
+*The engine before and after*
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
 ![The 930 Turbo's engine and gearbox mated on the work stand](/img/magazine/3c04a686-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.40.32-4.jpeg)
@@ -83,15 +83,15 @@ Finally the engine was in impeccable condition, we have a before/after compariso
 
 ![Portrait of Valentín in the workshop, during the 930 Turbo restoration](/img/magazine/755aa9de-valenti.jpg)
 
-### Valenti's opinion
+### Valentí's view
 
-In the model year 1989 the gearbox 4 was replaced by a 5 speed, which made the Reconstruction would be simpler since we know these types of changes perfectly, close to the vehicles from the 1990 years.
+For model year 1989 the four-speed manual gearbox was replaced by a five-speed. That made the rebuild simpler, as we know this gearbox, close to those of 1990s cars, inside out.
 
-## The body and the paint of the 930 Turbo
+## Bodywork and paint of the 930 Turbo
 
-One of our obsessions is leaving vehicles according to their original specifications. In this way, we can shortcut the passage of time and give a vehicle that is more than forty years old the appearance of a model that just left the factory. The process goes through:
+One of our aims is to return cars to their original specification. That way we can turn back the clock and make a car more than forty years old look as if it had just left the factory. The process includes:
 
-### Disassemble the components
+### Removing the components
 
 :::galeria{diseno="carrusel" porFila="3" proporcion="standard"}
 ![The maroon 930 Turbo without engine or bumpers, on the lift](/img/magazine/bf4d89c9-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.38.37-4.jpeg)
@@ -99,7 +99,7 @@ One of our obsessions is leaving vehicles according to their original specificat
 ![The 930 Turbo's whale tail spoiler removed, with its grille](/img/magazine/eec89f14-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.38.38-5.jpeg)
 :::
 
-### Sanding and preparation of the body
+### Sanding and preparing the body
 
 :::galeria{diseno="carrusel" porFila="3" proporcion="standard"}
 ![The 930 Turbo bodyshell in filler, wings under preparation](/img/magazine/ad63bc2b-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.38.39-1.jpeg)
@@ -115,6 +115,6 @@ One of our obsessions is leaving vehicles according to their original specificat
 ![The maroon 930 Turbo reassembled, front three-quarter in the workshop](/img/magazine/082b6e57-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.40.32-2.jpeg)
 :::
 
-## The final result: 911 Turbo restoration
+## The result: a complete 911 Turbo restoration
 
-The final result is a spectacular vehicle that allows you to once again feel the sensations with which the vehicle was originally built. A work of several months whose fruit is the pride of the workshop
+The result brings back the sensations the car was built for. It is the fruit of several months of work.

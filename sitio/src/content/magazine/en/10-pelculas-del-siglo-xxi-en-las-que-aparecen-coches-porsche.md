@@ -16,87 +16,87 @@ ctas: []
 ---
 ![The **Porsche 911 S from 1973 from Top Gun Maverick (2022).**](/img/magazine/c6a355f7-Captura-de-Pantalla-2023-11-30-a-las-17.10.38.png)
 
-*The **Porsche 911 S from 1973 from Top Gun Maverick (2022).*
+*The **1973 Porsche 911 S from Top Gun: Maverick (2022).*
 
-Porsche It is an iconic brand. Therefore, **Throughout the history of cinema, many Porsche They have had stellar appearances in films.** In the seventh art, the Porsche They are real steal actors **scenes that end up capturing all the viewer's attention** either for its style or its features.
+Porsche is an iconic brand. That is why **many Porsches have made star appearances in films throughout the history of cinema.** On screen, Porsches are real actors that steal **scenes and end up holding the audience's attention**, whether for their style or their performance.
 
-Surely you remember the **Porsche 917** competition that **Steve McQueen** drove in the film ***Le Mans*** (1971) or the traumatic scene in ***Risky Business*** (1983) in which the **Porsche 928** owned by **Tom Cruise**'s parents ends up at the bottom of a lake.
+You will surely remember the **Porsche 917** race car that **Steve McQueen** drove in ***Le Mans*** (1971), or the traumatic scene in ***Risky Business*** (1983) in which **Tom Cruise**'s parents' **Porsche 928** ends up at the bottom of a lake.
 
-But in this article we have decided to focus on the most recent films. **This spoiler-free selection covers 10 films from this century in which a Porsche steals the scene.** Some are very popular, but we have also included lesser-known surprises. Can you think of any other example?
+In this article, though, we wanted to focus on more recent films. **Here is a spoiler-free selection of ten 21st-century films in which a Porsche steals the scene.** Some are very well known, but we have also included a few lesser-known surprises. Can you think of another one?
 
-## **1.- 60 seconds (2000)**
+## **1. Gone in 60 Seconds (2000)**
 
-Many Porsche from different eras appear in this film in which **Nicolas Cage** is a retired expert thief who, to save his brother's life, is forced to steal 50 cars in one night. But perhaps the most shocking scene is the one that begins the film, in which a **Boxster** goes through the window of a Los Angeles dealership.
+Many Porsches from different eras appear in this film, in which **Nicolas Cage** plays a retired master car thief forced to steal 50 cars in one night to save his brother's life. Perhaps the most striking scene is the opening one, in which a **Boxster** crashes through the window of a Los Angeles dealership.
 
 :::youtube{id="vqCyZV_Wneo"}
 :::
 
-## **2.- Anything Else (2003)**
+## **2. Anything Else (2003)**
 
-Nor has **Woody Allen** been able to resist including a Porsche in the cast of some of his films. In this one, released in Spain with the title ***Everything Else***, Allen himself plays a neurotic New York writer. We can't help but put his problems in perspective, because he drives a **Porsche 356 Cabrio.**
+Not even **Woody Allen** could resist casting a Porsche in one of his films. Here Allen himself plays a neurotic New York writer. His problems are hard to take too seriously, given that he drives a **Porsche 356 Cabriolet.**
 
 :::youtube{id="abeGU_SENAs"}
 :::
 
-## **3.- Cars (2006)**
+## **3. Cars (2006)**
 
-Also in animated films reigns Porsche. And if you have to create a sexy and attractive character, nothing better than giving it the shape of a blue **911 Carrera.** That is the model that represents **Sally Carrera**, the Radiator Springs lawyer with whom **Lightning McQueen** falls in love.
+Porsche rules in animated films too. If you need to create an attractive character, there is nothing better than giving it the shape of a **blue 911 Carrera.** That is the model behind **Sally Carrera**, the Radiator Springs lawyer with whom **Lightning McQueen** falls in love.
 
-In 2022 Porsche collaborated with Pixar to create the 911 GTS Sally Special, a unique unit inspired by the popular cartoon character that was awarded for 3,6 million euros at a charity auction.
+In 2022 Porsche worked with Pixar to create the 911 GTS Sally Special, a one-off inspired by the popular cartoon character, which sold for 3.6 million euros at a charity auction.
 
 :::youtube{id="HckCoq8sT6s"}
 :::
 
-## **4.- The Belgrade Phantom (2009)**
+## **4. The Belgrade Phantom (2009)**
 
-This is one of the most unknown titles in this selection. But we believe that every Porsche fan has to know this thriller that explains **the true story of Vlada Vasiljević.** In 1979 this Belgrade resident stole a **Porsche 911 Targa S** and for ten nights he kept the communist police in check with his reckless driving.
+This is one of the least-known titles in the selection. We think every Porsche enthusiast should know this thriller, which tells **the true story of Vlada Vasiljević.** In 1979 this Belgrade resident stole a **Porsche 911 Targa S** and for ten nights ran rings around the communist police with his reckless driving.
 
 :::youtube{id="fTOyGoHBwSo"}
 :::
 
-## **5.- Fast & Furious 5 (2011)**
+## **5. Fast Five (2011)**
 
-In the fifth installment of the Fast & Furious franchise, the late actor **Paul Walker** appears driving what appears to be a **Porsche 911 GT3 RS**. In reality it is a **911 Carrera from the second generation of the 996** series modified with a graphics package. We leave you a video of the making of:
+In the fifth instalment of the Fast & Furious franchise, the late **Paul Walker** drives what looks like a **Porsche 911 GT3 RS**. It is actually a **second-generation 996 911 Carrera** dressed up with a graphics package. Here is a video of the filming:
 
 :::youtube{id="wqRhqj5Pego"}
 :::
 
-## **6.- Fracture (2007)**
+## **6. Fracture (2007)**
 
-Sir **Anthony Hopkins** drives a **Porsche Carrera GT** in this film in which he co-stars with **Ryan Gosling** and which was released in Spain as ***Perfect Crime***. He only does it in a single scene, but it is long and the appearance of the super exclusive Carrera GT is without a doubt one of the most memorable moments of the film. In addition, other Porsche models also appear throughout the footage.
+Sir **Anthony Hopkins** drives a **Porsche Carrera GT** in this film, in which he stars alongside **Ryan Gosling**. It appears in only one scene, but a long one, and the exclusive Carrera GT is without doubt one of the film's most memorable moments. Other Porsche models also appear throughout.
 
 ![**Anthony Hopkins** driving a **Porsche Carrera GT** in the movie ***Fracture*** (2007).](/img/magazine/c7953564-Captura-de-Pantalla-2023-11-30-a-las-16.51.58.png)
 
-*Anthony Hopkins** at the wheel of a **Porsche Carrera GT** in the movie ***Fracture*** (2007).*
+*Anthony Hopkins** at the wheel of a **Porsche Carrera GT** in ***Fracture*** (2007).*
 
-## **7.- Spy Game (2001)**
+## **7. Spy Game (2001)**
 
-***Spy Game*** brought together in 2001 two of the most charismatic actors in history: **Robert Redford and Brad Pitt.** In this spectacular thriller the veteran CIA agent played by Redford drives a classic **Porsche 912 1968** in oak green that has a stellar scene at the end of the film.
+***Spy Game*** brought together two of the most charismatic actors of all time in 2001: **Robert Redford and Brad Pitt.** In this thriller, the veteran CIA agent played by Redford drives a classic **1968 Porsche 912** in Oak Green, which has a key scene at the end of the film.
 
 :::youtube{id="ZanpFcWcHF4"}
 :::
 
-## **8.- I want you (2011)**
+## **8. Tengo ganas de ti (2011)**
 
-Also in Spanish cinema we find cameos by Porsche. An example is this sequel to ***Three Meters Above the Sky*** located in Barcelona in which **Mario Casas**'s character has a very special date and his brother leaves him a **997 Turbo** to impress the girl played by **Clara Lago**.
+Porsche cameos turn up in Spanish cinema too. One example is this Barcelona-set sequel to ***Three Steps Above Heaven***, in which **Mario Casas**'s character has a very special date and his brother lends him a **997 Turbo** to impress the girl played by **Clara Lago**.
 
 :::youtube{id="iCasG8vGYJ0"}
 :::
 
-## **9.- Top Gun Maverick (2022)**
+## **9. Top Gun: Maverick (2022)**
 
-In the original film from 1986 a Porsche already appeared. In that case it was a **356 Speedster black from 1958** with which Charlie, the character played by Kelly McGillis, walked through the streets of San Diego. However, on that occasion it was not a vintage unit, but a replica built by the Canadian specialist workshop **Intermeccanica**.
+The original 1986 film already featured a Porsche: a **black 1958 356 Speedster** in which Charlie, played by Kelly McGillis, drove through the streets of San Diego. It was not a period car, however, but a replica built by the Canadian specialist **Intermeccanica**.
 
-In the recent sequel **Jennifer Connelly** has gotten behind the wheel of an authentic **Porsche 911 S from 1973** that belongs to the collection of **Nick Psyllos** and is valued at more than 200.00 dollars. "Penny sails in fast boats, so I liked the idea of her also driving a vintage Porsche," director **Joseph Kosinski** told [Bloomberg](https://www.bloomberg.com/news/articles/2022-05-27/top-gun-maverick-porsche-what-to-know-about-jennifer-connelly-s-1973-911-s). "I think the 911 S model from 1973 is one of their most timeless designs." The Porsche 911 S was the last of the series with a long hood and thin bumper.
+In the recent sequel, **Jennifer Connelly** does get behind the wheel of a genuine **1973 Porsche 911 S** from the collection of **Nick Psyllos**, valued at more than 200,000 dollars. "Penny sails fast boats, so I liked the idea that she would also drive a vintage Porsche," director **Joseph Kosinski** told [Bloomberg](https://www.bloomberg.com/news/articles/2022-05-27/top-gun-maverick-porsche-what-to-know-about-jennifer-connelly-s-1973-911-s). "I think the 1973 911 S is one of its most timeless designs." The 911 S was the last of the series with the long bonnet and slim bumpers.
 
-To celebrate the reunion of ***Top Gun*** and **Porsche**, the German brand created a very special promotional video:
+To celebrate the reunion of ***Top Gun*** and **Porsche**, the brand made a very special promotional video:
 
 :::youtube{id="-O8f2dorq08"}
 :::
 
-## **10.- I'm flying (2006)**
+## **10. Volando voy (2006)**
 
-This is the biopic of **Juan Carlos Delgado “el Pera”**, a petty criminal who throughout the years 70 and 80 was arrested more than 150 times. In this tribute to the quinqui cinema of the years 70 and 80 many cars appear. But a **Porsche 924 coupé 2+2** shines with its own light, which was one of the brand's first models with a front engine and rear-wheel drive.
+This is the biopic of **Juan Carlos Delgado, "el Pera"**, a petty criminal who was arrested more than 150 times in the 1970s and 1980s. This homage to the Spanish *quinqui* films of that era features plenty of cars, but one shines above the rest: a **Porsche 924 2+2 coupé**, one of the brand's first models with a front engine and rear-wheel drive.
 
 :::youtube{id="YsVqWr8v1_E"}
 :::

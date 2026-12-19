@@ -7,36 +7,36 @@ date: 2023-04-27T11:42:24.984000Z
 lang: en
 categories: ["eventos"]
 excerpt: "Porsche Classic Series 2023"
-metaDescripcion: "A double win for Valentín Motors in the Porsche Classic Series 2023. The first, at the Castellolí circuit, with three cars in the pits."
+metaDescripcion: "A double win for Valentín Motors in the first round of the 2023 Porsche Classic Series at Castellolí, with three cars in the pits."
 author: "Jordi Edo"
 squarespaceId: "644a5cc6de9d593a2249057e"
 originalUrl: "https://www.valentinmotors.es/magazine/porscheclassicseries2023"
 ctas: []
 ---
-## Castellolí 22/04/23
+## Castellolí, 22/04/23
 
-### First round of the season and first victory.
+### First round of the season, first win
 
-On Saturday 22 in April, the first competition of the 2023 season of the Porsche Classic Series was held at the Castellolí speed circuit.
+On Saturday 22 April the first round of the 2023 Porsche Classic Series season was held at the Castellolí circuit.
 
-Valentin Motors displayed its first event 2023 in the MotorSport section with 3 units in the Box.
+Valentin Motors took part in its first motorsport event of 2023 with three cars in the pits.
 
-August Navarro with 981 GTS **victory** in GT400 in the GT LAP SERIES
+August Navarro **won** the GT400 class of the GT LAP SERIES in a 981 GTS.
 
-Jordi Edo with 991 GT3 Cup **first absolute place**.
+Jordi Edo took **first place overall** in a 991 GT3 Cup.
 
 :::video{src="/video/magazine/b391ceaa-fb20-46b9-8823-cb282a693f02.mp4" ancho="1920" alto="1080"}
 :::
 
-![Castelloli 22/4](/img/magazine/f22462ab-DSC07842.jpg)
+![Castellolí, 22 April](/img/magazine/f22462ab-DSC07842.jpg)
 
-*Castelloli 22/4*
+*Castellolí, 22 April*
 
-### Circuit assistance
+### Trackside support
 
-Of the three units on the track 964 RS, 981 GTS and 991 cup, two of them won the absolute victory in this first round of the season
+Of the three cars on track, the 964 RS, the 981 GTS and the 991 Cup, two took overall wins in this first round of the season.
 
-## Images of the day
+## Pictures from the day
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Number 11 Porsche Classic Series roundel on the door of a red 964 Carrera RS](/img/magazine/67eba206-DSC07754.jpg)
