@@ -43,7 +43,7 @@
       },
       {
         "clave": "Motore",
-        "valor": "Bóxer 6 cil. · 3.400 cm³",
+        "valor": "Boxer 6 cil. · 3.400 cm³",
         "acento": false
       },
       {
@@ -58,7 +58,7 @@
       },
       {
         "clave": "Colore",
-        "valor": "Amarillo P3 · Interior negro",
+        "valor": "Giallo P3 · Interni neri",
         "acento": false
       },
       {
@@ -229,7 +229,7 @@
         "badge": "Mercato spagnolo · Configurazione GTS"
       },
       {
-        "anio": "13.329 km y 23.249 km · Centro Porsche",
+        "anio": "13.329 km e 23.249 km · Centro Porsche",
         "titulo": "Primi tagliandi al Centro Porsche",
         "cuerpo": "La vettura completa i primi due tagliandi presso il <strong>Centro Porsche</strong>, con il libretto di manutenzione regolarmente timbrato in entrambi gli interventi.",
         "badge": "Centro Porsche ufficiale"
@@ -257,7 +257,7 @@
         "filas": [
           {
             "clave": "Tipo",
-            "valor": "Bóxer 6 cilindros"
+            "valor": "Boxer 6 cilindri"
           },
           {
             "clave": "Cilindrata",
@@ -265,11 +265,11 @@
           },
           {
             "clave": "Alimentazione",
-            "valor": "Inyección directa"
+            "valor": "Iniezione diretta"
           },
           {
             "clave": "Sovralimentazione",
-            "valor": "Atmosférico"
+            "valor": "Aspirato"
           },
           {
             "clave": "Potenza",
@@ -277,7 +277,7 @@
           },
           {
             "clave": "Posizione",
-            "valor": "Central"
+            "valor": "Centrale"
           }
         ]
       },
@@ -290,15 +290,15 @@
           },
           {
             "clave": "Trazione",
-            "valor": "Trasera"
+            "valor": "Posteriore"
           },
           {
             "clave": "Sospensioni",
-            "valor": "PASM activa"
+            "valor": "PASM attivo"
           },
           {
             "clave": "Sport Chrono",
-            "valor": "Incluido"
+            "valor": "Incluso"
           }
         ]
       },
@@ -324,7 +324,7 @@
         "filas": [
           {
             "clave": "Carrozzeria",
-            "valor": "Coupé biplaza"
+            "valor": "Coupé biposto"
           },
           {
             "clave": "Anno",
@@ -340,7 +340,7 @@
           },
           {
             "clave": "Colore esterno",
-            "valor": "Amarillo P3"
+            "valor": "Giallo P3"
           },
           {
             "clave": "Interni",
@@ -353,19 +353,19 @@
         "filas": [
           {
             "clave": "Mercato",
-            "valor": "Español"
+            "valor": "Spagnolo"
           },
           {
             "clave": "Senza incidenti",
-            "valor": "Sí"
+            "valor": "Sì"
           },
           {
             "clave": "Libretto di servizio",
-            "valor": "Original y completo"
+            "valor": "Originale e completo"
           },
           {
             "clave": "Proprietari",
-            "valor": "Por confirmar"
+            "valor": "Da confermare"
           },
           {
             "clave": "Ubicazione",
@@ -382,15 +382,15 @@
           },
           {
             "clave": "Garanzia",
-            "valor": "12 meses"
+            "valor": "12 mesi"
           },
           {
             "clave": "La garanzia copre",
-            "valor": "Motor y caja de cambios"
+            "valor": "Motore e cambio"
           },
           {
             "clave": "Pronta alla consegna",
-            "valor": "Sí"
+            "valor": "Sì"
           }
         ]
       }

@@ -43,7 +43,7 @@
       },
       {
         "clave": "Engine",
-        "valor": "Bóxer 6 cil. · 3,8 L",
+        "valor": "Flat-six · 3.8 L",
         "acento": false
       },
       {
@@ -53,12 +53,12 @@
       },
       {
         "clave": "Transmission",
-        "valor": "Manual 6 velocidades",
+        "valor": "6-speed manual",
         "acento": false
       },
       {
-        "clave": "Color",
-        "valor": "Negro · Interior piel negra",
+        "clave": "Colour",
+        "valor": "Black · Black leather interior",
         "acento": false
       },
       {
@@ -135,7 +135,7 @@
       {
         "valor": "6",
         "animado": false,
-        "unidad": "vel",
+        "unidad": "gears",
         "etiqueta": "Manual",
         "destacada": false
       },
@@ -160,10 +160,10 @@
     ]
   },
   "kit": {
-    "etiqueta": "trust block",
+    "etiqueta": "Peace of mind",
     "titulo": "Bore Scoring.<br/><strong>Negative check.</strong>",
     "ancla": "restauracion",
-    "precio": "Seguimiento en Valentin Motors desde 2022",
+    "precio": "Looked after by Valentin Motors since 2022",
     "categorias": [
       {
         "titulo": "Bore Scoring",
@@ -266,13 +266,13 @@
         "badge": "997.1 Carrera 4S"
       },
       {
-        "anio": "Desde 2022",
+        "anio": "Since 2022",
         "titulo": "Tracking at Valentin Motors",
         "cuerpo": "The unit has a <strong>long history at Valentin Motors since 2022</strong>, which allows us to know its evolution, servicing and current status beyond a specific inspection.",
         "badge": "Tracking since 2022"
       },
       {
-        "anio": "Hoy",
+        "anio": "Today",
         "titulo": "Available at Valentin Motors",
         "cuerpo": "<strong>93.000 km</strong>, very well maintained and without pending work. Negative <strong>Bore Scoring check</strong>.",
         "badge": "64.000 €"
@@ -288,23 +288,23 @@
         "filas": [
           {
             "clave": "Type",
-            "valor": "Bóxer atmosférico 6 cil."
+            "valor": "Naturally aspirated flat-six"
           },
           {
             "clave": "Displacement",
-            "valor": "3,8 litros"
+            "valor": "3.8 litres"
           },
           {
             "clave": "Power",
             "valor": "355 hp"
           },
           {
-            "clave": "Escape",
-            "valor": "Sistema deportivo XLF"
+            "clave": "Exhaust",
+            "valor": "XLF sports system"
           },
           {
             "clave": "Bore Scoring",
-            "valor": "Chequeo negativo"
+            "valor": "Negative check"
           }
         ]
       },
@@ -313,11 +313,11 @@
         "filas": [
           {
             "clave": "Gearbox",
-            "valor": "Manual 6 velocidades"
+            "valor": "6-speed manual"
           },
           {
             "clave": "Traction",
-            "valor": "Integral"
+            "valor": "All-wheel drive"
           },
           {
             "clave": "Suspension",
@@ -328,7 +328,7 @@
             "valor": "PSM"
           },
           {
-            "clave": "Tires",
+            "clave": "Tyres",
             "valor": "19\" Sport"
           }
         ]
@@ -345,16 +345,16 @@
             "valor": "06/03/2008"
           },
           {
-            "clave": "Kilometers",
+            "clave": "Mileage",
             "valor": "93.000 km"
           },
           {
-            "clave": "Exterior color",
-            "valor": "Negro"
+            "clave": "Exterior colour",
+            "valor": "Black"
           },
           {
             "clave": "Interior",
-            "valor": "Piel negra"
+            "valor": "Black leather"
           }
         ]
       },
@@ -367,11 +367,11 @@
           },
           {
             "clave": "601",
-            "valor": "Faros de xenón"
+            "valor": "Xenon headlights"
           },
           {
             "clave": "375 / 376",
-            "valor": "Asientos Sport"
+            "valor": "Sport seats"
           },
           {
             "clave": "475 / 476",
@@ -379,7 +379,7 @@
           },
           {
             "clave": "XRR",
-            "valor": "Llantas Sport 19\""
+            "valor": "Sport 19\" wheels"
           }
         ]
       },
@@ -387,16 +387,16 @@
         "titulo": "History",
         "filas": [
           {
-            "clave": "Tracking",
-            "valor": "Valentin Motors desde 2022"
+            "clave": "Service history",
+            "valor": "Valentin Motors since 2022"
           },
           {
             "clave": "Mechanical condition",
-            "valor": "Muy bien mantenido"
+            "valor": "Very well maintained"
           },
           {
             "clave": "Pending jobs",
-            "valor": "Ninguno"
+            "valor": "None"
           }
         ]
       },
@@ -408,12 +408,12 @@
             "valor": "64.000 €"
           },
           {
-            "clave": "Tire option",
+            "clave": "Tyre option",
             "valor": "Acabado silver disponible"
           },
           {
             "clave": "Ready to drive",
-            "valor": "Sí"
+            "valor": "Yes"
           }
         ]
       }

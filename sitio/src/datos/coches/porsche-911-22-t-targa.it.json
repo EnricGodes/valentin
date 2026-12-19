@@ -43,27 +43,27 @@
       },
       {
         "clave": "Motore",
-        "valor": "Bóxer trasero · 2,2 litros",
+        "valor": "Boxer posteriore · 2,2 litri",
         "acento": false
       },
       {
         "clave": "Trasmissione",
-        "valor": "Manual de 5 velocidades",
+        "valor": "Manuale a 5 marce",
         "acento": false
       },
       {
-        "clave": "Tipo di scatola",
+        "clave": "Tipo di cambio",
         "valor": "911/01 · 7115778 / 901",
         "acento": false
       },
       {
         "clave": "Colore",
-        "valor": "Tangerine 2310 · Interior negro",
+        "valor": "Tangerine 2310 · Interni neri",
         "acento": false
       },
       {
         "clave": "Stato",
-        "valor": "Estadio 2",
+        "valor": "Stage 2",
         "acento": false
       },
       {
@@ -128,7 +128,7 @@
       {
         "valor": "5",
         "animado": false,
-        "unidad": "vel",
+        "unidad": "marce",
         "etiqueta": "Manuale",
         "destacada": false
       },
@@ -136,7 +136,7 @@
         "valor": "911/01",
         "animado": false,
         "unidad": "",
-        "etiqueta": "Tipo di scatola",
+        "etiqueta": "Tipo di cambio",
         "destacada": false
       },
       {
@@ -164,7 +164,7 @@
     "etiqueta": "Restauro per sezioni · 2014, 2015 e 2021",
     "titulo": "Cronologia<br/><strong>del restauro documentata.</strong>",
     "ancla": "restauracion",
-    "precio": "94.000 € · Estadio 2",
+    "precio": "94.000 € · Stage 2",
     "categorias": [
       {
         "titulo": "Carrozzeria · 2014",
@@ -268,19 +268,19 @@
     "titulo": "Restauro<br/><strong>documentato.<br/>2014, 2015 e 2021.</strong>",
     "hitos": [
       {
-        "anio": "2014 · Carrocería y pintura",
+        "anio": "2014 · Carrozzeria e verniciatura",
         "titulo": "Restauro della carrozzeria",
         "cuerpo": "L'unità ha ricevuto un intervento completo nella sezione esterna, compresa la carrozzeria e la verniciatura in colore <strong>Tangerine, codice 2310</strong>.",
         "badge": "Carrozzeria e vernice"
       },
       {
-        "anio": "2015 · Motor y caja de cambios",
+        "anio": "2015 · Motore e cambio",
         "titulo": "Restauro del motore e cambio",
         "cuerpo": "La meccanica principale è stata restaurata l'anno successivo alla carrozzeria. Secondo le informazioni fornite, il suo funzionamento attuale è corretto. Cambio manuale <strong>5, tipo 911/01</strong>.",
         "badge": "Motore e scatola restaurati"
       },
       {
-        "anio": "2021 · Sistema de frenos",
+        "anio": "2021 · Impianto frenante",
         "titulo": "Restauro dell'impianto frenante",
         "cuerpo": "L'ultimo intervento documentato corrisponde al gruppo frenante. L'unità si trova attualmente in uno <strong>fase 2</strong> di conservazione, con alcuni punti specifici che potrebbero essere migliorati.",
         "badge": "94.000 €"
@@ -295,19 +295,19 @@
         "titulo": "Motore",
         "filas": [
           {
-            "clave": "Digitare",
-            "valor": "Bóxer trasero"
+            "clave": "Tipo",
+            "valor": "Boxer posteriore"
           },
           {
             "clave": "Cilindrata",
-            "valor": "2,2 litros"
+            "valor": "2,2 litri"
           },
           {
-            "clave": "Refrigerazione",
-            "valor": "Por aire"
+            "clave": "Raffreddamento",
+            "valor": "Ad aria"
           },
           {
-            "clave": "Motore Restauro",
+            "clave": "Restauro motore",
             "valor": "2015"
           }
         ]
@@ -317,18 +317,18 @@
         "filas": [
           {
             "clave": "Cambio",
-            "valor": "Manual 5 velocidades"
+            "valor": "Manuale a 5 marce"
           },
           {
-            "clave": "Tipo di scatola",
+            "clave": "Tipo di cambio",
             "valor": "911/01"
           },
           {
-            "clave": "Riferimento alla casella",
+            "clave": "Riferimento cambio",
             "valor": "7115778 / 901"
           },
           {
-            "clave": "Digita carrozzeria",
+            "clave": "Tipo di carrozzeria",
             "valor": "Targa"
           }
         ]
@@ -350,11 +350,11 @@
           },
           {
             "clave": "Interno",
-            "valor": "Negro restaurado"
+            "valor": "Nero restaurato"
           },
           {
             "clave": "Pneumatici",
-            "valor": "Aluminio 5½ × 14\""
+            "valor": "Alluminio 5½ × 14\""
           }
         ]
       },
@@ -366,7 +366,7 @@
             "valor": "2014"
           },
           {
-            "clave": "Motore e scatola",
+            "clave": "Motore e cambio",
             "valor": "2015"
           },
           {
@@ -375,11 +375,11 @@
           },
           {
             "clave": "Stato indicato",
-            "valor": "Estadio 2"
+            "valor": "Stage 2"
           },
           {
             "clave": "Interno",
-            "valor": "Restaurado"
+            "valor": "Restaurato"
           }
         ]
       },
@@ -388,7 +388,7 @@
         "filas": [
           {
             "clave": "405",
-            "valor": "Estabilizadora del. y tras."
+            "valor": "Barre antirollio ant. e post."
           },
           {
             "clave": "452 / 470",
@@ -396,11 +396,11 @@
           },
           {
             "clave": "568 / 571",
-            "valor": "Cristales tintados / antiniebla"
+            "valor": "Vetri oscurati / fendinebbia"
           },
           {
             "clave": "975",
-            "valor": "Llantas aluminio 14\""
+            "valor": "Cerchi in lega 14\""
           }
         ]
       },
@@ -413,11 +413,11 @@
           },
           {
             "clave": "Condizioni meccaniche",
-            "valor": "Funcionamiento correcto"
+            "valor": "Funzionamento corretto"
           },
           {
             "clave": "Pronto a guidare",
-            "valor": "Sí"
+            "valor": "Sì"
           }
         ]
       }

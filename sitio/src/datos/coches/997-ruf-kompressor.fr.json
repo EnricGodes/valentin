@@ -33,7 +33,7 @@
         "acento": false
       },
       {
-        "clave": "Socle",
+        "clave": "Base",
         "valor": "997 Carrera 4S",
         "acento": false
       },
@@ -54,12 +54,12 @@
       },
       {
         "clave": "Intérieur",
-        "valor": "Piel · cuero marrón",
+        "valor": "Cuir · marron",
         "acento": false
       },
       {
         "clave": "Boîte de vitesses",
-        "valor": "Manual 6 vel.",
+        "valor": "Manuelle 6 vit.",
         "acento": false
       },
       {
@@ -138,7 +138,7 @@
       {
         "valor": "6",
         "animado": false,
-        "unidad": "vel",
+        "unidad": "rapports",
         "etiqueta": "Manuelle",
         "destacada": false
       }
@@ -161,7 +161,7 @@
     "etiqueta": "2011 · RUF Kit Kompressor R",
     "titulo": "Transformation complète<br/><strong>réalisée à Pfaffenhausen.</strong>",
     "ancla": "rufkit",
-    "precio": "55.113,42 € · Factura original RUF",
+    "precio": "55.113,42 € · Facture RUF d'origine",
     "categorias": [
       {
         "titulo": "Mécanique",
@@ -905,25 +905,25 @@
     "titulo": "Historique<br/><strong>entièrement<br/>documenté.</strong>",
     "hitos": [
       {
-        "anio": "2007 · Alemania",
+        "anio": "2007 · Allemagne",
         "titulo": "Livraison originale chez Porsche Zentrum Essen",
         "cuerpo": "Cette 911 Carrera 4S, génération 997, est livrée par <strong>Porsche Zentrum Essen</strong> en couleur <strong>Gris météore métallisé (LM7W)</strong> sur <strong>Intérieur en cuir marron foncé classique</strong>. Pays de première livraison : Allemagne.",
         "badge": "Document de livraison original"
       },
       {
-        "anio": "2011 · Pfaffenhausen, Alemania",
+        "anio": "2011 · Pfaffenhausen, Allemagne",
         "titulo": "Conversion RUF Kompressor R",
         "cuerpo": "Avec seulement <strong>12.234 km</strong>, le véhicule est envoyé chez <strong>RUF Automobile à Pfaffenhausen</strong> pour une conversion complète du Kompressor R. La transformation comprend le compresseur, le refroidisseur intermédiaire, les pneus, les freins, la suspension, l'échappement et le carrosserie RUF. La voiture conserve son <strong>VIN d'origine Porsche</strong>.",
         "badge": "Facture RUF · 55.113,42 €"
       },
       {
-        "anio": "2024 · España",
+        "anio": "2024 · Espagne",
         "titulo": "Rénovation complète chez Valentin Motors",
         "cuerpo": "Valentin Motors réalise une rénovation esthétique et mécanique de plus de <strong>30.000 €</strong> : démontage complet, repeinture <strong>vitrage en Irish Green</strong>, rénovation en profondeur de l'intérieur, gros contrôle technique et révision complète. Carrosserie entièrement vérifiée chez Valentin Motors.",
         "badge": "Documentation Valentin Motors · 30.000 €"
       },
       {
-        "anio": "Hoy · Disponible",
+        "anio": "Aujourd'hui · Disponible",
         "titulo": "Une pièce de collection prête à rouler",
         "cuerpo": "<strong>52.492 km</strong> au total. CT valable jusqu'en janvier 2027. Aucun accident. Numéros correspondants. entretien complet avec tampons des spécialistes <strong>Porsche et RUF</strong>. 3 propriétaires. Localisation : Espagne.",
         "badge": "200.000 €"
@@ -938,8 +938,8 @@
         "titulo": "Moteur",
         "filas": [
           {
-            "clave": "Tapez",
-            "valor": "Bóxer 6 cilindros"
+            "clave": "Type",
+            "valor": "Flat-six"
           },
           {
             "clave": "Cylindrée",
@@ -950,8 +950,8 @@
             "valor": "RUF Kompressor"
           },
           {
-            "clave": "refroidisseur intermédiaire",
-            "valor": "Sí"
+            "clave": "Intercooler",
+            "valor": "Oui"
           },
           {
             "clave": "Puissance",
@@ -963,7 +963,7 @@
           },
           {
             "clave": "Carburant",
-            "valor": "Gasolina"
+            "valor": "Essence"
           }
         ]
       },
@@ -972,15 +972,15 @@
         "filas": [
           {
             "clave": "Boîte de vitesses",
-            "valor": "Manual 6 vel."
+            "valor": "Manuelle 6 vit."
           },
           {
             "clave": "Traction",
-            "valor": "AWD total"
+            "valor": "Transmission intégrale"
           },
           {
-            "clave": "Adresse",
-            "valor": "Izquierda"
+            "clave": "Direction",
+            "valor": "Gauche"
           },
           {
             "clave": "Suspension",
@@ -988,7 +988,7 @@
           },
           {
             "clave": "Freins",
-            "valor": "Sistema RUF"
+            "valor": "Système RUF"
           },
           {
             "clave": "Pneus",
@@ -996,7 +996,7 @@
           },
           {
             "clave": "Direction assistée",
-            "valor": "Sí"
+            "valor": "Oui"
           }
         ]
       },
@@ -1021,7 +1021,7 @@
           },
           {
             "clave": "Intérieur",
-            "valor": "Cuero marrón"
+            "valor": "Cuir marron"
           },
           {
             "clave": "Sièges",
@@ -1029,7 +1029,7 @@
           },
           {
             "clave": "ITV",
-            "valor": "Enero 2027"
+            "valor": "Janvier 2027"
           }
         ]
       },
@@ -1038,7 +1038,7 @@
         "filas": [
           {
             "clave": "Numéros correspondants",
-            "valor": "Sí"
+            "valor": "Oui"
           },
           {
             "clave": "NIV d'origine",
@@ -1046,11 +1046,11 @@
           },
           {
             "clave": "Aucun accident",
-            "valor": "Sí"
+            "valor": "Oui"
           },
           {
             "clave": "Pays de livraison",
-            "valor": "Alemania"
+            "valor": "Allemagne"
           },
           {
             "clave": "Propriétaires",
@@ -1058,11 +1058,11 @@
           },
           {
             "clave": "Emplacement",
-            "valor": "España"
+            "valor": "Espagne"
           },
           {
             "clave": "Prêt à conduire",
-            "valor": "Sí"
+            "valor": "Oui"
           }
         ]
       },
@@ -1071,23 +1071,23 @@
         "filas": [
           {
             "clave": "ABS",
-            "valor": "Sí"
+            "valor": "Oui"
           },
           {
-            "clave": "Coussin gonflable",
-            "valor": "Sí"
+            "clave": "Airbag",
+            "valor": "Oui"
           },
           {
             "clave": "Climatisation",
-            "valor": "Sí"
+            "valor": "Oui"
           },
           {
             "clave": "Navigation",
-            "valor": "Sí"
+            "valor": "Oui"
           },
           {
             "clave": "Toit ouvrant",
-            "valor": "Sí"
+            "valor": "Oui"
           }
         ]
       },

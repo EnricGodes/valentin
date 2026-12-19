@@ -43,22 +43,22 @@
       },
       {
         "clave": "Motor",
-        "valor": "Bóxer 4 cil. · 1.582 cm³",
+        "valor": "Bòxer 4 cil. · 1.582 cm³",
         "acento": false
       },
       {
         "clave": "Potència",
-        "valor": "75 hp · 5.000 rpm",
+        "valor": "75 CV · 5.000 rpm",
         "acento": false
       },
       {
         "clave": "Transmissió",
-        "valor": "Manual 4 velocidades",
+        "valor": "Manual de 4 velocitats",
         "acento": false
       },
       {
         "clave": "Color",
-        "valor": "Plata · Interior negro",
+        "valor": "Plata · Interior negre",
         "acento": false
       },
       {
@@ -159,7 +159,7 @@
     "etiqueta": "Restauració completa · Carrosseria KAAN",
     "titulo": "Restauració integral<br/><strong>realitzada a Àustria.</strong>",
     "ancla": "restauracion",
-    "precio": "190.000 € · Garantía 12 meses",
+    "precio": "190.000 € · Garantia 12 mesos",
     "categorias": [
       {
         "titulo": "Carrosseria",
@@ -263,19 +263,19 @@
     "titulo": "Origen<br/><strong>documentat.<br/>Alemanya, 1960.</strong>",
     "hitos": [
       {
-        "anio": "1960 · Alemania",
+        "anio": "1960 · Alemanya",
         "titulo": "Fabricació i primera matriculació",
         "cuerpo": "Unitat fabricada a <strong>1960</strong> corresponent al xassís <strong>153.320</strong>. Destinada al mercat alemany i matriculada per primera vegada a Alemanya aquell mateix any.",
         "badge": "Xassís 153.320 · Mercat alemany"
       },
       {
-        "anio": "Restauración · Austria",
+        "anio": "Restauració · Àustria",
         "titulo": "Restauració completa amb carrosseria KAAN",
         "cuerpo": "Restauració integral del vehicle. La carrosseria ha estat realitzada pels austríacs de <strong>KAAN</strong>, referència a la restauració de clàssics Porsche. L'interior negre ha estat completament restaurat. Motor número <strong>800.350</strong>, corresponent a l'època encara que no l'original de fàbrica.",
         "badge": "Carrosseria KAAN · Restauració completa"
       },
       {
-        "anio": "Hoy · Madrid",
+        "anio": "Avui · Madrid",
         "titulo": "Disponible a Valentin Motors",
         "cuerpo": "<strong>100 km</strong> des de la restauració. Ubicació: Madrid. Garantia mecànica de <strong>motor i caixa de canvis, 12 mesos</strong>. Revisat i presentat per Valentin Motors.",
         "badge": "190.000 €"
@@ -291,7 +291,7 @@
         "filas": [
           {
             "clave": "Tipus",
-            "valor": "Bóxer 4 cilindros"
+            "valor": "Bòxer 4 cilindres"
           },
           {
             "clave": "Cilindrada",
@@ -299,11 +299,11 @@
           },
           {
             "clave": "Alimentació",
-            "valor": "Carburación"
+            "valor": "Carburació"
           },
           {
             "clave": "Potència",
-            "valor": "75 hp · 5.000 rpm"
+            "valor": "75 CV · 5.000 rpm"
           },
           {
             "clave": "Parell motor",
@@ -320,11 +320,11 @@
         "filas": [
           {
             "clave": "Caixa de canvis",
-            "valor": "Manual 4 velocidades"
+            "valor": "Manual de 4 velocitats"
           },
           {
             "clave": "Tracció",
-            "valor": "Trasera"
+            "valor": "Posterior"
           },
           {
             "clave": "Xassís",
@@ -345,7 +345,7 @@
           },
           {
             "clave": "Quilòmetres",
-            "valor": "100 km desde restauración"
+            "valor": "100 km des de la restauració"
           },
           {
             "clave": "Color exterior",
@@ -353,11 +353,11 @@
           },
           {
             "clave": "Interior",
-            "valor": "Negro restaurado"
+            "valor": "Negre restaurat"
           },
           {
             "clave": "Carrosseria per",
-            "valor": "KAAN (Austria)"
+            "valor": "KAAN (Àustria)"
           }
         ]
       },
@@ -373,16 +373,16 @@
             "valor": "Sí"
           },
           {
-            "clave": "Cobreix capota",
-            "valor": "Incluido"
+            "clave": "Cobretonneau",
+            "valor": "Inclòs"
           },
           {
             "clave": "Tonneau cover",
-            "valor": "Incluido"
+            "valor": "Inclòs"
           },
           {
             "clave": "Interior",
-            "valor": "Restaurado completamente"
+            "valor": "Restaurat completament"
           }
         ]
       },
@@ -391,15 +391,15 @@
         "filas": [
           {
             "clave": "Primera matric.",
-            "valor": "Alemania, 1960"
+            "valor": "Alemanya, 1960"
           },
           {
             "clave": "Mercat",
-            "valor": "Alemán"
+            "valor": "Alemany"
           },
           {
             "clave": "Llibre de servei",
-            "valor": "No dispone"
+            "valor": "No en disposa"
           },
           {
             "clave": "Ubicació",
@@ -416,11 +416,11 @@
           },
           {
             "clave": "Garantia",
-            "valor": "12 meses"
+            "valor": "12 mesos"
           },
           {
             "clave": "Garantia cobreix",
-            "valor": "Motor y caja de cambios"
+            "valor": "Motor i caixa de canvis"
           },
           {
             "clave": "A punt per conduir",
@@ -431,7 +431,7 @@
     ]
   },
   "opinion": {
-    "etiqueta": "L'opinió de Jordi",
+    "etiqueta": "L'opinió d'en Jordi",
     "titulo": "La visió<br/><strong>de l'expert.</strong>",
     "foto": "/img/ruf/jordi.jpg",
     "fotoAncho": 800,
@@ -454,7 +454,7 @@
       "Mecànica bòxer d'època, carburació i canvi manual",
       "Garantia mecànica de 12 mesos inclosa"
     ],
-    "contrasTitulo": "A considerar",
+    "contrasTitulo": "A tenir en compte",
     "contras": [
       "Motor número 800.350: d'època però no l'original de fàbrica, documentat amb precisió"
     ]

@@ -38,17 +38,17 @@
       },
       {
         "clave": "Production",
-        "valor": "27.06.2013 · Modelo 2014",
+        "valor": "27.06.2013 · 2014 model year",
         "acento": false
       },
       {
         "clave": "Engine",
-        "valor": "Bóxer 3,8 L · 400 CV",
+        "valor": "Flat-six 3.8 L · 400 hp",
         "acento": false
       },
       {
         "clave": "Transmission",
-        "valor": "Manual de 7 velocidades",
+        "valor": "7-speed manual",
         "acento": false
       },
       {
@@ -57,23 +57,23 @@
         "acento": false
       },
       {
-        "clave": "Exterior color",
+        "clave": "Exterior colour",
         "valor": "Agate Grey · M7S",
         "acento": false
       },
       {
-        "clave": "Tires",
+        "clave": "Tyres",
         "valor": "Carrera Classic II 20\"",
         "acento": false
       },
       {
         "clave": "History",
-        "valor": "Libro de servicio completo",
+        "valor": "Full service history",
         "acento": false
       },
       {
         "clave": "Warranty",
-        "valor": "12 meses",
+        "valor": "12 months",
         "acento": false
       },
       {
@@ -131,8 +131,8 @@
       {
         "valor": "7",
         "animado": false,
-        "unidad": "vel",
-        "etiqueta": "manual shift",
+        "unidad": "gears",
+        "etiqueta": "Manual gearbox",
         "destacada": true
       },
       {
@@ -174,7 +174,7 @@
     "etiqueta": "Documented factory options",
     "titulo": "A configuration<br/><strong>designed for driving.</strong>",
     "ancla": "restauracion",
-    "precio": "89.900 € · Libro de servicio completo",
+    "precio": "89.900 € · Full service history",
     "categorias": [
       {
         "titulo": "Drivetrain",
@@ -269,19 +269,19 @@
     "titulo": "122.000 km.<br/><strong>Service book<br/>complete.</strong>",
     "hitos": [
       {
-        "anio": "27.06.2013 · Producción",
+        "anio": "27.06.2013 · Production",
         "titulo": "Manufactured as model 2014",
         "cuerpo": "Unit produced on <strong>27 June 2013</strong> and marketed as model <strong>2014</strong>, with chassis number <strong>WP0ZZZ99ZES145561</strong> and configuration Carrera S Convertible of the 991.1 generation.",
         "badge": "991320 · A103 · G9100"
       },
       {
-        "anio": "Historial · Mantenimiento",
+        "anio": "History · Maintenance",
         "titulo": "Complete service book",
         "cuerpo": "The unit has a <strong>complete service book</strong>, an essential element to contextualize its journey and the servicing carried out over time. Mileage: <strong>122.000 km</strong>.",
         "badge": "122.000 km"
       },
       {
-        "anio": "Garantía · 12 meses",
+        "anio": "Warranty · 12 months",
         "titulo": "12 months of warranty",
         "cuerpo": "The unit is offered with <strong>12 months of warranty</strong>, in accordance with the applicable contractual conditions. Coverage subject to the terms, limits, exclusions and conditions included in the warranty.",
         "badge": "89.900 €"
@@ -312,7 +312,7 @@
             "valor": "27.06.2013"
           },
           {
-            "clave": "chassis number",
+            "clave": "Chassis number",
             "valor": "WP0ZZZ99ZES145561"
           },
           {
@@ -326,7 +326,7 @@
         "filas": [
           {
             "clave": "Engine",
-            "valor": "Bóxer atmosférico 3,8 L"
+            "valor": "Naturally aspirated flat-six, 3.8 L"
           },
           {
             "clave": "Power",
@@ -341,7 +341,7 @@
             "valor": "7"
           },
           {
-            "clave": "engine code",
+            "clave": "Engine code",
             "valor": "A103"
           },
           {
@@ -354,7 +354,7 @@
           },
           {
             "clave": "Differential",
-            "valor": "Bloqueo al 40 %"
+            "valor": "40 % locking"
           }
         ]
       },
@@ -366,7 +366,7 @@
             "valor": "122.000 km"
           },
           {
-            "clave": "Exterior color",
+            "clave": "Exterior colour",
             "valor": "Agate Grey"
           },
           {
@@ -375,14 +375,14 @@
           },
           {
             "clave": "Interior",
-            "valor": "Negro"
+            "valor": "Black"
           },
           {
             "clave": "Seats",
-            "valor": "Deportivos Plus, 4 vías"
+            "valor": "Sports Seats Plus, 4-way"
           },
           {
-            "clave": "Tires",
+            "clave": "Tyres",
             "valor": "Carrera Classic II 20\""
           }
         ]
@@ -392,22 +392,22 @@
         "filas": [
           {
             "clave": "Heating",
-            "valor": "Asientos delanteros"
+            "valor": "Front seats"
           },
           {
             "clave": "Lighting",
-            "valor": "Xenón con lavafaros"
+            "valor": "Xenon with headlight washers"
           },
           {
             "clave": "Sound",
-            "valor": "Paquete BOSE"
+            "valor": "BOSE package"
           },
           {
             "clave": "Seat combination",
             "valor": "GDC"
           },
           {
-            "clave": "Mat code",
+            "clave": "Upholstery code",
             "valor": "A75"
           }
         ]
@@ -417,11 +417,11 @@
         "filas": [
           {
             "clave": "History",
-            "valor": "Libro de servicio completo"
+            "valor": "Full service history"
           },
           {
             "clave": "Warranty",
-            "valor": "12 meses"
+            "valor": "12 months"
           }
         ]
       },
@@ -434,11 +434,11 @@
           },
           {
             "clave": "Warranty",
-            "valor": "12 meses"
+            "valor": "12 months"
           },
           {
             "clave": "Ready to drive",
-            "valor": "Sí"
+            "valor": "Yes"
           }
         ]
       }

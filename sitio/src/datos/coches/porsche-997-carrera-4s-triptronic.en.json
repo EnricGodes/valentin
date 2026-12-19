@@ -42,13 +42,13 @@
         "acento": false
       },
       {
-        "clave": "engine code",
+        "clave": "Engine code",
         "valor": "9701",
         "acento": false
       },
       {
         "clave": "Engine",
-        "valor": "Bóxer 6 cil. · 3,8 L",
+        "valor": "Flat-six · 3.8 L",
         "acento": false
       },
       {
@@ -62,8 +62,8 @@
         "acento": false
       },
       {
-        "clave": "Color",
-        "valor": "Negro Z4",
+        "clave": "Colour",
+        "valor": "Black Z4",
         "acento": false
       },
       {
@@ -73,7 +73,7 @@
       },
       {
         "clave": "Bore Scoring",
-        "valor": "Chequeo negativo",
+        "valor": "Negative check",
         "acento": false
       },
       {
@@ -170,10 +170,10 @@
     ]
   },
   "kit": {
-    "etiqueta": "trust block",
+    "etiqueta": "Peace of mind",
     "titulo": "Bore Scoring.<br/><strong>Negative check.</strong>",
     "ancla": "restauracion",
-    "precio": "Conocido por Valentin Motors",
+    "precio": "Known to Valentin Motors",
     "categorias": [
       {
         "titulo": "Bore Scoring",
@@ -269,13 +269,13 @@
         "badge": "997.1 Carrera 4S Tiptronic"
       },
       {
-        "anio": "Historial conocido",
+        "anio": "Known history",
         "titulo": "Long history of servicing at Valentin Motors",
         "cuerpo": "The unit is <strong>known by Valentin Motors</strong>, with a long history of servicing that provides context about its evolution and allows the car to be presented with greater knowledge of its condition.",
         "badge": "Known vehicle"
       },
       {
-        "anio": "Hoy",
+        "anio": "Today",
         "titulo": "Available at Valentin Motors",
         "cuerpo": "<strong>122.000 km</strong>. Check of <strong>Bore Scoring negative</strong> and <strong>12 months of warranty</strong> on engine and gearbox, according to the applicable contractual conditions.",
         "badge": "54.000 €"
@@ -291,23 +291,23 @@
         "filas": [
           {
             "clave": "Type",
-            "valor": "Bóxer atmosférico 6 cil."
+            "valor": "Naturally aspirated flat-six"
           },
           {
             "clave": "Displacement",
-            "valor": "3,8 litros"
+            "valor": "3.8 litres"
           },
           {
             "clave": "Power",
             "valor": "355 hp"
           },
           {
-            "clave": "engine code",
+            "clave": "Engine code",
             "valor": "9701"
           },
           {
             "clave": "Bore Scoring",
-            "valor": "Chequeo negativo"
+            "valor": "Negative check"
           }
         ]
       },
@@ -320,19 +320,19 @@
           },
           {
             "clave": "Traction",
-            "valor": "Integral"
+            "valor": "All-wheel drive"
           },
           {
             "clave": "Suspension",
             "valor": "PASM"
           },
           {
-            "clave": "Tires",
+            "clave": "Tyres",
             "valor": "Carrera S 19\""
           },
           {
-            "clave": "electric roof",
-            "valor": "No equipado"
+            "clave": "Electric roof",
+            "valor": "Not fitted"
           }
         ]
       },
@@ -348,12 +348,12 @@
             "valor": "04/2007"
           },
           {
-            "clave": "Kilometers",
+            "clave": "Mileage",
             "valor": "122.000 km"
           },
           {
-            "clave": "Exterior color",
-            "valor": "Negro Z4"
+            "clave": "Exterior colour",
+            "valor": "Black Z4"
           },
           {
             "clave": "Multimedia",
@@ -366,15 +366,15 @@
         "filas": [
           {
             "clave": "023",
-            "valor": "Aros de relojes en plata"
+            "valor": "Silver gauge surrounds"
           },
           {
             "clave": "249",
-            "valor": "Transmisión Tiptronic"
+            "valor": "Tiptronic transmission"
           },
           {
             "clave": "403",
-            "valor": "Llantas Carrera S 19\""
+            "valor": "Carrera S 19\" wheels"
           },
           {
             "clave": "475",
@@ -382,7 +382,7 @@
           },
           {
             "clave": "652",
-            "valor": "Sin techo eléctrico"
+            "valor": "No electric sunroof"
           },
           {
             "clave": "670",
@@ -394,12 +394,12 @@
         "titulo": "History",
         "filas": [
           {
-            "clave": "Tracking",
-            "valor": "Conocido por Valentin Motors"
+            "clave": "Service history",
+            "valor": "Known to Valentin Motors"
           },
           {
             "clave": "Servicing",
-            "valor": "Largo historial"
+            "valor": "Long history"
           }
         ]
       },
@@ -412,11 +412,11 @@
           },
           {
             "clave": "Warranty",
-            "valor": "12 meses"
+            "valor": "12 months"
           },
           {
             "clave": "Warranty covers",
-            "valor": "Motor y caja de cambios"
+            "valor": "Engine and gearbox"
           }
         ]
       }

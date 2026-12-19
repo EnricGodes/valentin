@@ -43,22 +43,22 @@
       },
       {
         "clave": "Moteur",
-        "valor": "Bóxer 6 cil. · 3,8 L",
+        "valor": "Flat-six · 3,8 L",
         "acento": false
       },
       {
         "clave": "Puissance",
-        "valor": "355 hp",
+        "valor": "355 ch",
         "acento": false
       },
       {
         "clave": "Transmission",
-        "valor": "Manual 6 velocidades",
+        "valor": "Manuelle 6 vitesses",
         "acento": false
       },
       {
         "clave": "Couleur",
-        "valor": "Negro · Interior piel negra",
+        "valor": "Noir · Intérieur cuir noir",
         "acento": false
       },
       {
@@ -135,7 +135,7 @@
       {
         "valor": "6",
         "animado": false,
-        "unidad": "vel",
+        "unidad": "rapports",
         "etiqueta": "Manuelle",
         "destacada": false
       },
@@ -160,10 +160,10 @@
     ]
   },
   "kit": {
-    "etiqueta": "bloc de confiance",
+    "etiqueta": "Sérénité",
     "titulo": "Bore Scoring.<br/><strong>Vérification négative.</strong>",
     "ancla": "restauracion",
-    "precio": "Seguimiento en Valentin Motors desde 2022",
+    "precio": "Suivi chez Valentin Motors depuis 2022",
     "categorias": [
       {
         "titulo": "Bore Scoring",
@@ -266,13 +266,13 @@
         "badge": "997.1 Carrera 4S"
       },
       {
-        "anio": "Desde 2022",
+        "anio": "Depuis 2022",
         "titulo": "Suivi chez Valentin Motors",
         "cuerpo": "L'unité a une <strong>longue histoire chez Valentin Motors depuis 2022</strong>, ce qui nous permet de connaître son évolution, son entretien et son état actuel au-delà d'une inspection spécifique.",
         "badge": "Suivi depuis 2022"
       },
       {
-        "anio": "Hoy",
+        "anio": "Aujourd'hui",
         "titulo": "Disponible chez Valentin Motors",
         "cuerpo": "<strong>93.000 km</strong>, très bien entretenu et sans travaux à prévoir. Vérification <strong>Bore Scoring</strong> négative.",
         "badge": "64.000 €"
@@ -287,24 +287,24 @@
         "titulo": "Moteur",
         "filas": [
           {
-            "clave": "Tapez",
-            "valor": "Bóxer atmosférico 6 cil."
+            "clave": "Type",
+            "valor": "Flat-six atmosphérique"
           },
           {
             "clave": "Cylindrée",
-            "valor": "3,8 litros"
+            "valor": "3,8 litres"
           },
           {
             "clave": "Puissance",
-            "valor": "355 hp"
+            "valor": "355 ch"
           },
           {
-            "clave": "S'échapper",
-            "valor": "Sistema deportivo XLF"
+            "clave": "Échappement",
+            "valor": "Système sport XLF"
           },
           {
             "clave": "Bore Scoring",
-            "valor": "Chequeo negativo"
+            "valor": "Contrôle négatif"
           }
         ]
       },
@@ -313,11 +313,11 @@
         "filas": [
           {
             "clave": "Boîte de vitesses",
-            "valor": "Manual 6 velocidades"
+            "valor": "Manuelle 6 vitesses"
           },
           {
             "clave": "Traction",
-            "valor": "Integral"
+            "valor": "Intégrale"
           },
           {
             "clave": "Suspension",
@@ -350,11 +350,11 @@
           },
           {
             "clave": "Couleur extérieure",
-            "valor": "Negro"
+            "valor": "Noir"
           },
           {
             "clave": "Intérieur",
-            "valor": "Piel negra"
+            "valor": "Cuir noir"
           }
         ]
       },
@@ -367,11 +367,11 @@
           },
           {
             "clave": "601",
-            "valor": "Faros de xenón"
+            "valor": "Phares au xénon"
           },
           {
             "clave": "375 / 376",
-            "valor": "Asientos Sport"
+            "valor": "Sièges Sport"
           },
           {
             "clave": "475 / 476",
@@ -379,7 +379,7 @@
           },
           {
             "clave": "XRR",
-            "valor": "Llantas Sport 19\""
+            "valor": "Jantes Sport 19\""
           }
         ]
       },
@@ -388,15 +388,15 @@
         "filas": [
           {
             "clave": "Suivi",
-            "valor": "Valentin Motors desde 2022"
+            "valor": "Valentin Motors depuis 2022"
           },
           {
             "clave": "État mécanique",
-            "valor": "Muy bien mantenido"
+            "valor": "Très bien entretenu"
           },
           {
             "clave": "Travaux en attente",
-            "valor": "Ninguno"
+            "valor": "Aucun"
           }
         ]
       },
@@ -413,7 +413,7 @@
           },
           {
             "clave": "Prêt à conduire",
-            "valor": "Sí"
+            "valor": "Oui"
           }
         ]
       }

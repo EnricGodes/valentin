@@ -43,22 +43,22 @@
       },
       {
         "clave": "Moteur",
-        "valor": "Bóxer 4 cil. · 1.582 cm³",
+        "valor": "Boxer 4 cyl. · 1.582 cm³",
         "acento": false
       },
       {
         "clave": "Puissance",
-        "valor": "75 hp · 5.000 rpm",
+        "valor": "75 ch · 5.000 tr/min",
         "acento": false
       },
       {
         "clave": "Transmission",
-        "valor": "Manual 4 velocidades",
+        "valor": "Manuelle 4 vitesses",
         "acento": false
       },
       {
         "clave": "Couleur",
-        "valor": "Plata · Interior negro",
+        "valor": "Argent · Intérieur noir",
         "acento": false
       },
       {
@@ -137,7 +137,7 @@
       {
         "valor": "4",
         "animado": false,
-        "unidad": "vel",
+        "unidad": "rapports",
         "etiqueta": "Manuelle",
         "destacada": false
       }
@@ -159,7 +159,7 @@
     "etiqueta": "Restauration terminée · Carrosserie KAAN",
     "titulo": "Restauration<br/><strong>réalisée en Autriche.</strong>",
     "ancla": "restauracion",
-    "precio": "190.000 € · Garantía 12 meses",
+    "precio": "190.000 € · Garantie 12 mois",
     "categorias": [
       {
         "titulo": "Carrosserie",
@@ -263,19 +263,19 @@
     "titulo": "Origine<br/><strong>documentée.<br/>Allemagne, 1960.</strong>",
     "hitos": [
       {
-        "anio": "1960 · Alemania",
+        "anio": "1960 · Allemagne",
         "titulo": "Fabrication et premier immatriculation",
         "cuerpo": "Unité fabriquée en <strong>1960</strong> correspondant au châssis <strong>153.320</strong>. Destinée au marché allemand et immatriculée pour la première fois en Allemagne la même année.",
         "badge": "Châssis 153.320 · Marché allemand"
       },
       {
-        "anio": "Restauración · Austria",
+        "anio": "Restauration · Autriche",
         "titulo": "Restauration complète avec carrosserie KAAN",
         "cuerpo": "Restauration du véhicule. La carrosserie a été réalisée par les Autrichiens de <strong>KAAN</strong>, une référence dans la restauration des Porsche classiques. L'intérieur noir a été entièrement restauré. Numéro de moteur <strong>800.350</strong>, correspondant à l'époque bien qu'il ne s'agisse pas de l'original d'usine.",
         "badge": "Carrosserie KAAN · Restauration terminée"
       },
       {
-        "anio": "Hoy · Madrid",
+        "anio": "Aujourd'hui · Madrid",
         "titulo": "Disponible chez Valentin Motors",
         "cuerpo": "<strong>100 km</strong> depuis la restauration. Localisation : Madrid. Garantie mécanique du <strong>moteur et boîte de vitesses, 12 mois</strong>. Révisé et présenté par Valentin Motors.",
         "badge": "190.000 €"
@@ -290,20 +290,20 @@
         "titulo": "Moteur",
         "filas": [
           {
-            "clave": "Tapez",
-            "valor": "Bóxer 4 cilindros"
+            "clave": "Type",
+            "valor": "Boxer 4 cylindres"
           },
           {
             "clave": "Cylindrée",
             "valor": "1.582 cm³"
           },
           {
-            "clave": "Nourriture",
-            "valor": "Carburación"
+            "clave": "Alimentation",
+            "valor": "Carburateurs"
           },
           {
             "clave": "Puissance",
-            "valor": "75 hp · 5.000 rpm"
+            "valor": "75 ch · 5.000 tr/min"
           },
           {
             "clave": "Couple",
@@ -320,18 +320,18 @@
         "filas": [
           {
             "clave": "Boîte de vitesses",
-            "valor": "Manual 4 velocidades"
+            "valor": "Manuelle 4 vitesses"
           },
           {
             "clave": "Traction",
-            "valor": "Trasera"
+            "valor": "Propulsion"
           },
           {
             "clave": "Châssis",
             "valor": "153.320"
           },
           {
-            "clave": "Tapez carrosserie",
+            "clave": "Type de carrosserie",
             "valor": "Cabriolet"
           }
         ]
@@ -345,19 +345,19 @@
           },
           {
             "clave": "Kilomètres",
-            "valor": "100 km desde restauración"
+            "valor": "100 km depuis la restauration"
           },
           {
             "clave": "Couleur extérieure",
-            "valor": "Plata"
+            "valor": "Argent"
           },
           {
             "clave": "Intérieur",
-            "valor": "Negro restaurado"
+            "valor": "Noir restauré"
           },
           {
             "clave": "Carrosserie par",
-            "valor": "KAAN (Austria)"
+            "valor": "KAAN (Autriche)"
           }
         ]
       },
@@ -366,23 +366,23 @@
         "filas": [
           {
             "clave": "Restauration",
-            "valor": "Completa"
+            "valor": "Complète"
           },
           {
             "clave": "Carrosserie KAAN",
-            "valor": "Sí"
+            "valor": "Oui"
           },
           {
-            "clave": "Couverture de capot",
-            "valor": "Incluido"
+            "clave": "Couvre-tonneau",
+            "valor": "Inclus"
           },
           {
-            "clave": "Couvre-caisse",
-            "valor": "Incluido"
+            "clave": "Couvre-tonneau",
+            "valor": "Inclus"
           },
           {
             "clave": "Intérieur",
-            "valor": "Restaurado completamente"
+            "valor": "Entièrement restauré"
           }
         ]
       },
@@ -390,16 +390,16 @@
         "titulo": "Origine",
         "filas": [
           {
-            "clave": "Première matrice",
-            "valor": "Alemania, 1960"
+            "clave": "Première immat.",
+            "valor": "Allemagne, 1960"
           },
           {
             "clave": "Marché",
-            "valor": "Alemán"
+            "valor": "Allemand"
           },
           {
             "clave": "Carnet d'entretien",
-            "valor": "No dispone"
+            "valor": "Non équipé"
           },
           {
             "clave": "Emplacement",
@@ -416,15 +416,15 @@
           },
           {
             "clave": "Garantie",
-            "valor": "12 meses"
+            "valor": "12 mois"
           },
           {
-            "clave": "La Garantie couvre",
-            "valor": "Motor y caja de cambios"
+            "clave": "La garantie couvre",
+            "valor": "Moteur et boîte de vitesses"
           },
           {
             "clave": "Prêt à conduire",
-            "valor": "Sí"
+            "valor": "Oui"
           }
         ]
       }

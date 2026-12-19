@@ -43,12 +43,12 @@
       },
       {
         "clave": "Motor",
-        "valor": "Bóxer trasero · 2,2 litros",
+        "valor": "Bòxer posterior · 2,2 litres",
         "acento": false
       },
       {
         "clave": "Transmissió",
-        "valor": "Manual de 5 velocidades",
+        "valor": "Manual de 5 velocitats",
         "acento": false
       },
       {
@@ -58,12 +58,12 @@
       },
       {
         "clave": "Color",
-        "valor": "Tangerine 2310 · Interior negro",
+        "valor": "Tangerine 2310 · Interior negre",
         "acento": false
       },
       {
         "clave": "Estat",
-        "valor": "Estadio 2",
+        "valor": "Stage 2",
         "acento": false
       },
       {
@@ -164,7 +164,7 @@
     "etiqueta": "Restauració per apartats · 2014, 2015 i 2021",
     "titulo": "Cronologia<br/><strong>de restauració documentada.</strong>",
     "ancla": "restauracion",
-    "precio": "94.000 € · Estadio 2",
+    "precio": "94.000 € · Stage 2",
     "categorias": [
       {
         "titulo": "Carrosseria · 2014",
@@ -268,19 +268,19 @@
     "titulo": "Restauració<br/><strong>documentada.<br/>2014, 2015 i 2021.</strong>",
     "hitos": [
       {
-        "anio": "2014 · Carrocería y pintura",
+        "anio": "2014 · Carrosseria i pintura",
         "titulo": "Restauració completa de la carrosseria",
         "cuerpo": "La unitat va rebre una intervenció integral a l'apartat exterior, incloent carrosseria i pintura en color <strong>Tangerine, codi 2310</strong>.",
         "badge": "Carrosseria i pintura"
       },
       {
-        "anio": "2015 · Motor y caja de cambios",
+        "anio": "2015 · Motor i caixa de canvis",
         "titulo": "Restauració del motor i de la caixa de canvis",
         "cuerpo": "La mecànica principal va ser restaurada l'any següent de la carrosseria. Segons la informació facilitada, el funcionament actual és correcte. Caixa manual de <strong>5 velocitats, tipus 911/01</strong>.",
         "badge": "Motor i caixa restaurats"
       },
       {
-        "anio": "2021 · Sistema de frenos",
+        "anio": "2021 · Sistema de frens",
         "titulo": "Restauració del sistema de frens",
         "cuerpo": "La intervenció més recent documentada correspon al conjunt de frenada. La unitat se situa actualment en un <strong>estadi 2</strong> de conservació, amb alguns punts concrets susceptibles de millora.",
         "badge": "94.000 €"
@@ -296,15 +296,15 @@
         "filas": [
           {
             "clave": "Tipus",
-            "valor": "Bóxer trasero"
+            "valor": "Bòxer posterior"
           },
           {
             "clave": "Cilindrada",
-            "valor": "2,2 litros"
+            "valor": "2,2 litres"
           },
           {
             "clave": "Refrigeració",
-            "valor": "Por aire"
+            "valor": "Per aire"
           },
           {
             "clave": "Restauració motor",
@@ -317,7 +317,7 @@
         "filas": [
           {
             "clave": "Caixa de canvis",
-            "valor": "Manual 5 velocidades"
+            "valor": "Manual de 5 velocitats"
           },
           {
             "clave": "Tipus de caixa",
@@ -350,11 +350,11 @@
           },
           {
             "clave": "Interior",
-            "valor": "Negro restaurado"
+            "valor": "Negre restaurat"
           },
           {
-            "clave": "Llandes",
-            "valor": "Aluminio 5½ × 14\""
+            "clave": "Llantes",
+            "valor": "Alumini 5½ × 14\""
           }
         ]
       },
@@ -375,11 +375,11 @@
           },
           {
             "clave": "Estat indicat",
-            "valor": "Estadio 2"
+            "valor": "Stage 2"
           },
           {
             "clave": "Interior",
-            "valor": "Restaurado"
+            "valor": "Restaurat"
           }
         ]
       },
@@ -388,7 +388,7 @@
         "filas": [
           {
             "clave": "405",
-            "valor": "Estabilizadora del. y tras."
+            "valor": "Estabilitzadores dav. i post."
           },
           {
             "clave": "452 / 470",
@@ -396,11 +396,11 @@
           },
           {
             "clave": "568 / 571",
-            "valor": "Cristales tintados / antiniebla"
+            "valor": "Vidres tintats / antiboira"
           },
           {
             "clave": "975",
-            "valor": "Llantas aluminio 14\""
+            "valor": "Llantes d'alumini 14\""
           }
         ]
       },
@@ -413,7 +413,7 @@
           },
           {
             "clave": "Estat mecànic",
-            "valor": "Funcionamiento correcto"
+            "valor": "Funcionament correcte"
           },
           {
             "clave": "A punt per conduir",
@@ -424,7 +424,7 @@
     ]
   },
   "opinion": {
-    "etiqueta": "L'opinió de Jordi",
+    "etiqueta": "L'opinió d'en Jordi",
     "titulo": "La visió<br/><strong>de l'expert.</strong>",
     "foto": "/img/ruf/jordi.jpg",
     "fotoAncho": 800,
@@ -447,7 +447,7 @@
       "Estabilitzadores davantera i posterior de fàbrica",
       "Mecànica bòxer posterior d'època, sense filtres"
     ],
-    "contrasTitulo": "A considerar",
+    "contrasTitulo": "A tenir en compte",
     "contras": [
       "Unitat en estadi 2, amb alguns punts concrets de millora",
       "Denominació d'any (1970/1971) i quilometratge a verificar abans de la visita"

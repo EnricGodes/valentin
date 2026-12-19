@@ -43,22 +43,22 @@
       },
       {
         "clave": "Motore",
-        "valor": "Bóxer 4 cil. · 1.582 cm³",
+        "valor": "Boxer 4 cil. · 1.582 cm³",
         "acento": false
       },
       {
         "clave": "Potenza",
-        "valor": "75 hp · 5.000 rpm",
+        "valor": "75 CV · 5.000 giri/min",
         "acento": false
       },
       {
         "clave": "Trasmissione",
-        "valor": "Manual 4 velocidades",
+        "valor": "Manuale a 4 marce",
         "acento": false
       },
       {
         "clave": "Colore",
-        "valor": "Plata · Interior negro",
+        "valor": "Argento · Interni neri",
         "acento": false
       },
       {
@@ -137,7 +137,7 @@
       {
         "valor": "4",
         "animado": false,
-        "unidad": "vel",
+        "unidad": "marce",
         "etiqueta": "Manuale",
         "destacada": false
       }
@@ -159,7 +159,7 @@
     "etiqueta": "Restauro completo · Carrozzeria KAAN",
     "titulo": "Restauro<br/><strong>eseguito in Austria.</strong>",
     "ancla": "restauracion",
-    "precio": "190.000 € · Garantía 12 meses",
+    "precio": "190.000 € · Garanzia 12 mesi",
     "categorias": [
       {
         "titulo": "Carrozzeria",
@@ -263,19 +263,19 @@
     "titulo": "Provenienza<br/><strong>documentata.<br/>Germania, 1960.</strong>",
     "hitos": [
       {
-        "anio": "1960 · Alemania",
+        "anio": "1960 · Germania",
         "titulo": "Produzione e prima immatricolazione",
         "cuerpo": "Unità prodotta nel <strong>1960</strong> corrispondente al telaio <strong>153.320</strong>. Destinata al mercato tedesco e immatricolata per la prima volta in Germania nello stesso anno.",
         "badge": "Telaio 153.320 · Mercato tedesco"
       },
       {
-        "anio": "Restauración · Austria",
+        "anio": "Restauro · Austria",
         "titulo": "Restauro completo di carrozzeria KAAN",
         "cuerpo": "Restauro del veicolo. La carrozzeria è stata realizzata dagli austriaci della <strong>KAAN</strong>, un riferimento nel restauro della classica Porsche. Gli interni neri sono stati completamente restaurati. Numero motore <strong>800.350</strong>, corrispondente all'epoca anche se non originale di fabbrica.",
         "badge": "Carrozzeria KAAN · Restauro completo"
       },
       {
-        "anio": "Hoy · Madrid",
+        "anio": "Oggi · Madrid",
         "titulo": "Disponibile presso Valentin Motors",
         "cuerpo": "<strong>100 km</strong> dal restauro. Luogo: Madrid. Garanzia meccanica del <strong>motore e cambio, 12 mesi</strong>. Rivisto e presentato da Valentin Motors.",
         "badge": "190.000 €"
@@ -290,20 +290,20 @@
         "titulo": "Motore",
         "filas": [
           {
-            "clave": "Digitare",
-            "valor": "Bóxer 4 cilindros"
+            "clave": "Tipo",
+            "valor": "Boxer 4 cilindri"
           },
           {
             "clave": "Cilindrata",
             "valor": "1.582 cm³"
           },
           {
-            "clave": "Cibo",
-            "valor": "Carburación"
+            "clave": "Alimentazione",
+            "valor": "Carburatori"
           },
           {
             "clave": "Potenza",
-            "valor": "75 hp · 5.000 rpm"
+            "valor": "75 CV · 5.000 giri/min"
           },
           {
             "clave": "Coppia",
@@ -320,18 +320,18 @@
         "filas": [
           {
             "clave": "Cambio",
-            "valor": "Manual 4 velocidades"
+            "valor": "Manuale a 4 marce"
           },
           {
             "clave": "Trazione",
-            "valor": "Trasera"
+            "valor": "Posteriore"
           },
           {
             "clave": "Telaio",
             "valor": "153.320"
           },
           {
-            "clave": "Digita carrozzeria",
+            "clave": "Tipo di carrozzeria",
             "valor": "Cabriolet"
           }
         ]
@@ -345,15 +345,15 @@
           },
           {
             "clave": "Chilometri",
-            "valor": "100 km desde restauración"
+            "valor": "100 km dal restauro"
           },
           {
             "clave": "Colore esterno",
-            "valor": "Plata"
+            "valor": "Argento"
           },
           {
             "clave": "Interno",
-            "valor": "Negro restaurado"
+            "valor": "Nero restaurato"
           },
           {
             "clave": "Carrozzeria di",
@@ -370,19 +370,19 @@
           },
           {
             "clave": "Carrozzeria KAAN",
-            "valor": "Sí"
+            "valor": "Sì"
           },
           {
-            "clave": "Copertura del cofano",
-            "valor": "Incluido"
+            "clave": "Copritonneau",
+            "valor": "Incluso"
           },
           {
-            "clave": "Copertura del tonneau",
-            "valor": "Incluido"
+            "clave": "Copritonneau",
+            "valor": "Incluso"
           },
           {
             "clave": "Interno",
-            "valor": "Restaurado completamente"
+            "valor": "Completamente restaurato"
           }
         ]
       },
@@ -390,16 +390,16 @@
         "titulo": "Origine",
         "filas": [
           {
-            "clave": "Prima matricola",
-            "valor": "Alemania, 1960"
+            "clave": "Prima immatr.",
+            "valor": "Germania, 1960"
           },
           {
             "clave": "Mercato",
-            "valor": "Alemán"
+            "valor": "Tedesco"
           },
           {
-            "clave": "Libro di servizio",
-            "valor": "No dispone"
+            "clave": "Libretto di servizio",
+            "valor": "Assente"
           },
           {
             "clave": "Posizione",
@@ -416,15 +416,15 @@
           },
           {
             "clave": "Garanzia",
-            "valor": "12 meses"
+            "valor": "12 mesi"
           },
           {
-            "clave": "Coperture Garanzia",
-            "valor": "Motor y caja de cambios"
+            "clave": "La garanzia copre",
+            "valor": "Motore e cambio"
           },
           {
             "clave": "Pronto a guidare",
-            "valor": "Sí"
+            "valor": "Sì"
           }
         ]
       }

@@ -43,7 +43,7 @@
       },
       {
         "clave": "Engine",
-        "valor": "Bóxer 6 cil. · 3.400 cm³",
+        "valor": "Flat-six · 3.400 cm³",
         "acento": false
       },
       {
@@ -58,7 +58,7 @@
       },
       {
         "clave": "Colour",
-        "valor": "Amarillo P3 · Interior negro",
+        "valor": "Yellow P3 · Black interior",
         "acento": false
       },
       {
@@ -229,13 +229,13 @@
         "badge": "Spanish market · GTS specification"
       },
       {
-        "anio": "13.329 km y 23.249 km · Centro Porsche",
+        "anio": "13.329 km and 23.249 km · Porsche Centre",
         "titulo": "First services at Porsche Centre",
         "cuerpo": "The car completes its first two services at a <strong>Porsche Centre</strong>, with the maintenance book correctly stamped on both occasions.",
         "badge": "Official Porsche Centre"
       },
       {
-        "anio": "39.901 km · Centro Porsche",
+        "anio": "39.901 km · Porsche Centre",
         "titulo": "Third service at Porsche Centre",
         "cuerpo": "Third documented service at a <strong>Porsche Centre</strong>. Complete history with official stamp.",
         "badge": "Official Porsche Centre"
@@ -257,7 +257,7 @@
         "filas": [
           {
             "clave": "Type",
-            "valor": "Bóxer 6 cilindros"
+            "valor": "Flat-six"
           },
           {
             "clave": "Displacement",
@@ -265,11 +265,11 @@
           },
           {
             "clave": "Fuel system",
-            "valor": "Inyección directa"
+            "valor": "Direct injection"
           },
           {
             "clave": "Forced induction",
-            "valor": "Atmosférico"
+            "valor": "Naturally aspirated"
           },
           {
             "clave": "Power",
@@ -277,7 +277,7 @@
           },
           {
             "clave": "Position",
-            "valor": "Central"
+            "valor": "Mid-mounted"
           }
         ]
       },
@@ -290,15 +290,15 @@
           },
           {
             "clave": "Drive",
-            "valor": "Trasera"
+            "valor": "Rear-wheel drive"
           },
           {
             "clave": "Suspension",
-            "valor": "PASM activa"
+            "valor": "Active PASM"
           },
           {
             "clave": "Sport Chrono",
-            "valor": "Incluido"
+            "valor": "Included"
           }
         ]
       },
@@ -324,7 +324,7 @@
         "filas": [
           {
             "clave": "Body",
-            "valor": "Coupé biplaza"
+            "valor": "Two-seater coupé"
           },
           {
             "clave": "Year",
@@ -340,7 +340,7 @@
           },
           {
             "clave": "Exterior colour",
-            "valor": "Amarillo P3"
+            "valor": "Yellow P3"
           },
           {
             "clave": "Interior",
@@ -353,19 +353,19 @@
         "filas": [
           {
             "clave": "Market",
-            "valor": "Español"
+            "valor": "Spanish"
           },
           {
             "clave": "Accident-free",
-            "valor": "Sí"
+            "valor": "Yes"
           },
           {
             "clave": "Service book",
-            "valor": "Original y completo"
+            "valor": "Original and complete"
           },
           {
             "clave": "Owners",
-            "valor": "Por confirmar"
+            "valor": "To be confirmed"
           },
           {
             "clave": "Location",
@@ -382,22 +382,22 @@
           },
           {
             "clave": "Warranty",
-            "valor": "12 meses"
+            "valor": "12 months"
           },
           {
             "clave": "Warranty covers",
-            "valor": "Motor y caja de cambios"
+            "valor": "Engine and gearbox"
           },
           {
             "clave": "Ready to hand over",
-            "valor": "Sí"
+            "valor": "Yes"
           }
         ]
       }
     ]
   },
   "opinion": {
-    "etiqueta": "Jordi's view",
+    "etiqueta": "Jordi's opinion",
     "titulo": "The specialist's<br/><strong>view.</strong>",
     "foto": "/img/ruf/jordi.jpg",
     "fotoAncho": 800,

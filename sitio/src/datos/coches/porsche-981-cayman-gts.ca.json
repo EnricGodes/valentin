@@ -43,7 +43,7 @@
       },
       {
         "clave": "Motor",
-        "valor": "Bóxer 6 cil. · 3.400 cm³",
+        "valor": "Bòxer 6 cil. · 3.400 cm³",
         "acento": false
       },
       {
@@ -58,7 +58,7 @@
       },
       {
         "clave": "Color",
-        "valor": "Amarillo P3 · Interior negro",
+        "valor": "Groc P3 · Interior negre",
         "acento": false
       },
       {
@@ -229,13 +229,13 @@
         "badge": "Mercat espanyol · Configuració GTS"
       },
       {
-        "anio": "13.329 km y 23.249 km · Centro Porsche",
+        "anio": "13.329 km i 23.249 km · Centre Porsche",
         "titulo": "Primers serveis a Centre Porsche",
         "cuerpo": "El vehicle completa les seves dues primeres revisions a <strong>Centre Porsche</strong>, amb el llibre de manteniment correctament segellat en ambdues intervencions.",
         "badge": "Centre Porsche oficial"
       },
       {
-        "anio": "39.901 km · Centro Porsche",
+        "anio": "39.901 km · Centre Porsche",
         "titulo": "Tercera revisió a Centre Porsche",
         "cuerpo": "Tercera intervenció documentada a <strong>Centre Porsche</strong>. Historial íntegre amb segell oficial.",
         "badge": "Centre Porsche oficial"
@@ -257,7 +257,7 @@
         "filas": [
           {
             "clave": "Tipus",
-            "valor": "Bóxer 6 cilindros"
+            "valor": "Bòxer 6 cilindres"
           },
           {
             "clave": "Cilindrada",
@@ -265,11 +265,11 @@
           },
           {
             "clave": "Alimentació",
-            "valor": "Inyección directa"
+            "valor": "Injecció directa"
           },
           {
             "clave": "Sobrealimentació",
-            "valor": "Atmosférico"
+            "valor": "Atmosfèric"
           },
           {
             "clave": "Potència",
@@ -290,15 +290,15 @@
           },
           {
             "clave": "Tracció",
-            "valor": "Trasera"
+            "valor": "Posterior"
           },
           {
             "clave": "Suspensió",
-            "valor": "PASM activa"
+            "valor": "PASM actiu"
           },
           {
             "clave": "Sport Chrono",
-            "valor": "Incluido"
+            "valor": "Inclòs"
           }
         ]
       },
@@ -324,7 +324,7 @@
         "filas": [
           {
             "clave": "Carrosseria",
-            "valor": "Coupé biplaza"
+            "valor": "Coupé biplaça"
           },
           {
             "clave": "Any",
@@ -340,7 +340,7 @@
           },
           {
             "clave": "Color exterior",
-            "valor": "Amarillo P3"
+            "valor": "Groc P3"
           },
           {
             "clave": "Interior",
@@ -353,7 +353,7 @@
         "filas": [
           {
             "clave": "Mercat",
-            "valor": "Español"
+            "valor": "Espanyol"
           },
           {
             "clave": "Sense accidents",
@@ -361,11 +361,11 @@
           },
           {
             "clave": "Llibre de servei",
-            "valor": "Original y completo"
+            "valor": "Original i complet"
           },
           {
             "clave": "Propietaris",
-            "valor": "Por confirmar"
+            "valor": "Per confirmar"
           },
           {
             "clave": "Ubicació",
@@ -382,11 +382,11 @@
           },
           {
             "clave": "Garantia",
-            "valor": "12 meses"
+            "valor": "12 mesos"
           },
           {
             "clave": "La garantia cobreix",
-            "valor": "Motor y caja de cambios"
+            "valor": "Motor i caixa de canvis"
           },
           {
             "clave": "Llest per lliurar",
@@ -420,7 +420,7 @@
       "Mercat espanyol, sense accidents",
       "Polivalent sense renunciar al caràcter esportiu"
     ],
-    "contrasTitulo": "A considerar",
+    "contrasTitulo": "A tenir en compte",
     "contras": [
       "PDK, no manual, per a qui prefereix la palanca",
       "El groc és cridaner, no apte per a qui busca discreció"

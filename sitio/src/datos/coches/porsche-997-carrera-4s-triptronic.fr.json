@@ -42,18 +42,18 @@
         "acento": false
       },
       {
-        "clave": "code moteur",
+        "clave": "Code moteur",
         "valor": "9701",
         "acento": false
       },
       {
         "clave": "Moteur",
-        "valor": "Bóxer 6 cil. · 3,8 L",
+        "valor": "Flat-six · 3,8 L",
         "acento": false
       },
       {
         "clave": "Puissance",
-        "valor": "355 hp",
+        "valor": "355 ch",
         "acento": false
       },
       {
@@ -63,7 +63,7 @@
       },
       {
         "clave": "Couleur",
-        "valor": "Negro Z4",
+        "valor": "Noir Z4",
         "acento": false
       },
       {
@@ -73,7 +73,7 @@
       },
       {
         "clave": "Bore Scoring",
-        "valor": "Chequeo negativo",
+        "valor": "Contrôle négatif",
         "acento": false
       },
       {
@@ -170,10 +170,10 @@
     ]
   },
   "kit": {
-    "etiqueta": "bloc de confiance",
+    "etiqueta": "Sérénité",
     "titulo": "Bore Scoring.<br/><strong>Vérification négative.</strong>",
     "ancla": "restauracion",
-    "precio": "Conocido por Valentin Motors",
+    "precio": "Connu de Valentin Motors",
     "categorias": [
       {
         "titulo": "Bore Scoring",
@@ -269,13 +269,13 @@
         "badge": "997.1 Carrera 4S Tiptronic"
       },
       {
-        "anio": "Historial conocido",
+        "anio": "Historique connu",
         "titulo": "Longue histoire de entretien chez Valentin Motors",
         "cuerpo": "L'unité est <strong>connue par Valentin Motors</strong>, avec un long historique de entretien qui fournit un contexte sur son évolution et permet de présenter la voiture avec une meilleure connaissance de son état.",
         "badge": "Véhicule connu"
       },
       {
-        "anio": "Hoy",
+        "anio": "Aujourd'hui",
         "titulo": "Disponible chez Valentin Motors",
         "cuerpo": "<strong>122.000 km</strong>. Vérification de <strong>Bore Scoring négatif</strong> et <strong>12 mois de garantie</strong> sur moteur et boîte de vitesses, selon les conditions contractuelles applicables.",
         "badge": "54.000 €"
@@ -290,24 +290,24 @@
         "titulo": "Moteur",
         "filas": [
           {
-            "clave": "Tapez",
-            "valor": "Bóxer atmosférico 6 cil."
+            "clave": "Type",
+            "valor": "Flat-six atmosphérique"
           },
           {
             "clave": "Cylindrée",
-            "valor": "3,8 litros"
+            "valor": "3,8 litres"
           },
           {
             "clave": "Puissance",
-            "valor": "355 hp"
+            "valor": "355 ch"
           },
           {
-            "clave": "code moteur",
+            "clave": "Code moteur",
             "valor": "9701"
           },
           {
             "clave": "Bore Scoring",
-            "valor": "Chequeo negativo"
+            "valor": "Contrôle négatif"
           }
         ]
       },
@@ -320,7 +320,7 @@
           },
           {
             "clave": "Traction",
-            "valor": "Integral"
+            "valor": "Intégrale"
           },
           {
             "clave": "Suspension",
@@ -331,8 +331,8 @@
             "valor": "Carrera S 19\""
           },
           {
-            "clave": "toit électrique",
-            "valor": "No equipado"
+            "clave": "Toit électrique",
+            "valor": "Non équipé"
           }
         ]
       },
@@ -353,7 +353,7 @@
           },
           {
             "clave": "Couleur extérieure",
-            "valor": "Negro Z4"
+            "valor": "Noir Z4"
           },
           {
             "clave": "Multimédia",
@@ -366,15 +366,15 @@
         "filas": [
           {
             "clave": "023",
-            "valor": "Aros de relojes en plata"
+            "valor": "Entourages de compteurs argent"
           },
           {
             "clave": "249",
-            "valor": "Transmisión Tiptronic"
+            "valor": "Transmission Tiptronic"
           },
           {
             "clave": "403",
-            "valor": "Llantas Carrera S 19\""
+            "valor": "Jantes Carrera S 19\""
           },
           {
             "clave": "475",
@@ -382,7 +382,7 @@
           },
           {
             "clave": "652",
-            "valor": "Sin techo eléctrico"
+            "valor": "Sans toit ouvrant électrique"
           },
           {
             "clave": "670",
@@ -395,11 +395,11 @@
         "filas": [
           {
             "clave": "Suivi",
-            "valor": "Conocido por Valentin Motors"
+            "valor": "Connu de Valentin Motors"
           },
           {
             "clave": "Entretien",
-            "valor": "Largo historial"
+            "valor": "Long historique"
           }
         ]
       },
@@ -412,11 +412,11 @@
           },
           {
             "clave": "Garantie",
-            "valor": "12 meses"
+            "valor": "12 mois"
           },
           {
-            "clave": "La Garantie couvre",
-            "valor": "Motor y caja de cambios"
+            "clave": "La garantie couvre",
+            "valor": "Moteur et boîte de vitesses"
           }
         ]
       }

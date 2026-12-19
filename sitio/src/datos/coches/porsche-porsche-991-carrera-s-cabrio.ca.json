@@ -38,17 +38,17 @@
       },
       {
         "clave": "Producció",
-        "valor": "27.06.2013 · Modelo 2014",
+        "valor": "27.06.2013 · Model 2014",
         "acento": false
       },
       {
         "clave": "Motor",
-        "valor": "Bóxer 3,8 L · 400 CV",
+        "valor": "Bòxer 3,8 L · 400 CV",
         "acento": false
       },
       {
         "clave": "Transmissió",
-        "valor": "Manual de 7 velocidades",
+        "valor": "Manual de 7 velocitats",
         "acento": false
       },
       {
@@ -62,18 +62,18 @@
         "acento": false
       },
       {
-        "clave": "Llandes",
+        "clave": "Llantes",
         "valor": "Carrera Classic II 20\"",
         "acento": false
       },
       {
         "clave": "Historial",
-        "valor": "Libro de servicio completo",
+        "valor": "Llibre de manteniment complet",
         "acento": false
       },
       {
         "clave": "Garantia",
-        "valor": "12 meses",
+        "valor": "12 mesos",
         "acento": false
       },
       {
@@ -174,7 +174,7 @@
     "etiqueta": "Opcions de fàbrica documentades",
     "titulo": "Una configuració<br/><strong>pensada per conduir.</strong>",
     "ancla": "restauracion",
-    "precio": "89.900 € · Libro de servicio completo",
+    "precio": "89.900 € · Llibre de manteniment complet",
     "categorias": [
       {
         "titulo": "Transmissió i tracció",
@@ -269,19 +269,19 @@
     "titulo": "122.000 km.<br/><strong>Llibre de servei<br/>complet.</strong>",
     "hitos": [
       {
-        "anio": "27.06.2013 · Producción",
+        "anio": "27.06.2013 · Producció",
         "titulo": "Fabricació com a model 2014",
         "cuerpo": "Unitat produïda el <strong>27 de juny de 2013</strong> i comercialitzada com a model <strong>2014</strong>, amb número de bastidor <strong>WP0ZZZ99ZES145561</strong> i configuració Carrera S Càbrir de la generació 991.1.",
         "badge": "991320 · A103 · G9100"
       },
       {
-        "anio": "Historial · Mantenimiento",
+        "anio": "Historial · Manteniment",
         "titulo": "Llibre de servei complet",
         "cuerpo": "La unitat disposa de <strong>llibre de servei complet</strong>, un element essencial per contextualitzar el seu recorregut i les operacions de manteniment realitzades al llarg del temps. Quilometratge actual: <strong>122.000 km</strong>.",
         "badge": "122.000 km"
       },
       {
-        "anio": "Garantía · 12 meses",
+        "anio": "Garantia · 12 mesos",
         "titulo": "12 mesos de garantia",
         "cuerpo": "La unitat s'ofereix amb <strong>12 mesos de garantia</strong>, segons les condicions contractuals aplicables. Cobertura subjecta als termes, límits, exclusions i condicions recollits al contracte de garantia.",
         "badge": "89.900 €"
@@ -326,7 +326,7 @@
         "filas": [
           {
             "clave": "Motor",
-            "valor": "Bóxer atmosférico 3,8 L"
+            "valor": "Bòxer atmosfèric 3,8 L"
           },
           {
             "clave": "Potència",
@@ -354,7 +354,7 @@
           },
           {
             "clave": "Diferencial",
-            "valor": "Bloqueo al 40 %"
+            "valor": "Bloqueig al 40 %"
           }
         ]
       },
@@ -375,14 +375,14 @@
           },
           {
             "clave": "Interior",
-            "valor": "Negro"
+            "valor": "Negre"
           },
           {
             "clave": "Seients",
-            "valor": "Deportivos Plus, 4 vías"
+            "valor": "Esportius Plus, 4 regulacions"
           },
           {
-            "clave": "Llandes",
+            "clave": "Llantes",
             "valor": "Carrera Classic II 20\""
           }
         ]
@@ -392,22 +392,22 @@
         "filas": [
           {
             "clave": "Calefacció",
-            "valor": "Asientos delanteros"
+            "valor": "Seients davanters"
           },
           {
             "clave": "Il·luminació",
-            "valor": "Xenón con lavafaros"
+            "valor": "Xenó amb rentafars"
           },
           {
             "clave": "So",
-            "valor": "Paquete BOSE"
+            "valor": "Paquet BOSE"
           },
           {
             "clave": "Combinació seients",
             "valor": "GDC"
           },
           {
-            "clave": "Codi estoreta",
+            "clave": "Codi de tapisseria",
             "valor": "A75"
           }
         ]
@@ -417,11 +417,11 @@
         "filas": [
           {
             "clave": "Historial",
-            "valor": "Libro de servicio completo"
+            "valor": "Llibre de manteniment complet"
           },
           {
             "clave": "Garantia",
-            "valor": "12 meses"
+            "valor": "12 mesos"
           }
         ]
       },
@@ -434,7 +434,7 @@
           },
           {
             "clave": "Garantia",
-            "valor": "12 meses"
+            "valor": "12 mesos"
           },
           {
             "clave": "A punt per conduir",
@@ -445,7 +445,7 @@
     ]
   },
   "opinion": {
-    "etiqueta": "L'opinió de Jordi",
+    "etiqueta": "L'opinió d'en Jordi",
     "titulo": "La visió<br/><strong>de l'expert.</strong>",
     "foto": "/img/ruf/jordi.jpg",
     "fotoAncho": 800,
@@ -469,7 +469,7 @@
       "Llibre de servei complet i 12 mesos de garantia",
       "Configuració documentada mitjançant codis Porsche originals"
     ],
-    "contrasTitulo": "A considerar",
+    "contrasTitulo": "A tenir en compte",
     "contras": []
   },
   "cierre": {

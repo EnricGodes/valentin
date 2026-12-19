@@ -43,27 +43,27 @@
       },
       {
         "clave": "Engine",
-        "valor": "Bóxer trasero · 2,2 litros",
+        "valor": "Rear-mounted boxer · 2.2 litres",
         "acento": false
       },
       {
         "clave": "Transmission",
-        "valor": "Manual de 5 velocidades",
+        "valor": "5-speed manual",
         "acento": false
       },
       {
-        "clave": "Box type",
+        "clave": "Gearbox type",
         "valor": "911/01 · 7115778 / 901",
         "acento": false
       },
       {
-        "clave": "Color",
-        "valor": "Tangerine 2310 · Interior negro",
+        "clave": "Colour",
+        "valor": "Tangerine 2310 · Black interior",
         "acento": false
       },
       {
         "clave": "Status",
-        "valor": "Estadio 2",
+        "valor": "Stage 2",
         "acento": false
       },
       {
@@ -128,7 +128,7 @@
       {
         "valor": "5",
         "animado": false,
-        "unidad": "vel",
+        "unidad": "gears",
         "etiqueta": "Manual",
         "destacada": false
       },
@@ -136,7 +136,7 @@
         "valor": "911/01",
         "animado": false,
         "unidad": "",
-        "etiqueta": "Box type",
+        "etiqueta": "Gearbox type",
         "destacada": false
       },
       {
@@ -164,7 +164,7 @@
     "etiqueta": "Restoration by sections · 2014, 2015 and 2021",
     "titulo": "Chronology<br/><strong>of restoration documented.</strong>",
     "ancla": "restauracion",
-    "precio": "94.000 € · Estadio 2",
+    "precio": "94.000 € · Stage 2",
     "categorias": [
       {
         "titulo": "Body · 2014",
@@ -268,19 +268,19 @@
     "titulo": "Restoration<br/><strong>documented.<br/>2014, 2015 and 2021.</strong>",
     "hitos": [
       {
-        "anio": "2014 · Carrocería y pintura",
+        "anio": "2014 · Body and paint",
         "titulo": "Restoration of the body",
         "cuerpo": "The unit received a comprehensive intervention in the exterior section, including body and painting in color <strong>Tangerine, code 2310</strong>.",
         "badge": "Body and paint"
       },
       {
-        "anio": "2015 · Motor y caja de cambios",
+        "anio": "2015 · Engine and gearbox",
         "titulo": "Restoration of the engine and gearbox",
         "cuerpo": "The main mechanics were restored the year after the body. According to the information provided, its current operation is correct. <strong>5 speed manual gearbox, type 911/01</strong>.",
         "badge": "Restored engine and box"
       },
       {
-        "anio": "2021 · Sistema de frenos",
+        "anio": "2021 · Braking system",
         "titulo": "Restoration of the brake system",
         "cuerpo": "The most recent intervention documented corresponds to the braking assembly. The unit is currently located in a <strong>stage 2</strong> of conservation, with some specific points that could be improved.",
         "badge": "94.000 €"
@@ -296,18 +296,18 @@
         "filas": [
           {
             "clave": "Type",
-            "valor": "Bóxer trasero"
+            "valor": "Rear-mounted boxer"
           },
           {
             "clave": "Displacement",
-            "valor": "2,2 litros"
+            "valor": "2.2 litres"
           },
           {
-            "clave": "Refrigeration",
-            "valor": "Por aire"
+            "clave": "Cooling",
+            "valor": "Air-cooled"
           },
           {
-            "clave": "Restoration engine",
+            "clave": "Engine restoration",
             "valor": "2015"
           }
         ]
@@ -317,18 +317,18 @@
         "filas": [
           {
             "clave": "Gearbox",
-            "valor": "Manual 5 velocidades"
+            "valor": "5-speed manual"
           },
           {
-            "clave": "Box type",
+            "clave": "Gearbox type",
             "valor": "911/01"
           },
           {
-            "clave": "Box reference",
+            "clave": "Gearbox reference",
             "valor": "7115778 / 901"
           },
           {
-            "clave": "Type body",
+            "clave": "Body type",
             "valor": "Targa"
           }
         ]
@@ -345,16 +345,16 @@
             "valor": "9111111582"
           },
           {
-            "clave": "Exterior color",
+            "clave": "Exterior colour",
             "valor": "Tangerine · 2310"
           },
           {
             "clave": "Interior",
-            "valor": "Negro restaurado"
+            "valor": "Restored black"
           },
           {
-            "clave": "Tires",
-            "valor": "Aluminio 5½ × 14\""
+            "clave": "Tyres",
+            "valor": "Aluminium 5½ × 14\""
           }
         ]
       },
@@ -366,7 +366,7 @@
             "valor": "2014"
           },
           {
-            "clave": "Engine and box",
+            "clave": "Engine and gearbox",
             "valor": "2015"
           },
           {
@@ -375,11 +375,11 @@
           },
           {
             "clave": "State indicated",
-            "valor": "Estadio 2"
+            "valor": "Stage 2"
           },
           {
             "clave": "Interior",
-            "valor": "Restaurado"
+            "valor": "Restored"
           }
         ]
       },
@@ -388,7 +388,7 @@
         "filas": [
           {
             "clave": "405",
-            "valor": "Estabilizadora del. y tras."
+            "valor": "Front and rear anti-roll bars"
           },
           {
             "clave": "452 / 470",
@@ -396,11 +396,11 @@
           },
           {
             "clave": "568 / 571",
-            "valor": "Cristales tintados / antiniebla"
+            "valor": "Tinted glass / fog lights"
           },
           {
             "clave": "975",
-            "valor": "Llantas aluminio 14\""
+            "valor": "14\" alloy wheels"
           }
         ]
       },
@@ -413,11 +413,11 @@
           },
           {
             "clave": "Mechanical condition",
-            "valor": "Funcionamiento correcto"
+            "valor": "Working correctly"
           },
           {
             "clave": "Ready to drive",
-            "valor": "Sí"
+            "valor": "Yes"
           }
         ]
       }

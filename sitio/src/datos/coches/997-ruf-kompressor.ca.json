@@ -54,7 +54,7 @@
       },
       {
         "clave": "Interior",
-        "valor": "Piel · cuero marrón",
+        "valor": "Pell · cuir marró",
         "acento": false
       },
       {
@@ -253,7 +253,7 @@
       },
       {
         "src": "/img/ruf/interior3.jpg",
-        "alt": "Cabina completa",
+        "alt": "Habitacle complet",
         "ancho": 1600,
         "alto": 900,
         "caption": "Cabina completa · Pedals i palanca manual"
@@ -905,25 +905,25 @@
     "titulo": "Historial<br/><strong>completament<br/>documentat.</strong>",
     "hitos": [
       {
-        "anio": "2007 · Alemania",
+        "anio": "2007 · Alemanya",
         "titulo": "Lliurament original a Porsche Zentrum Essen",
         "cuerpo": "Aquest 911 Carrera 4S, generació 997, és lliurat a través de <strong>Porsche Zentrum Essen</strong> en color <strong>Meteor Grey Metallic (LM7W)</strong> sobre interior en cuir <strong>Classic Dark Brown</strong>. País de primera entrega: Alemanya.",
         "badge": "Documentació de lliurament original"
       },
       {
-        "anio": "2011 · Pfaffenhausen, Alemania",
+        "anio": "2011 · Pfaffenhausen, Alemanya",
         "titulo": "Conversió RUF Kompressor R",
         "cuerpo": "Amb sol <strong>12.234 km</strong>, el vehicle és enviat a <strong>RUF Automobile a Pfaffenhausen</strong> per a una conversió integral Kompressor R. La transformació inclou compressor, intercooler, llantes, frens, suspensió, escapament i kit carrosseria RUF. El cotxe conserva la seva <strong>VIN original Porsche</strong>.",
         "badge": "Factura RUF · 55.113,42 €"
       },
       {
-        "anio": "2024 · España",
+        "anio": "2024 · Espanya",
         "titulo": "Renovació integral a Valentin Motors",
         "cuerpo": "Valentin Motors realitza una renovació estètica i mecànica de més de <strong>30.000 €</strong>: desmuntatge complet, repintat <strong>glass-out a Irish Green</strong>, renovació profunda de l'interior, inspecció tècnica més gran i servei complet. Carrosseria verificada íntegrament a Valentin Motors.",
         "badge": "Documentació Valentin Motors · 30.000 €"
       },
       {
-        "anio": "Hoy · Disponible",
+        "anio": "Avui · Disponible",
         "titulo": "Una peça de col·lecció llesta per conduir",
         "cuerpo": "<strong>52.492 km</strong> totals. ITV vigent fins al gener de 2027. Sense accidents. Números coincidents. Llibre de manteniment complet amb segells d'especialistes <strong>Porsche i RUF</strong>. 3 propietaris. Ubicació: Espanya.",
         "badge": "200.000 €"
@@ -939,7 +939,7 @@
         "filas": [
           {
             "clave": "Tipus",
-            "valor": "Bóxer 6 cilindros"
+            "valor": "Bòxer 6 cilindres"
           },
           {
             "clave": "Cilindrada",
@@ -976,11 +976,11 @@
           },
           {
             "clave": "Tracció",
-            "valor": "AWD total"
+            "valor": "Tracció total"
           },
           {
             "clave": "Direcció",
-            "valor": "Izquierda"
+            "valor": "Esquerra"
           },
           {
             "clave": "Suspensió",
@@ -991,7 +991,7 @@
             "valor": "Sistema RUF"
           },
           {
-            "clave": "Llandes",
+            "clave": "Llantes",
             "valor": "RUF 19\""
           },
           {
@@ -1021,7 +1021,7 @@
           },
           {
             "clave": "Interior",
-            "valor": "Cuero marrón"
+            "valor": "Cuir marró"
           },
           {
             "clave": "Seients",
@@ -1029,7 +1029,7 @@
           },
           {
             "clave": "ITV",
-            "valor": "Enero 2027"
+            "valor": "Gener 2027"
           }
         ]
       },
@@ -1049,8 +1049,8 @@
             "valor": "Sí"
           },
           {
-            "clave": "País entrega",
-            "valor": "Alemania"
+            "clave": "País de lliurament",
+            "valor": "Alemanya"
           },
           {
             "clave": "Propietaris",
@@ -1058,7 +1058,7 @@
           },
           {
             "clave": "Ubicació",
-            "valor": "España"
+            "valor": "Espanya"
           },
           {
             "clave": "A punt per conduir",
@@ -1115,7 +1115,7 @@
     ]
   },
   "opinion": {
-    "etiqueta": "L'opinió de Jordi",
+    "etiqueta": "L'opinió d'en Jordi",
     "titulo": "La visió<br/><strong>de l'expert.</strong>",
     "foto": "/img/ruf/jordi.jpg",
     "fotoAncho": 800,
@@ -1138,7 +1138,7 @@
       "Tres inversions documentades que justifiquen el preu",
       "VIN original Porsche conservat"
     ],
-    "contrasTitulo": "A considerar",
+    "contrasTitulo": "A tenir en compte",
     "contras": [
       "El preu situa aquest RUF en terreny de col·leccionista, usuari quotidià",
       "Un perfil més extrem pot preferir el CTR o el RGT de la mateixa era"

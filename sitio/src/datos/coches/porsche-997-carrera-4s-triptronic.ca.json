@@ -48,12 +48,12 @@
       },
       {
         "clave": "Motor",
-        "valor": "Bóxer 6 cil. · 3,8 L",
+        "valor": "Bòxer 6 cil. · 3,8 L",
         "acento": false
       },
       {
         "clave": "Potència",
-        "valor": "355 hp",
+        "valor": "355 CV",
         "acento": false
       },
       {
@@ -63,7 +63,7 @@
       },
       {
         "clave": "Color",
-        "valor": "Negro Z4",
+        "valor": "Negre Z4",
         "acento": false
       },
       {
@@ -73,7 +73,7 @@
       },
       {
         "clave": "Bore Scoring",
-        "valor": "Chequeo negativo",
+        "valor": "Revisió negativa",
         "acento": false
       },
       {
@@ -170,10 +170,10 @@
     ]
   },
   "kit": {
-    "etiqueta": "Bloc de confiança",
+    "etiqueta": "Tranquil·litat",
     "titulo": "Bore Scoring.<br/><strong>Xequeig negatiu.</strong>",
     "ancla": "restauracion",
-    "precio": "Conocido por Valentin Motors",
+    "precio": "Conegut per Valentin Motors",
     "categorias": [
       {
         "titulo": "Bore Scoring",
@@ -269,13 +269,13 @@
         "badge": "997.1 Carrera 4S Tiptronic"
       },
       {
-        "anio": "Historial conocido",
+        "anio": "Historial conegut",
         "titulo": "Llarg historial de manteniment a Valentin Motors",
         "cuerpo": "La unitat és <strong>coneguda per Valentin Motors</strong>, amb un llarg historial de manteniment que aporta context sobre la seva evolució i permet presentar el cotxe amb més coneixement del seu estat.",
         "badge": "Vehicle conegut"
       },
       {
-        "anio": "Hoy",
+        "anio": "Avui",
         "titulo": "Disponible a Valentin Motors",
         "cuerpo": "<strong>122.000 km</strong>. Revisió de <strong>Bore Scoring negatiu</strong> i <strong>12 mesos de garantia mecànica</strong> sobre motor i caixa de canvis, segons les condicions contractuals aplicables.",
         "badge": "54.000 €"
@@ -291,15 +291,15 @@
         "filas": [
           {
             "clave": "Tipus",
-            "valor": "Bóxer atmosférico 6 cil."
+            "valor": "Bòxer atmosfèric 6 cil."
           },
           {
             "clave": "Cilindrada",
-            "valor": "3,8 litros"
+            "valor": "3,8 litres"
           },
           {
             "clave": "Potència màxima",
-            "valor": "355 hp"
+            "valor": "355 CV"
           },
           {
             "clave": "Codi de motor",
@@ -307,7 +307,7 @@
           },
           {
             "clave": "Bore Scoring",
-            "valor": "Chequeo negativo"
+            "valor": "Revisió negativa"
           }
         ]
       },
@@ -327,12 +327,12 @@
             "valor": "PASM"
           },
           {
-            "clave": "Llandes",
+            "clave": "Llantes",
             "valor": "Carrera S 19\""
           },
           {
             "clave": "Sostre elèctric",
-            "valor": "No equipado"
+            "valor": "No equipat"
           }
         ]
       },
@@ -353,7 +353,7 @@
           },
           {
             "clave": "Color exterior",
-            "valor": "Negro Z4"
+            "valor": "Negre Z4"
           },
           {
             "clave": "Multimèdia",
@@ -366,15 +366,15 @@
         "filas": [
           {
             "clave": "023",
-            "valor": "Aros de relojes en plata"
+            "valor": "Cèrcols dels rellotges en plata"
           },
           {
             "clave": "249",
-            "valor": "Transmisión Tiptronic"
+            "valor": "Transmissió Tiptronic"
           },
           {
             "clave": "403",
-            "valor": "Llantas Carrera S 19\""
+            "valor": "Llantes Carrera S 19\""
           },
           {
             "clave": "475",
@@ -382,7 +382,7 @@
           },
           {
             "clave": "652",
-            "valor": "Sin techo eléctrico"
+            "valor": "Sense sostre elèctric"
           },
           {
             "clave": "670",
@@ -395,11 +395,11 @@
         "filas": [
           {
             "clave": "Seguiment",
-            "valor": "Conocido por Valentin Motors"
+            "valor": "Conegut per Valentin Motors"
           },
           {
             "clave": "Manteniment",
-            "valor": "Largo historial"
+            "valor": "Llarg historial"
           }
         ]
       },
@@ -412,18 +412,18 @@
           },
           {
             "clave": "Garantia",
-            "valor": "12 meses"
+            "valor": "12 mesos"
           },
           {
             "clave": "Garantia cobreix",
-            "valor": "Motor y caja de cambios"
+            "valor": "Motor i caixa de canvis"
           }
         ]
       }
     ]
   },
   "opinion": {
-    "etiqueta": "L'opinió de Jordi",
+    "etiqueta": "L'opinió d'en Jordi",
     "titulo": "La visió<br/><strong>de l'expert.</strong>",
     "foto": "/img/ruf/jordi.jpg",
     "fotoAncho": 800,
@@ -446,7 +446,7 @@
       "Revisió de Bore Scoring negatiu",
       "12 mesos de garantia mecànica sobre motor i caixa"
     ],
-    "contrasTitulo": "A considerar",
+    "contrasTitulo": "A tenir en compte",
     "contras": [
       "122.000 km: per sobre de la mitjana de la generació, compensat per l'historial conegut"
     ]

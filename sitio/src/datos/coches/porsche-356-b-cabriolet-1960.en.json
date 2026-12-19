@@ -43,7 +43,7 @@
       },
       {
         "clave": "Engine",
-        "valor": "Bóxer 4 cil. · 1.582 cm³",
+        "valor": "Flat-four · 1.582 cm³",
         "acento": false
       },
       {
@@ -53,12 +53,12 @@
       },
       {
         "clave": "Transmission",
-        "valor": "Manual 4 velocidades",
+        "valor": "4-speed manual",
         "acento": false
       },
       {
-        "clave": "Color",
-        "valor": "Plata · Interior negro",
+        "clave": "Colour",
+        "valor": "Silver · Black interior",
         "acento": false
       },
       {
@@ -137,7 +137,7 @@
       {
         "valor": "4",
         "animado": false,
-        "unidad": "vel",
+        "unidad": "gears",
         "etiqueta": "Manual",
         "destacada": false
       }
@@ -159,7 +159,7 @@
     "etiqueta": "Restoration complete · Body KAAN",
     "titulo": "Restoration<br/><strong>carried out in Austria.</strong>",
     "ancla": "restauracion",
-    "precio": "190.000 € · Garantía 12 meses",
+    "precio": "190.000 € · 12-month warranty",
     "categorias": [
       {
         "titulo": "Body",
@@ -263,19 +263,19 @@
     "titulo": "Origin<br/><strong>documented.<br/>Germany, 1960.</strong>",
     "hitos": [
       {
-        "anio": "1960 · Alemania",
+        "anio": "1960 · Germany",
         "titulo": "Manufacturing and first registration",
         "cuerpo": "Unit manufactured in <strong>1960</strong> corresponding to chassis <strong>153.320</strong>. Intended for the German market and registered for the first time in Germany that same year.",
         "badge": "Chassis 153.320 · German market"
       },
       {
-        "anio": "Restauración · Austria",
+        "anio": "Restoration · Austria",
         "titulo": "Restoration complete with body KAAN",
         "cuerpo": "Restoration of the vehicle. The body has been made by the Austrians from <strong>KAAN</strong>, a reference in the restoration of classic Porsche. The black interior has been completely restored. Engine number <strong>800.350</strong>, corresponding to the time although not the factory original.",
         "badge": "Body KAAN · Restoration complete"
       },
       {
-        "anio": "Hoy · Madrid",
+        "anio": "Today · Madrid",
         "titulo": "Available at Valentin Motors",
         "cuerpo": "<strong>100 km</strong> since restoration. Location: Madrid. Warranty mechanics of <strong>engine and gearbox, 12 months</strong>. Reviewed and presented by Valentin Motors.",
         "badge": "190.000 €"
@@ -291,15 +291,15 @@
         "filas": [
           {
             "clave": "Type",
-            "valor": "Bóxer 4 cilindros"
+            "valor": "Flat-four"
           },
           {
             "clave": "Displacement",
             "valor": "1.582 cm³"
           },
           {
-            "clave": "Food",
-            "valor": "Carburación"
+            "clave": "Fuel system",
+            "valor": "Carburettors"
           },
           {
             "clave": "Power",
@@ -320,18 +320,18 @@
         "filas": [
           {
             "clave": "Gearbox",
-            "valor": "Manual 4 velocidades"
+            "valor": "4-speed manual"
           },
           {
             "clave": "Traction",
-            "valor": "Trasera"
+            "valor": "Rear-wheel drive"
           },
           {
             "clave": "Chassis",
             "valor": "153.320"
           },
           {
-            "clave": "Type body",
+            "clave": "Body type",
             "valor": "Cabriolet"
           }
         ]
@@ -344,16 +344,16 @@
             "valor": "1960"
           },
           {
-            "clave": "Kilometers",
-            "valor": "100 km desde restauración"
+            "clave": "Mileage",
+            "valor": "100 km since restoration"
           },
           {
-            "clave": "Exterior color",
-            "valor": "Plata"
+            "clave": "Exterior colour",
+            "valor": "Silver"
           },
           {
             "clave": "Interior",
-            "valor": "Negro restaurado"
+            "valor": "Restored black"
           },
           {
             "clave": "Body by",
@@ -366,23 +366,23 @@
         "filas": [
           {
             "clave": "Restoration",
-            "valor": "Completa"
+            "valor": "Complete"
           },
           {
             "clave": "Body KAAN",
-            "valor": "Sí"
-          },
-          {
-            "clave": "Hood cover",
-            "valor": "Incluido"
+            "valor": "Yes"
           },
           {
             "clave": "Tonneau cover",
-            "valor": "Incluido"
+            "valor": "Included"
+          },
+          {
+            "clave": "Tonneau cover",
+            "valor": "Included"
           },
           {
             "clave": "Interior",
-            "valor": "Restaurado completamente"
+            "valor": "Fully restored"
           }
         ]
       },
@@ -390,16 +390,16 @@
         "titulo": "Origin",
         "filas": [
           {
-            "clave": "First matric",
-            "valor": "Alemania, 1960"
+            "clave": "First registration",
+            "valor": "Germany, 1960"
           },
           {
             "clave": "Market",
-            "valor": "Alemán"
+            "valor": "German"
           },
           {
             "clave": "Service book",
-            "valor": "No dispone"
+            "valor": "Not fitted"
           },
           {
             "clave": "Location",
@@ -416,15 +416,15 @@
           },
           {
             "clave": "Warranty",
-            "valor": "12 meses"
+            "valor": "12 months"
           },
           {
             "clave": "Warranty covers",
-            "valor": "Motor y caja de cambios"
+            "valor": "Engine and gearbox"
           },
           {
             "clave": "Ready to drive",
-            "valor": "Sí"
+            "valor": "Yes"
           }
         ]
       }

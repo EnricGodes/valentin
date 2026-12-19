@@ -43,23 +43,23 @@
         "acento": false
       },
       {
-        "clave": "Kilometers",
+        "clave": "Mileage",
         "valor": "52.492 km",
         "acento": false
       },
       {
-        "clave": "Exterior color",
+        "clave": "Exterior colour",
         "valor": "Irish Green",
         "acento": false
       },
       {
         "clave": "Interior",
-        "valor": "Piel · cuero marrón",
+        "valor": "Leather · brown",
         "acento": false
       },
       {
         "clave": "Gearbox",
-        "valor": "Manual 6 vel.",
+        "valor": "6-speed manual",
         "acento": false
       },
       {
@@ -138,7 +138,7 @@
       {
         "valor": "6",
         "animado": false,
-        "unidad": "vel",
+        "unidad": "gears",
         "etiqueta": "Manual",
         "destacada": false
       }
@@ -161,7 +161,7 @@
     "etiqueta": "2011 · RUF Kompressor R Kit",
     "titulo": "Comprehensive conversion<br/><strong>carried out in Pfaffenhausen.</strong>",
     "ancla": "rufkit",
-    "precio": "55.113,42 € · Factura original RUF",
+    "precio": "55.113,42 € · Original RUF invoice",
     "categorias": [
       {
         "titulo": "Mechanics",
@@ -905,25 +905,25 @@
     "titulo": "History<br/><strong>fully<br/>documented.</strong>",
     "hitos": [
       {
-        "anio": "2007 · Alemania",
+        "anio": "2007 · Germany",
         "titulo": "Original delivery at Porsche Zentrum Essen",
         "cuerpo": "This 911 Carrera 4S, generation 997, is delivered by <strong>Porsche Zentrum Essen</strong> in color <strong>Meteor Gray Metallic (LM7W)</strong> on <strong>Classic Dark Brown leather interior</strong>. Country of first delivery: Germany.",
         "badge": "Original delivery documentation"
       },
       {
-        "anio": "2011 · Pfaffenhausen, Alemania",
+        "anio": "2011 · Pfaffenhausen, Germany",
         "titulo": "Conversion RUF Kompressor R",
         "cuerpo": "With only <strong>12.234 km</strong>, the vehicle is sent to <strong>RUF Automobile in Pfaffenhausen</strong> for a comprehensive Kompressor R conversion. The transformation includes supercharger, intercooler, tires, brakes, suspension, exhaust and body RUF. The car retains its <strong>original VIN Porsche</strong>.",
         "badge": "Invoice RUF · 55.113,42 €"
       },
       {
-        "anio": "2024 · España",
+        "anio": "2024 · Spain",
         "titulo": "Comprehensive renovation at Valentin Motors",
         "cuerpo": "Valentin Motors carries out an aesthetic and mechanical renovation of more than <strong>30.000 €</strong>: complete dismantling, repainting <strong>glass-out in Irish Green</strong>, deep renovation of the interior, major technical inspection and complete service. Body fully verified at Valentin Motors.",
         "badge": "Documentation Valentin Motors · 30.000 €"
       },
       {
-        "anio": "Hoy · Disponible",
+        "anio": "Today · Available",
         "titulo": "A collector's item ready to drive",
         "cuerpo": "<strong>52.492 km</strong> totals. MOT valid until January 2027. No accidents. Matching numbers. servicing complete with stamps from <strong>Porsche and RUF</strong> specialists. 3 owners. Location: Spain.",
         "badge": "200.000 €"
@@ -939,7 +939,7 @@
         "filas": [
           {
             "clave": "Type",
-            "valor": "Bóxer 6 cilindros"
+            "valor": "Flat-six"
           },
           {
             "clave": "Displacement",
@@ -950,8 +950,8 @@
             "valor": "RUF Kompressor"
           },
           {
-            "clave": "intercooler",
-            "valor": "Sí"
+            "clave": "Intercooler",
+            "valor": "Yes"
           },
           {
             "clave": "Power",
@@ -963,7 +963,7 @@
           },
           {
             "clave": "Fuel",
-            "valor": "Gasolina"
+            "valor": "Petrol"
           }
         ]
       },
@@ -972,15 +972,15 @@
         "filas": [
           {
             "clave": "Gearbox",
-            "valor": "Manual 6 vel."
+            "valor": "6-speed manual"
           },
           {
             "clave": "Traction",
-            "valor": "AWD total"
+            "valor": "Permanent all-wheel drive"
           },
           {
-            "clave": "Address",
-            "valor": "Izquierda"
+            "clave": "Steering",
+            "valor": "Left"
           },
           {
             "clave": "Suspension",
@@ -988,15 +988,15 @@
           },
           {
             "clave": "Brakes",
-            "valor": "Sistema RUF"
+            "valor": "RUF system"
           },
           {
-            "clave": "Tires",
+            "clave": "Tyres",
             "valor": "RUF 19\""
           },
           {
             "clave": "Power steering",
-            "valor": "Sí"
+            "valor": "Yes"
           }
         ]
       },
@@ -1012,16 +1012,16 @@
             "valor": "09 / 2007"
           },
           {
-            "clave": "Kilometers",
+            "clave": "Mileage",
             "valor": "52.492 km"
           },
           {
-            "clave": "Exterior color",
+            "clave": "Exterior colour",
             "valor": "Irish Green 6406"
           },
           {
             "clave": "Interior",
-            "valor": "Cuero marrón"
+            "valor": "Brown leather"
           },
           {
             "clave": "Seats",
@@ -1029,7 +1029,7 @@
           },
           {
             "clave": "MOT",
-            "valor": "Enero 2027"
+            "valor": "January 2027"
           }
         ]
       },
@@ -1038,7 +1038,7 @@
         "filas": [
           {
             "clave": "Matching numbers",
-            "valor": "Sí"
+            "valor": "Yes"
           },
           {
             "clave": "Original VIN",
@@ -1046,11 +1046,11 @@
           },
           {
             "clave": "No accidents",
-            "valor": "Sí"
+            "valor": "Yes"
           },
           {
             "clave": "Delivery country",
-            "valor": "Alemania"
+            "valor": "Germany"
           },
           {
             "clave": "Owners",
@@ -1058,11 +1058,11 @@
           },
           {
             "clave": "Location",
-            "valor": "España"
+            "valor": "Spain"
           },
           {
             "clave": "Ready to drive",
-            "valor": "Sí"
+            "valor": "Yes"
           }
         ]
       },
@@ -1071,23 +1071,23 @@
         "filas": [
           {
             "clave": "ABS",
-            "valor": "Sí"
+            "valor": "Yes"
           },
           {
             "clave": "Airbag",
-            "valor": "Sí"
+            "valor": "Yes"
           },
           {
             "clave": "Air conditioning",
-            "valor": "Sí"
+            "valor": "Yes"
           },
           {
             "clave": "Navigation",
-            "valor": "Sí"
+            "valor": "Yes"
           },
           {
             "clave": "Sunroof",
-            "valor": "Sí"
+            "valor": "Yes"
           }
         ]
       },

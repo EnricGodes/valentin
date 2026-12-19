@@ -43,12 +43,12 @@
       },
       {
         "clave": "Moteur",
-        "valor": "Bóxer trasero · 2,2 litros",
+        "valor": "Boxer arrière · 2,2 litres",
         "acento": false
       },
       {
         "clave": "Transmission",
-        "valor": "Manual de 5 velocidades",
+        "valor": "Manuelle 5 vitesses",
         "acento": false
       },
       {
@@ -58,12 +58,12 @@
       },
       {
         "clave": "Couleur",
-        "valor": "Tangerine 2310 · Interior negro",
+        "valor": "Tangerine 2310 · Intérieur noir",
         "acento": false
       },
       {
         "clave": "Statut",
-        "valor": "Estadio 2",
+        "valor": "Stage 2",
         "acento": false
       },
       {
@@ -128,7 +128,7 @@
       {
         "valor": "5",
         "animado": false,
-        "unidad": "vel",
+        "unidad": "rapports",
         "etiqueta": "Manuelle",
         "destacada": false
       },
@@ -164,7 +164,7 @@
     "etiqueta": "Restauration par tranches · 2014, 2015 et 2021",
     "titulo": "Chronologie<br/><strong>de la restauration documentée.</strong>",
     "ancla": "restauracion",
-    "precio": "94.000 € · Estadio 2",
+    "precio": "94.000 € · Stage 2",
     "categorias": [
       {
         "titulo": "Carrosserie · 2014",
@@ -268,19 +268,19 @@
     "titulo": "Restauration<br/><strong>documentée.<br/>2014, 2015 et 2021.</strong>",
     "hitos": [
       {
-        "anio": "2014 · Carrocería y pintura",
+        "anio": "2014 · Carrosserie et peinture",
         "titulo": "Restauration de la carrosserie",
         "cuerpo": "L'unité a reçu une intervention complète dans la section extérieure, comprenant carrosserie et peinture en couleur <strong>Tangerine, code 2310</strong>.",
         "badge": "Carrosserie et peinture"
       },
       {
-        "anio": "2015 · Motor y caja de cambios",
+        "anio": "2015 · Moteur et boîte de vitesses",
         "titulo": "Restauration du moteur et de la boîte de vitesses",
         "cuerpo": "La mécanique principale a été restaurée l'année qui a suivi la carrosserie. D'après les informations fournies, son fonctionnement actuel est correct. Boîte de vitesses manuelle <strong>5 vitesses, type 911/01</strong>.",
         "badge": "Moteur et boîte restaurés"
       },
       {
-        "anio": "2021 · Sistema de frenos",
+        "anio": "2021 · Système de freinage",
         "titulo": "Restauration du système de freinage",
         "cuerpo": "L'intervention la plus récente documentée correspond à l'ensemble de freinage. L'unité se situe actuellement dans un <strong>stade 2</strong> de conservation, avec quelques points précis qui pourraient être améliorés.",
         "badge": "94.000 €"
@@ -295,16 +295,16 @@
         "titulo": "Moteur",
         "filas": [
           {
-            "clave": "Tapez",
-            "valor": "Bóxer trasero"
+            "clave": "Type",
+            "valor": "Boxer arrière"
           },
           {
             "clave": "Cylindrée",
-            "valor": "2,2 litros"
+            "valor": "2,2 litres"
           },
           {
-            "clave": "Réfrigération",
-            "valor": "Por aire"
+            "clave": "Refroidissement",
+            "valor": "Par air"
           },
           {
             "clave": "Restauration",
@@ -317,7 +317,7 @@
         "filas": [
           {
             "clave": "Boîte de vitesses",
-            "valor": "Manual 5 velocidades"
+            "valor": "Manuelle 5 vitesses"
           },
           {
             "clave": "Type de boîte",
@@ -328,7 +328,7 @@
             "valor": "7115778 / 901"
           },
           {
-            "clave": "Tapez carrosserie",
+            "clave": "Type de carrosserie",
             "valor": "Targa"
           }
         ]
@@ -350,11 +350,11 @@
           },
           {
             "clave": "Intérieur",
-            "valor": "Negro restaurado"
+            "valor": "Noir restauré"
           },
           {
             "clave": "Pneus",
-            "valor": "Aluminio 5½ × 14\""
+            "valor": "Aluminium 5½ × 14\""
           }
         ]
       },
@@ -366,7 +366,7 @@
             "valor": "2014"
           },
           {
-            "clave": "Moteur et boite",
+            "clave": "Moteur et boîte",
             "valor": "2015"
           },
           {
@@ -375,11 +375,11 @@
           },
           {
             "clave": "Etat indiqué",
-            "valor": "Estadio 2"
+            "valor": "Stage 2"
           },
           {
             "clave": "Intérieur",
-            "valor": "Restaurado"
+            "valor": "Restauré"
           }
         ]
       },
@@ -388,7 +388,7 @@
         "filas": [
           {
             "clave": "405",
-            "valor": "Estabilizadora del. y tras."
+            "valor": "Barres antiroulis AV et AR"
           },
           {
             "clave": "452 / 470",
@@ -396,11 +396,11 @@
           },
           {
             "clave": "568 / 571",
-            "valor": "Cristales tintados / antiniebla"
+            "valor": "Vitres teintées / antibrouillards"
           },
           {
             "clave": "975",
-            "valor": "Llantas aluminio 14\""
+            "valor": "Jantes alu 14\""
           }
         ]
       },
@@ -413,11 +413,11 @@
           },
           {
             "clave": "État mécanique",
-            "valor": "Funcionamiento correcto"
+            "valor": "Fonctionnement correct"
           },
           {
             "clave": "Prêt à conduire",
-            "valor": "Sí"
+            "valor": "Oui"
           }
         ]
       }

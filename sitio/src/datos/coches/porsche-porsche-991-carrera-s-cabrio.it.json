@@ -38,17 +38,17 @@
       },
       {
         "clave": "Produzione",
-        "valor": "27.06.2013 · Modelo 2014",
+        "valor": "27.06.2013 · Modello 2014",
         "acento": false
       },
       {
         "clave": "Motore",
-        "valor": "Bóxer 3,8 L · 400 CV",
+        "valor": "Boxer 3,8 L · 400 CV",
         "acento": false
       },
       {
         "clave": "Trasmissione",
-        "valor": "Manual de 7 velocidades",
+        "valor": "Manuale a 7 marce",
         "acento": false
       },
       {
@@ -67,13 +67,13 @@
         "acento": false
       },
       {
-        "clave": "Storia",
-        "valor": "Libro de servicio completo",
+        "clave": "Storico",
+        "valor": "Libretto di manutenzione completo",
         "acento": false
       },
       {
         "clave": "Garanzia",
-        "valor": "12 meses",
+        "valor": "12 mesi",
         "acento": false
       },
       {
@@ -131,7 +131,7 @@
       {
         "valor": "7",
         "animado": false,
-        "unidad": "vel",
+        "unidad": "marce",
         "etiqueta": "cambio manuale",
         "destacada": true
       },
@@ -153,7 +153,7 @@
         "valor": "20",
         "animado": false,
         "unidad": "\"",
-        "etiqueta": "Carrera Classico II",
+        "etiqueta": "Carrera Classic II",
         "destacada": false
       }
     ],
@@ -174,7 +174,7 @@
     "etiqueta": "Opzioni di fabbrica documentate",
     "titulo": "Una configurazione<br/><strong>progettata per la guida.</strong>",
     "ancla": "restauracion",
-    "precio": "89.900 € · Libro de servicio completo",
+    "precio": "89.900 € · Libretto di manutenzione completo",
     "categorias": [
       {
         "titulo": "Trasmissione e trazione",
@@ -269,19 +269,19 @@
     "titulo": "122.000 km.<br/><strong>Libretto tagliandi<br/>completo.</strong>",
     "hitos": [
       {
-        "anio": "27.06.2013 · Producción",
+        "anio": "27.06.2013 · Produzione",
         "titulo": "Prodotto come modello 2014",
         "cuerpo": "Unità prodotta il <strong>27 giugno 2013</strong> e commercializzata come modello <strong>2014</strong>, con numero di telaio <strong>WP0ZZZ99ZES145561</strong> e configurazione Carrera S Convertible della generazione 991.1.",
         "badge": "991320 · A103 · G9100"
       },
       {
-        "anio": "Historial · Mantenimiento",
+        "anio": "Storico · Manutenzione",
         "titulo": "Libretto di servizio completo",
         "cuerpo": "L'unità è dotata di <strong>libretto tagliandi completo</strong>, elemento essenziale per contestualizzare il suo percorso e gli manutenzione effettuati nel tempo. Chilometraggio: <strong>122.000 km</strong>.",
         "badge": "122.000 km"
       },
       {
-        "anio": "Garantía · 12 meses",
+        "anio": "Garanzia · 12 mesi",
         "titulo": "12 mesi di garanzia",
         "cuerpo": "L'unità viene offerta con <strong>12 mesi di garanzia</strong>, in conformità con le condizioni contrattuali applicabili. Copertura soggetta ai termini, limiti, esclusioni e condizioni inclusi nel garanzia.",
         "badge": "89.900 €"
@@ -312,7 +312,7 @@
             "valor": "27.06.2013"
           },
           {
-            "clave": "numero di telaio",
+            "clave": "Numero di telaio",
             "valor": "WP0ZZZ99ZES145561"
           },
           {
@@ -326,7 +326,7 @@
         "filas": [
           {
             "clave": "Motore",
-            "valor": "Bóxer atmosférico 3,8 L"
+            "valor": "Boxer aspirato 3,8 L"
           },
           {
             "clave": "Potenza",
@@ -334,14 +334,14 @@
           },
           {
             "clave": "Trasmissione",
-            "valor": "Manual"
+            "valor": "Manuale"
           },
           {
             "clave": "Numero di velocità",
             "valor": "7"
           },
           {
-            "clave": "codice motore",
+            "clave": "Codice motore",
             "valor": "A103"
           },
           {
@@ -354,7 +354,7 @@
           },
           {
             "clave": "Differenziale",
-            "valor": "Bloqueo al 40 %"
+            "valor": "Bloccaggio al 40 %"
           }
         ]
       },
@@ -375,11 +375,11 @@
           },
           {
             "clave": "Interno",
-            "valor": "Negro"
+            "valor": "Nero"
           },
           {
             "clave": "Sedili",
-            "valor": "Deportivos Plus, 4 vías"
+            "valor": "Sportivi Plus, 4 regolazioni"
           },
           {
             "clave": "Pneumatici",
@@ -392,22 +392,22 @@
         "filas": [
           {
             "clave": "Riscaldamento",
-            "valor": "Asientos delanteros"
+            "valor": "Sedili anteriori"
           },
           {
             "clave": "Illuminazione",
-            "valor": "Xenón con lavafaros"
+            "valor": "Xeno con lavafari"
           },
           {
             "clave": "Suono",
-            "valor": "Paquete BOSE"
+            "valor": "Pacchetto BOSE"
           },
           {
             "clave": "Combinazione di sedili",
             "valor": "GDC"
           },
           {
-            "clave": "Codice tappetino",
+            "clave": "Codice selleria",
             "valor": "A75"
           }
         ]
@@ -416,12 +416,12 @@
         "titulo": "Storia",
         "filas": [
           {
-            "clave": "Storia",
-            "valor": "Libro de servicio completo"
+            "clave": "Storico",
+            "valor": "Libretto di manutenzione completo"
           },
           {
             "clave": "Garanzia",
-            "valor": "12 meses"
+            "valor": "12 mesi"
           }
         ]
       },
@@ -434,11 +434,11 @@
           },
           {
             "clave": "Garanzia",
-            "valor": "12 meses"
+            "valor": "12 mesi"
           },
           {
             "clave": "Pronto a guidare",
-            "valor": "Sí"
+            "valor": "Sì"
           }
         ]
       }
