@@ -1,5 +1,5 @@
 ---
-title: "Doppelsieg in der Porsche Classic Series"
+title: "Doppelsieg bei der Porsche Classic Series"
 slugSquarespace: "porscheclassicseries2023"
 slugFinal: "porscheclassicseries2023"
 slugOriginal: "porscheclassicseries2023"
@@ -7,7 +7,7 @@ date: 2023-04-27T11:42:24.984000Z
 lang: de
 categories: ["eventos"]
 excerpt: "Porsche Classic Series 2023"
-metaDescripcion: "Doppelsieg für Valentín Motors bei den Porsche Classic Series 2023. Der erste Sieg gelang auf der Strecke von Castellolí, mit drei Fahrzeugen in den Boxen."
+metaDescripcion: "Doppelsieg für Valentín Motors beim ersten Lauf der Porsche Classic Series 2023 auf dem Circuit de Castellolí, mit drei Autos in der Box."
 author: "Jordi Edo"
 squarespaceId: "644a5cc6de9d593a2249057e"
 originalUrl: "https://www.valentinmotors.es/magazine/porscheclassicseries2023"
@@ -15,26 +15,26 @@ ctas: []
 ---
 ## Castellolí 22/04/23
 
-### Erster Saisonlauf und erster Sieg.
+### Erster Lauf der Saison, erster Sieg
 
-Am Samstag 22 im April fand auf der Rennstrecke von Castellolí der erste Wettkampf der Saison 2023 der Porsche Classic Series statt.
+Am Samstag, dem 22. April, fand auf dem Circuit de Castellolí der erste Lauf der Saison 2023 der Porsche Classic Series statt.
 
-Valentin Motors zeigte seine erste Veranstaltung 2023 im Bereich MotorSport mit 3 Einheiten in der Box.
+Valentin Motors bestritt seine erste Motorsport-Veranstaltung 2023 mit drei Autos in der Box.
 
-August Navarro mit 981 GTS **Sieg** im GT400 in der GT LAP SERIES
+August Navarro holte mit einem 981 GTS den **Sieg** in der Klasse GT400 der GT LAP SERIES.
 
-Jordi Edo mit 991 GT3 Cup **erster absoluter Platz**.
+Jordi Edo erreichte mit einem 991 GT3 Cup den **ersten Platz in der Gesamtwertung**.
 
 :::video{src="/video/magazine/b391ceaa-fb20-46b9-8823-cb282a693f02.mp4" ancho="1920" alto="1080"}
 :::
 
 ![Castelloli 22/4](/img/magazine/f22462ab-DSC07842.jpg)
 
-*Castelloli 22/4*
+*Castellolí, 22.4.*
 
-### Schaltungsunterstützung
+### Betreuung an der Strecke
 
-Von den drei Einheiten auf der Strecke 964 RS, 981 GTS und 991 Cup errangen zwei den absoluten Sieg in dieser ersten Saisonrunde
+Von den drei Autos auf der Strecke, dem 964 RS, dem 981 GTS und dem 991 Cup, holten zwei bei diesem ersten Lauf der Saison den Gesamtsieg.
 
 ## Bilder des Tages
 

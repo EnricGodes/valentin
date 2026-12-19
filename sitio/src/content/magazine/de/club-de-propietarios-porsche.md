@@ -1,5 +1,5 @@
 ---
-title: "Porsche"
+title: "Porsche-Besitzerclub"
 slugSquarespace: "club-de-propietarios-porsche"
 slugFinal: "club-de-propietarios-porsche"
 slugOriginal: "club-de-propietarios-porsche"
@@ -13,57 +13,57 @@ squarespaceId: "61ecf7c5b83f0870590cee2b"
 originalUrl: "https://www.valentinmotors.es/magazine/club-de-propietarios-porsche"
 ctas: []
 ---
-![Porsche Owners Club Porsche](/img/magazine/57b410fa-track_days.jpg)
+![Porsche-Besitzerclub](/img/magazine/57b410fa-track_days.jpg)
 
-*Abfahrt nach Catellolí*
+*Ausfahrt nach Castellolí*
 
-Vor ein paar Jahren begannen wir, uns sporadisch zu treffen, um mit einigen Kunden Wochenendausflüge zu unternehmen. Nach und nach wuchs das Interesse an diesen Ausflügen und heute ist es zu einem Vorwand dafür geworden **Menschen mit gemeinsamen Anliegen zusammenbringen** rund um eine Aktivität.
+Vor einigen Jahren haben wir angefangen, uns ab und zu mit einigen Kunden zu einer Ausfahrt am Wochenende zu treffen. Nach und nach wuchs das Interesse, und heute sind diese Treffen eine Gelegenheit, **Menschen mit gemeinsamen Interessen** rund um eine Aktivität **zusammenzubringen**.
 
-Die Teilnahme **Es steht allen offen** und das ist es **kostenlos**, mit den einzigen Kosten, die sich aus der Aktivität ergeben: Restaurants, Streckenmiete, Miete von Kommunikationssystemen usw.
+Die Teilnahme **steht allen offen** und ist **kostenlos**; zu zahlen sind nur die Kosten der jeweiligen Aktivität: Restaurants, Streckenmiete, Miete der Funkanlage usw.
 
 ## Unsere Aktivitäten
 
-Alle zwei Monate veranstalten wir, wenn es die sozialen und hygienischen Umstände zulassen, eine Veranstaltung, bei der wir kulturelle Ausflüge mit Fahrkursen oder Straßenfahrten abwechseln. **Dies sind keine Wettbewerbsaktivitäten**, wir suchen nach Momenten der Geselligkeit mit Porsche-Besitzern, mit denen wir Affinitäten teilen. Wir sind eine Gruppe von Freunden geworden, die von Zeit zu Zeit einen Ausflug organisieren.
+Alle zwei Monate, sofern die gesundheitliche Lage es erlaubt, organisieren wir eine Veranstaltung und wechseln zwischen kulturellen Ausflügen, Fahrkursen und Straßenetappen. **Es geht nicht um Wettbewerb**; wir suchen gesellige Momente mit anderen Porsche-Besitzern, mit denen wir etwas teilen. Daraus ist ein Freundeskreis geworden, der ab und zu einen Ausflug macht.
 
-> „Der Club ist eine gute Möglichkeit, Zeit mit Menschen zu verbringen, die den gleichen Geschmack und die gleiche Leidenschaft haben. Die Gastronomie ist immer dabei, meine andere Leidenschaft. Ich mag es wirklich, wenn wir historische Rallye-Etappen absolvieren und wie man die Roadbooks erstellt.“
+> «Der Club ist eine gute Gelegenheit, Zeit mit Leuten zu verbringen, die denselben Geschmack und dieselbe Leidenschaft haben. Gutes Essen ist immer dabei, meine andere Leidenschaft. Besonders gefällt mir, wenn wir historische Rallye-Etappen fahren, und wie ihr die Roadbooks vorbereitet.»
 
-> — Carlos A.
+> Carlos A.
 
-### Tage verfolgen
+### Track Days
 
-Normalerweise mieten wir eine Rennstrecke ein paar Kilometer von Barcelona entfernt, wo wir Läufe absolvieren und dabei das sportliche Fahren unserer Fahrzeuge genießen können. Wir haben fast alle Start- und Landebahnen in Katalonien besucht und sind sogar innerhalb eines Flughafens gefahren.
+Meist mieten wir eine Rennstrecke wenige Kilometer von Barcelona und fahren Turns, in denen wir sportliches Fahren genießen können. Wir waren auf fast allen Strecken Kataloniens und sind sogar auf einem Flughafen gefahren.
 
 ### Fahrkurse
 
-Wir führen Sportfahrkurse, Fahrsicherheitskurse.. Momente durch, in denen wir unter Anleitung von Profis neue Fahrfähigkeiten erwerben.
+Wir veranstalten Kurse für sportliches und sicheres Fahren, in denen wir unter Anleitung von Profis Neues am Steuer lernen.
 
-### Ausdauer
+### Endurance
 
-Das Endurance-Format besteht aus einem ein- oder zweitägigen Ausflug, bei dem wir über legendäre Streckenabschnitte öffentlicher Straßen fahren und diese mit gastronomischen Veranstaltungen kombinieren.
+Das Endurance-Format ist eine Ausfahrt über einen oder zwei Tage, bei der wir legendäre Abschnitte öffentlicher Straßen fahren und mit gutem Essen verbinden.
 
 ### Kulturelle Aktivitäten
 
-Wir machen uns die Tatsache zunutze, dass wir eine Gruppe von Menschen mit gemeinsamen Interessen sind, und versuchen, Aktivitäten zu kombinieren, die sich nicht ausschließlich auf das Fahren konzentrieren: Besuche in Weingütern, Weinproben, Besichtigungen von Privatsammlungen, …
+Da wir eine Gruppe mit gemeinsamen Interessen sind, verbinden wir das Fahren gern mit anderem: Besuche in Weingütern, Weinproben, Besichtigungen privater Sammlungen usw.
 
-### Gesetzlose
+### Outlaws
 
-Ein Ausflugsformat in einer kleinen Gruppe, meist unter der Woche mit einer gewissen Portion Improvisation.
+Ausfahrten in kleiner Gruppe, meist unter der Woche und mit einer Portion Improvisation.
 
-## So melden Sie sich an
+## So machen Sie mit
 
-Die einzige Voraussetzung ist wesentlich **ein Fahrzeug besitzen Porsche in einwandfreiem Fahrzustand**. Die Aktivitäten sind nicht auf ein bestimmtes Modell beschränkt, jeder kann teilnehmen: Klassiker, Youngtimer, Zeitgenossen.
-Wir werden die Aktivitäten im Voraus durch unsere bekannt geben [soziale Netzwerke](https://www.instagram.com/valentinmotors) oder durch [Unser Newsletter](/contacto).
+Einzige Voraussetzung ist **ein Porsche in einwandfreiem fahrbereitem Zustand**. Die Aktivitäten sind auf kein bestimmtes Modell beschränkt; Klassiker, Youngtimer und aktuelle Modelle können teilnehmen.
+Die Aktivitäten kündigen wir vorab in unseren [sozialen Netzwerken](https://www.instagram.com/valentinmotors) oder über [unseren Newsletter](/de/kontakt) an.
 
-## Abflughistorie
+## Frühere Ausfahrten
 
-### 9/11 Rebellenfahrt
+### 9/11 Rebel Ride
 
 Datum: November 2019
-Standort: Katalonien im Landesinneren
+Ort: Hinterland Kataloniens
 
-Am Samstag 11 November wollten wir von Valentin Motors diesem wichtigen Datum für uns als Porsche-Liebhaber Tribut zollen. Ein ganz besonderer Tag, denn diesmal fiel der **11/9** auf einen Samstag und wir konnten uns diese Gelegenheit natürlich nicht entgehen lassen. Deshalb haben wir einige andere **"911**-Enthusiasten versammelt, um an diesem einzigartigen Event teilzunehmen, dem **"9/11 Rebel Ride"**.
+Am Samstag, dem 11. November, hat Valentin Motors einem wichtigen Datum für Porsche-Liebhaber Tribut gezollt. Diesmal fiel der **11/9** auf einen Samstag, also haben wir weitere **911-Begeisterte** zusammengerufen, um die **«9/11 Rebel Ride»** zu feiern.
 
-Weder mehr noch weniger als **20 prächtige** Fahrzeuge folgten uns auf den Straßen im Landesinneren Kataloniens auf einer Route, die wir in 5 spektakuläre Abschnitte unterteilten: Pinos, Hostalnou, Vilaredes, Taurons und La Bassa. Wir haben es genossen, in einem sehr guten Tempo auf schönen und technischen Straßen zu fahren, die für alle Fahrer geeignet sind. Ein Morgen, an dem wir auf Nebel und Wolken trafen, aber am Ende lächelte uns die Sonne einen Großteil des Tages zu, den wir mit einem Essen im renommierten Restaurant **Aligué** ausklingen ließen, ein Genuss für unseren Gaumen. Der perfekte Abschluss eines so unvergesslichen Tages, denn es war unser Tag.
+**20 Autos** begleiteten uns über die Straßen im Hinterland Kataloniens. Die Route war in fünf Etappen aufgeteilt: Pinos, Hostalnou, Vilaredes, Taurons und La Bassa. Wir genossen technische Straßen, die für alle Fahrer geeignet waren. Der Morgen begann mit Nebel und Wolken, doch dann zeigte sich die Sonne einen großen Teil des Tages. Zum Abschluss gab es ein Mittagessen im Restaurant **Aligué**.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Reihe geparkter Porsche an einer Straße während der 9/11 Rebel Ride, im Vordergrund ein weißer 991 Carrera](/img/magazine/63216172-1-images-911.REBELRIDE-WhatsApp-Image-2019-11-11-at-11.44.09.jpeg)
@@ -73,12 +73,12 @@ Weder mehr noch weniger als **20 prächtige** Fahrzeuge folgten uns auf den Stra
 ![Teilnehmer der 9/11 Rebel Ride warten am Straßenrand vor der Weiterfahrt](/img/magazine/d9699daa-1-images-911.REBELRIDE-WhatsApp-Image-2019-11-10-at-11.22.32-3-copia.jpeg)
 :::
 
-### VI Endurance „The French Connection“
+### VI Endurance «The French Connection»
 
 Datum: September 2019
-Standort: Roussillon, Frankreich
+Ort: Roussillon, Frankreich
 
-Nach der Einweisung und einem guten Frühstück machten wir uns an einem dunklen und regnerischen Morgen auf den Weg zur ersten Umgruppierungskontrolle an der **Q8-Tankstelle in Matadepera**. Von dort aus setzten wir unsere Route durch spektakuläre Landschaften und Berge fort, bis wir das Restaurant **Mitic** erreichten, wo wir anhielten, um uns auszuruhen und bei einem köstlichen Essen neue Energie zu tanken. Am Nachmittag machten wir uns auf den Weg zu den wunderschönen französischen Abschnitten von **Vallespir** und endeten in der Stadt **Le Boulou**. Wir könnten den intensiven Tag nicht anders ausklingen lassen als mit einem Abendessen im spektakulären Restaurant **Solomillo**, ein Luxus, den unser VI Endurance verdient.
+Nach Briefing und Frühstück ging es an einem dunklen, regnerischen Morgen los, zur ersten Sammelkontrolle an der **Q8-Tankstelle in Matadepera**. Von dort führte die Route durch Berglandschaften bis zum Restaurant **Mitic**, wo wir zum Ausruhen und Essen hielten. Am Nachmittag fuhren wir die französischen Etappen im **Vallespir** und endeten in **Le Boulou**. Der Tag schloss mit einem Abendessen im Restaurant **Solomillo**.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Startbesprechung der VI Endurance in der Werkstatt, dahinter die bereitstehenden Fahrzeuge](/img/magazine/00e9b3c7-1-images-VI.ENDURANCE-WhatsApp-Image-2019-09-21-at-09.24.22.jpeg)
@@ -89,14 +89,14 @@ Nach der Einweisung und einem guten Frühstück machten wir uns an einem dunklen
 ![Ein weißer 991 Carrera bildet den Schluss auf einer Straße durch Pinien bei der VI Endurance](/img/magazine/eb7375bf-1-images-VI.ENDURANCE-WhatsApp-Image-2019-09-24-at-10.15.50.jpeg)
 :::
 
-### The Grand Tour Tribute von VM
+### The Grand Tour Tribute by VM
 
 Datum: Mai 2019
-Standort: Flughafen La Seu d'Urgell
+Ort: Flughafen La Seu d'Urgell
 
-Dieses Mal haben wir beschlossen, unseren mythischen Straßenrouten eine Wendung zu geben und etwas anderes in einem ganz besonderen Gelände zu unternehmen, einem **Flughafen**, genauer gesagt dem von La Seu d'Urgell. Und warum nicht eine Landebahn nutzen, um einen „**track day“** für unseren Porsche zu veranstalten? Und so haben wir es gemacht. Am Samstag 4 im Mai fand unser „The Grand Tour Tribute“ statt, an einem Vormittag voller Spaß und Anekdoten, den wir gemeinsam mit unseren Teilnehmern, einigen großartigen Fahrern, erlebten.
+Diesmal wollten wir unseren Straßenrouten eine neue Wendung geben und etwas anderes auf besonderem Terrain machen: einem **Flughafen**, genauer dem von La Seu d'Urgell. Warum nicht eine Start- und Landebahn für einen **«Track Day»** mit unseren Porsche nutzen? Genau das haben wir getan. Am Samstag, dem 4. Mai, fand unser «The Grand Tour Tribute» statt, ein Vormittag mit Fahren und Anekdoten zusammen mit den Teilnehmern.
 
-Ein herrlicher Sonnenscheintag begleitete uns den ganzen Tag, der pünktlich um 10 morgens begann. Nach dem üblichen Briefing begaben sich die 3 Gruppen, in die die Teilnehmer eingeteilt wurden, jeweils in ihren Bereich. Der Flughafen war **in 3 spektakuläre Rundstrecken** unterteilt, von denen eine anspruchsvoller war, eine längere Strecke hatte und von einer Kurve durch das Wasser begleitet wurde, die andere sich durch ihren unterhaltsamen Slalom auszeichnete und schließlich die letzte und abwechslungsreichste, bei der unsere Teilnehmer den Porsche beiseite legen mussten, um in einen Käfer zu steigen, den wir in einen Käfer mit Hinterradantrieb umgebaut hatten, und eine Übung absolvieren mussten, um zu lernen, wie man fährt Gegenlenken, da die Hinterachse die Leiträder hatte, eine ziemliche Herausforderung. Sobald der Morgen vorüber ist, gehen wir zum Essen und Ausruhen zum herrlichen Aravell Golf & Country Club, wo wir den Tag ausklingen lassen.
+Ein herrlicher, sonniger Tag begleitete uns von Anfang an, pünktlich um 10 Uhr. Nach dem üblichen Briefing teilten sich die Teilnehmer in drei Gruppen auf, und jede ging in ihren Bereich. Der Flughafen war **in drei Parcours** aufgeteilt: einen anspruchsvolleren, längeren mit einer gewässerten Kurve, einen mit Slaloms und einen dritten, bei dem die Teilnehmer ihre Porsche stehen ließen und in einen Käfer stiegen, der zu einem Auto mit Hinterradantrieb umgebaut war. Dort übten sie das Gegenlenken, denn die Hinterachse hatte frei drehende Räder. Nach dem Vormittag ging es zum Essen und Ausruhen in den Aravell Golf & Country Club, wo der Tag ausklang.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Ein schwarzer 911 Turbo neben einem Kleinflugzeug auf dem Vorfeld, schneebedeckte Berge im Hintergrund, bei The Grand Tour](/img/magazine/195d1c88-1-images-THEGRANDTOUR-WhatsApp-Image-2019-05-05-at-16.36.09.jpeg)
@@ -112,12 +112,12 @@ Ein herrlicher Sonnenscheintag begleitete uns den ganzen Tag, der pünktlich um 
 ![Ein schwarzer 997 Carrera auf dem Pylonenkurs, dahinter die verschneite Bergkette, bei The Grand Tour](/img/magazine/b7608cc8-1-images-THEGRANDTOUR-WhatsApp-Image-2019-05-04-at-21.47.24.jpeg)
 :::
 
-### V Endurance „Band of Speed Hunters“
+### V Endurance «Band of Speed Hunters»
 
 Datum: April 2019
-Standort: Solsonés und Cerdanya
+Ort: Solsonès und Cerdanya
 
-Dieses Mal konzentrierte sich unsere Tour auf einen intensiven Vormittag, den wir nutzten, um die spektakulären Straßen von **Solsonés** zu befahren, durch die Ausläufer des **Cadí** zu fahren und so in **Seu D'Urgell** anzukommen, mit Landschaften, die uns den Atem raubten. Nach einer intensiven, aber lohnenden Reise kamen wir im **El Paller de Queixans** in Puigcerdà an, um die typische Küche zu genießen und uns ohne Eile und Sorgen ausruhen zu können, bevor wir nach Hause zurückkehrten.
+Diesmal konzentrierte sich unsere Tour auf einen Vormittag: über die Straßen des **Solsonès**, am Fuß des **Cadí** entlang bis nach **La Seu d'Urgell**. Danach ging es ins **El Paller de Queixans** in Puigcerdà, um die Küche zu genießen und vor der Heimfahrt auszuruhen.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Luftaufnahme der Porsche der V Endurance, aufgereiht an der Straße neben einer romanischen Kirche](/img/magazine/72eece4f-WhatsApp-Image-2019-03-30-at-17.31.34-3.jpeg)
@@ -126,12 +126,12 @@ Dieses Mal konzentrierte sich unsere Tour auf einen intensiven Vormittag, den wi
 ![Aufsicht auf rund fünfzehn geparkte Porsche der V Endurance, vom weißen 930 Turbo bis zum 991](/img/magazine/0d26e5d3-WhatsApp-Image-2019-03-30.jpeg)
 :::
 
-### IV Endurance "The French Kiss"
+### IV Endurance «The French Kiss»
 
 Datum: Januar 2019
-Location: Vallespir and southern France
+Ort: Vallespir und Südfrankreich
 
-Ein sehr intensiver, aber unterhaltsamer Samstag, an dem wir die Straßen von Vallespir und Südfrankreich mit technisch anspruchsvolleren, aber spektakuläreren Abschnitten wirklich genossen haben.
+Ein intensiver und unterhaltsamer Samstag auf den Straßen des Vallespir und Südfrankreichs, mit technischen Etappen und herausragenden Landschaften.
 
 :::galeria{diseno="pase" porFila="4" proporcion="square"}
 ![Die Porsche der IV Endurance auf einer Ebene zwischen den Bergen, im Vordergrund ein roter 964 Carrera](/img/magazine/8f3ff3a5-IMG_4316.jpg)
@@ -142,12 +142,12 @@ Ein sehr intensiver, aber unterhaltsamer Samstag, an dem wir die Straßen von Va
 ![Hecks der Porsche der IV Endurance, aufgereiht am Straßenrand geparkt](/img/magazine/5d5c6a9d-IMG_4346.jpg)
 :::
 
-### III Endurance „The Mods“ Tour
+### III Endurance «The Mods» Tour
 
 Datum: Dezember 2018
-Standort: Igualada
+Ort: Igualada
 
-Wir haben den Tag sehr genossen, mit vollständig belegten Plätzen und toller Beteiligung unserer Fahrer. Ein Erfolg, auf den wir sehr stolz sind. Die Tour zeichnete sich durch eine Mischung aus Straßen aller Art rund um das Igualada-Gebiet aus, mit einem konzentrierteren Format, das ein stärkeres Engagement der Fahrer erforderte.
+Alle Plätze waren belegt, die Beteiligung groß. Die Tour verband Straßen aller Art rund um Igualada in einem kompakteren Format, das von den Teilnehmern mehr Einsatz verlangte.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Die Porsche der III Endurance an einem Aussichtspunkt, im Vordergrund ein 996 Turbo mit goldenen Felgen](/img/magazine/34867ce8-WhatsApp-Image-2018-12-17-at-10.59.49.jpeg)
@@ -158,14 +158,14 @@ Wir haben den Tag sehr genossen, mit vollständig belegten Plätzen und toller B
 ![Hecks von 964 und 993 auf einem Schotterplatz während der III Endurance](/img/magazine/d5cb71ae-WhatsApp-Image-2018-12-17-at-10.59.40-1.jpeg)
 :::
 
-### II Endurance Tour „Le Tech“
+### II Endurance Tour «Le Tech»
 
 Datum: Oktober 2018
 Ort: Roussillon, Frankreich
 
-Unterteilt in zwei Teile und **8 Etappen**, die berühmte Abschnitte bekannter Strecken abdecken und unglaubliche Ausblicke auf diese wunderschöne Gegend des **Roussillon** bieten. Das Vormittagsformat ist einfacher mit bekannten und spektakulären Straßen und der Nachmittagsabschnitt ist technischer und komplexer, begleitet von einem Schlussteil mit wenig Licht und **4 sehr technischen Etappen**.
+Die Route war in zwei Teile und **8 Stages** auf bekannten Verbindungsetappen mit schöner Aussicht über das **Roussillon** aufgeteilt. Der Vormittag war einfacher, auf bekannten Straßen; der Nachmittag technischer und anspruchsvoller, mit wenig Licht am Schluss und **4 schwierigeren Stages**.
 
-Wir suchen einen Tag mit „**einem Härtegrad**“, der für alle Niveaus geeignet ist und mit der Garantie unserer geführten Ausflüge mit Roadbook, stets unter Einhaltung grundlegender Sicherheitsregeln.
+Wir hatten einen Tag mit **einer gewissen Härte** geplant, geeignet für alle Niveaus und per Roadbook geführt, immer nach den grundlegenden Sicherheitsregeln.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Die Porsche der II Endurance an einer Stadtmauer geparkt, vorn ein silberner 991 GT3 RS](/img/magazine/d538038e-WhatsApp-Image-2018-10-29-at-10.34.11.jpeg)
@@ -178,33 +178,33 @@ Wir suchen einen Tag mit „**einem Härtegrad**“, der für alle Niveaus geeig
 ![Panorama der Porsche der II Endurance bei einem Halt auf der Höhe der Strecke](/img/magazine/fd817d7a-Panoramica.jpeg)
 :::
 
-### I Ausdauertour
+### I Endurance Tour
 
 Datum: September 2018
 Ort: Roussillon, Frankreich
 
-Begrenzt auf 10 Fahrzeuge und konzentriert sich auf den *Sportfahrer*, der in eine ausgewählte zweitägige Tour nach Frankreich eintauchen und die berühmtesten Abschnitte der französischen Region Vallespir besichtigen möchte.
+Auf 10 Autos begrenzt, richtete sich die Veranstaltung an den *Sport Driver*, der in eine zweitägige Tour durch Frankreich und über die bekanntesten Etappen des Vallespir eintauchen wollte.
 
-Die ausgewählten Abschnitte waren bei motorsport in der Region legendär. Sowohl wegen seiner Schönheit und Lage als auch wegen der technischen Details im Abschnitt „Corsavy“ oder „Sant Marçal“.
+Die ausgewählten Etappen sind im Motorsport der Region legendär, wegen ihrer Schönheit und Lage ebenso wie wegen ihres technischen Anspruchs, vor allem «Corsavy» und «Sant Marçal».
 
-Das Programm bestand aus einer Abfahrt am Freitag von Barcelona und endete am Samstag um 12:00h in Le Boulou. Geführte Route mit Durchgangskontrollen zur Steuerung der Tour.
+Das Programm begann am Freitag mit der Abfahrt in Barcelona und endete am Samstag um 12 Uhr in Le Boulou. Die Route war geführt, mit Durchfahrtskontrollen zur Überwachung der Tour.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Kurvige Straße aus dem Innenraum eines Porsche, bei der I Endurance Tour](/img/magazine/38de7a2d-1-images-noticias-TIPS911-1consejos-viajar-porsche-911-paisaje-ruta-964.jpg)
 :::
 
-### Veranstaltung Porsche: Rioja Alta
+### Porsche-Event: Rioja Alta
 
 Datum: April 2018
-Standort: La Rioja
+Ort: La Rioja
 
-Ein aufregendes Wochenende voller Überraschungen. Boutique-Hotels, Landschaften, verlorene Straßen, Weinkultur, lokale Küche und vor allem ausgezeichnete Reisebegleiter ..
+Ein Wochenende mit Boutiquehotels, Landschaften, Nebenstraßen, Weinkultur, regionaler Küche und guten Reisebegleitern.
 
-Diesmal mit Ziel **Rioja Alta**, begrüßt von unseren Kunden und Freunden **Iván** und **Fernando**. Sie haben uns durch ihr Land geführt und wir haben alle Aktivitäten, die wir unternommen haben, sehr genossen.
+Diesmal war das Ziel die **Rioja Alta**, wo uns unsere Kunden und Freunde **Iván** und **Fernando** empfingen. Sie führten uns durch ihre Heimat und begleiteten uns bei allen Aktivitäten.
 
-Straßen, auf denen Sie die grüne Pracht genießen können, die perfekt zu den verschiedenen **Modellen des 911** passt. Lernen Sie Haro (das Bahnhofsviertel), Briones (die schönste Stadt Spaniens) und San Millán de la Cogolla kennen.
+Die Straßen führten durch eine grüne Landschaft, die einen schönen Kontrast zu den verschiedenen **911-Modellen** bildete. Wir besuchten auch Haro mit seinem Barrio de la Estación, Briones und San Millán de la Cogolla.
 
-Nach dieser Reise können wir Ihnen versichern, dass es mehrere wichtige Termine gibt: Las Bodegas Rioja Alta, Restaurante 4 Arcos, Museo Vivanco und die Klöster von Yuso und Suso. *Zwischen Weinen und Rippchen* entdecken wir die Geburt des Kastiliers oder des Schutzpatrons Spaniens: San Millán.
+Nach dieser Reise können wir einige Pflichtbesuche nennen: die Bodegas Rioja Alta, das Restaurant 4 Arcos, das Museo Vivanco und die Klöster Yuso und Suso. *Zwischen Wein und Rippchen* entdeckten wir die Geburtsstätte des Kastilischen und die Figur des heiligen Millán, Schutzpatron Spaniens.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Die Porsche des Rioja-Alta-Treffens in einer Straße geparkt, dahinter die Kirche](/img/magazine/25c1bfa5-4-evento-taller-porsche-barcelona.jpeg)
@@ -212,22 +212,22 @@ Nach dieser Reise können wir Ihnen versichern, dass es mehrere wichtige Termine
 ![Belebte Straße während des Rioja-Alta-Treffens, die Porsche aufgereiht](/img/magazine/bb274302-3-evento-taller-porsche-barcelona.jpeg)
 :::
 
-### Winter Ride 2017: Kollektion Porsche
+### Winter Ride 2017: Porsche-Sammlung
 
 Datum: Oktober 2017
-Standort: Pamplona
+Ort: Pamplona
 
-Das letzte Märzwochenende hat uns so gut gefallen, dass wir gar nicht anders konnten, als wiederzukommen. Diesmal Basislager in Pamplona, genauer gesagt im Hotel Muga de Beloso. They have treated us wonderfully. Charmante Zimmer, privater Parkplatz und ein Spa, ideal zum Entspannen nach 500kms Touren ab Barcelona.
+Das letzte Märzwochenende hatte uns so gut gefallen, dass wir wiederkommen wollten. Diesmal schlugen wir unser Basislager in Pamplona auf, im Hotel Muga de Beloso: Zimmer mit Charme, privater Parkplatz und ein Spa, um nach 500 km aus Barcelona zu entspannen.
 
-All jene Kunden, die im März nicht die Gelegenheit hatten, bei dieser zweiten Gelegenheit mit uns zu fliehen, haben keinen Moment darüber nachgedacht. We like events with a weekend format. In the most Porsche style. Wir sind mehr als ein Werkstatt-Spezialist für Porsche in Barcelona. Wir haben gerne Ausreden, um auf die Suche nach Abenteuern zu gehen. Wir konnten bestätigen, dass Routen und Gastronomie die optimale Formel sind, um neue Gebiete zu entdecken. Straßen mit ausgeprägter Persönlichkeit und Natur in ihrer reinsten Form.
+Die Kunden, die im März nicht dabei sein konnten, zögerten diesmal nicht. Wir mögen Veranstaltungen im Wochenendformat und suchen Gelegenheiten, Neues zu erkunden. Einmal mehr zeigte sich: Routen und gutes Essen sind die richtige Formel, um neue Gegenden, Straßen mit Charakter und unberührte Natur kennenzulernen.
 
-Nutzen Sie die Gelegenheit, um sich erneut mit Kunden aus Logroño, Pamplona und Bilbao zu treffen. Without a doubt, they have been our right hand. Führungskräfte, die uns dazu gebracht haben, Gebiete zu erkunden, die Google Maps nicht kennt.
+Wir nutzten die Gelegenheit, Kunden aus Logroño, Pamplona und Bilbao wiederzusehen. Sie waren unsere Führer und zeigten uns Gegenden, die Google Maps nicht kennt.
 
-Seinem Rat folgend, gingen wir zum Hexenmuseum in Zugarramurdi. Umgeben von den Geschichten und Legenden, die rund um den Inquisitionsprozess von 1610 entstanden, machten wir den kulturellen Rundgang mit einem Führer.
+Auf ihren Rat besuchten wir das Hexenmuseum in Zugarramurdi und machten, umgeben von den Geschichten und Legenden rund um den Inquisitionsprozess von 1610, eine kulturelle Führung.
 
-We also visited the Otazu Wineries. Eine Weinkathedrale, die die fortschrittlichsten Weinherstellungstechnologien integriert. Ein echtes Erlebnis, denn bei der Besichtigung ging es nicht nur um den Wein selbst, sondern auch um alle Kunstwerke, die sich entlang der Tour befinden.
+Wir besuchten auch die Bodegas Otazu, eine Kathedrale des Weins mit modernster Kellertechnik. Bei der Führung ging es nicht nur um den Wein, sondern auch um die Kunstwerke entlang des Rundgangs.
 
-Roncesvalles und die Sierra de Irati zu entdecken und sich von den Legenden des Baztan-Tals mitreißen zu lassen, ist ein wahrgewordener Traum. Zusammenfassend; Spektakuläre Gesellschaft und Straßen sowie eine exquisite Küche haben es zu einem einzigartigen Wochenende gemacht.
+Ein Höhepunkt war die Fahrt durch Roncesvalles, die Sierra de Irati und das Baztan-Tal. Die Gesellschaft, die Straßen und das Essen machten es zu einem besonderen Wochenende.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Die Porsche der Winter Ride 2017 auf der Wiese vor einem Landhaus aufgereiht](/img/magazine/f707ed0b-IMG_0197.jpg)
@@ -236,26 +236,26 @@ Roncesvalles und die Sierra de Irati zu entdecken und sich von den Legenden des 
 ![Weinberge vom Weingut Otazu aus, ein Halt der Winter Ride 2017](/img/magazine/ab2e4502-IMG_0302.jpg)
 :::
 
-### Trackday Sensations: Castellolí circuit
+### Trackday Sensations: Circuit de Castellolí
 
-Date: June 2017
-Location: Fast Parcmotor Castellolí
+Datum: Juni 2017
+Ort: Fast Parcmotor Castellolí
 
-Letzten Samstag am 17 organisierte Valentin Motors einen **Trackday Sensations**, bei dem die Kunden des **Werkstatt-Spezialisten Porsche in Barcelona** die Einrichtungen des [**Fast Campus genießen konnten Parcmotor**](http://www.fastparcmotor.com/). Sie folgten den Anweisungen des David Bosch-Teams und führten die Manöver völlig sicher durch, wobei sie die Reaktionen des Fahrzeugs kannten und Fehlhandlungen hinter dem Lenkrad korrigierten.
+Am Samstag, dem 17. Juni, organisierte Valentin Motors einen **Trackday Sensations**, bei dem die Kunden der **Porsche-Fachwerkstatt in Barcelona** die Anlage des [**Fast Parcmotor**](http://www.fastparcmotor.com/) nutzen konnten. Nach den Anweisungen des Teams von David Bosch fuhren sie sichere Manöver, lernten die Reaktionen des Autos kennen und korrigierten Fehler am Steuer.
 
-Bei der Begrüßung der Teilnehmer wurden die *Partner* vorgestellt. Personalverdrängung durch [**Michelin**](http://www.michelin.es/neumaticos/neumaticos-turismos?gclid=CjwKCAjwsqjKBRBtEiwAkWyN34Yje8y2clbwTmjbRvXYijK_CZ_91meSRRPMZECfLqvR0Nl00fq-GBoCOx0QAvD_BwE&gclsrc=aw.ds#type=type_2?xtor=SEC-3030-GOO-[[*Adgroup*]]--S-[%2Bmichelin]&xts=461138) hat das Sportangebot erläutert. Bekanntmachung der verschiedenen Montagemöglichkeiten für die Fahrzeuge der Marke.
+Bei der Begrüßung wurden die *Partner* vorgestellt. Das Team von [**Michelin**](http://www.michelin.es/neumaticos/neumaticos-turismos?gclid=CjwKCAjwsqjKBRBtEiwAkWyN34Yje8y2clbwTmjbRvXYijK_CZ_91meSRRPMZECfLqvR0Nl00fq-GBoCOx0QAvD_BwE&gclsrc=aw.ds#type=type_2?xtor=SEC-3030-GOO-[[*Adgroup*]]--S-[%2Bmichelin]&xts=461138) erläuterte das Sportreifenprogramm und die verschiedenen Bereifungsmöglichkeiten für die Autos der Marke.
 
-Als nächstes folgt eine gehende Erkundung der Strecke unter Anleitung des Profifahrers David Bosch mit den verschiedenen Streckenführungen und Asphalten. Nachdem die drei farblich identifizierten Gruppen Blau, Rot und Gelb gebildet waren, waren sie bereit und wollten unbedingt die Strecke betreten.
+Danach führte Profifahrer David Bosch eine Streckenbegehung über die verschiedenen Kurse und Beläge. Nach der Einteilung in drei Gruppen, Blau, Rot und Gelb, waren die Teilnehmer bereit für die Strecke.
 
-Die Teilnehmer hatten die Möglichkeit, Pilot Sport Cup-Reifen 2 auf Felgen 17 und 18 sowie Pilot Sport 2 auf Felgen 18 mit Porsche (N)-Markierungen zu testen. The three games provided by Michelin. Their change was carried out in the pits. Zwei von [**KW**](http://www.iccpremiumstyling.com/kw_suspensions/index.html) gelieferte Zelte, in denen drei Mechaniker von Valentin Motors Änderungen und Druckprüfungen durchführten.
+Die Teilnehmer konnten Pilot Sport Cup 2 auf 17- und 18-Zoll-Felgen und Pilot Sport 2 auf 18-Zoll-Felgen mit Porsche-Kennung (N) testen. Michelin stellte die drei Sätze, gewechselt wurde in der Box. In zwei Zelten von [**KW**](http://www.iccpremiumstyling.com/kw_suspensions/index.html) kümmerten sich drei Mechaniker von Valentin Motors um die Reifenwechsel und die Druckkontrolle.
 
-Darüber hinaus wurden zwei Fahrzeuge mit den Fahrwerk KW V1 und V3 ausgestattet, damit Kunden diese auf der Rennstrecke testen und sich aus erster Hand vom Verhalten dieser Fahrwerke überzeugen konnten.
+Außerdem standen zwei Autos mit den KW-Fahrwerken V1 und V3 bereit, damit die Kunden sie auf der Strecke testen und ihr Verhalten selbst erleben konnten.
 
-Wieder einmal war [**Mobil1**](https://mobiloil.com/en) anwesend. Bei dieser Gelegenheit ist es wichtig, für die Fahrzeuge, die die Werkstatt nicht durchlaufen konnten, vor der Fahrt auf die Rennstrecke eine Einstufung durchzuführen. Sie sollten beim Betreten der Strecke nicht vergessen, die Niveaus und Drücke zu überprüfen.
+Auch [**Mobil1**](https://mobiloil.com/en) war wieder dabei, diesmal unverzichtbar, um die Füllstände der Autos zu prüfen, die vor der Fahrt zur Strecke nicht in der Werkstatt gewesen waren. Füllstände und Reifendruck sollte man vor dem Befahren der Strecke nie vergessen.
 
-Valentin Motors präsentierte zum ersten Mal die neuesten vom Team durchgeführten **Rekonstruktionsarbeiten an einem klassischen Porsche**. Montage von KW-Fahrwerken und Austausch der vorderen und hinteren Kugelgelenke. Komplette Motorüberholung und Austausch des Auspuffsatzes. Was die Lackierung betrifft, Stoßstangen vorn und hinten, *fuchs* Felgen in mattem und glänzendem Schwarz. Beschriftung und Vinyl nach Kundenwunsch.
+Valentin Motors stellte den jüngsten **Wiederaufbau eines klassischen Porsche** durch das Team vor: KW-Fahrwerk, neue Traggelenke vorn und hinten, komplette Motorüberholung und neue Auspuffanlage. Lackiert wurden die Stoßfänger vorn und hinten sowie die *Fuchs*-Felgen in Mattschwarz und Glanzschwarz. Beschriftung und Folierung nach Kundenwunsch.
 
-Die Einheit Porsche 3.2 des Jahres 72 wurde von David und Jordi durchgeführt, um die hervorragende Arbeit des technischen Teams von zu bestätigen Valentin Motors. Aus diesem Anlass wurde ein Bericht erstellt, der bald in einer der Ausgaben des einzigen Fachmagazins auf Spanisch erscheinen wird Porsche, [**9EINMAL Plus.**](http://9onceplus.com/)
+David und Jordi fuhren den Porsche 3.2 von 1972, um das Ergebnis der Arbeit des technischen Teams von Valentin Motors zu prüfen. Bei dieser Gelegenheit entstand eine Reportage, die demnächst im spanischsprachigen Porsche-Magazin [**9ONCE Plus**](http://9onceplus.com/) erscheint.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Ein silberner 911 Targa mit orangem Streifen auf der Rennstrecke Castellolí](/img/magazine/5315f5e4-_EDC5602.jpg)
@@ -265,18 +265,18 @@ Die Einheit Porsche 3.2 des Jahres 72 wurde von David und Jordi durchgeführt, u
 ![Ein gelber Porsche 968 in der Kurve auf der Strecke Castellolí](/img/magazine/3aa18d1d-_EDC5580.jpg)
 :::
 
-### Summer Ride 2017: Nächstes Level
+### Summer Ride 2017: Next Level
 
 Datum: Juni 2017
-Standort: Fast Parcmotor von Castellolí
+Ort: Fast Parcmotor Castellolí
 
-Wir gehen zum nächsten Level. Am **Samstag 17 Juni** haben wir zusammen mit dem Team **David Bosch** vom [**Fast Parcmotor de Castellolí**](http://www.fastparcmotor.com/) einen Aufbaukurs vorbereitet, um **zu lernen, das Fahrzeug in komplexeren Risikosituationen zu kontrollieren**. So führen Sie vorbeugendes Fahren durch, um einen Verlust der Kontrolle über das Fahrzeug zu vermeiden und Fahrrisiken vorzubeugen.
+Die nächste Stufe. Am **Samstag, dem 17. Juni**, haben wir mit dem Team von **David Bosch** im [**Fast Parcmotor Castellolí**](http://www.fastparcmotor.com/) einen Fortgeschrittenenkurs vorbereitet, um **das Auto in komplexeren Gefahrensituationen beherrschen zu lernen**. Ziel war vorausschauendes Fahren, um Kontrollverlust zu vermeiden und Risiken früh zu erkennen.
 
-Es war eine ideale Gelegenheit für alle Fahrer, die ihre Fahrsicherheit erhöhen und mehr über das Verhalten ihrer Einheit erfahren möchten. Die Teilnahme von Fahrern mit unterschiedlichen Einheiten gibt uns die Möglichkeit, die sehr unterschiedlichen Reaktionen der Fahrzeuge der Marke Porsche zu beobachten. Es ist unglaublich, wie ein 964 vs. 997 auf dem Schulgelände eine Kurve zieht.
+Eine Gelegenheit für alle, die am Steuer sicherer werden und das Verhalten ihres Autos kennenlernen wollten. Dank verschiedener Modelle konnten wir die unterschiedlichen Reaktionen der Porsche beobachten und vergleichen, wie ein 964 und ein 997 auf dem Übungsgelände eine Kurve nehmen.
 
-Manchmal geraten wir auf der Straße in Hochrisikosituationen und ohne Kenntnis des Fahrzeugverhaltens werden Fehlhandlungen ausgeführt. Auf der Strecke und mit **persönlicher Beratung** der Instruktoren können Manöver völlig sicher durchgeführt werden. Da die Strecke dafür ausgestattet ist.
+Auf der Straße gibt es manchmal sehr gefährliche Situationen, und wer das Verhalten seines Autos nicht kennt, reagiert leicht falsch. Auf der Strecke lassen sich die Manöver mit der **persönlichen Betreuung** der Instruktoren sicher üben, denn die Anlage ist dafür ausgelegt.
 
-Die Fahrer erhalten Anweisungen und Korrekturen von den Instruktoren per Walkie-Talkie.
+Die Fahrer bekommen Anweisungen und Korrekturen der Instruktoren per Funkgerät.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Die Porsche der Summer Ride 2017 am Streckenrand zwischen Pinien geparkt](/img/magazine/247b59fc-DSC_9196.jpg)

@@ -1,7 +1,7 @@
 ---
 title: "10 Filme dieses Jahrhunderts mit Porsche"
 metaTitulo: "10 Filme dieses Jahrhunderts mit einem Porsche im Bild"
-metaDescripcion: "Eine Auswahl ohne Spoiler: zehn Filme dieses Jahrhunderts, in denen ein Porsche die Szene bestimmt. Welches Modell wo auftaucht, und in welcher Szene."
+metaDescripcion: "Eine spoilerfreie Auswahl: zehn Filme dieses Jahrhunderts, in denen ein Porsche die Szene stiehlt. Welches Modell in welchem Film auftaucht."
 slugSquarespace: "10-pelculas-del-siglo-xxi-en-las-que-aparecen-coches-porsche"
 slugFinal: "10-pelculas-del-siglo-xxi-en-las-que-aparecen-coches-porsche"
 slugOriginal: "10-pelculas-del-siglo-xxi-en-las-que-aparecen-coches-porsche"
@@ -14,89 +14,89 @@ squarespaceId: "6567025481eee023058b4be1"
 originalUrl: "https://www.valentinmotors.es/magazine/10-pelculas-del-siglo-xxi-en-las-que-aparecen-coches-porsche"
 ctas: []
 ---
-![Der **Porsche 911 S von 1973 von Top Gun Maverick (2022).**](/img/magazine/c6a355f7-Captura-de-Pantalla-2023-11-30-a-las-17.10.38.png)
+![Der **Porsche 911 S von 1973 aus Top Gun: Maverick (2022).**](/img/magazine/c6a355f7-Captura-de-Pantalla-2023-11-30-a-las-17.10.38.png)
 
-*Der **Porsche 911 S von 1973 von Top Gun Maverick (2022).*
+*Der **Porsche 911 S von 1973 aus Top Gun: Maverick (2022).*
 
-Porsche Es ist eine ikonische Marke. Deshalb, **Im Laufe der Geschichte des Kinos gab es viele Porsche Sie hatten herausragende Auftritte in Filmen.** In der siebten Kunst, der Porsche Sie sind echte Steal-Darsteller **Szenen, die am Ende die ganze Aufmerksamkeit des Betrachters fesseln** entweder wegen seines Stils oder seiner Funktionen.
+Porsche ist eine Ikone. Deshalb **hatten im Lauf der Filmgeschichte viele Porsche große Auftritte.** Im Kino sind Porsche echte Darsteller, die **Szenen stehlen und die ganze Aufmerksamkeit des Publikums auf sich ziehen**, sei es durch ihren Stil oder ihre Fahrleistungen.
 
-Sicher erinnern Sie sich an den Wettbewerb **Porsche 917**, den **Steve McQueen** im Film ***Le Mans*** (1971) fuhr, oder an die traumatische Szene in ***Risky Business*** (1983), in der der **Porsche 928** im Besitz von **Tom Cruise** s Eltern landet auf dem Grund eines Sees.
+Sicher erinnern Sie sich an den **Porsche 917**, den **Steve McQueen** in ***Le Mans*** (1971) fuhr, oder an die traumatische Szene in ***Lockere Geschäfte*** (*Risky Business*, 1983), in der der **Porsche 928** der Eltern von **Tom Cruise** auf dem Grund eines Sees landet.
 
-Aber in diesem Artikel haben wir uns entschieden, uns auf die neuesten Filme zu konzentrieren. **Diese spoilerfreie Auswahl umfasst 10 Filme dieses Jahrhunderts, in denen ein Porsche die Szene stiehlt.** Einige sind sehr beliebt, aber wir haben auch weniger bekannte Überraschungen miteinbezogen. Fällt Ihnen noch ein anderes Beispiel ein?
+In diesem Artikel konzentrieren wir uns aber auf neuere Filme. **Hier eine spoilerfreie Auswahl von zehn Filmen dieses Jahrhunderts, in denen ein Porsche die Szene stiehlt.** Einige sind sehr bekannt, aber wir haben auch weniger bekannte Überraschungen aufgenommen. Fällt Ihnen noch ein Beispiel ein?
 
-## **1.- 60 Sekunden (2000)**
+## **1. Nur noch 60 Sekunden (2000)**
 
-Viele Porsche aus verschiedenen Epochen tauchen in diesem Film auf, in dem **Nicolas Cage** ein pensionierter Profidieb ist, der gezwungen ist, 50 Autos in einer Nacht zu stehlen, um das Leben seines Bruders zu retten. Aber die vielleicht schockierendste Szene ist die zu Beginn des Films, in der ein **Boxster** durch das Fenster eines Autohauses in Los Angeles fährt.
+In diesem Film tauchen viele Porsche aus verschiedenen Epochen auf. **Nicolas Cage** spielt einen Meisterdieb im Ruhestand, der in einer Nacht 50 Autos stehlen muss, um das Leben seines Bruders zu retten. Die eindrucksvollste Szene ist vielleicht gleich die erste, in der ein **Boxster** durch das Schaufenster eines Autohauses in Los Angeles kracht.
 
 :::youtube{id="vqCyZV_Wneo"}
 :::
 
-## **2.- Alles andere (2003)**
+## **2. Anything Else (2003)**
 
-Auch **Woody Allen** konnte es sich nicht verkneifen, einen Porsche in die Besetzung einiger seiner Filme aufzunehmen. In diesem in Spanien unter dem Titel ***Everything Else*** veröffentlichten Film spielt Allen selbst einen neurotischen New Yorker Schriftsteller. Wir können nicht anders, als seine Probleme ins rechte Licht zu rücken, denn er fährt ein **Porsche 356 Cabrio.**
+Auch **Woody Allen** konnte nicht widerstehen, einem Porsche eine Rolle in einem seiner Filme zu geben. Hier spielt Allen selbst einen neurotischen New Yorker Schriftsteller. Seine Probleme relativieren sich allerdings etwas, denn er fährt ein **Porsche 356 Cabrio.**
 
 :::youtube{id="abeGU_SENAs"}
 :::
 
-## **3.- Autos (2006)**
+## **3. Cars (2006)**
 
-Auch in Animationsfilmen regiert Porsche. Und wenn Sie einen sexy und attraktiven Charakter erschaffen müssen, gibt es nichts Besseres, als ihm die Form eines blauen **911 Carrera** zu geben. Das ist das Modell, das **Sally Carrera** darstellt, die Anwältin aus Radiator Springs, in die sich **Lightning McQueen** verliebt.
+Auch im Animationsfilm regiert Porsche. Wer eine attraktive Figur erschaffen will, gibt ihr am besten die Form eines **blauen 911 Carrera.** Dieses Modell verkörpert **Sally Carrera**, die Anwältin aus Radiator Springs, in die sich **Lightning McQueen** verliebt.
 
-Im 2022 arbeitete Porsche mit Pixar zusammen, um den 911 GTS Sally Special zu entwickeln, ein einzigartiges Fahrzeug, das von der beliebten Zeichentrickfigur inspiriert wurde und bei einer Wohltätigkeitsauktion für 3,6 Millionen Euro ausgezeichnet wurde.
+2022 entwickelte Porsche zusammen mit Pixar den 911 GTS Sally Special, ein Einzelstück nach dem Vorbild der beliebten Zeichentrickfigur, das bei einer Wohltätigkeitsauktion für 3,6 Millionen Euro versteigert wurde.
 
 :::youtube{id="HckCoq8sT6s"}
 :::
 
-## **4.- Das Belgrader Phantom (2009)**
+## **4. The Belgrade Phantom (2009)**
 
-Dies ist einer der unbekanntesten Titel in dieser Auswahl. Aber wir glauben, dass jeder Porsche-Fan diesen Thriller kennen muss, der **die wahre Geschichte von Vlada Vasiljević** erklärt. Im 1979 stahl dieser Belgrader einen **Porsche 911 Targa S** und für Zehn Nächte lang hielt er mit seinem rücksichtslosen Fahren die kommunistische Polizei in Schach.
+Das ist einer der weniger bekannten Titel dieser Auswahl. Wir finden, jeder Porsche-Fan sollte diesen Thriller kennen, der **die wahre Geschichte von Vlada Vasiljević** erzählt. 1979 stahl der Belgrader einen **Porsche 911 Targa S** und hielt die kommunistische Polizei zehn Nächte lang mit seiner waghalsigen Fahrweise in Atem.
 
 :::youtube{id="fTOyGoHBwSo"}
 :::
 
-## **5.- Fast & Furious 5 (2011)**
+## **5. Fast & Furious Five (2011)**
 
-Im fünften Teil der Fast & Furious-Reihe erscheint der verstorbene Schauspieler **Paul Walker** am Steuer eines scheinbar **Porsche 911 GT3 RS**. In Wirklichkeit handelt es sich um einen **911 Carrera aus der zweiten Generation der 996**-Serie, modifiziert mit einem Grafikpaket. Wir hinterlassen Ihnen ein Video vom Making of:
+Im fünften Teil der Fast-&-Furious-Reihe fährt der verstorbene **Paul Walker** etwas, das wie ein **Porsche 911 GT3 RS** aussieht. In Wirklichkeit ist es ein **911 Carrera der zweiten Generation der Baureihe 996**, mit einem Grafikpaket umgebaut. Hier ein Video von den Dreharbeiten:
 
 :::youtube{id="wqRhqj5Pego"}
 :::
 
-## **6.- Fraktur (2007)**
+## **6. Das perfekte Verbrechen (2007)**
 
-Sir **Anthony Hopkins** fährt einen **Porsche Carrera GT** in diesem Film, in dem er zusammen mit **Ryan Gosling** die Hauptrolle spielt und der in Spanien als ***Perfect Crime*** veröffentlicht wurde. Er macht das nur in einer einzigen Szene, aber sie ist lang und der Auftritt des superexklusiven Carrera GT ist ohne Zweifel einer der denkwürdigsten Momente des Films. Darüber hinaus tauchen im gesamten Filmmaterial auch andere Porsche-Modelle auf.
+Sir **Anthony Hopkins** fährt in diesem Film (Originaltitel *Fracture*), in dem er neben **Ryan Gosling** spielt, einen **Porsche Carrera GT**. Nur in einer Szene, aber sie ist lang, und der Auftritt des exklusiven Carrera GT ist zweifellos einer der denkwürdigsten Momente des Films. Daneben tauchen im Lauf des Films weitere Porsche-Modelle auf.
 
-![**Anthony Hopkins** fährt einen **Porsche Carrera GT** im Film ***Fracture*** (2007).](/img/magazine/c7953564-Captura-de-Pantalla-2023-11-30-a-las-16.51.58.png)
+![**Anthony Hopkins** am Steuer eines **Porsche Carrera GT** im Film ***Das perfekte Verbrechen*** (2007).](/img/magazine/c7953564-Captura-de-Pantalla-2023-11-30-a-las-16.51.58.png)
 
-*Anthony Hopkins** am Steuer eines **Porsche Carrera GT** im Film ***Fracture*** (2007).*
+*Anthony Hopkins** am Steuer eines **Porsche Carrera GT** im Film ***Das perfekte Verbrechen*** (2007).*
 
-## **7.- Spionagespiel (2001)**
+## **7. Spy Game (2001)**
 
-***Spy Game*** brachte im 2001 zwei der charismatischsten Schauspieler der Geschichte zusammen: **Robert Redford und Brad Pitt.** In diesem spektakulären Thriller fährt der erfahrene CIA-Agent, gespielt von Redford, einen klassischen **Porsche 912 1968** in Eichengrün hat eine herausragende Szene am Ende des Films.
+***Spy Game: Der finale Countdown*** brachte 2001 zwei der charismatischsten Schauspieler überhaupt zusammen: **Robert Redford und Brad Pitt.** In diesem Thriller fährt der erfahrene CIA-Agent, den Redford spielt, einen klassischen **Porsche 912 von 1968** in Oak Green, der am Ende des Films eine wichtige Szene hat.
 
 :::youtube{id="ZanpFcWcHF4"}
 :::
 
-## **8.- Ich will dich (2011)**
+## **8. Tengo ganas de ti (2011)**
 
-Auch im spanischen Kino finden wir Cameos von Porsche. Ein Beispiel ist diese Fortsetzung von ***Drei Meter über dem Himmel*** befindet sich in Barcelona, in dem der Charakter von **Mario Casas** Er hat ein ganz besonderes Date und sein Bruder hinterlässt ihm ein **997 Turbo** um das gespielte Mädchen zu beeindrucken **Clara Lago**.
+Auch im spanischen Kino gibt es Porsche-Auftritte. Ein Beispiel ist diese in Barcelona spielende Fortsetzung von ***Drei Meter über dem Himmel***: Die Figur von **Mario Casas** hat ein ganz besonderes Date, und sein Bruder leiht ihm einen **997 Turbo**, um das Mädchen zu beeindrucken, das **Clara Lago** spielt.
 
 :::youtube{id="iCasG8vGYJ0"}
 :::
 
-## **9.- Top Gun Maverick (2022)**
+## **9. Top Gun: Maverick (2022)**
 
-Im Originalfilm 1986 a Porsche. In diesem Fall war es ein **356 Speedster schwarz 1958** mit dem Charlie, die von Kelly McGillis gespielte Figur, durch die Straßen von San Diego spazierte. Allerdings handelte es sich damals nicht um ein historisches Gerät, sondern vielmehr um eine von ihm gebaute Nachbildung Werkstatt Kanadischer Spezialist **Intermeccanica**.
+Schon im Originalfilm von 1986 kam ein Porsche vor: ein **schwarzer 356 Speedster von 1958**, mit dem Charlie, gespielt von Kelly McGillis, durch die Straßen von San Diego fuhr. Damals war es allerdings kein Originalauto, sondern ein Nachbau der kanadischen Spezialwerkstatt **Intermeccanica**.
 
-In der aktuellen Fortsetzung **Jennifer Connelly** Ja, er hat sich hinter das Steuer eines echten gesetzt **Porsche 911 S von 1973** welches zur Sammlung von gehört **Nick Psyllos** und wird mit mehr als geschätzt 200.00 Dollar. „Penny segelt schnelle Boote, daher gefiel mir die Idee, dass sie auch ein Boot fährt Porsche Zeitraum", erklärte der Regisseur **Joseph Kosinski** zu [Bloomberg](https://www.bloomberg.com/news/articles/2022-05-27/top-gun-maverick-porsche-what-to-know-about-jennifer-connelly-s-1973-911-s). „Ich denke, das Modell 911 S von 1973 Es ist eines ihrer zeitlosesten Designs.“ Die Porsche 911 S Es war der letzte der Serie mit langer Motorhaube und dünnem Stoßfänger.
+In der neuen Fortsetzung sitzt **Jennifer Connelly** dagegen am Steuer eines echten **Porsche 911 S von 1973** aus der Sammlung von **Nick Psyllos**, der auf mehr als 200.000 Dollar geschätzt wird. «Penny segelt schnelle Boote, deshalb gefiel mir die Idee, dass sie auch einen klassischen Porsche fährt», sagte Regisseur **Joseph Kosinski** gegenüber [Bloomberg](https://www.bloomberg.com/news/articles/2022-05-27/top-gun-maverick-porsche-what-to-know-about-jennifer-connelly-s-1973-911-s). «Ich finde, der 911 S von 1973 ist eines seiner zeitlosesten Designs.» Der Porsche 911 S war der letzte der Baureihe mit langer Haube und schmalen Stoßfängern.
 
-Um die Wiedervereinigung von ***Top Gun*** und **Porsche** zu feiern, hat die deutsche Marke ein ganz besonderes Werbevideo erstellt:
+Um das Wiedersehen von ***Top Gun*** und **Porsche** zu feiern, hat die Marke ein ganz besonderes Werbevideo gedreht:
 
 :::youtube{id="-O8f2dorq08"}
 :::
 
-## **10.- Ich fliege (2006)**
+## **10. Volando voy (2006)**
 
-Dies ist die Biografie von **Juan Carlos Delgado „el Pera“**, einem Kleinkriminellen, der im Laufe der Jahre 70 und 80 mehr als 150 Mal verhaftet wurde. In dieser Hommage an das Quinqui-Kino der Jahre 70 und 80 tauchen viele Autos auf. Doch ein **Porsche 924 coupé 2+2** erstrahlt in ganz eigenem Glanz, der eines der ersten Modelle der Marke mit Frontmotor und Hinterradantrieb war.
+Die Filmbiografie von **Juan Carlos Delgado, genannt «el Pera»**, einem Kleinkriminellen, der in den 70er- und 80er-Jahren mehr als 150-mal festgenommen wurde. In dieser Hommage an das spanische *cine quinqui* der 70er und 80er tauchen viele Autos auf. Doch einer glänzt besonders: ein **Porsche 924 Coupé 2+2**, eines der ersten Modelle der Marke mit Frontmotor und Hinterradantrieb.
 
 :::youtube{id="YsVqWr8v1_E"}
 :::

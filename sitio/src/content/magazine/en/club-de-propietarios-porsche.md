@@ -1,5 +1,5 @@
 ---
-title: "Porsche"
+title: "Porsche Owners Club"
 slugSquarespace: "club-de-propietarios-porsche"
 slugFinal: "club-de-propietarios-porsche"
 slugOriginal: "club-de-propietarios-porsche"
