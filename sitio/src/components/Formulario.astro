@@ -176,6 +176,24 @@ const motivos = [
       aviso.dataset.estado = clave;
     };
 
+    /* Embudo del formulario: empezar, enviar con campos sin rellenar, fallo
+       del envio y envio correcto. Sirve para saber si la gente ni empieza,
+       lo deja a medias o intenta enviarlo y no puede. */
+    const base = () => ({
+      asunto: (form.elements.namedItem('asunto') as HTMLSelectElement)?.value,
+      coche:  form.dataset.coche || undefined,
+      ruta:   location.pathname,
+    });
+    let empezado = false;
+    const alEmpezar = (e: Event) => {
+      const campo = e.target as HTMLInputElement;
+      if (empezado || campo.type === 'hidden') return;
+      empezado = true;
+      evento('formulario_empezado', { ...base(), campo: campo.name });
+    };
+    form.addEventListener('input', alEmpezar);
+    form.addEventListener('change', alEmpezar);
+
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
       aviso.dataset.estado = '';
@@ -185,7 +203,9 @@ const motivos = [
       if (!form.checkValidity()) {
         form.classList.add('tocado');
         decir('faltan');
-        form.querySelector<HTMLElement>(':invalid')?.focus();
+        const falta = form.querySelector<HTMLInputElement>(':invalid');
+        evento('formulario_incompleto', { ...base(), campo: falta?.name });
+        falta?.focus();
         return;
       }
 
@@ -201,11 +221,7 @@ const motivos = [
         if (!r.ok) throw new Error(String(r.status));
 
         decir('ok');
-        evento('generate_lead', {
-          idioma: form.dataset.idioma,
-          asunto: (form.elements.namedItem('asunto') as HTMLSelectElement)?.value,
-          coche:  form.dataset.coche || undefined,
-        });
+        evento('generate_lead', base());
         form.querySelectorAll('input, select, textarea').forEach((c) => {
           const campo = c as HTMLInputElement;
           if (campo.type !== 'hidden' && campo.type !== 'checkbox') campo.value = '';
@@ -213,8 +229,10 @@ const motivos = [
         form.hidden = true;
         aviso.hidden = false;
         form.parentElement?.append(aviso);
-      } catch {
+      } catch (err) {
         decir('error');
+        const estado = err instanceof Error && /^\d+$/.test(err.message) ? err.message : 'red';
+        evento('formulario_error', { ...base(), estado });
         /* El token de Turnstile es de un solo uso: sin reiniciarlo, el
            segundo intento se rechazaria siempre. */
         (window as any).turnstile?.reset?.();
