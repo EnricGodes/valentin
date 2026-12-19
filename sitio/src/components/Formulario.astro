@@ -183,6 +183,7 @@ const motivos = [
       asunto: (form.elements.namedItem('asunto') as HTMLSelectElement)?.value,
       coche:  form.dataset.coche || undefined,
       ruta:   location.pathname,
+      tipo_pagina: document.body.dataset.tipoPagina,
     });
     let empezado = false;
     const alEmpezar = (e: Event) => {
