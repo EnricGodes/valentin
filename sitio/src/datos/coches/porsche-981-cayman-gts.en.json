@@ -38,17 +38,17 @@
       },
       {
         "clave": "Mileage",
-        "valor": "51.157 km",
+        "valor": "51,157 km",
         "acento": false
       },
       {
         "clave": "Engine",
-        "valor": "Flat-six · 3.400 cm³",
+        "valor": "Flat-six · 3,400 cm³",
         "acento": false
       },
       {
         "clave": "Power",
-        "valor": "340 CV",
+        "valor": "340 hp",
         "acento": false
       },
       {
@@ -63,7 +63,7 @@
       },
       {
         "clave": "Price",
-        "valor": "74.900 €",
+        "valor": "€74,900",
         "acento": true
       }
     ]
@@ -229,19 +229,19 @@
         "badge": "Spanish market · GTS specification"
       },
       {
-        "anio": "13.329 km and 23.249 km · Porsche Centre",
+        "anio": "13,329 km and 23,249 km · Porsche Centre",
         "titulo": "First services at Porsche Centre",
         "cuerpo": "The car completes its first two services at a <strong>Porsche Centre</strong>, with the maintenance book correctly stamped on both occasions.",
         "badge": "Official Porsche Centre"
       },
       {
-        "anio": "39.901 km · Porsche Centre",
+        "anio": "39,901 km · Porsche Centre",
         "titulo": "Third service at Porsche Centre",
         "cuerpo": "Third documented service at a <strong>Porsche Centre</strong>. Complete history with official stamp.",
         "badge": "Official Porsche Centre"
       },
       {
-        "anio": "51.011 km · Valentin Motors",
+        "anio": "51,011 km · Valentin Motors",
         "titulo": "Major service with spark plugs at Valentin Motors",
         "cuerpo": "Major service carried out at <strong>Valentin Motors</strong>, including replacement of the spark plugs. The car is presented serviced and ready to hand over.",
         "badge": "€74,900"
@@ -261,7 +261,7 @@
           },
           {
             "clave": "Displacement",
-            "valor": "3.400 cm³"
+            "valor": "3,400 cm³"
           },
           {
             "clave": "Fuel system",
@@ -273,7 +273,7 @@
           },
           {
             "clave": "Power",
-            "valor": "340 CV"
+            "valor": "340 hp"
           },
           {
             "clave": "Position",
@@ -307,7 +307,7 @@
         "filas": [
           {
             "clave": "0 to 100 km/h",
-            "valor": "4,9 s"
+            "valor": "4.9 s"
           },
           {
             "clave": "Top speed",
@@ -336,7 +336,7 @@
           },
           {
             "clave": "Mileage",
-            "valor": "51.157 km"
+            "valor": "51,157 km"
           },
           {
             "clave": "Exterior colour",
@@ -378,7 +378,7 @@
         "filas": [
           {
             "clave": "Price",
-            "valor": "74.900 €"
+            "valor": "€74,900"
           },
           {
             "clave": "Warranty",
@@ -429,7 +429,7 @@
   "cierre": {
     "imagen": "/img/cayman/exterior2.jpg",
     "cita": "A Porsche 981 Cayman GTS with a naturally aspirated mid-engine, <em>340 hp</em>, history documented at Porsche Centre and a full GTS specification in P3 Yellow.",
-    "precio": "74.900 €",
+    "precio": "€74,900",
     "precioTachado": true,
     "precioLabel": "Porsche 981 Cayman GTS · P3 Yellow · 2015",
     "aviso": "Vehicle sold",

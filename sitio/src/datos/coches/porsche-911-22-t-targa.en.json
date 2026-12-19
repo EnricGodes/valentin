@@ -4,7 +4,7 @@
   "realce": "realce--911targa",
   "meta": {
     "titulo": "Porsche 911 2.2 T Targa Tangerine · Valentín Motors",
-    "descripcion": "Porsche 911 2.2 T Targa in Tangerine color, manual transmission of 5 speeds and restoration of body, engine, gearbox, brakes and interior. Price: 94.000 €.",
+    "descripcion": "Porsche 911 2.2 T Targa in Tangerine color, manual transmission of 5 speeds and restoration of body, engine, gearbox, brakes and interior. Price: €94,000.",
     "ogImagen": "/img/911targa/exterior1.jpg"
   },
   "hero": {
@@ -21,7 +21,7 @@
     "etiqueta": "Vehicle history",
     "titulo": "An essential<br/><strong>classic from the first 911,<br/>completely restored.</strong>",
     "parrafos": [
-      "This <strong>Porsche 911 2.2 T Targa</strong> brings together rear engine architecture, manual transmission and a body Targa that allows you to enjoy open driving without give up the model's characteristic silhouette. Produced in <strong>January 1971</strong>, it is equipped with a <strong>flat-six engine with 2,2 liters</strong> and <strong>manual gearbox with 5 speeds</strong>.",
+      "This <strong>Porsche 911 2.2 T Targa</strong> brings together rear engine architecture, manual transmission and a body Targa that allows you to enjoy open driving without give up the model's characteristic silhouette. Produced in <strong>January 1971</strong>, it is equipped with a <strong>flat-six engine with 2.2 liters</strong> and <strong>manual gearbox with 5 speeds</strong>.",
       "The body and paint were completely restored in <strong>2014</strong>, the engine and gearbox in <strong>2015</strong>, and the brake system in <strong>2021</strong>. The interior, in <strong>black</strong>, is in very good condition."
     ],
     "cita": "A classic configuration of the first 911: body Tangerine, Targa roof, five speeds and mechanics that demand participation. Restored in its main sections and fully functional.",
@@ -68,7 +68,7 @@
       },
       {
         "clave": "Price",
-        "valor": "94.000 €",
+        "valor": "€94,000",
         "acento": true
       }
     ]
@@ -148,7 +148,7 @@
       }
     ],
     "parrafos": [
-      "The engine <strong>flat-six butt 2,2 liters</strong> It retains the air-cooled architecture that defines the technical identity of the 911. The box <strong>five speed manual</strong>, identified as <strong>type 911/01 / 7115778 / 901</strong>, reinforces the analog character of the unit.",
+      "The engine <strong>flat-six butt 2.2 liters</strong> It retains the air-cooled architecture that defines the technical identity of the 911. The box <strong>five speed manual</strong>, identified as <strong>type 911/01 / 7115778 / 901</strong>, reinforces the analog character of the unit.",
       "The engine and gearbox were <strong>restored in 2015</strong> and, according to available information, are in good working order. The brake system was restored most recently, in <strong>2021</strong>.",
       "The unit incorporates from the factory <strong>front and rear stabilizers</strong> (code 405), which reinforce the control of the body in a light and compact car."
     ],
@@ -164,7 +164,7 @@
     "etiqueta": "Restoration by sections · 2014, 2015 and 2021",
     "titulo": "Chronology<br/><strong>of restoration documented.</strong>",
     "ancla": "restauracion",
-    "precio": "94.000 € · Stage 2",
+    "precio": "€94,000 · Stage 2",
     "categorias": [
       {
         "titulo": "Body · 2014",
@@ -177,7 +177,7 @@
       {
         "titulo": "Engine & gearbox · 2015",
         "items": [
-          "Restored flat-six 2,2 liter engine",
+          "Restored flat-six 2.2 liter engine",
           "5 speed manual gearbox, type 911/01",
           "Documented correct operation"
         ]
@@ -224,7 +224,7 @@
         "alt": "Engine compartment",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Engine compartment · Flat-six 2,2 liters"
+        "caption": "Engine compartment · Flat-six 2.2 liters"
       },
       {
         "src": "/img/911targa/close-up4.jpg",
@@ -283,7 +283,7 @@
         "anio": "2021 · Braking system",
         "titulo": "Restoration of the brake system",
         "cuerpo": "The most recent intervention documented corresponds to the braking assembly. The unit is currently located in a <strong>stage 2</strong> of conservation, with some specific points that could be improved.",
-        "badge": "94.000 €"
+        "badge": "€94,000"
       }
     ]
   },
@@ -409,7 +409,7 @@
         "filas": [
           {
             "clave": "Price",
-            "valor": "94.000 €"
+            "valor": "€94,000"
           },
           {
             "clave": "Mechanical condition",
@@ -456,7 +456,7 @@
   "cierre": {
     "imagen": "/img/911targa/exterior5.jpg",
     "cita": "A Porsche 911 2.2 T Targa in <em>Tangerine</em> color, with five-speed manual transmission and documented restorations in body, mechanics, gearbox, brakes and interior.",
-    "precio": "94.000 €",
+    "precio": "€94,000",
     "precioTachado": false,
     "precioLabel": "Porsche 911 2.2 T Targa · Tangerine · 1971",
     "aviso": "",
@@ -470,8 +470,8 @@
     "marca": "Porsche · 911T",
     "nombre": "911 2.2 T Targa",
     "detalle": "1971 · Tangerine",
-    "descripcion": "Flat-six 2,2 L · 5 Roof Targa. Restoration of body (2014), engine and gearbox (2015) and brakes (2021). Stadium 2.",
-    "precio": "94.000 €",
+    "descripcion": "Flat-six 2.2 L · 5 Roof Targa. Restoration of body (2014), engine and gearbox (2015) and brakes (2021). Stadium 2.",
+    "precio": "€94,000",
     "precioPorConsultar": false,
     "imagen": "/img/911targa/exterior1.jpg",
     "imagenAncho": 1400,

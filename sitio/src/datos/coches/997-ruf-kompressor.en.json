@@ -22,7 +22,7 @@
     "titulo": "A documented <br/><strong> chapter of the <br/>RUF legacy.</strong>",
     "parrafos": [
       "Originally delivered in 2007 through <strong>Porsche Zentrum Essen</strong>, this 911 Carrera 4S, 997 generation, began its journey as a sophisticated Gran Turismo in <strong>Meteor Gray Metallic (LM7W)</strong> with a <strong>Classic Dark Brown</strong> leather interior.",
-      "In 2011, with only <strong>12.234 km</strong> on the odometer, its first owner sent the car to the <strong>RUF Automobile facility in Pfaffenhausen</strong> for a comprehensive conversion to the <strong>Kompressor R</strong> specification. This transformation, with a cost of <strong>55.000 €</strong>, is meticulously documented by the original RUF invoice.",
+      "In 2011, with only <strong>12,234 km</strong> on the odometer, its first owner sent the car to the <strong>RUF Automobile facility in Pfaffenhausen</strong> for a comprehensive conversion to the <strong>Kompressor R</strong> specification. This transformation, with a cost of <strong>€55,000</strong>, is meticulously documented by the original RUF invoice.",
       "The car retains its original chassis number from Porsche. The <strong>original VIN</strong>."
     ],
     "cita": "It's not just a prepared Porsche. It is a documented RUF conversion, carried out in Pfaffenhausen and retaining its original Porsche VIN.",
@@ -44,7 +44,7 @@
       },
       {
         "clave": "Mileage",
-        "valor": "52.492 km",
+        "valor": "52,492 km",
         "acento": false
       },
       {
@@ -64,7 +64,7 @@
       },
       {
         "clave": "Price",
-        "valor": "200.000 €",
+        "valor": "€200,000",
         "acento": true
       }
     ]
@@ -161,12 +161,12 @@
     "etiqueta": "2011 · RUF Kompressor R Kit",
     "titulo": "Comprehensive conversion<br/><strong>carried out in Pfaffenhausen.</strong>",
     "ancla": "rufkit",
-    "precio": "55.113,42 € · Original RUF invoice",
+    "precio": "€55,113.42 · Original RUF invoice",
     "categorias": [
       {
         "titulo": "Mechanics",
         "items": [
-          "Kit supercharger RUF 435 CV / 320 kW",
+          "Kit supercharger RUF 435 hp / 320 kW",
           "Intercooler RUF",
           "Exhaust kit RUF",
           "Battery cover RUF"
@@ -201,7 +201,7 @@
   "exterior": {
     "etiqueta": "Exterior",
     "titulo": "Irish Green.<br/><strong>Glass-out repainted<br/>at Valentin Motors.</strong>",
-    "texto": "In 2024, this RUF underwent a cosmetic rebirth at <strong>Valentin Motors</strong>. With an investment of more than <strong>30.000 €</strong>, the vehicle was completely stripped down and repainted in the iconic <strong>Irish Green</strong>, a shade that pays tribute to the most legendary heritage of RUF and Porsche. The Irish Green turns this unit into a visually contained but deeply recognizable piece.",
+    "texto": "In 2024, this RUF underwent a cosmetic rebirth at <strong>Valentin Motors</strong>. With an investment of more than <strong>€30,000</strong>, the vehicle was completely stripped down and repainted in the iconic <strong>Irish Green</strong>, a shade that pays tribute to the most legendary heritage of RUF and Porsche. The Irish Green turns this unit into a visually contained but deeply recognizable piece.",
     "fotos": [
       {
         "src": "/img/ruf/close-up1.jpg",
@@ -913,20 +913,20 @@
       {
         "anio": "2011 · Pfaffenhausen, Germany",
         "titulo": "Conversion RUF Kompressor R",
-        "cuerpo": "With only <strong>12.234 km</strong>, the vehicle is sent to <strong>RUF Automobile in Pfaffenhausen</strong> for a comprehensive Kompressor R conversion. The transformation includes supercharger, intercooler, tires, brakes, suspension, exhaust and body RUF. The car retains its <strong>original VIN Porsche</strong>.",
-        "badge": "Invoice RUF · 55.113,42 €"
+        "cuerpo": "With only <strong>12,234 km</strong>, the vehicle is sent to <strong>RUF Automobile in Pfaffenhausen</strong> for a comprehensive Kompressor R conversion. The transformation includes supercharger, intercooler, tires, brakes, suspension, exhaust and body RUF. The car retains its <strong>original VIN Porsche</strong>.",
+        "badge": "Invoice RUF · €55,113.42"
       },
       {
         "anio": "2024 · Spain",
         "titulo": "Comprehensive renovation at Valentin Motors",
-        "cuerpo": "Valentin Motors carries out an aesthetic and mechanical renovation of more than <strong>30.000 €</strong>: complete dismantling, repainting <strong>glass-out in Irish Green</strong>, deep renovation of the interior, major technical inspection and complete service. Body fully verified at Valentin Motors.",
-        "badge": "Documentation Valentin Motors · 30.000 €"
+        "cuerpo": "Valentin Motors carries out an aesthetic and mechanical renovation of more than <strong>€30,000</strong>: complete dismantling, repainting <strong>glass-out in Irish Green</strong>, deep renovation of the interior, major technical inspection and complete service. Body fully verified at Valentin Motors.",
+        "badge": "Documentation Valentin Motors · €30,000"
       },
       {
         "anio": "Today · Available",
         "titulo": "A collector's item ready to drive",
-        "cuerpo": "<strong>52.492 km</strong> totals. MOT valid until January 2027. No accidents. Matching numbers. servicing complete with stamps from <strong>Porsche and RUF</strong> specialists. 3 owners. Location: Spain.",
-        "badge": "200.000 €"
+        "cuerpo": "<strong>52,492 km</strong> totals. MOT valid until January 2027. No accidents. Matching numbers. servicing complete with stamps from <strong>Porsche and RUF</strong> specialists. 3 owners. Location: Spain.",
+        "badge": "€200,000"
       }
     ]
   },
@@ -943,7 +943,7 @@
           },
           {
             "clave": "Displacement",
-            "valor": "3.800 cc"
+            "valor": "3,800 cc"
           },
           {
             "clave": "Forced induction",
@@ -955,7 +955,7 @@
           },
           {
             "clave": "Power",
-            "valor": "435 CV / 320 kW"
+            "valor": "435 hp / 320 kW"
           },
           {
             "clave": "Torque",
@@ -1013,7 +1013,7 @@
           },
           {
             "clave": "Mileage",
-            "valor": "52.492 km"
+            "valor": "52,492 km"
           },
           {
             "clave": "Exterior colour",
@@ -1096,19 +1096,19 @@
         "filas": [
           {
             "clave": "Conversion RUF 2011",
-            "valor": "55.113,42 €"
+            "valor": "€55,113.42"
           },
           {
             "clave": "Restoration 2024",
-            "valor": "> 30.000 €"
+            "valor": "> €30,000"
           },
           {
             "clave": "Total invested",
-            "valor": "> 85.000 €"
+            "valor": "> €85,000"
           },
           {
             "clave": "Sale price",
-            "valor": "200.000 €"
+            "valor": "€200,000"
           }
         ]
       }
@@ -1126,7 +1126,7 @@
     "intro": "\"We have been looking for a RUF Kompressor R in similar condition to this one for many years. When we saw it, the decision was immediate.\"",
     "parrafos": [
       "The first thing that catches your attention about this car is not the paint, although the <strong>Irish Green</strong> on a polished concrete floor is almost unfairly beautiful. What is engaging is the coherence of the whole. Each element speaks the same language: the conversion RUF, the renewal of 2024 in Valentin Motors, the short lever, the green box with the red needles. Nothing is out of place.",
-      "The <strong>RUF Kompressor</strong> system radically changes the 997’s personality without betraying its character. There is no turbo lag. Boost builds cleanly and progressively, and the 3,8-litre flat-six responds with a linearity few cars of this power can match. With its <strong>6-speed manual gearbox</strong> and <strong>all-wheel drive</strong>, the result is a Gran Turismo you can drive without restriction in any conditions.",
+      "The <strong>RUF Kompressor</strong> system radically changes the 997’s personality without betraying its character. There is no turbo lag. Boost builds cleanly and progressively, and the 3.8-litre flat-six responds with a linearity few cars of this power can match. With its <strong>6-speed manual gearbox</strong> and <strong>all-wheel drive</strong>, the result is a Gran Turismo you can drive without restriction in any conditions.",
       "The record is impeccable. Three owners, original VIN Porsche, invoice RUF from 2011, complete documentation of the restoration from 2024. For a serious collector, that's as important as the car itself."
     ],
     "prosTitulo": "The best",
@@ -1147,7 +1147,7 @@
   "cierre": {
     "imagen": "/img/ruf/exterior3.jpg",
     "cita": "It's not just a Porsche prepared.<br/> It's <em>a documented chapter of the RUF</em> legacy, presented in a timeless color combination and ready for the most discerning collection.",
-    "precio": "200.000 €",
+    "precio": "€200,000",
     "precioTachado": false,
     "precioLabel": "Porsche 997 RUF Kompressor R · Irish Green",
     "aviso": "",
@@ -1160,9 +1160,9 @@
     "estadoTexto": "Available",
     "marca": "Porsche · RUF",
     "nombre": "997 RUF Kompressor R",
-    "detalle": "2007 · 52.492 km · Irish Green",
+    "detalle": "2007 · 52,492 km · Irish Green",
     "descripcion": "Documented integral RUF conversion. Original invoice Pfaffenhausen 2011. Repainted glass-out Irish Green 2024. VIN Porsche preserved.",
-    "precio": "200.000 €",
+    "precio": "€200,000",
     "precioPorConsultar": false,
     "imagen": "/img/ruf/exterior1.jpg",
     "imagenAncho": 1600,

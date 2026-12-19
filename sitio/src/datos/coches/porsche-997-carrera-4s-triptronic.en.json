@@ -4,7 +4,7 @@
   "realce": "realce--997tiptronic",
   "meta": {
     "titulo": "Porsche 997.1 Carrera 4S Tiptronic | Valentín Motors",
-    "descripcion": "Porsche 911 Carrera 4S 997.1 Tiptronic, 04/2007, black Z4. Servicing history at Valentín Motors, negative Bore Scoring, 12-month warranty. Price: 54.000 €.",
+    "descripcion": "Porsche 911 Carrera 4S 997.1 Tiptronic, 04/2007, black Z4. Servicing history at Valentín Motors, negative Bore Scoring, 12-month warranty. Price: €54,000.",
     "ogImagen": "/img/997tiptronic/exterior1.jpg"
   },
   "hero": {
@@ -68,7 +68,7 @@
       },
       {
         "clave": "Mileage",
-        "valor": "122.000 km",
+        "valor": "122,000 km",
         "acento": false
       },
       {
@@ -78,7 +78,7 @@
       },
       {
         "clave": "Price",
-        "valor": "54.000 €",
+        "valor": "€54,000",
         "acento": true
       }
     ]
@@ -136,14 +136,14 @@
         "destacada": true
       },
       {
-        "valor": "3,8",
+        "valor": "3.8",
         "animado": false,
         "unidad": "L",
         "etiqueta": "Displacement",
         "destacada": false
       },
       {
-        "valor": "122.000",
+        "valor": "122,000",
         "animado": false,
         "unidad": "km",
         "etiqueta": "Mileage",
@@ -158,7 +158,7 @@
       }
     ],
     "parrafos": [
-      "The atmospheric flat-six <strong>3,8 liters</strong> (engine code <strong>9701</strong>) delivery <strong>355 hp</strong> with the linear response characteristic of the 997.1 generation. The transmission <strong>Tiptronic</strong> reinforces the versatile character of the Carrera 4S: it allows relaxed and progressive driving, especially in the city, long journeys and everyday use, while retaining the possibility of manually intervening in gear selection.",
+      "The atmospheric flat-six <strong>3.8 liters</strong> (engine code <strong>9701</strong>) delivery <strong>355 hp</strong> with the linear response characteristic of the 997.1 generation. The transmission <strong>Tiptronic</strong> reinforces the versatile character of the Carrera 4S: it allows relaxed and progressive driving, especially in the city, long journeys and everyday use, while retaining the possibility of manually intervening in gear selection.",
       "The <strong>all-wheel drive</strong> adds mobility and poise without eliminating the rear character of the 911. The <strong>PASM</strong> system allows you to adapt the response of the suspension and combine comfortable use on the road with firmer behavior when sporty driving is desired. The transmission is part of the mechanical assembly covered by the warranty of 12 on the engine and gearbox."
     ],
     "tags": [
@@ -277,8 +277,8 @@
       {
         "anio": "Today",
         "titulo": "Available at Valentin Motors",
-        "cuerpo": "<strong>122.000 km</strong>. Check of <strong>Bore Scoring negative</strong> and <strong>12 months of warranty</strong> on engine and gearbox, according to the applicable contractual conditions.",
-        "badge": "54.000 €"
+        "cuerpo": "<strong>122,000 km</strong>. Check of <strong>Bore Scoring negative</strong> and <strong>12 months of warranty</strong> on engine and gearbox, according to the applicable contractual conditions.",
+        "badge": "€54,000"
       }
     ]
   },
@@ -349,7 +349,7 @@
           },
           {
             "clave": "Mileage",
-            "valor": "122.000 km"
+            "valor": "122,000 km"
           },
           {
             "clave": "Exterior colour",
@@ -408,7 +408,7 @@
         "filas": [
           {
             "clave": "Price",
-            "valor": "54.000 €"
+            "valor": "€54,000"
           },
           {
             "clave": "Warranty",
@@ -439,7 +439,7 @@
     ],
     "prosTitulo": "The best",
     "pros": [
-      "Flat-six atmospheric 3,8 liters and 355 hp, without turbo or supercharger",
+      "Flat-six atmospheric 3.8 liters and 355 hp, without turbo or supercharger",
       "Body wide Carrera 4S and all-wheel drive",
       "Tiptronic transmission: comfortable and fluid driving",
       "Vehicle known by Valentin Motors, long history of servicing",
@@ -448,13 +448,13 @@
     ],
     "contrasTitulo": "To consider",
     "contras": [
-      "122.000 km: above the generation average, compensated by the known history"
+      "122,000 km: above the generation average, compensated by the known history"
     ]
   },
   "cierre": {
     "imagen": "/img/997tiptronic/exterior2.jpg",
     "cita": "A Porsche 997.1 Carrera 4S with <em>Tiptronic</em> transmission, known history Valentin Motors, negative Bore Scoring check and 12 months of warranty mechanics.",
-    "precio": "54.000 €",
+    "precio": "€54,000",
     "precioTachado": true,
     "precioLabel": "Porsche 997.1 Carrera 4S Tiptronic · Black Z4 · 2007",
     "aviso": "Vehicle sold",
@@ -467,8 +467,8 @@
     "estadoTexto": "Sold",
     "marca": "Porsche · 4S",
     "nombre": "997.1 Carrera 4S Tiptronic",
-    "detalle": "2007 · 122.000 km · Black Z4",
-    "descripcion": "Flat-six atmospheric 3,8 L · 355 hp · Tiptronic · Wheels Carrera S 19\". Known for Valentin Motors, long history of servicing and negative Bore Scoring check.",
+    "detalle": "2007 · 122,000 km · Black Z4",
+    "descripcion": "Flat-six atmospheric 3.8 L · 355 hp · Tiptronic · Wheels Carrera S 19\". Known for Valentin Motors, long history of servicing and negative Bore Scoring check.",
     "precio": "",
     "precioPorConsultar": false,
     "imagen": "/img/997tiptronic/exterior1.jpg",

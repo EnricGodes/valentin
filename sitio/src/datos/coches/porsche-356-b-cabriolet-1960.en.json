@@ -4,7 +4,7 @@
   "realce": "realce--356",
   "meta": {
     "titulo": "Porsche 356 B Cabriolet 1960 · Valentín Motors",
-    "descripcion": "Porsche 356 B 1600 S Cabriolet 1960. Full restoration, KAAN body (Austria). Silver, black interior, 4-cylinder flat-four 1.582 cm³, 75 hp. Valentín Motors.",
+    "descripcion": "Porsche 356 B 1600 S Cabriolet 1960. Full restoration, KAAN body (Austria). Silver, black interior, 4-cylinder flat-four 1,582 cm³, 75 hp. Valentín Motors.",
     "ogImagen": "/img/356/exterior1.jpg"
   },
   "hero": {
@@ -21,7 +21,7 @@
     "etiqueta": "Vehicle history",
     "titulo": "A <br/><strong>foundational Porsche,<br/>fully restored.</strong>",
     "parrafos": [
-      "The <strong>Porsche 356 B</strong> was the evolution of the A series with several changes that the market welcomed with great success. This unit corresponds to the <strong>chassis 153.320</strong>, manufactured in <strong>1960</strong> and intended for the German market. It is equipped with a <strong>flat-four engine and 1.582 cm³</strong> that develops <strong>75 hp</strong>.",
+      "The <strong>Porsche 356 B</strong> was the evolution of the A series with several changes that the market welcomed with great success. This unit corresponds to the <strong>chassis 153.320</strong>, manufactured in <strong>1960</strong> and intended for the German market. It is equipped with a <strong>flat-four engine and 1,582 cm³</strong> that develops <strong>75 hp</strong>.",
       "The body has been made by the Austrians from <strong>KAAN</strong>, a reference in restoration of classic Porsche, with full fidelity to the original character of the model. The interior, in <strong>black</strong>, has been completely restored."
     ],
     "cita": "It's not just a restored classic. It is a faithful interpretation of the 356 B Cabriolet, with the body handcrafted by KAAN and the technical spirit of the founding stage of Porsche.",
@@ -43,12 +43,12 @@
       },
       {
         "clave": "Engine",
-        "valor": "Flat-four · 1.582 cm³",
+        "valor": "Flat-four · 1,582 cm³",
         "acento": false
       },
       {
         "clave": "Power",
-        "valor": "75 hp · 5.000 rpm",
+        "valor": "75 hp · 5,000 rpm",
         "acento": false
       },
       {
@@ -63,7 +63,7 @@
       },
       {
         "clave": "Price",
-        "valor": "190.000 €",
+        "valor": "€190,000",
         "acento": true
       }
     ]
@@ -128,7 +128,7 @@
         "destacada": false
       },
       {
-        "valor": "1.582",
+        "valor": "1,582",
         "animado": false,
         "unidad": "cc",
         "etiqueta": "Displacement",
@@ -143,7 +143,7 @@
       }
     ],
     "parrafos": [
-      "The <strong>flat-four</strong> with 1.582 cm³ and carburetion represents the original mechanics of Porsche: efficient, direct and without filters. At 5.000 rpm it delivers its <strong>75 hp</strong> with a natural response that defines the character of the brand's first sports cars.",
+      "The <strong>flat-four</strong> with 1,582 cm³ and carburetion represents the original mechanics of Porsche: efficient, direct and without filters. At 5,000 rpm it delivers its <strong>75 hp</strong> with a natural response that defines the character of the brand's first sports cars.",
       "The engine identified with the number <strong>800.350</strong> It corresponds to the period of the vehicle, although it is not the factory original. The <strong>4 speed manual transmission</strong> It connects the driver with the mechanics immediately, without intermediaries.",
       "Feeding: <strong>carburetion</strong>. Market of origin: <strong>Germany</strong>."
     ],
@@ -159,7 +159,7 @@
     "etiqueta": "Restoration complete · Body KAAN",
     "titulo": "Restoration<br/><strong>carried out in Austria.</strong>",
     "ancla": "restauracion",
-    "precio": "190.000 € · 12-month warranty",
+    "precio": "€190,000 · 12-month warranty",
     "categorias": [
       {
         "titulo": "Body",
@@ -188,7 +188,7 @@
       {
         "titulo": "Mechanics",
         "items": [
-          "Engine flat-four 1.582 cm³ · number 800.350",
+          "Engine flat-four 1,582 cm³ · number 800.350",
           "Documented vintage engine",
           "Manual gearbox 4 speeds"
         ]
@@ -278,7 +278,7 @@
         "anio": "Today · Madrid",
         "titulo": "Available at Valentin Motors",
         "cuerpo": "<strong>100 km</strong> since restoration. Location: Madrid. Warranty mechanics of <strong>engine and gearbox, 12 months</strong>. Reviewed and presented by Valentin Motors.",
-        "badge": "190.000 €"
+        "badge": "€190,000"
       }
     ]
   },
@@ -295,7 +295,7 @@
           },
           {
             "clave": "Displacement",
-            "valor": "1.582 cm³"
+            "valor": "1,582 cm³"
           },
           {
             "clave": "Fuel system",
@@ -303,11 +303,11 @@
           },
           {
             "clave": "Power",
-            "valor": "75 hp · 5.000 rpm"
+            "valor": "75 hp · 5,000 rpm"
           },
           {
             "clave": "Torque",
-            "valor": "117 Nm · 3.700 rpm"
+            "valor": "117 Nm · 3,700 rpm"
           },
           {
             "clave": "Engine no.",
@@ -412,7 +412,7 @@
         "filas": [
           {
             "clave": "Price",
-            "valor": "190.000 €"
+            "valor": "€190,000"
           },
           {
             "clave": "Warranty",
@@ -462,7 +462,7 @@
   "cierre": {
     "imagen": "/img/356/exterior5.jpg",
     "cita": "A Porsche 356 B Cabriolet completely restored, with <em>body KAAN</em>, European configuration and a classic presence that places it as an essential piece for any Porsche collection.",
-    "precio": "190.000 €",
+    "precio": "€190,000",
     "precioTachado": false,
     "precioLabel": "Porsche 356 B Cabriolet · Silver · 1960",
     "aviso": "",
@@ -476,8 +476,8 @@
     "marca": "Porsche · KAAN",
     "nombre": "356 B Cabriolet",
     "detalle": "1960 · 100 km · Silver",
-    "descripcion": "Restoration by KAAN (Austria). Flat-four 4 cyl. 1.582 cm³, 75 hp. Chassis 153.320. Restored black interior. Warranty 12 months.",
-    "precio": "190.000 €",
+    "descripcion": "Restoration by KAAN (Austria). Flat-four 4 cyl. 1,582 cm³, 75 hp. Chassis 153.320. Restored black interior. Warranty 12 months.",
+    "precio": "€190,000",
     "precioPorConsultar": false,
     "imagen": "/img/356/exterior1.jpg",
     "imagenAncho": 1400,
