@@ -1,12 +1,12 @@
 ---
-title: "Processus de peinture standard dans 964 "
+title: "Processus de peinture standard sur une 964"
 slugSquarespace: "porschepinturaclasica964-9fcrx"
 slugFinal: "proceso-pintura-964"
 slugOriginal: "porschepinturaclasica964-9fcrx"
 date: 2025-03-27T08:37:05.012000Z
 lang: fr
 categories: ["articulos"]
-excerpt: "processus de peinture standard en 964"
+excerpt: "Processus de peinture standard sur une 964"
 metaDescripcion: "Le processus standard de carrosserie et peinture sur une caisse 964 RS, étape par étape, tel qu'il se fait à l'atelier."
 author: "Jordi Edo"
 squarespaceId: "67ac64971d833a36f15f5734"
@@ -17,19 +17,19 @@ ctas:
 ---
 ![Carrosserie 964 RS](/img/magazine/7061f8b9-b08f513e-3f0d-41cf-ad82-6494a7d35e92.jpg)
 
-*Carrosserie 964 RS*
+*Caisse de 964 RS*
 
-Processus standard de carrosserie et de peinture en classique 911
+Processus standard de carrosserie et de peinture sur une 911 classique.
 
-## Principales raisons ?
+## Pour quelles raisons ?
 
-Restaurations ou rafraîchissement complet de peinture sur 911 classique qui nécessitent déjà ces travaux.
+Les restaurations ou les remises en peinture complètes de 911 classiques qui l'exigent.
 
-## Quand le faire ?
+## Quand faut-il le faire ?
 
-Il s’agit probablement de l’une des décisions les plus complexes à prendre lors d’un rafraîchissement de la peinture externe du 911 classique.
+C'est l'une des décisions les plus difficiles lorsqu'on aborde une remise en peinture extérieure sur une 911 classique.
 
-Travaux complets de démontage du véhicule pour une bonne préparation de la carrosserie et de l'ancrage.
+Le travail impose de démonter entièrement la voiture pour préparer correctement la carrosserie et les apprêts.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Pièces de la 964 fraîchement peintes en rouge : cerclages de phares, rétroviseurs et supports](/img/magazine/923a7e89-0d15c0ac-e405-46c2-a4c7-069b9e51c8bd.jpg)

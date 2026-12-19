@@ -1,33 +1,33 @@
 ---
-title: "9 onze phares pour 964"
+title: "Feux 9 eleven pour la 964"
 slugSquarespace: "porscheclassicseries2023-z4gbf"
 slugFinal: "9-eleven-headlights-964"
 slugOriginal: "porscheclassicseries2023-z4gbf"
 date: 2023-05-10T07:07:15.135000Z
 lang: fr
 categories: ["eventos"]
-excerpt: "9 onze phares"
+excerpt: "Feux 9 eleven"
 metaDescripcion: "Phares et feux arrière 9 eleven pour 911 série G et 964 : éclairage modernisé dans le respect des lignes d'origine. Montage chez Valentín Motors."
 author: "Jordi Edo"
 squarespaceId: "645b3f4038fec05748ef15b6"
 originalUrl: "https://www.valentinmotors.es/magazine/porscheclassicseries2023-z4gbf"
 ctas: []
 ---
-## Disponible en série G et gamme 964
+## Disponibles pour la série G et la 964
 
-### Beauté, efficacité et mise à jour.
+### Esthétique, performances et modernisation
 
-9 Eleven a présenté sa gamme de feux arrière pour toute la série G et 964.
+9 eleven a présenté sa gamme de feux arrière pour toute la série G et la 964.
 
-Le résultat en termes de qualité et d’esthétique du produit est spectaculaire.
+Le produit offre un bon niveau de qualité et un aspect plus actuel.
 
 ![Feu arrière LED allumé sur une 964 blanche, bandeau PORSCHE illuminé](/img/magazine/31da80de-6d1eca3b-32a4-4a41-adff-b30c183d1cf0.jpg)
 
-### Installation et assemblage
+### Montage
 
-Chez Valentin Motors nous disposons des kits d'installation et de produits.
+Chez Valentin Motors, nous avons le produit et les kits de montage en stock.
 
-## Changement de look pour 964
+## Un nouveau look pour la 964
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Détail du feu LED de la 964 blanche vu de l'arrière, aile et pare-chocs](/img/magazine/fb8eae21-6d1eca3b-32a4-4a41-adff-b30c183d1cf0.jpg)

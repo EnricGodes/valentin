@@ -1,12 +1,12 @@
 ---
-title: "Restauration de Porsche 911 930 Turbo"
+title: "Restauration complète d'une Porsche 911 930 Turbo"
 slugSquarespace: "restauracion-de-un-porsche-911-930-turbo"
 slugFinal: "restauracion-de-un-porsche-911-930-turbo"
 slugOriginal: "restauracion-de-un-porsche-911-930-turbo"
 date: 2022-01-08T10:21:45.070000Z
 lang: fr
 categories: ["restauraciones"]
-excerpt: "Restauration d'une 911 Turbo 930 de 1988. Dans cette intervention nous avons fait le grande révision du moteur, de la transmission, de la carrosserie et des intérieurs"
+excerpt: "Restauration d'une 911 Turbo 930 de 1988 : grande révision du moteur et de la boîte, carrosserie et intérieur."
 metaDescripcion: "Restauration intégrale d'une 911 Turbo 930 de 1988 : révision majeure du moteur et de la transmission, carrosserie et intérieur entièrement restaurés."
 author: "Enric Godes"
 squarespaceId: "61d561368ce7d244c37cdc55"
@@ -15,45 +15,45 @@ ctas: []
 ---
 ![Restauration Porsche 911 930 Turbo](/img/magazine/353f5822-WhatsApp-Image-2019-05-06-at-16.38.40-3.jpeg)
 
-*carrosserie pièces préparées pour l'installation*
+*Éléments de carrosserie prêts à être montés*
 
-## 911 Turbo une icône Porsche
+## La 911 Turbo, une icône de Porsche
 
-Au cours de l'année 1975 Porsche a lancé le modèle 930, un véhicule turbocompressé avec des gaz d'échappement. La 930 possédait un aileron arrière qui lui donnait sa silhouette caractéristique.
+En 1975, Porsche lance la 930, une voiture suralimentée par turbo à gaz d'échappement. La 930 portait un aileron arrière qui lui donnait sa silhouette caractéristique.
 
-Depuis lors, différents moteurs ont vu le jour, du 3.0 original de 260 CV au 3.3 de 300 CV, devenant un objet de désir pour les amateurs de classiques *refroidis par air*.
+Plusieurs moteurs ont suivi, du 3.0 d'origine de 260 ch au 3.3 de 300 ch, et le modèle est devenu un objet de désir pour les amateurs de classiques *refroidies par air*.
 
 ## L'état initial
 
-Ce projet nous est venu par l'intermédiaire d'un nouveau client qui venait d'acheter cette unité lors d'un salon de véhicules anciens d'occasion et qui recherchait une restauration complète et totalement originale du véhicule.
+Le projet nous est venu d'un nouveau client, qui venait d'acheter la voiture dans un salon de véhicules classiques d'occasion et souhaitait une restauration complète respectant sa configuration d'origine.
 
-Son premier propriétaire était un mannequin de Tenerife qui a remporté le concours Miss Espagne dans les 80 et nous avons pu vérifier que son kilométrage était réel et maintenait de nombreux aspects importants en matière d'investissement et de valeur future.
+Sa première propriétaire était une mannequin de Tenerife, élue Miss Espagne dans les années 80. Nous avons pu vérifier que le kilométrage était réel et que la voiture conservait des éléments importants pour sa valeur et un futur investissement.
 
 ![Olga Delgado](/img/magazine/8edb2bd6-olga.jpg)
 
 ### L'avis d'Olga
 
-Après plusieurs appels téléphoniques et conversations, l'unité est arrivée à l'atelier et nous avons pu vérifier qu'elle était dans son état d'origine mais avec quelques travaux effectués sans enthousiasme et qu'elle présentait les défauts et dommages d'unités qui existaient depuis de nombreuses années sans entretien ni soin.
+Après plusieurs appels et conversations, la voiture est arrivée à l'atelier. Nous avons constaté qu'elle conservait sa configuration d'origine, mais avec quelques travaux à moitié faits et les défauts propres à une voiture restée de nombreuses années sans entretien ni soins.
 
-La première phase consiste toujours à tester, tester l'unité dans son état actuel et voir les points qui nécessitent vraiment un travail en profondeur ou qui ont cessé d'être opérationnels au fil du temps.
+La première phase consiste toujours à faire des essais : nous conduisons la voiture dans l'état où elle arrive et déterminons quels points demandent un travail en profondeur ou ont cessé de fonctionner avec le temps.
 
-Ensuite, nous procédons au dételage de la capsule moteur/boîte de vitesses et l'amenons à la salle des moteurs.
+Nous déposons ensuite l'ensemble moteur et boîte et l'emmenons à l'atelier moteurs.
 
-Cette partie du véhicule est allée à la restauration pour commencer soigneusement à être démontée, en gardant bien tout le matériel et avec un maximum d'ordre et de propreté.
+Le reste de la voiture est passé à l'atelier de restauration, où elle a été soigneusement démontée, toute la visserie rangée et dans un ordre rigoureux.
 
-La carrosserie a été laissée complètement nue et les processus d'assainissement de la tôle et de la peinture ont commencé.
+La caisse a été entièrement mise à nu pour commencer la tôlerie et la peinture.
 
-Pendant ce temps, dans la salle des moteurs les travaux ont commencé sur le démontage complet du moteur, la révision complète de la boîte de vitesses et du kit de transmission et d'embrayage.
+Pendant ce temps, à l'atelier moteurs, l'équipe a démonté entièrement le moteur, contrôlé la boîte de vitesses et vérifié la transmission et le kit d'embrayage.
 
-L'assemblage du moteur a été réalisé selon les plus hauts standards de qualité et d'originalité.
+Le moteur a été remonté selon des critères stricts de qualité et d'originalité.
 
-## Réhabilitation moteur
+## Réfection du moteur
 
-Il convient de distinguer deux concepts différents :
+Il faut distinguer deux notions :
 
--Réfection moteur consiste à effectuer un démontage complet de tous les composants du moteur, vis par vis et pièce par pièce pour une mesure, un nettoyage, une pesée et un assemblage ultérieurs afin d'obtenir un moteur avec une compression et un km maximum 0.
+- Réfection du moteur : nous démontons chaque composant, vis par vis et pièce par pièce, pour le mesurer, le nettoyer et le peser. Le moteur est ensuite remonté pour retrouver une compression maximale, comme neuf.
 
--Grande révision : ici chez Valentin Motors nous appelons grande révision le processus d'intervention de découplage moteur et boîte de vitesses et protocole de révision des systèmes complets mais sans démonter le moteur complet.
+- Grande révision : chez Valentin Motors, c'est ainsi que nous appelons la dépose de l'ensemble moteur et boîte, suivie d'un protocole de contrôle complet de chaque système, sans démonter entièrement le moteur.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Le moteur de la 930 Turbo installé dans la voiture rouge, avec le turbo et l'admission](/img/magazine/ed0e7f8d-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.40.32-6.jpeg)
@@ -70,11 +70,11 @@ Il convient de distinguer deux concepts différents :
 ![Le moteur de la 930 Turbo sur son support, avec le turbo et les tubulures](/img/magazine/f3c9e0fa-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.40.32-5.jpeg)
 :::
 
-Finalement le moteur était dans un état impeccable, nous avons un comparatif avant/après :
+Au final, le moteur était dans un état impeccable. La comparaison ci-dessous montre l'avant et l'après :
 
 ![Comparaison de l'état initial du moteur avec le résultat final](/img/magazine/7e1e7c4a-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.38.37-1.jpg)
 
-*Comparaison de l'état initial du moteur avec le résultat final*
+*Le moteur avant et après*
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
 ![Moteur et boîte de la 930 Turbo accouplés sur le support de travail](/img/magazine/3c04a686-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.40.32-4.jpeg)
@@ -83,15 +83,15 @@ Finalement le moteur était dans un état impeccable, nous avons un comparatif a
 
 ![Portrait de Valentín à l'atelier, pendant la restauration de la 930 Turbo](/img/magazine/755aa9de-valenti.jpg)
 
-### L'avis de Valenti
+### L'avis de Valentí
 
-Dans l'année modèle 1989, la boîte de vitesses 4 a été remplacée par une 5 vitesses, ce qui a rendu la reconstruction plus simple puisque nous les connaissons. types de changements parfaitement, proches des véhicules des années 1990.
+Pour le millésime 1989, la boîte manuelle à 4 rapports fut remplacée par une boîte à 5 rapports. La reconstruction en a été simplifiée, car nous connaissons parfaitement cette boîte, proche de celles des voitures des années 1990.
 
-## La carrosserie et la peinture du 930 Turbo
+## Carrosserie et peinture de la 930 Turbo
 
-Une de nos obsessions est de laisser les véhicules selon leurs spécifications d'origine. Nous pouvons ainsi raccourcir le passage du temps et donner à un véhicule de plus de quarante ans l’apparence d’un modèle tout juste sorti d’usine. Le processus passe par :
+L'un de nos objectifs est de ramener les voitures à leurs spécifications d'origine. Nous pouvons ainsi effacer le passage du temps et donner à une voiture de plus de quarante ans l'allure d'un modèle tout juste sorti d'usine. Le processus comprend :
 
-### Démonter les composants
+### Démontage des composants
 
 :::galeria{diseno="carrusel" porFila="3" proporcion="standard"}
 ![La 930 Turbo bordeaux sans moteur ni pare-chocs, sur le pont](/img/magazine/bf4d89c9-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.38.37-4.jpeg)
@@ -99,7 +99,7 @@ Une de nos obsessions est de laisser les véhicules selon leurs spécifications 
 ![L'aileron queue de baleine de la 930 Turbo déposé, avec sa grille](/img/magazine/eec89f14-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.38.38-5.jpeg)
 :::
 
-### Ponçage et préparation de la carrosserie
+### Ponçage et préparation de la caisse
 
 :::galeria{diseno="carrusel" porFila="3" proporcion="standard"}
 ![La caisse de la 930 Turbo en mastic, ailes en préparation](/img/magazine/ad63bc2b-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.38.39-1.jpeg)
@@ -115,6 +115,6 @@ Une de nos obsessions est de laisser les véhicules selon leurs spécifications 
 ![La 930 Turbo bordeaux remontée, trois quarts avant à l'atelier](/img/magazine/082b6e57-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.40.32-2.jpeg)
 :::
 
-## Le résultat final : 911 Turbo restauration
+## Le résultat : une restauration intégrale de 911 Turbo
 
-Le résultat final est un véhicule spectaculaire qui vous permet de ressentir à nouveau les sensations avec lesquelles le véhicule a été construit à l'origine. Un travail de plusieurs mois dont le fruit fait la fierté de l'atelier
+Le résultat permet de retrouver les sensations pour lesquelles la voiture a été conçue. C'est le fruit de plusieurs mois de travail.

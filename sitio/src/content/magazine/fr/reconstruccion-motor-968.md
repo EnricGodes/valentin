@@ -1,12 +1,12 @@
 ---
-title: "Reconstruction du moteur 968"
+title: "Réfection du moteur d'une 968"
 slugSquarespace: "porsche968"
 slugFinal: "reconstruccion-motor-968"
 slugOriginal: "porsche968"
 date: 2026-01-23T14:38:06.787000Z
 lang: fr
 categories: ["articulos"]
-excerpt: "moteur 968"
+excerpt: "Moteur de 968"
 metaDescripcion: "Réfection du moteur d'une Porsche 968 ayant perdu sa pression d'huile à la suite d'une panne de pompe : diagnostic et processus complet."
 author: "Jordi Edo"
 squarespaceId: "697386404e017262ea3e3595"
@@ -17,13 +17,13 @@ ctas:
 ---
 ![Moteur de 968 terminé sur sa palette, volant bimasse et collecteur d'admission montés](/img/magazine/387b36ed-d328efb7-553e-456e-9f8c-43ec749a173b.jpg)
 
-*Moteur fini prêt à être livré*
+*Le moteur terminé, prêt à être livré*
 
-Processus complet de réfection moteur du 968 en raison du manque de pression d'huile
+La réfection complète du moteur d'une 968 après une perte de pression d'huile.
 
-## Principales raisons ?
+## Quelles en étaient les causes ?
 
-Manque de pression d'huile moteur dû à une panne de pompe
+Une perte de pression d'huile moteur due à une panne de la pompe.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Bloc moteur du 968 ouvert, cylindres et coussinets à nu](/img/magazine/6e767ff7-0bbaf15e-eebb-456c-85f6-4d60cbe1fc13.jpg)

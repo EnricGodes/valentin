@@ -40,8 +40,8 @@ La prima fase dello smontaggio è sempre importante per verificare lo stato di t
 -Tagliando maggiore: qui a Valentin Motors chiamiamo tagliando maggiore il processo di intervento di disaccoppiamento del motore e del cambio e il protocollo di revisione dei sistemi completi ma senza smontare il motore completo.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
-![Riabilitazione completa del motore 964 M64, 2](/img/magazine/29529723-mot-2.jpg)
-![Riabilitazione completa del motore 964 M64, 3](/img/magazine/c7130da3-mot-3.jpg)
-![Riabilitazione completa del motore 964 M64, 4](/img/magazine/d9a78aaa-mot-4.jpg)
-![Riabilitazione completa del motore 964 M64, 5](/img/magazine/725cdf3d-mot-5.jpg)
+![Revisione completa di un motore 964 M64, 2](/img/magazine/29529723-mot-2.jpg)
+![Revisione completa di un motore 964 M64, 3](/img/magazine/c7130da3-mot-3.jpg)
+![Revisione completa di un motore 964 M64, 4](/img/magazine/d9a78aaa-mot-4.jpg)
+![Revisione completa di un motore 964 M64, 5](/img/magazine/725cdf3d-mot-5.jpg)
 :::

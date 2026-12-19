@@ -6,7 +6,7 @@ slugOriginal: "10-cosas-que-debes-saber-antes-de-comprar-un-porsche-911"
 date: 2019-08-28T17:04:00.360000Z
 lang: fr
 categories: ["articulos"]
-excerpt: "10 contrôles avant d’acheter une Porsche 911: repérer les traces d’accident, obtenir un rapport détaillé et cibler les vérifications essentielles."
+excerpt: "Dix contrôles avant d'acheter une Porsche 911 : repérer les traces d'accident, obtenir un rapport détaillé et cibler les vérifications essentielles."
 metaDescripcion: "Dix vérifications avant l'achat d'une 911 : repérer les traces d'un accident, savoir quels rapports demander et quoi contrôler avant de payer."
 metaTitulo: "Dix points à vérifier avant d'acheter une Porsche 911"
 author: "Enric Godes"
@@ -14,98 +14,98 @@ squarespaceId: "61b09080eb819c495a74a928"
 originalUrl: "https://www.valentinmotors.es/magazine/10-cosas-que-debes-saber-antes-de-comprar-un-porsche-911"
 ctas: []
 ---
-Les conducteurs sont influencés par le prix ou le design avant d’acheter une voiture, mais il existe d’autres facteurs importants à prendre en compte. Ci-dessous, nous énumérons 10 conseils pour acheter une 911 d'occasion.
+Les acheteurs se laissent souvent guider par le prix ou le dessin, mais d'autres facteurs importants entrent en jeu. Voici 10 conseils pour acheter une 911 d'occasion.
 
 ![10 choses à savoir](/img/magazine/0d369871-10cosassaberantesdecomprar.jpg)
 
-*Conseils pour acquérir la voiture de rêve*
+*Conseils pour acheter la voiture de vos rêves*
 
 ## 1. Le carnet d'entretien
 
-Le **entretien** de la voiture contient généralement les instructions de conservation et d'entretien de la voiture. Il s'agit d'un relevé de **toutes les interventions réalisées**, dûment cacheté par les ateliers. Il s'agit en bref de l'historique d'entretien ainsi que d'un guide pour connaître la durée de vie actuelle d'un véhicule. Cela nous donnera des indices sur :
+Le **carnet d'entretien** de la voiture contient en général ses consignes d'entretien. On y consigne **tous les travaux réalisés**, dûment tamponnés par les ateliers. En somme, c'est l'historique d'entretien et le guide de la vie de la voiture. Il nous indique :
 
-1. Les **soins** fournis par le propriétaire.
-2. S'il a été revu par des **ateliers spécialisés**.
-3. Si les **spécifications** du fabricant ont été respectées.
+1. Avec quel **soin** le propriétaire a traité la voiture.
+2. Si elle a été entretenue dans des **ateliers spécialisés**.
+3. Si les **spécifications** du constructeur ont été respectées.
 
-Méfiez-vous donc des livres qui ne sont pas scellés ou dont l'activité n'est pas conforme aux révisions recommandées.
+Méfiez-vous donc des carnets non tamponnés, ou dont les entrées ne correspondent pas aux intervalles d'entretien recommandés.
 
-## 2. Chèque pré-achat
+## 2. Inspection avant achat
 
-Dans **Valentín Motores nous effectuons des examens préalables** Lors de l'achat de véhicules, nous recherchons d'éventuelles pannes mécaniques ou incidents non visibles qui passent inaperçus aux yeux de ceux qui ne sont pas spécialisés dans ce domaine. Porsche.
-Si vous souhaitez examiner un Porsche 911 Par vous-même, voici quelques-uns des points que vous devriez vérifier :
+**Chez Valentín Motors, nous réalisons des inspections avant achat**. Nous recherchons les défauts mécaniques ou les problèmes cachés qui peuvent facilement échapper à quelqu'un qui ne connaît pas Porsche en spécialiste.
+Si vous voulez examiner vous-même une Porsche 911, voici quelques points à contrôler :
 
-1. **Kilométrage**. La moyenne annuelle d'un véhicule est d'environ 20.000 kilomètres. Méfiez-vous des véhicules dont le kilométrage est injustifiablement bas.
-2. **Peinture**. Des signes peuvent apparaître autour du pot d’échappement, sur les garnitures et sur les vitres indiquant si une voiture a été repeinte.
-3. Véhicules ayant subi une **collision**. Si les joints de carrosserie sont mal alignés, le véhicule a sûrement subi un accident. Les aspérités sur les contours des panneaux de carrosserie indiquent qu'elles ont été réparées. Inspectez également l’état des moulures, des pare-chocs et de la calandre.
-4. **Fuites**. Les seules pertes de liquide que devrait subir un véhicule sont celles qui proviennent du condenseur. Si vous en avez l'occasion, vérifiez les basses.
-5. **Pneus**. Vérifier que l'usure est symétrique. Sinon, cela peut indiquer qu'un équilibrage des roues ou un géométrie est nécessaire.
-6. **Oxydation**. Tout signe de rouille représente un problème puisqu’il n’existe aucune solution économique pour arrêter son progression.
-7. **Amortisseurs**. En appliquant une forte pression sur une extrémité de votre voiture, la carrosserie devrait s'abaisser et revenir à sa position d'origine lentement et sans rebondir.
-8. **À l'intérieur**. Inspectez soigneusement l’intérieur. Une certaine usure est raisonnable, mais le rembourrage des sièges moelleux, les nouveaux couvre-pédales ou les accoudoirs usés sont suspects. Soulevez les tapis pour détecter des fuites d'eau ou de la rouille. De nouvelles soudures indiquent des réparations récentes.
-9. **Tuyaux**. Inspectez les tuyaux pour déceler toute usure ou tout point faible.
-10. **Batterie**. Un faible niveau d'électrolyte, des bornes corrodées ou une base fissurée indiquent un manque de entretien.
-11. **Radiateur et antigel**. Recherchez de la corrosion ou de la rouille autour du radiateur, indiquant une fuite. La saleté dans l'antigel indique un manque d'entretien.
-12. **Filtre à air**. Un filtre à air sale signifie généralement un manque de entretien.
-13. **Fils de bougie d'allumage**. Vérifiez les fils de bougie d'allumage pour déceler des fissures, des points brûlés ou de l'usure.
-14. **Niveau d'huile**. Si le niveau d'huile est bas, cela peut indiquer que le moteur consomme de l'huile.
-15. **Échappement**. Vérifiez la couleur de la fumée d'échappement. La fumée bleue est généralement produite par la consommation d'huile, la fumée noire par une mauvaise combustion et la fumée blanche par un problème grave dans le moteur, peut-être au niveau de la culasse.
+1. **Kilométrage**. Une voiture parcourt en moyenne environ 20 000 kilomètres par an. Méfiez-vous des voitures au kilométrage anormalement bas.
+2. **Peinture**. Autour de l'échappement, des joncs et des vitres, on peut trouver des traces d'une remise en peinture.
+3. **Traces d'accident**. Si les jeux entre éléments de carrosserie sont irréguliers, la voiture a très probablement été accidentée. Des arêtes irrégulières sur les panneaux indiquent qu'elle a été réparée. Vérifiez aussi l'état des joncs, des boucliers et de la calandre.
+4. **Fuites**. La seule fuite de liquide acceptable est la condensation de la climatisation. Si vous en avez l'occasion, regardez sous la voiture.
+5. **Pneus**. Vérifiez que l'usure est régulière. Sinon, la voiture a peut-être besoin d'un équilibrage ou d'un réglage de géométrie.
+6. **Rouille**. Toute trace de rouille est un problème, car il n'existe pas de moyen bon marché d'en arrêter la progression.
+7. **Amortisseurs**. Quand on appuie fort sur une extrémité de la voiture, la caisse doit descendre et revenir lentement à sa position, sans rebondir.
+8. **Intérieur**. Examinez soigneusement l'intérieur. Une certaine usure est normale, mais des sièges mous et regarnis, des caoutchoucs de pédales neufs ou des accoudoirs usés sont suspects. Soulevez les tapis pour chercher des traces d'infiltrations d'eau ou de rouille. Des soudures récentes signalent des réparations récentes.
+9. **Durites**. Contrôlez l'usure ou les points faibles des durites.
+10. **Batterie**. Un niveau d'électrolyte bas, des bornes oxydées ou un socle fissuré traduisent un manque d'entretien.
+11. **Radiateur et liquide de refroidissement**. Cherchez de la corrosion ou de la rouille autour du radiateur, signe possible d'une fuite. Un liquide sale révèle un manque d'entretien.
+12. **Filtre à air**. Un filtre à air encrassé indique généralement un manque d'entretien préventif.
+13. **Câbles de bougies**. Vérifiez que les câbles ne présentent ni fissures, ni traces de brûlure, ni usure.
+14. **Niveau d'huile**. Un niveau d'huile bas peut signifier que le moteur consomme de l'huile.
+15. **Échappement**. Observez la couleur de la fumée. Une fumée bleue indique généralement que le moteur brûle de l'huile ; une fumée noire, une mauvaise combustion ; une fumée blanche, un problème moteur sérieux, peut-être au niveau de la culasse.
 
-## 3. Heures de service du moteur
+## 3. Heures de fonctionnement du moteur
 
-Sur les unités à partir de 996, vous pouvez vérifier **les heures de service du moteur**, cela nous donnera une idée du kilométrage réel. Si cela ne correspond pas à ce qu’indique le compteur kilométrique, méfiez-vous.
+Sur les voitures à partir de la 996, on peut lire **les heures de fonctionnement du moteur**, qui donnent une idée du kilométrage réel. Si elles ne correspondent pas au compteur, méfiez-vous.
 
 ## 4. IMS
 
-L'arbre intermédiaire, mieux connu sous le nom de IMS est le roulement qui maintient l'arbre intermédiaire et transmet le mouvement aux chaînes qui vont à chacune des culasses. Dans les moteurs type M96 de 1998 à 2004 et type M97 de 2004 à 2006 **le roulement tombe en panne et peut provoquer la rupture du moteur** en raison d'une distribution et d'interférences. Avant d'acheter un 911 fabriqué entre 1998 et 2006 il est nécessaire de vérifier l'état du IMS.
+L'arbre intermédiaire, plus connu sous le nom d'IMS, est le roulement qui supporte l'arbre intermédiaire et entraîne les chaînes vers chaque culasse. Sur les moteurs M96 de 1998 à 2004 et M97 de 2004 à 2006, **le roulement intermédiaire peut céder et détruire le moteur**, par défaut de distribution et contact entre soupapes et pistons. Avant d'acheter une 911 construite entre 1998 et 2006, il faut contrôler l'état de l'IMS.
 
-Chez Valentín Motors, nous avons une grande expérience [vérification et modification de IMS](/magazine/que-es-el-ims-de-porsche).
+Chez Valentín Motors, nous avons une longue expérience du [contrôle et du remplacement de l'IMS](/fr/magazine/que-es-el-ims-de-porsche).
 
-## 5. Historique du propriétaire
+## 5. Historique des propriétaires
 
-Sur la page suivante de la DGT [https://sede.dgt.gob.es/es/vehiculos/informe-de-vehiculo/](https://sede.dgt.gob.es/es/vehiculos/informe-de-vehiculo/), il est possible de demander le **rapport détaillé d'un véhicule**, contre paiement de 9 euros. Dans celui-ci, nous obtiendrons un rapport avec les informations publiques dont dispose la DGT, comprenant entre autres :
+Sur cette page de la DGT, l'administration espagnole de la circulation, [https://sede.dgt.gob.es/es/vehiculos/informe-de-vehiculo/](https://sede.dgt.gob.es/es/vehiculos/informe-de-vehiculo/), on peut demander un **rapport détaillé du véhicule** pour 9 euros. Il réunit les informations publiques détenues par la DGT, notamment :
 
-1. Situation administrative : S'il est **autorisé à circuler** ou s'il présente un incident négatif empêchant son transfert, si l'ITV est à jour.
-2. Informations sur le propriétaire : **propriétaire** et copropriétaires s'ils existent.
-3. **Identification** du véhicule : Plaque d'immatriculation, numéro de châssis, marque, modèle, date immatriculation, révision, etc.
-4. S'il a été **réimmatriculé**, informez-nous et la date, ou si le véhicule est loué.
-5. **Informations techniques** du véhicule.
-6. **Données d'assurance** : indique également si le véhicule dispose d'une assurance en cours.
-7. **Charges** ou privilèges : sachez si le véhicule a une charge, un embargo, un scellé ou s'il y a un non-paiement de l'IVTM et la date.
-8. **Historique du propriétaire** : type de propriétaire, entreprise ou particulier, et les dates de la période.
-9. Historique des **contrôles techniques** (ITV) : tous les contrôles techniques, avec résultat et date.
-10. **Historique du kilométrage** : enregistré depuis par la station ITV
-11. Historique des **congés** : Indique les congés ou les retraits éventuels, le motif et les dates.
-12. **Informations environnementales**.
+1. Situation administrative : si la voiture est **autorisée à circuler**, si quelque chose empêche son transfert et si son contrôle technique (ITV) est à jour.
+2. Titulaire : le **propriétaire** et les éventuels cotitulaires.
+3. **Identification** du véhicule : immatriculation, numéro de châssis, marque, modèle, date d'immatriculation, type d'usage, etc.
+4. S'il a été **réimmatriculé**, et quand, ou s'il s'agit d'un véhicule en location longue durée.
+5. **Informations techniques** sur la voiture.
+6. Données d'**assurance**, y compris si la voiture est actuellement assurée.
+7. **Charges** : si la voiture fait l'objet d'un gage, d'une saisie, d'une immobilisation ou d'impayés de taxe de circulation, et depuis quand.
+8. **Historique des propriétaires** : type de propriétaire, société ou particulier, et dates.
+9. Historique des **contrôles techniques** (ITV) : chaque inspection, avec son résultat et sa date.
+10. Historique du **kilométrage** : relevés enregistrés lors des contrôles techniques.
+11. Historique des **retraits de la circulation** : éventuels retraits, motifs et dates.
+12. Informations **environnementales**.
 13. **Sécurité** du véhicule.
 
-S'agissant d'informations officielles, elles ne peuvent être altérées et peuvent expliquer comment un véhicule a été utilisé et si ses caractéristiques correspondent à l'offre du vendeur.
+S'agissant d'informations officielles, elles ne peuvent être modifiées, et elles montrent comment la voiture a été utilisée et si ses données correspondent à la description du vendeur.
 
-## 6. Consulter un spécialiste
+## 6. Demandez l'avis d'un spécialiste
 
-La première Porsche 911 a été construite en 1964. Depuis, de nombreux modèles aux caractéristiques complètement différentes ont été fabriqués. Comment allez-vous utiliser le véhicule ? Quel genre de sensations recherchez-vous ? Quel est votre devis ? Connaissez-vous l’histoire derrière chaque modèle ? Un spécialiste sera en mesure de vous guider dans le processus complexe de **sélection du bon modèle** en fonction de vos besoins. Chez Valentín Motors, nous pouvons vous conseiller grâce à notre vaste expérience dans la commercialisation de la 911.
+La première Porsche 911 a été construite en 1964. Depuis, de très nombreux modèles aux caractéristiques très différentes ont vu le jour. Quel usage ferez-vous de la voiture ? Quelle expérience de conduite recherchez-vous ? Quel est votre budget ? Connaissez-vous l'histoire de chaque modèle ? Un spécialiste peut vous guider dans le choix complexe du **modèle adapté** à vos besoins. Chez Valentín Motors, notre expérience de la vente de 911 nous permet de vous conseiller.
 
-## 7. Unités importées
+## 7. Voitures importées
 
-Les unités importées des pays européens ont généralement des prix attractifs et des niveaux d'équipement élevés. Mais il faut garder un œil sur les détails suivants :
+Les voitures importées d'autres pays européens sont souvent proposées à des prix attractifs et bien équipées. Restez toutefois attentif aux points suivants :
 
-1. Ils proviennent généralement de pays à forte pluviométrie et il n'est pas rare d'en trouver **rouille sur le dessous**.
-2. De même, il est possible que si vous venez d'un pays où il neige en hiver, il ne soit pas étrange de trouver **accumulation de sel** qui sert à déneiger la route.
-3. Cela vaut la peine d'acheter la plaque d'immatriculation ou le numéro du numéro de châssis à découvrir **s'il a été volé ou endommagé**.
-4. Quelques achats/ventes **ils manipulent le compteur kilométrique** ou les données de immatriculation.
+1. Elles viennent souvent de pays très pluvieux, et il n'est pas rare d'y trouver **de la rouille sous la caisse**.
+2. De même, si elles viennent d'un pays où il neige l'hiver, on trouve souvent des **dépôts de sel** issus des routes salées.
+3. Il est utile de vérifier l'immatriculation ou le numéro de châssis pour savoir **si la voiture a été volée ou accidentée**.
+4. Certains vendeurs **trafiquent le compteur** ou les données d'immatriculation.
 
 ## 8. Sans accident
 
-Une voiture ayant subi un accident grave peut voir son châssis affecté. S’il a été mal réparé, il n’aura pas le même niveau de sécurité passive. Ce que vous devriez examiner dans une voiture :
+Une voiture qui a subi un accident grave peut avoir un châssis endommagé. Si elle a été mal réparée, elle n'offrira plus le même niveau de sécurité passive. Voici ce qu'il faut regarder :
 
-1. **Peinture** : si l'épaisseur est excessive, cela indique qu'elle a subi un coup à cet endroit. À l'aide d'un aimant, il est possible de vérifier s'il y a des zones avec beaucoup de mastic ou avec diverses couches de peinture.
-2. **Pièces de tôlerie** : tous les éléments de tôlerie doivent avoir le même jeu et ne pas être hors d'équerre. Les vis qui les soutiennent sont généralement peintes en usine, donc si elles ont une autre couleur, cela devrait éveiller des soupçons.
-3. **Intérieur** : les panneaux et moulures intérieurs doivent être fixés et ne pas être désalignés. Les caoutchoucs de la porte doivent être serrés et ne laisser aucun espace libre. Si les couvercles des airbags du volant ou du tableau de bord sont d'une couleur différente ou sont neufs, ils ont peut-être été utilisés.
+1. **Peinture** : une épaisseur excessive montre que la voiture a été touchée à cet endroit. Un aimant révèle les zones chargées en mastic ou en couches de peinture.
+2. **Panneaux** : chaque élément doit avoir le même jeu et être bien d'équerre. Les vis qui les fixent sont en général peintes en usine ; une couleur différente doit éveiller les soupçons.
+3. **Intérieur** : les panneaux et garnitures intérieurs doivent être bien fixés et correctement alignés. Les joints de portes doivent porter sans jour. Si les caches d'airbag du volant ou de la planche de bord sont d'une autre teinte ou neufs, les airbags se sont peut-être déclenchés.
 
-## 9. moteur d'usine
+## 9. Moteur d'origine
 
-Le terme *matching number* s'applique lorsque le numéro de châssis correspond au **numéro de moteur et de boîte de vitesses** avec lequel le véhicule a quitté l'usine. Les unités dont les numéros ne correspondent pas ont une valeur d'appréciation inférieure ou indiquent des réparations majeures.
+*Matching numbers* signifie que le numéro de châssis correspond aux **numéros du moteur et de la boîte** avec lesquels la voiture est sortie d'usine. Les voitures dont les numéros ne correspondent pas valent moins et ont pu subir de grosses réparations.
 
-## 10. Essayez-le.
+## 10. Conduisez-la
 
-Exige un **essai routier**. Ce n'est que grâce à un *essai routier* que vous pourrez vérifier la réponse du moteur, la fermeté de la direction, la fiabilité des freins et le comportement général. En plus de confirmer ce que vous avez pu observer extérieurement, cela vous aidera à savoir si vous aimez la voiture. **N'oubliez pas que l'achat d'une Porsche se fait avec le cœur.**
+Il vaut la peine de **conduire la voiture**. Seul un *essai routier* permet de vérifier la réponse du moteur, la direction, les freins et le comportement d'ensemble. En plus de confirmer ce que vous avez vu de l'extérieur, il vous aidera à juger si la voiture vous convient. **La décision doit reposer autant sur ces contrôles que sur les sensations au volant.**

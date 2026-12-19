@@ -1,12 +1,12 @@
 ---
-title: "997.1 Turbo (réhabilitation moteur après une panne)"
+title: "997.1 Turbo : réfection du moteur après une panne"
 slugSquarespace: "porsche9971turbo"
 slugFinal: "9971-turbo-rehabilitacion-motor"
 slugOriginal: "porsche9971turbo"
 date: 2024-10-22T12:34:45.654000Z
 lang: fr
 categories: ["articulos"]
-excerpt: "Réparation moteur 997.1 turbo"
+excerpt: "Réparation du moteur d'une 997.1 Turbo"
 metaDescripcion: "Réfection complète du moteur d'une 997.1 Turbo présentant un bruit interne : diagnostic, démontage et reconstruction dans notre atelier moteurs."
 author: "Jordi Edo"
 squarespaceId: "671772daf31416031694012b"
@@ -17,15 +17,15 @@ ctas:
 ---
 ![Le moteur de la 997.1 Turbo emballé sur palette, dans le fourgon](/img/magazine/d42ebe6b-IMG-20240702-WA0005.jpeg)
 
-Processus complet de réfection moteur du 997.1 turbo
+La réfection complète du moteur d'une 997.1 Turbo.
 
-## Principales raisons ?
+## Quelles en étaient les causes ?
 
-Bruit interne du moteur
+Un bruit interne dans le moteur.
 
-## Des tests ?
+## Quels contrôles réalise-t-on ?
 
-Compression des cylindres du moteur et de l’endoscope.
+Un test de compression et une endoscopie des cylindres.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Moteur de la 997.1 Turbo à peine déchargé, boîtier de filtre à air posé dessus](/img/magazine/8ca378e5-20240315_143644.jpg)

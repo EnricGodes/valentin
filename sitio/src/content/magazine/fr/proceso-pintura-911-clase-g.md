@@ -1,12 +1,12 @@
 ---
-title: "Procédé de peinture standard en 911 classe G."
+title: "Processus de peinture standard sur une 911 série G"
 slugSquarespace: "porschepinturaclasica911"
 slugFinal: "proceso-pintura-911-clase-g"
 slugOriginal: "porschepinturaclasica911"
 date: 2025-02-12T09:09:51.840000Z
 lang: fr
 categories: ["articulos"]
-excerpt: "processus de peinture standard en 911 G"
+excerpt: "Processus de peinture standard sur une 911 série G"
 metaDescripcion: "Le processus standard de carrosserie et peinture sur une 911 série G, de la préparation à la couleur finale, documenté en images à chaque étape."
 author: "Jordi Edo"
 squarespaceId: "6761b49781b18979ffb114a9"
@@ -17,19 +17,19 @@ ctas:
 ---
 ![911 G](/img/magazine/6cec3ac3-dbe2351b-b7fc-4273-9b35-78f76f439dc0.jpg)
 
-*911 G*
+*911 série G*
 
-Processus standard de carrosserie et de peinture en classique 911
+Processus standard de carrosserie et de peinture sur une 911 classique.
 
-## Principales raisons ?
+## Pour quelles raisons ?
 
-Restaurations ou rafraîchissement complet de peinture sur 911 classique qui nécessitent déjà ces travaux.
+Les restaurations ou les remises en peinture complètes de 911 classiques qui l'exigent.
 
-## Quand le faire ?
+## Quand faut-il le faire ?
 
-Il s’agit probablement de l’une des décisions les plus complexes à prendre lors d’un rafraîchissement de la peinture externe du 911 classique.
+C'est l'une des décisions les plus difficiles lorsqu'on aborde une remise en peinture extérieure sur une 911 classique.
 
-Travaux complets de démontage du véhicule pour une bonne préparation de la carrosserie et de l'ancrage.
+Le travail impose de démonter entièrement la voiture pour préparer correctement la carrosserie et les apprêts.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Caisse d'une 911 série G masquée à l'atelier carrosserie et peinture](/img/magazine/586a0656-3d27e9c7-2364-4e70-87d9-3c02b3fff360.jpg)

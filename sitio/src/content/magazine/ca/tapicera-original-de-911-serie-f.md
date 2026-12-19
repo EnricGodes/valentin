@@ -30,14 +30,14 @@ L'elecció dels materials i de la seva col·locació és clau i afecta el valor 
 Un dels moments més delicats a la restauració són els interiors. Triar bé les teles, la qualitat i el treball és un procés clau en qualsevol restauració.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
-![Treballs de tapisseria original de 911 sèrie F, 3](/img/magazine/e26cff74-tap-2.jpg)
-![Treballs de tapisseria original de 911 sèrie F, 4](/img/magazine/4b2fd54f-tap-3.jpg)
-![Treballs de tapisseria original de 911 sèrie F, 5](/img/magazine/9689f6e7-tap-4.jpg)
-![Treballs de tapisseria original de 911 sèrie F, 6](/img/magazine/c6d39c99-tap-5.jpg)
-![Treballs de tapisseria original de 911 sèrie F, 7](/img/magazine/f6b78c95-tap-6.jpg)
-![Treballs de tapisseria original de 911 sèrie F, 8](/img/magazine/88d19d98-tap-7.jpg)
-![Treballs de tapisseria original de 911 sèrie F, 9](/img/magazine/acc0048b-tap-8.jpg)
-![Treballs de tapisseria original de 911 sèrie F, 10](/img/magazine/c8547faf-tap-9.jpg)
+![Tapisseria original d'un 911 sèrie F, 3](/img/magazine/e26cff74-tap-2.jpg)
+![Tapisseria original d'un 911 sèrie F, 4](/img/magazine/4b2fd54f-tap-3.jpg)
+![Tapisseria original d'un 911 sèrie F, 5](/img/magazine/9689f6e7-tap-4.jpg)
+![Tapisseria original d'un 911 sèrie F, 6](/img/magazine/c6d39c99-tap-5.jpg)
+![Tapisseria original d'un 911 sèrie F, 7](/img/magazine/f6b78c95-tap-6.jpg)
+![Tapisseria original d'un 911 sèrie F, 8](/img/magazine/88d19d98-tap-7.jpg)
+![Tapisseria original d'un 911 sèrie F, 9](/img/magazine/acc0048b-tap-8.jpg)
+![Tapisseria original d'un 911 sèrie F, 10](/img/magazine/c8547faf-tap-9.jpg)
 :::
 
 Procés de muntatge

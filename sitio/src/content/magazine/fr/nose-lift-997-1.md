@@ -6,7 +6,7 @@ slugOriginal: "porsche9971noselift-f3whn-trwdw"
 date: 2023-12-11T18:12:47.621000Z
 lang: fr
 categories: ["articulos"]
-excerpt: "Système frontal de levage du nez"
+excerpt: "Système de relevage du train avant"
 metaDescripcion: "Système de relevage du train avant pour 997.1 : deux secondes et un bouton pour éviter de frotter le pare-chocs ou le front lip. Avantages et pose."
 metaTitulo: "Nose lift pour Porsche 997.1 : relevage du train avant"
 author: "Jordi Edo"
@@ -18,23 +18,23 @@ ctas:
 ---
 ![Système de relevage électrique de l'essieu avant](/img/magazine/5366029a-IMG_9767.jpg)
 
-*système de relevage électrique de l'essieu avant*
+*Système électrique de relevage du train avant*
 
-Pour véhicules avec suspension coilover ou ressorts bas
+Pour les voitures équipées de combinés filetés ou de ressorts courts.
 
-Si l'on souhaite préserver les lèvres avant ou tout simplement ne pas endommager les parties inférieures du pare-chocs avant, ce système utilisant un bouton interne soulève le train avant en 2 secondes.
+Pour ne pas abîmer la lame avant ni le bas du bouclier, ce système relève le train avant en 2 secondes d'une simple pression sur un bouton dans l'habitacle.
 
-## Qu'est-ce qu'on gagne ?
+## Qu'y gagne-t-on ?
 
-Surtout, tranquillité d'esprit si nous faisons partie de ceux qui souffrent constamment de dommages à notre Porsche puisque nous avons augmenté la garde au sol de 100 mm.
+Avant tout de la tranquillité pour qui craint d'abîmer sa Porsche, puisqu'il ajoute 100 mm de garde au sol.
 
-## Pourquoi le faire ?
+## Pourquoi l'installer ?
 
-Dans la variante s991 et 992 le constructeur le propose en option d'usine et surtout fortement recommandé dans la GT, S
+Sur les 991 et 992, Porsche le propose en option d'usine, et il est particulièrement conseillé sur les modèles GT.
 
-## Cela affecte-t-il la valeur de l'unité ?
+## Cela change-t-il la valeur de la voiture ?
 
-Nous sommes convaincus qu'il s'agit d'une mise à niveau qui n'altère pas l'originalité mais affecte le confort du système.
+Nous sommes convaincus que c'est une amélioration qui ne compromet pas l'originalité et rend la voiture plus facile à vivre.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Amortisseurs réglables KW dans leur coffret, pour le nose lift de la 997.1](/img/magazine/a9e48a52-099977DF-48D2-4AAB-9D23-F30138669EED.JPG)

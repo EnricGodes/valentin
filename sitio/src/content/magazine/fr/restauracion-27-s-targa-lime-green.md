@@ -1,12 +1,12 @@
 ---
-title: "Restauration 2.7 S 1975 national (N8 vert anis)"
+title: "Restauration d'une 2.7 S de 1975 livrée en Espagne (N8 Lime Green)"
 slugSquarespace: "restauracion27stargalimegreen-kdlc4"
 slugFinal: "restauracion-27-s-targa-lime-green"
 slugOriginal: "restauracion27stargalimegreen-kdlc4"
 date: 2023-04-27T08:45:49.131000Z
 lang: fr
 categories: ["restauraciones"]
-excerpt: "Suivez le restauration de ce 2.7 s Targa de 1975"
+excerpt: "Suivez la restauration de cette 2.7 S Targa de 1975"
 metaDescripcion: "Restauration complète : carrosserie, mécanique et intérieur d'une 2.7 S Targa de 1975, livrée en Espagne, un propriétaire, en N8 Lime Green."
 author: "Jordi Edo"
 squarespaceId: "644a3211c73932766a0c99fe"
@@ -15,27 +15,27 @@ ctas: []
 ---
 ## L'état initial
 
-Oui, c'est vrai.. nous ne nous trompons pas même si vous voyez ce marron métallisé, la couleur originale de cette unité lors de sa première immatriculation à Barcelone était le magnifique N8 vert lime.
+Oui, vous avez bien lu : même si vous la voyez ici en brun métallisé, la teinte d'origine de cette voiture lors de sa première immatriculation à Barcelone était le N8 Lime Green.
 
-Nous avons démarré ce restauration d'un 2.7 S Targa national et unique propriétaire du premier jour à ce jour.
+Nous avons commencé la restauration de cette 2.7 S Targa livrée neuve en Espagne, qui a eu un seul propriétaire depuis le premier jour.
 
-La commande pour la propriété porte sur une restauration de la carrosserie, de la mécanique et des intérieurs.
+Le propriétaire nous a confié une restauration complète de la carrosserie, de la mécanique et de l'intérieur.
 
 ![Apparence de l'unité en cours de démontage](/img/magazine/23f1922a-698a5e96-b02a-4c92-bfed-3aec1eab5c68.jpg)
 
-*Apparition de l'unité en cours de démontage*
+*La voiture pendant le démontage*
 
 ### L'avis de Jordi
 
-Remettre ces unités dans leur état initial est toujours un défi motivant.
+Ramener ces voitures à leur état d'origine est toujours un défi motivant.
 
-La propriété unique de ce 2.7 est visible dans chaque coin du véhicule.
+On sent dans chaque recoin de la voiture que cette 2.7 n'a connu qu'un seul propriétaire.
 
-La première phase de démontage est importante pour vérifier l'état de tous les composants et planifier le restauration.
+La première phase, le démontage, est importante pour vérifier l'état de chaque composant et planifier la restauration.
 
-## État initial du processus
+## Le projet au départ
 
-Nous montrons ici quelques images de l’état initial du projet et de son ampleur.
+Voici quelques images du projet à ses débuts et de son ampleur.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Compartiment moteur de la Targa 2.7 S, le vert d'origine apparaissant sous la peinture brune](/img/magazine/fdf35c04-7054c872-e6c3-4059-bb9b-ae010c7c23de.jpg)
@@ -44,7 +44,7 @@ Nous montrons ici quelques images de l’état initial du projet et de son ample
 
 ## Mécanique : restauration du moteur
 
-Travaux associés au processus de restauration du moteur
+Travaux réalisés dans le cadre de la restauration du moteur.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
 ![Le moteur de la Targa 2.7 S sur son support, avant démontage](/img/magazine/c33888e6-b90aefc4-97a3-462b-b42c-5bb612f72fa6.jpg)
@@ -57,7 +57,7 @@ Travaux associés au processus de restauration du moteur
 
 ## Carrosserie
 
-Processus de démontage
+Le démontage.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
 ![La Targa 2.7 S dans le showroom Valentín Motors, carrosserie en brun](/img/magazine/a54476d8-9fbcbc6f-aa9c-42be-bbcb-a236f87fa254.jpg)

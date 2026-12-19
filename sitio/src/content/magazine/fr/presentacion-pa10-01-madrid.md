@@ -15,7 +15,7 @@ ctas: []
 ---
 ![La voiture sous une housse rouge pendant la présentation du PA10/01 aux invités](/img/magazine/3994734b-DSC03536.jpg)
 
-**Valentin Motors Madrid** présente la **PA10/01** dans son nouvel événement : un chef-d'œuvre **unique**, la première **Porsche 911** entièrement réinventée dans la capitale. Représentant la fusion entre l'héritage emblématique du **911** et la vision contemporaine de **Valentin**, chaque élément a été conçu et exécuté dans un seul but : offrir une expérience unique réservée à ceux qui comprennent que la véritable exclusivité ne s'achète pas, elle est **créée**.
+**Valentin Motors Madrid** présente la **PA10/01** lors d'un nouvel événement. C'est une voiture **singulière**, la première **Porsche 911** entièrement réinterprétée dans la capitale. Le projet associe l'héritage de la **911** à la vision contemporaine de **Valentin**. Chaque élément a été conçu et fabriqué dans un seul but : une expérience cohérente et sur mesure, qui ne s'achète pas simplement, mais se **crée**.
 
 :::galeria{diseno="cuadricula" porFila="4" proporcion="three-four-vertical" lightbox}
 ![Deux 911 garées de nuit sous les guirlandes lumineuses d'une terrasse](/img/magazine/a530bcb4-DSC03509.jpg)
@@ -38,8 +38,8 @@ ctas: []
 ![Un invité pose près du PA10/01, l'affiche de course en fond](/img/magazine/c5de310e-DSC03597.jpg)
 :::
 
-Le **PA10/01** a été présenté lors de notre événement privé aux **Installations de Madrid**, réservé à des clients sélectionnés, à la presse spécialisée et aux passionnés d'automobile qui partagent notre vision de l'excellence.
+La **PA10/01** a été présentée lors d'un événement privé dans nos **locaux de Madrid**, devant des clients, la presse spécialisée et des passionnés d'automobile.
 
-Pour plus d'informations, nous avons un article spécialisé dans notre section **Magazine**.
+Pour en savoir plus, lisez l'article complet dans notre **Magazine**.
 
 ![Arrière du PA10/01 avec l'inscription 01|PA10 et les portes ouvertes](/img/magazine/007e1dae-DSC03555.jpg)

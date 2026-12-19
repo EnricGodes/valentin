@@ -1,12 +1,12 @@
 ---
-title: "Restauration 3.0 SC Targa 1979"
+title: "Restauration d'une 3.0 SC Targa de 1979"
 slugSquarespace: "restauracion-sctarga1979oakgreen"
 slugFinal: "restauracion-sctarga1979oakgreen"
 slugOriginal: "restauracion-sctarga1979oakgreen"
 date: 2023-03-31T08:34:36.240000Z
 lang: fr
 categories: ["restauraciones"]
-excerpt: "Suivez le restauration de cette SC Targa de 1979 que nous préparons à la vente."
+excerpt: "Suivez la restauration de cette SC Targa de 1979, que nous préparons pour la vente."
 author: "Enric Godes"
 squarespaceId: "642696dfdbc15c2921d768d5"
 originalUrl: "https://www.valentinmotors.es/magazine/restauracion-sctarga1979oakgreen"
@@ -14,77 +14,77 @@ ctas: []
 ---
 ## L'état initial
 
-Cette 1979 SC nous a séduit pour sa carrosserie Targa et surtout pour sa belle couleur Vert Chêne d'origine.
+Cette SC de 1979 a attiré notre attention par sa carrosserie Targa et, surtout, par sa peinture Oak Green d'origine.
 
-Elle a conservé un état jamais restauré, une patine d'origine et tous les composants du moteur nécessitaient des travaux urgents.
+Elle n'avait jamais été restaurée et gardait sa patine d'origine, mais toutes les parties du moteur demandaient une intervention urgente.
 
-Nous avons décidé d'effectuer une restauration dans toutes les sections du véhicule.
+Nous avons opté pour une restauration complète de toutes les parties de la voiture.
 
 ![Apparition de l'unité juste à l'extérieur de la cabine de peinture](/img/magazine/3ba88f8b-efa871d3-06cd-4c03-ad1e-94aa3ed556e6.jpg)
 
-*Apparition de l'unité juste à l'extérieur de la cabine de peinture*
+*La voiture à la sortie de la cabine de peinture*
 
 ![Au volant d'une Porsche sur l'autoroute, en fin d'après-midi](/img/magazine/49e62d8d-IMG_5792.JPG)
 
 ### L'avis de Jordi
 
-Remettre ces unités dans leur état initial est toujours un défi motivant.
+Ramener ces voitures à leur état d'origine est toujours un défi motivant.
 
-Vous pouvez discerner quelle a été la vie du véhicule, même s'il y a eu des périodes de peu d'entretien ou de travaux partiels.
+On lit la vie qu'a menée la voiture, y compris des périodes de peu d'entretien ou de travaux partiels.
 
-La première phase de démontage est importante pour vérifier l'état de tous les composants et planifier le restauration.
+La première phase, le démontage, est importante pour vérifier l'état de chaque composant et planifier la restauration.
 
-## État initial du processus
+## Le projet au départ
 
-Nous montrons ici quelques images de l’état initial du projet et de son ampleur.
+Voici quelques images du projet à ses débuts et de son ampleur.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
-![Restauration 3.0 SC Targa 1979, 3](/img/magazine/a74f02ce-6a3183d6-9711-45bd-9285-a64b611047fc.jpg)
-![Restauration 3.0 SC Targa 1979, 4](/img/magazine/49861e50-7e24731a-3c31-4ae5-8c4f-325ddf27b3ad.jpg)
-![Restauration 3.0 SC Targa 1979, 5](/img/magazine/db10a25f-9a8ffddc-84d0-40cb-bec5-6e729aba9693.jpg)
-![Restauration 3.0 SC Targa 1979, 6](/img/magazine/af22026f-66aaa61d-a794-45a9-ba2a-5fa20f4063f8.jpg)
-![Restauration 3.0 SC Targa 1979, 7](/img/magazine/f3af2b09-78e3be55-24c4-49cc-a09d-03a32871e147.jpg)
-![Restauration 3.0 SC Targa 1979, 8](/img/magazine/6bf548a2-87cb0fdf-7096-4ee8-a016-98acf901b759.jpg)
-![Restauration 3.0 SC Targa 1979, 9](/img/magazine/238391b7-431be53b-198c-41ad-94c8-14088a9bc04c.jpg)
-![Restauration 3.0 SC Targa 1979, 10](/img/magazine/80318f4c-44076fa2-c55a-4d60-875c-d2796e1bbe99.jpg)
-![Restauration 3.0 SC Targa 1979, 11](/img/magazine/9e21eb9d-40768628-15e7-4047-997f-7f3ed1a9d88c.jpg)
-![Restauration 3.0 SC Targa 1979, 12](/img/magazine/8bf105a8-a135540c-641d-4cdf-ac9d-67be376daf29.jpg)
-![Restauration 3.0 SC Targa 1979, 13](/img/magazine/5301be21-b4cf830a-d510-42d9-8f6b-caba65610626.jpg)
-![Restauration 3.0 SC Targa 1979, 14](/img/magazine/9f1177c6-b253df4f-8bb2-404d-a3d2-79390b52cc35.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 3](/img/magazine/a74f02ce-6a3183d6-9711-45bd-9285-a64b611047fc.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 4](/img/magazine/49861e50-7e24731a-3c31-4ae5-8c4f-325ddf27b3ad.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 5](/img/magazine/db10a25f-9a8ffddc-84d0-40cb-bec5-6e729aba9693.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 6](/img/magazine/af22026f-66aaa61d-a794-45a9-ba2a-5fa20f4063f8.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 7](/img/magazine/f3af2b09-78e3be55-24c4-49cc-a09d-03a32871e147.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 8](/img/magazine/6bf548a2-87cb0fdf-7096-4ee8-a016-98acf901b759.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 9](/img/magazine/238391b7-431be53b-198c-41ad-94c8-14088a9bc04c.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 10](/img/magazine/80318f4c-44076fa2-c55a-4d60-875c-d2796e1bbe99.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 11](/img/magazine/9e21eb9d-40768628-15e7-4047-997f-7f3ed1a9d88c.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 12](/img/magazine/8bf105a8-a135540c-641d-4cdf-ac9d-67be376daf29.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 13](/img/magazine/5301be21-b4cf830a-d510-42d9-8f6b-caba65610626.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 14](/img/magazine/9f1177c6-b253df4f-8bb2-404d-a3d2-79390b52cc35.jpg)
 :::
 
 ## Mécanique : restauration du moteur
 
-Travaux associés au processus de restauration du moteur
+Travaux réalisés dans le cadre de la restauration du moteur.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
-![Restauration 3.0 SC Targa 1979, 15](/img/magazine/a7ef1889-9a8ffddc-84d0-40cb-bec5-6e729aba9693.jpg)
-![Restauration 3.0 SC Targa 1979, 16](/img/magazine/5bb1deb5-a135540c-641d-4cdf-ac9d-67be376daf29.jpg)
-![Restauration 3.0 SC Targa 1979, 17](/img/magazine/209d9cd5-24fee5db-7bf2-47b5-9b55-0638a642678e.jpg)
-![Restauration 3.0 SC Targa 1979, 18](/img/magazine/7940775f-24f3a604-fc82-4076-a258-78f40a2a9c19.jpg)
-![Restauration 3.0 SC Targa 1979, 19](/img/magazine/200c974e-8702f43e-1fb0-43e9-8d6d-c8cc7ff81c61.jpg)
-![Restauration 3.0 SC Targa 1979, 20](/img/magazine/5fc64c52-dfa3adf3-19da-4859-8e75-c3cf086432cd.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 15](/img/magazine/a7ef1889-9a8ffddc-84d0-40cb-bec5-6e729aba9693.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 16](/img/magazine/5bb1deb5-a135540c-641d-4cdf-ac9d-67be376daf29.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 17](/img/magazine/209d9cd5-24fee5db-7bf2-47b5-9b55-0638a642678e.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 18](/img/magazine/7940775f-24f3a604-fc82-4076-a258-78f40a2a9c19.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 19](/img/magazine/200c974e-8702f43e-1fb0-43e9-8d6d-c8cc7ff81c61.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 20](/img/magazine/5fc64c52-dfa3adf3-19da-4859-8e75-c3cf086432cd.jpg)
 :::
 
 ## Carrosserie
 
-Résultat des travaux de peinture
+Le résultat de la peinture.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
-![Restauration 3.0 SC Targa 1979, 21](/img/magazine/d593e747-1a5482c8-c31b-4f14-ac74-5c676b4fe9e5.jpg)
-![Restauration 3.0 SC Targa 1979, 22](/img/magazine/c28e2473-2b1af4c5-3205-4d5c-b8a7-d8cac8953893.jpg)
-![Restauration 3.0 SC Targa 1979, 23](/img/magazine/afdd0e3f-5a7a8101-c398-4e05-a611-adf4317a5327.jpg)
-![Restauration 3.0 SC Targa 1979, 24](/img/magazine/0cec6cc7-7131167b-43c9-467c-9a10-785d03652659.jpg)
-![Restauration 3.0 SC Targa 1979, 25](/img/magazine/e559dd1c-af3071b4-4be9-424c-8688-3b26a25a5b19.jpg)
-![Restauration 3.0 SC Targa 1979, 26](/img/magazine/a8108323-cc43fe64-0c26-4097-825c-22cc446dd2bc.jpg)
-![Restauration 3.0 SC Targa 1979, 27](/img/magazine/964fbf77-7c6ff092-bc8f-4336-b8c9-d50309d1e4fb.jpg)
-![Restauration 3.0 SC Targa 1979, 28](/img/magazine/df6488e0-cdadfc33-9157-4c6c-9e06-93e46b14420d.jpg)
-![Restauration 3.0 SC Targa 1979, 29](/img/magazine/3af7dc65-d3a6dbd1-66f2-4f01-9843-eb7eff1c1925.jpg)
-![Restauration 3.0 SC Targa 1979, 30](/img/magazine/6472a64b-d05f1d1d-c335-4872-ba05-e3dd82692c83.jpg)
-![Restauration 3.0 SC Targa 1979, 31](/img/magazine/76b70643-d7967089-1b09-4fe7-ab09-6a9758b73227.jpg)
-![Restauration 3.0 SC Targa 1979, 32](/img/magazine/509add02-e4dd34ca-e7b6-49c2-8d79-2239080c3295.jpg)
-![Restauration 3.0 SC Targa 1979, 33](/img/magazine/e8d7ecbb-efa871d3-06cd-4c03-ad1e-94aa3ed556e6.jpg)
-![Restauration 3.0 SC Targa 1979, 34](/img/magazine/d6d96de8-f0f6bef5-1583-4499-914e-18ae4a6d8151.jpg)
-![Restauration 3.0 SC Targa 1979, 35](/img/magazine/086fe6ef-f6b96bb9-9c09-44ec-94f6-1bc2b3884ed7.jpg)
-![Restauration 3.0 SC Targa 1979, 36](/img/magazine/37f390b1-fab73e74-9b37-4251-b9cb-ba7d3f9a4bdc.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 21](/img/magazine/d593e747-1a5482c8-c31b-4f14-ac74-5c676b4fe9e5.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 22](/img/magazine/c28e2473-2b1af4c5-3205-4d5c-b8a7-d8cac8953893.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 23](/img/magazine/afdd0e3f-5a7a8101-c398-4e05-a611-adf4317a5327.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 24](/img/magazine/0cec6cc7-7131167b-43c9-467c-9a10-785d03652659.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 25](/img/magazine/e559dd1c-af3071b4-4be9-424c-8688-3b26a25a5b19.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 26](/img/magazine/a8108323-cc43fe64-0c26-4097-825c-22cc446dd2bc.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 27](/img/magazine/964fbf77-7c6ff092-bc8f-4336-b8c9-d50309d1e4fb.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 28](/img/magazine/df6488e0-cdadfc33-9157-4c6c-9e06-93e46b14420d.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 29](/img/magazine/3af7dc65-d3a6dbd1-66f2-4f01-9843-eb7eff1c1925.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 30](/img/magazine/6472a64b-d05f1d1d-c335-4872-ba05-e3dd82692c83.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 31](/img/magazine/76b70643-d7967089-1b09-4fe7-ab09-6a9758b73227.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 32](/img/magazine/509add02-e4dd34ca-e7b6-49c2-8d79-2239080c3295.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 33](/img/magazine/e8d7ecbb-efa871d3-06cd-4c03-ad1e-94aa3ed556e6.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 34](/img/magazine/d6d96de8-f0f6bef5-1583-4499-914e-18ae4a6d8151.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 35](/img/magazine/086fe6ef-f6b96bb9-9c09-44ec-94f6-1bc2b3884ed7.jpg)
+![Restauration d'une 3.0 SC Targa de 1979, 36](/img/magazine/37f390b1-fab73e74-9b37-4251-b9cb-ba7d3f9a4bdc.jpg)
 :::

@@ -1,12 +1,12 @@
 ---
-title: "Réfection complète moteur 2.2 1970 série F"
+title: "Réfection complète d'un moteur 2.2 de 1970, série F"
 slugSquarespace: "rehabilitacion-motor-22-1970-serief"
 slugFinal: "rehabilitacion-motor-22-1970-serief"
 slugOriginal: "rehabilitacion-motor-22-1970-serief"
 date: 2022-10-10T12:48:20.445000Z
 lang: fr
 categories: ["restauraciones"]
-excerpt: "moteur 2.2 1970"
+excerpt: "Moteur 2.2 de 1970"
 metaDescripcion: "Réfection complète du moteur 2.2 d'une 911 série F de 1970 : démontage, vérification de chaque composant et reconstruction."
 metaTitulo: "Réfection du moteur 2.2 d'une 911 série F de 1970"
 author: "Enric Godes"
@@ -16,21 +16,21 @@ ctas: []
 ---
 ![Aspect final du moteur déjà fixé](/img/magazine/4507843c-motor-1.jpg)
 
-*Aspect final du moteur déjà fixé*
+*Le moteur terminé et installé*
 
 ## Moteur 2.2
 
-Réhabilitation complète moteur 1970
+Réfection complète d'un moteur de 1970.
 
-La première phase de démontage est toujours importante pour vérifier l'état de tous les composants et pouvoir diagnostiquer les éventuels problèmes cachés.
+La première phase, le démontage, est toujours importante pour vérifier l'état de chaque composant et diagnostiquer d'éventuels problèmes cachés.
 
-## Réhabilitation moteur
+## Réfection du moteur
 
-Il convient de distinguer deux concepts différents :
+Il faut distinguer deux notions :
 
--Réfection moteur consiste à effectuer un démontage complet de tous les composants du moteur, vis par vis et pièce par pièce pour une mesure, un nettoyage, une pesée et un assemblage ultérieurs afin d'obtenir un moteur avec une compression et un km maximum 0.
+- Réfection du moteur : nous démontons chaque composant, vis par vis et pièce par pièce, pour le mesurer, le nettoyer et le peser. Le moteur est ensuite remonté pour retrouver une compression maximale, comme neuf.
 
--Grande révision : ici chez Valentin Motors nous appelons grande révision le processus d'intervention de découplage moteur et boîte de vitesses et protocole de révision des systèmes complets mais sans démonter le moteur complet.
+- Grande révision : chez Valentin Motors, c'est ainsi que nous appelons la dépose de l'ensemble moteur et boîte, suivie d'un protocole de contrôle complet de chaque système, sans démonter entièrement le moteur.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Compartiment moteur de la 911 série F rouge avec le 2.2 monté et la turbine dorée](/img/magazine/d4e57210-motor-1.jpg)

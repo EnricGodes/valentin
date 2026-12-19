@@ -1,12 +1,12 @@
 ---
-title: "Moteur M97 3.8 à 4.0"
+title: "Moteur M97, de 3.8 à 4.0"
 slugSquarespace: "porschem9738a40"
 slugFinal: "motor-m97-38-a-40"
 slugOriginal: "porschem9738a40"
 date: 2024-11-26T16:01:14.563000Z
 lang: fr
 categories: ["articulos"]
-excerpt: "3.8 à 4.0 M97"
+excerpt: "M97 de 3.8 à 4.0"
 metaDescripcion: "Réfection d'un moteur M97 3.8 atteint de bore scoring et passage à 4.0 litres : diagnostic, étapes et reconstruction complète."
 author: "Jordi Edo"
 squarespaceId: "6740b22b8f9098290aa92659"
@@ -17,17 +17,17 @@ ctas:
 ---
 ![Moteur terminé prêt pour](/img/magazine/144374fd-ba3af457-d7d0-44c2-93c4-f9f1f38289b4.jpg)
 
-*Moteur fini prêt pour*
+*Le moteur terminé, prêt à être monté*
 
-Terminer le réfection moteur M97
+La réfection complète d'un moteur M97.
 
-## Principales raisons ?
+## Quelles en étaient les causes ?
 
-Bore Scoring
+Du Bore Scoring.
 
-## Des tests ?
+## Quels contrôles réalise-t-on ?
 
-Compression moteur et BS
+Un test de compression et un contrôle de Bore Scoring.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Demi-carter du moteur M97 3.8 avec trois cylindres et la chaîne montée](/img/magazine/9de21a34-2bbded00-2bc8-458e-95de-ca890ea35ef4.jpg)

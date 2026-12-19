@@ -1,12 +1,12 @@
 ---
-title: "Réfection complète moteur 3.2 coupé série G 1985"
+title: "Réfection complète du moteur 3.2 d'un coupé série G de 1985"
 slugSquarespace: "porscheroturasmotorm96valentin-ey2wg"
 slugFinal: "rehabilitacion-motor-32-serie-g-1985"
 slugOriginal: "porscheroturasmotorm96valentin-ey2wg"
 date: 2024-10-21T15:43:36.532000Z
 lang: fr
 categories: ["articulos"]
-excerpt: "Réparation moteur 3.2"
+excerpt: "Réfection d'un moteur 3.2"
 metaDescripcion: "Réfection du moteur 3.2 d'une 911 série G coupé de 1985 après de faibles compressions et des fuites d'huile provenant du bloc moteur."
 metaTitulo: "Réfection du moteur 3.2 d'une 911 série G de 1985"
 author: "Jordi Edo"
@@ -16,25 +16,25 @@ ctas:
   - texto: "Parler à l’atelier"
     href: "/contacto"
 ---
-![Réfection moteur 3.2 série G, 1](/img/magazine/f2e62726-20240809_143706.jpg)
+![Réfection d'un moteur 3.2 de la série G, 1](/img/magazine/f2e62726-20240809_143706.jpg)
 
-*bloc moteur déjà fermé*
+*Le bloc moteur, déjà refermé*
 
-Processus complet de réfection moteur d'une série 3.2 G.
+La réfection complète d'un moteur 3.2 de la série G.
 
-## Principales raisons ?
+## Pour quelles raisons ?
 
-Principalement dû à des tests de compression moteur non optimaux et à des fuites d'huile du bloc moteur.
+Principalement des résultats de compression insuffisants et des fuites d'huile au niveau du bloc moteur.
 
-## Des tests ?
+## Quels contrôles réalise-t-on ?
 
-Nous effectuons des tests de compression moteur.
+Nous réalisons un test de compression.
 
 ## Fuites d'huile
 
-Les plus probables sont les caches distribution et la partie inférieure, bien que la partie supérieure soit réalisée ensemble.
+Les zones les plus sujettes aux fuites sont les couvercles de distribution et les couvre-culbuteurs inférieurs, même si l'on contrôle aussi les supérieurs.
 
-Si les fuites d'huile proviennent du bloc, cela nous oblige à effectuer une réparation complète du moteur.
+Si l'huile vient du bloc, le moteur doit être entièrement refait.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Le moteur 3.2 série G tel qu'il est arrivé à l'atelier, sur le support](/img/magazine/be4e380c-20240328_084511.jpg)
@@ -153,77 +153,77 @@ Si les fuites d'huile proviennent du bloc, cela nous oblige à effectuer une ré
 ![Le 3.2 série G, culasses posées et poussoirs visibles](/img/magazine/d7406c0b-20240730_165640.jpg)
 ![Le moteur 3.2 série G à demi monté, vu du côté distribution](/img/magazine/7237c597-20240730_165646.jpg)
 ![Le 3.2 série G avec les culasses et les ressorts de soupape montés](/img/magazine/bcae9672-20240731_121813.jpg)
-![Réfection moteur 3.2 série G, 118](/img/magazine/13a8be8e-20240801_121014.jpg)
-![Réfection moteur 3.2 série G, 119](/img/magazine/93cbf4df-20240801_121020.jpg)
-![Réfection moteur 3.2 série G, 120](/img/magazine/80b81cc7-20240801_121026.jpg)
-![Réfection moteur 3.2 série G, 121](/img/magazine/744cd79b-20240807_114813.jpg)
-![Réfection moteur 3.2 série G, 122](/img/magazine/1a55b842-20240807_114818.jpg)
-![Réfection moteur 3.2 série G, 123](/img/magazine/1caaa4ed-20240807_153148.jpg)
-![Réfection moteur 3.2 série G, 124](/img/magazine/d4bd3c0f-20240808_152907.jpg)
-![Réfection moteur 3.2 série G, 125](/img/magazine/8e04e85c-20240808_152914.jpg)
-![Réfection moteur 3.2 série G, 126](/img/magazine/526ffe69-20240808_152920.jpg)
-![Réfection moteur 3.2 série G, 127](/img/magazine/211b2add-20240809_080743.jpg)
-![Réfection moteur 3.2 série G, 128](/img/magazine/6cc75c70-20240809_083936.jpg)
-![Réfection moteur 3.2 série G, 129](/img/magazine/86bec988-20240809_105237.jpg)
-![Réfection moteur 3.2 série G, 130](/img/magazine/d4233000-20240809_143706.jpg)
-![Réfection moteur 3.2 série G, 131](/img/magazine/89f31407-20240809_143715.jpg)
-![Réfection moteur 3.2 série G, 132](/img/magazine/c2cd20ed-20240809_143721.jpg)
-![Réfection moteur 3.2 série G, 133](/img/magazine/5a172609-20240809_143726.jpg)
-![Réfection moteur 3.2 série G, 134](/img/magazine/60d71e4b-20240903_165736.jpg)
-![Réfection moteur 3.2 série G, 135](/img/magazine/66e6c39f-20240904_091535.jpg)
-![Réfection moteur 3.2 série G, 136](/img/magazine/13143a09-20240904_091540.jpg)
-![Réfection moteur 3.2 série G, 137](/img/magazine/726336a4-20240904_091545.jpg)
-![Réfection moteur 3.2 série G, 138](/img/magazine/8db53000-20240904_091553.jpg)
-![Réfection moteur 3.2 série G, 139](/img/magazine/2a4e7d18-20240913_161905.jpg)
-![Réfection moteur 3.2 série G, 140](/img/magazine/01622603-20240913_161911.jpg)
-![Réfection moteur 3.2 série G, 141](/img/magazine/ff1fc128-20240913_161920.jpg)
-![Réfection moteur 3.2 série G, 142](/img/magazine/a8020790-20240917_161320.jpg)
-![Réfection moteur 3.2 série G, 143](/img/magazine/26d49d68-20240917_161327.jpg)
-![Réfection moteur 3.2 série G, 144](/img/magazine/03be7aa3-20240917_161334.jpg)
-![Réfection moteur 3.2 série G, 145](/img/magazine/94a7ad55-IMG-20240327-WA0004.jpeg)
-![Réfection moteur 3.2 série G, 146](/img/magazine/84ebefe9-IMG-20240404-WA0010.jpeg)
-![Réfection moteur 3.2 série G, 147](/img/magazine/27d5a1b9-IMG-20240404-WA0014.jpeg)
-![Réfection moteur 3.2 série G, 148](/img/magazine/adc1ae68-IMG-20240405-WA0004.jpeg)
-![Réfection moteur 3.2 série G, 149](/img/magazine/01def04c-IMG-20240723-WA0001.jpeg)
-![Réfection moteur 3.2 série G, 150](/img/magazine/612b3419-IMG-20240724-WA0000.jpg)
-![Réfection moteur 3.2 série G, 151](/img/magazine/6360e2ce-IMG-20240724-WA0002.jpeg)
-![Réfection moteur 3.2 série G, 152](/img/magazine/d26b9029-IMG-20240724-WA0006.jpeg)
-![Réfection moteur 3.2 série G, 153](/img/magazine/8582bf83-IMG-20240726-WA0001.jpeg)
+![Réfection d'un moteur 3.2 de la série G, 118](/img/magazine/13a8be8e-20240801_121014.jpg)
+![Réfection d'un moteur 3.2 de la série G, 119](/img/magazine/93cbf4df-20240801_121020.jpg)
+![Réfection d'un moteur 3.2 de la série G, 120](/img/magazine/80b81cc7-20240801_121026.jpg)
+![Réfection d'un moteur 3.2 de la série G, 121](/img/magazine/744cd79b-20240807_114813.jpg)
+![Réfection d'un moteur 3.2 de la série G, 122](/img/magazine/1a55b842-20240807_114818.jpg)
+![Réfection d'un moteur 3.2 de la série G, 123](/img/magazine/1caaa4ed-20240807_153148.jpg)
+![Réfection d'un moteur 3.2 de la série G, 124](/img/magazine/d4bd3c0f-20240808_152907.jpg)
+![Réfection d'un moteur 3.2 de la série G, 125](/img/magazine/8e04e85c-20240808_152914.jpg)
+![Réfection d'un moteur 3.2 de la série G, 126](/img/magazine/526ffe69-20240808_152920.jpg)
+![Réfection d'un moteur 3.2 de la série G, 127](/img/magazine/211b2add-20240809_080743.jpg)
+![Réfection d'un moteur 3.2 de la série G, 128](/img/magazine/6cc75c70-20240809_083936.jpg)
+![Réfection d'un moteur 3.2 de la série G, 129](/img/magazine/86bec988-20240809_105237.jpg)
+![Réfection d'un moteur 3.2 de la série G, 130](/img/magazine/d4233000-20240809_143706.jpg)
+![Réfection d'un moteur 3.2 de la série G, 131](/img/magazine/89f31407-20240809_143715.jpg)
+![Réfection d'un moteur 3.2 de la série G, 132](/img/magazine/c2cd20ed-20240809_143721.jpg)
+![Réfection d'un moteur 3.2 de la série G, 133](/img/magazine/5a172609-20240809_143726.jpg)
+![Réfection d'un moteur 3.2 de la série G, 134](/img/magazine/60d71e4b-20240903_165736.jpg)
+![Réfection d'un moteur 3.2 de la série G, 135](/img/magazine/66e6c39f-20240904_091535.jpg)
+![Réfection d'un moteur 3.2 de la série G, 136](/img/magazine/13143a09-20240904_091540.jpg)
+![Réfection d'un moteur 3.2 de la série G, 137](/img/magazine/726336a4-20240904_091545.jpg)
+![Réfection d'un moteur 3.2 de la série G, 138](/img/magazine/8db53000-20240904_091553.jpg)
+![Réfection d'un moteur 3.2 de la série G, 139](/img/magazine/2a4e7d18-20240913_161905.jpg)
+![Réfection d'un moteur 3.2 de la série G, 140](/img/magazine/01622603-20240913_161911.jpg)
+![Réfection d'un moteur 3.2 de la série G, 141](/img/magazine/ff1fc128-20240913_161920.jpg)
+![Réfection d'un moteur 3.2 de la série G, 142](/img/magazine/a8020790-20240917_161320.jpg)
+![Réfection d'un moteur 3.2 de la série G, 143](/img/magazine/26d49d68-20240917_161327.jpg)
+![Réfection d'un moteur 3.2 de la série G, 144](/img/magazine/03be7aa3-20240917_161334.jpg)
+![Réfection d'un moteur 3.2 de la série G, 145](/img/magazine/94a7ad55-IMG-20240327-WA0004.jpeg)
+![Réfection d'un moteur 3.2 de la série G, 146](/img/magazine/84ebefe9-IMG-20240404-WA0010.jpeg)
+![Réfection d'un moteur 3.2 de la série G, 147](/img/magazine/27d5a1b9-IMG-20240404-WA0014.jpeg)
+![Réfection d'un moteur 3.2 de la série G, 148](/img/magazine/adc1ae68-IMG-20240405-WA0004.jpeg)
+![Réfection d'un moteur 3.2 de la série G, 149](/img/magazine/01def04c-IMG-20240723-WA0001.jpeg)
+![Réfection d'un moteur 3.2 de la série G, 150](/img/magazine/612b3419-IMG-20240724-WA0000.jpg)
+![Réfection d'un moteur 3.2 de la série G, 151](/img/magazine/6360e2ce-IMG-20240724-WA0002.jpeg)
+![Réfection d'un moteur 3.2 de la série G, 152](/img/magazine/d26b9029-IMG-20240724-WA0006.jpeg)
+![Réfection d'un moteur 3.2 de la série G, 153](/img/magazine/8582bf83-IMG-20240726-WA0001.jpeg)
 :::
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
-![Réfection moteur 3.2 série G, 154](/img/magazine/d09190a9-20240722_105209.jpg)
-![Réfection moteur 3.2 série G, 155](/img/magazine/d76ff5e1-20240722_105215.jpg)
-![Réfection moteur 3.2 série G, 156](/img/magazine/05969816-20240722_105221.jpg)
-![Réfection moteur 3.2 série G, 157](/img/magazine/7a52e4e6-20240723_115234.jpg)
-![Réfection moteur 3.2 série G, 158](/img/magazine/aaa9b8ca-20240723_165136.jpg)
-![Réfection moteur 3.2 série G, 159](/img/magazine/39beeecb-20240723_165141.jpg)
-![Réfection moteur 3.2 série G, 160](/img/magazine/cd2a2234-20240724_110331.jpg)
-![Réfection moteur 3.2 série G, 161](/img/magazine/27b4e2bd-20240725_131118.jpg)
-![Réfection moteur 3.2 série G, 162](/img/magazine/cffedee6-20240725_131527.jpg)
-![Réfection moteur 3.2 série G, 163](/img/magazine/9abdcaf1-20240726_140058.jpg)
-![Réfection moteur 3.2 série G, 164](/img/magazine/db63db60-20240729_102834.jpg)
-![Réfection moteur 3.2 série G, 165](/img/magazine/f5d21695-20240729_102842.jpg)
-![Réfection moteur 3.2 série G, 166](/img/magazine/9cbf320c-20240730_165640.jpg)
-![Réfection moteur 3.2 série G, 167](/img/magazine/ab4cb514-20240730_165646.jpg)
-![Réfection moteur 3.2 série G, 168](/img/magazine/8aa0f3b2-20240731_121813.jpg)
-![Réfection moteur 3.2 série G, 169](/img/magazine/c8bc3e03-20240801_121014.jpg)
-![Réfection moteur 3.2 série G, 170](/img/magazine/3e89429a-20240801_121020.jpg)
-![Réfection moteur 3.2 série G, 171](/img/magazine/2adc38d3-20240801_121026.jpg)
-![Réfection moteur 3.2 série G, 172](/img/magazine/9ba8063d-20240807_114813.jpg)
-![Réfection moteur 3.2 série G, 173](/img/magazine/61bdf946-20240807_114818.jpg)
-![Réfection moteur 3.2 série G, 174](/img/magazine/5dde0c97-20240807_153148.jpg)
-![Réfection moteur 3.2 série G, 175](/img/magazine/e0055a80-20240808_152907.jpg)
-![Réfection moteur 3.2 série G, 176](/img/magazine/c771c538-20240808_152914.jpg)
-![Réfection moteur 3.2 série G, 177](/img/magazine/ea411e27-20240808_152920.jpg)
-![Réfection moteur 3.2 série G, 178](/img/magazine/5f859240-20240809_080743.jpg)
-![Réfection moteur 3.2 série G, 179](/img/magazine/4b70759b-20240809_083936.jpg)
-![Réfection moteur 3.2 série G, 180](/img/magazine/308821c5-20240809_105237.jpg)
-![Réfection moteur 3.2 série G, 181](/img/magazine/33387c41-20240809_143706.jpg)
-![Réfection moteur 3.2 série G, 182](/img/magazine/f778f6d6-20240809_143715.jpg)
-![Réfection moteur 3.2 série G, 183](/img/magazine/7ebd9a0a-20240809_143721.jpg)
-![Réfection moteur 3.2 série G, 184](/img/magazine/d4c73249-20240809_143726.jpg)
-![Réfection moteur 3.2 série G, 185](/img/magazine/a9fa1999-20240903_165736.jpg)
-![Réfection moteur 3.2 série G, 186](/img/magazine/82cfbbda-20240904_091535.jpg)
-![Réfection moteur 3.2 série G, 187](/img/magazine/e93a9c71-20240904_091540.jpg)
+![Réfection d'un moteur 3.2 de la série G, 154](/img/magazine/d09190a9-20240722_105209.jpg)
+![Réfection d'un moteur 3.2 de la série G, 155](/img/magazine/d76ff5e1-20240722_105215.jpg)
+![Réfection d'un moteur 3.2 de la série G, 156](/img/magazine/05969816-20240722_105221.jpg)
+![Réfection d'un moteur 3.2 de la série G, 157](/img/magazine/7a52e4e6-20240723_115234.jpg)
+![Réfection d'un moteur 3.2 de la série G, 158](/img/magazine/aaa9b8ca-20240723_165136.jpg)
+![Réfection d'un moteur 3.2 de la série G, 159](/img/magazine/39beeecb-20240723_165141.jpg)
+![Réfection d'un moteur 3.2 de la série G, 160](/img/magazine/cd2a2234-20240724_110331.jpg)
+![Réfection d'un moteur 3.2 de la série G, 161](/img/magazine/27b4e2bd-20240725_131118.jpg)
+![Réfection d'un moteur 3.2 de la série G, 162](/img/magazine/cffedee6-20240725_131527.jpg)
+![Réfection d'un moteur 3.2 de la série G, 163](/img/magazine/9abdcaf1-20240726_140058.jpg)
+![Réfection d'un moteur 3.2 de la série G, 164](/img/magazine/db63db60-20240729_102834.jpg)
+![Réfection d'un moteur 3.2 de la série G, 165](/img/magazine/f5d21695-20240729_102842.jpg)
+![Réfection d'un moteur 3.2 de la série G, 166](/img/magazine/9cbf320c-20240730_165640.jpg)
+![Réfection d'un moteur 3.2 de la série G, 167](/img/magazine/ab4cb514-20240730_165646.jpg)
+![Réfection d'un moteur 3.2 de la série G, 168](/img/magazine/8aa0f3b2-20240731_121813.jpg)
+![Réfection d'un moteur 3.2 de la série G, 169](/img/magazine/c8bc3e03-20240801_121014.jpg)
+![Réfection d'un moteur 3.2 de la série G, 170](/img/magazine/3e89429a-20240801_121020.jpg)
+![Réfection d'un moteur 3.2 de la série G, 171](/img/magazine/2adc38d3-20240801_121026.jpg)
+![Réfection d'un moteur 3.2 de la série G, 172](/img/magazine/9ba8063d-20240807_114813.jpg)
+![Réfection d'un moteur 3.2 de la série G, 173](/img/magazine/61bdf946-20240807_114818.jpg)
+![Réfection d'un moteur 3.2 de la série G, 174](/img/magazine/5dde0c97-20240807_153148.jpg)
+![Réfection d'un moteur 3.2 de la série G, 175](/img/magazine/e0055a80-20240808_152907.jpg)
+![Réfection d'un moteur 3.2 de la série G, 176](/img/magazine/c771c538-20240808_152914.jpg)
+![Réfection d'un moteur 3.2 de la série G, 177](/img/magazine/ea411e27-20240808_152920.jpg)
+![Réfection d'un moteur 3.2 de la série G, 178](/img/magazine/5f859240-20240809_080743.jpg)
+![Réfection d'un moteur 3.2 de la série G, 179](/img/magazine/4b70759b-20240809_083936.jpg)
+![Réfection d'un moteur 3.2 de la série G, 180](/img/magazine/308821c5-20240809_105237.jpg)
+![Réfection d'un moteur 3.2 de la série G, 181](/img/magazine/33387c41-20240809_143706.jpg)
+![Réfection d'un moteur 3.2 de la série G, 182](/img/magazine/f778f6d6-20240809_143715.jpg)
+![Réfection d'un moteur 3.2 de la série G, 183](/img/magazine/7ebd9a0a-20240809_143721.jpg)
+![Réfection d'un moteur 3.2 de la série G, 184](/img/magazine/d4c73249-20240809_143726.jpg)
+![Réfection d'un moteur 3.2 de la série G, 185](/img/magazine/a9fa1999-20240903_165736.jpg)
+![Réfection d'un moteur 3.2 de la série G, 186](/img/magazine/82cfbbda-20240904_091535.jpg)
+![Réfection d'un moteur 3.2 de la série G, 187](/img/magazine/e93a9c71-20240904_091540.jpg)
 :::

@@ -1,12 +1,12 @@
 ---
-title: "Restauration par le feu 911 930 turbo 1975"
+title: "Restauration d'une 911 930 Turbo de 1975 après un incendie"
 slugSquarespace: "restauracion-incendio-930-turbo-1976"
 slugFinal: "restauracion-incendio-930-turbo-1976"
 slugOriginal: "restauracion-incendio-930-turbo-1976"
 date: 2022-10-11T05:48:02.030000Z
 lang: fr
 categories: ["restauraciones"]
-excerpt: "Suivez le restauration de cette belle 930, qui est arrivée dans nos installations après avoir subi un incendie dans la zone moteur."
+excerpt: "Suivez la restauration de cette belle 930, arrivée chez nous après un incendie dans le compartiment moteur."
 author: "Enric Godes"
 squarespaceId: "6344fd2a926bac6467fd8627"
 originalUrl: "https://www.valentinmotors.es/magazine/restauracion-incendio-930-turbo-1976"
@@ -17,29 +17,29 @@ ctas: []
 
 ## L'état initial
 
-Ce 930 est arrivé dans nos installations après avoir subi un incendie dans la zone moteur, probablement en raison de l'âge des conduites d'essence ou des *raccords* qui ont provoqué l'incendie qui n'a pu être éteint qu'après quarante minutes.
+Cette 930 est arrivée chez nous après un incendie dans le compartiment moteur, probablement dû au vieillissement des durites d'essence ou des *raccords*. Le feu n'a pu être éteint qu'au bout de quarante minutes.
 
-Le temps est la clé des incendies et cette fois il a complètement détruit 75% des composants du moteur comme vous pouvez le voir sur les photos de démontage.
+Dans un incendie, le temps est décisif ; ici, le feu a entièrement détruit 75 % des composants du moteur, comme le montrent les photos du démontage.
 
 ![Restauration 930 incitation](/img/magazine/0aa6bda0-f19.jpg)
 
-*Apparition de l'unité récemment arrivée dans nos ateliers de la Gran Via de Barcelone en juillet 2022*
+*La voiture à son arrivée dans notre atelier de la Gran Via, à Barcelone, en juillet 2022*
 
 ![Au volant d'une Porsche sur l'autoroute, en fin d'après-midi](/img/magazine/49e62d8d-IMG_5792.JPG)
 
 ### L'avis de Jordi
 
-Nous aimons les défis de ce type.
+Ce genre de défi nous motive.
 
-L'opportunité et la confiance du client dans notre travail nous poussent à réaliser ces projets qui sont sans aucun doute appréciés pour les détails.
+L'occasion de mener ce projet et la confiance du client dans notre travail nous poussent à réaliser des restaurations dont la valeur est dans les détails.
 
-L'une des phases consistait à découvrir de quel revêtement il disposait de l'usine, puisque lors d'une précédente restauration tout l'intérieur était recouvert de noir, nous avons ensuite découvert que son intérieur était dans le beau *cuivre* combiné avec du noir et du blanc ciel que nous récupérerons.
+L'une des étapes a consisté à retrouver la sellerie d'usine. Lors d'une restauration précédente, tout l'intérieur avait été refait en noir, mais nous avons découvert qu'il était à l'origine *copper*, associé à du noir et à un ciel de toit blanc, que nous allons retrouver.
 
-La première phase de démontage est importante pour vérifier l'état de tous les composants et planifier le restauration.
+La première phase, le démontage, est importante pour vérifier l'état de chaque composant et planifier la restauration.
 
-## État initial du processus
+## Le projet au départ
 
-Nous montrons ici quelques images de l’état initial du projet et de son ampleur.
+Voici quelques images du projet à ses débuts et de son ampleur.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![La 911 930 Turbo bleue après l'incendie, arrière et aile calcinés](/img/magazine/a5dee6d3-f-1.jpg)
@@ -64,7 +64,7 @@ Nous montrons ici quelques images de l’état initial du projet et de son ample
 
 ## Mécanique : restauration du moteur
 
-Travaux associés au processus de restauration du moteur
+Travaux réalisés dans le cadre de la restauration du moteur.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
 ![Carter de la 930 Turbo ouvert avec vilebrequin, bielles et chaîne](/img/magazine/8abff257-f25.jpg)
@@ -72,10 +72,10 @@ Travaux associés au processus de restauration du moteur
 ![Le bloc de la 930 Turbo avec les cylindres neufs montés sur le carter](/img/magazine/0c74535b-f27.jpg)
 ![Le moteur de la 930 Turbo en cours de montage, culasses et ressorts posés](/img/magazine/ef101af6-f28.jpg)
 ![Les pignons de la boîte de vitesses de la 930 Turbo, démontés](/img/magazine/eab5e4ae-f30.jpg)
-![Restauration par le feu 911 930 turbo 1975, 26](/img/magazine/eb5dc4fe-restauraci-n_930-5-.jpeg)
-![Restauration par le feu 911 930 turbo 1975, 27](/img/magazine/98e4d52e-restauraci-n_930-3-.jpeg)
-![Restauration par le feu 911 930 turbo 1975, 28](/img/magazine/241bc2c2-restauraci-n_930-4-.jpeg)
-![Restauration par le feu 911 930 turbo 1975, 29](/img/magazine/7f9844f6-restauraci-n_930-2-.jpeg)
+![Restauration d'une 911 930 Turbo de 1975 après un incendie, 26](/img/magazine/eb5dc4fe-restauraci-n_930-5-.jpeg)
+![Restauration d'une 911 930 Turbo de 1975 après un incendie, 27](/img/magazine/98e4d52e-restauraci-n_930-3-.jpeg)
+![Restauration d'une 911 930 Turbo de 1975 après un incendie, 28](/img/magazine/241bc2c2-restauraci-n_930-4-.jpeg)
+![Restauration d'une 911 930 Turbo de 1975 après un incendie, 29](/img/magazine/7f9844f6-restauraci-n_930-2-.jpeg)
 ![Le moteur de la 930 Turbo terminé, admission bleue et turbo montés](/img/magazine/af23bb0d-76f06dae-bafb-4075-b2c7-1f9e03b051d0.jpg)
 ![Turbine de refroidissement neuve de la 930 Turbo, en ivoire, sur l'établi](/img/magazine/d86f8b12-a2d8f1ad-ac8b-4edb-b5d7-c68242698564.jpg)
 ![Le moteur de la 930 Turbo reconstruit, turbine ivoire et turbocompresseur](/img/magazine/c32f08be-e8873659-50f8-4cbb-929f-1a7e8a39ffb4.jpg)
@@ -83,17 +83,17 @@ Travaux associés au processus de restauration du moteur
 ![Le moteur de la 930 Turbo sur son berceau, avec l'échappement et le silencieux](/img/magazine/408950f7-54d92ded-4051-4da9-a296-2a3abd9560f0.jpg)
 :::
 
-## Carrosserie et intérieurs
+## Carrosserie et intérieur
 
-L'incendie a causé d'importants dégâts à la carrosserie et presque toute la partie intérieure arrière a disparu.
+L'incendie a gravement endommagé la carrosserie et détruit presque toute la partie intérieure arrière.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
-![Restauration par le feu 911 930 turbo 1975, 35](/img/magazine/8e3c0ccc-restauraci-n_930-7-.jpeg)
-![Restauration par le feu 911 930 turbo 1975, 36](/img/magazine/590faa2c-restauraci-n_930-8-.jpeg)
-![Restauration par le feu 911 930 turbo 1975, 37](/img/magazine/d57e4ae6-restauraci-n_930-9-.jpeg)
-![Restauration par le feu 911 930 turbo 1975, 38](/img/magazine/0cdc826c-restauraci-n_930-10-.jpeg)
-![Restauration par le feu 911 930 turbo 1975, 39](/img/magazine/a29a4960-restauraci-n_930-1-.jpeg)
-![Restauration par le feu 911 930 turbo 1975, 40](/img/magazine/8f6afce1-restauraci-n_930-6-.jpeg)
+![Restauration d'une 911 930 Turbo de 1975 après un incendie, 35](/img/magazine/8e3c0ccc-restauraci-n_930-7-.jpeg)
+![Restauration d'une 911 930 Turbo de 1975 après un incendie, 36](/img/magazine/590faa2c-restauraci-n_930-8-.jpeg)
+![Restauration d'une 911 930 Turbo de 1975 après un incendie, 37](/img/magazine/d57e4ae6-restauraci-n_930-9-.jpeg)
+![Restauration d'une 911 930 Turbo de 1975 après un incendie, 38](/img/magazine/0cdc826c-restauraci-n_930-10-.jpeg)
+![Restauration d'une 911 930 Turbo de 1975 après un incendie, 39](/img/magazine/a29a4960-restauraci-n_930-1-.jpeg)
+![Restauration d'une 911 930 Turbo de 1975 après un incendie, 40](/img/magazine/8f6afce1-restauraci-n_930-6-.jpeg)
 ![La 930 Turbo bleue fraîchement peinte en cabine, compartiment moteur ouvert](/img/magazine/a394d498-IMG_2207.jpg)
 ![Coffre avant de la 930 Turbo peinte, réservoir et faisceau neufs](/img/magazine/4d7af4bd-52a75494-f301-4487-8f97-a2ca6fae3661.jpg)
 ![Détail du coffre de la 930 Turbo avec le support et le faisceau montés](/img/magazine/8f69a366-890393bf-e584-4f07-8454-b40a056c6e8c.jpg)

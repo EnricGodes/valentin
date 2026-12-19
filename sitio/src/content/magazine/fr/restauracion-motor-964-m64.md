@@ -1,12 +1,12 @@
 ---
-title: "Réhabilitation complète moteur 964 M64"
+title: "Réfection complète d'un moteur 964 M64"
 slugSquarespace: "restauracion-motor-964-m64"
 slugFinal: "restauracion-motor-964-m64"
 slugOriginal: "restauracion-motor-964-m64"
 date: 2022-10-10T12:44:29.816000Z
 lang: fr
 categories: ["restauraciones"]
-excerpt: "Réfection moteur 964 type M64"
+excerpt: "Réfection d'un moteur 964 de type M64"
 metaDescripcion: "Réfection complète d'un moteur M64 : le six cylindres à plat de 3 600 cm³ à double allumage monté par Porsche sur toute la génération 964."
 author: "Enric Godes"
 squarespaceId: "634412c7d64dc3321938d332"
@@ -15,33 +15,33 @@ ctas: []
 ---
 ![Aspect final du moteur 964.2](/img/magazine/18437657-mot-1.jpg)
 
-*Aspect final du moteur 964.2*
+*Le moteur de 964.2 terminé*
 
 ## M64
 
-Tout au long de la génération 964, Porsche a utilisé le 3.600 cc qui a apporté tant de fiabilité et de satisfaction à ses propriétaires.
+Sur toute la génération 964, Porsche a utilisé le moteur de 3 600 cm³, qui a apporté fiabilité et bons résultats à ses propriétaires.
 
-Moteur en configuration Boxer avec 6 cylindres avec 2 soupapes par tête et double allumage.
+Un six-cylindres à plat, deux soupapes par cylindre et double allumage.
 
-Le bloc Mezger est la norme de conception et de fiabilité utilisée aussi bien dans la rue qu'en compétition.
+Le bloc Mezger est une référence de conception et de fiabilité, sur route comme en compétition.
 
 ## 964.2
 
-Certains changements internes et externes ont subi la génération du moteur 964.
+Le moteur de la génération 964 a reçu quelques modifications internes et externes.
 
-La première phase de démontage est toujours importante pour vérifier l'état de tous les composants et pouvoir diagnostiquer les éventuels problèmes cachés.
+La première phase, le démontage, est toujours importante pour vérifier l'état de chaque composant et diagnostiquer d'éventuels problèmes cachés.
 
-## Réhabilitation moteur
+## Réfection du moteur
 
-Il convient de distinguer deux concepts différents :
+Il faut distinguer deux notions :
 
--Réfection moteur consiste à effectuer un démontage complet de tous les composants du moteur, vis par vis et pièce par pièce pour une mesure, un nettoyage, une pesée et un assemblage ultérieurs afin d'obtenir un moteur avec une compression et un km maximum 0.
+- Réfection du moteur : nous démontons chaque composant, vis par vis et pièce par pièce, pour le mesurer, le nettoyer et le peser. Le moteur est ensuite remonté pour retrouver une compression maximale, comme neuf.
 
--Grande révision : ici chez Valentin Motors nous appelons grande révision le processus d'intervention de découplage moteur et boîte de vitesses et protocole de révision des systèmes complets mais sans démonter le moteur complet.
+- Grande révision : chez Valentin Motors, c'est ainsi que nous appelons la dépose de l'ensemble moteur et boîte, suivie d'un protocole de contrôle complet de chaque système, sans démonter entièrement le moteur.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
-![Réhabilitation complète moteur 964 M64, 2](/img/magazine/29529723-mot-2.jpg)
-![Réhabilitation complète moteur 964 M64, 3](/img/magazine/c7130da3-mot-3.jpg)
-![Réhabilitation complète moteur 964 M64, 4](/img/magazine/d9a78aaa-mot-4.jpg)
-![Réhabilitation complète moteur 964 M64, 5](/img/magazine/725cdf3d-mot-5.jpg)
+![Réfection complète d'un moteur 964 M64, 2](/img/magazine/29529723-mot-2.jpg)
+![Réfection complète d'un moteur 964 M64, 3](/img/magazine/c7130da3-mot-3.jpg)
+![Réfection complète d'un moteur 964 M64, 4](/img/magazine/d9a78aaa-mot-4.jpg)
+![Réfection complète d'un moteur 964 M64, 5](/img/magazine/725cdf3d-mot-5.jpg)
 :::

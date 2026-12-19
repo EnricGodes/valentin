@@ -15,22 +15,22 @@ ctas: []
 ---
 ![Aspect final de l’étrier en rouge BREMBO](/img/magazine/3f98310e-pinzas-2.jpg)
 
-*Aspect final de l’étrier en rouge BREMBO*
+*Un étrier de frein terminé en rouge BREMBO*
 
 ## Le processus
 
-Démontage complet du système de freinage, puis sablage des pièces, tous les orifices étant soigneusement obturés.
+Le processus commence par le démontage complet du système de freinage. Les pièces sont ensuite sablées, toutes les ouvertures étant correctement obturées.
 
-Préparation de la pièce pour la peinture et pose des autocollants. Dans certains cas, il est utile de remplacer le kit de réparation des pistons, afin d’obtenir un débit de liquide parfait dans le circuit.
+Chaque pièce est ensuite préparée pour la peinture, puis on pose les décalcomanies. Si nécessaire, il est conseillé de remplacer le kit de réparation des pistons pour que le liquide circule correctement dans le circuit.
 
 ![Au volant d'une Porsche sur l'autoroute, en fin d'après-midi](/img/magazine/49e62d8d-IMG_5792.JPG)
 
-### L’avis de Jordi
+### L'avis de Jordi
 
-Les étriers font partie des éléments que l’on voit à travers les jantes.
+Les étriers de frein sont l'une des parties les plus visibles d'une voiture, à travers les jantes.
 
-Beaucoup d’entre eux souffrent avec les années, avec des dégradations sur le corps de l’étrier.
+Beaucoup ont souffert au fil des ans et présentent des dégâts à la base.
 
-Les avoir en parfait état est un détail visible, et agréable.
+Les garder en bon état améliore l'allure de la voiture.
 
-Processus de remontage
+Le montage.
