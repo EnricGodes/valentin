@@ -13,28 +13,28 @@ squarespaceId: "644a5cc6de9d593a2249057e"
 originalUrl: "https://www.valentinmotors.es/magazine/porscheclassicseries2023"
 ctas: []
 ---
-## Castelloli 22/04/23
+## Castellolí, 22/04/23
 
-### Primo round della stagione e prima vittoria.
+### Prima gara della stagione, prima vittoria
 
-Sabato 22 di aprile, sul circuito di velocità di Castellolí si è svolta la prima gara della stagione 2023 della Porsche Classic Series.
+Sabato 22 aprile si è corsa sul circuito di Castellolí la prima prova della stagione 2023 delle Porsche Classic Series.
 
-Valentin Motors ha mostrato il suo primo evento 2023 nella sezione MotorSport con 3 unità nel Box.
+Valentin Motors ha preso parte al suo primo evento motoristico del 2023, con tre auto nel proprio box.
 
-August Navarro con la 981 GTS **vittoria** nella GT400 nella GT LAP SERIES
+August Navarro ha **vinto** la categoria GT400 delle GT LAP SERIES al volante di una 981 GTS.
 
-Jordi Edo con 991 GT3 Cup **primo posto assoluto**.
+Jordi Edo ha conquistato il **primo posto assoluto** al volante di una 991 GT3 Cup.
 
 :::video{src="/video/magazine/b391ceaa-fb20-46b9-8823-cb282a693f02.mp4" ancho="1920" alto="1080"}
 :::
 
 ![Castelloli 22/4](/img/magazine/f22462ab-DSC07842.jpg)
 
-*Castelloli 22/4*
+*Castellolí, 22 aprile*
 
-### Assistenza sul circuito
+### Assistenza in pista
 
-Delle tre unità in pista 964 RS, 981 GTS e 991 cup, due di loro hanno conquistato la vittoria assoluta in questo primo round della stagione
+Delle tre auto in pista, la 964 RS, la 981 GTS e la 991 Cup, due hanno vinto la classifica assoluta in questa prima gara della stagione.
 
 ## Immagini della giornata
 

@@ -1,12 +1,12 @@
 ---
-title: "Riabilitazione completa del motore 3.2 serie G coupé 1985"
+title: "Revisione completa del motore 3.2 di una 911 serie G coupé del 1985"
 slugSquarespace: "porscheroturasmotorm96valentin-ey2wg"
 slugFinal: "rehabilitacion-motor-32-serie-g-1985"
 slugOriginal: "porscheroturasmotorm96valentin-ey2wg"
 date: 2024-10-21T15:43:36.532000Z
 lang: it
 categories: ["articulos"]
-excerpt: "Riparazione del motore 3.2"
+excerpt: "Riparazione di un motore 3.2"
 metaDescripcion: "Revisione del motore 3.2 di una 911 serie G coupé del 1985 dopo bassi valori di compressione e perdite d'olio dal basamento."
 metaTitulo: "Revisione del motore 3.2 di una 911 serie G del 1985"
 author: "Jordi Edo"
@@ -18,23 +18,23 @@ ctas:
 ---
 ![Revisione di un motore 3.2 della serie G, 1](/img/magazine/f2e62726-20240809_143706.jpg)
 
-*monoblocco già chiuso*
+*Il blocco motore, già richiuso*
 
-Processo completo di revisione motore di una serie 3.2 G.
+La revisione completa di un motore 3.2 della serie G.
 
-## Principali ragioni?
+## Per quali motivi?
 
-Principalmente a causa di test di compressione del motore non ottimali e perdite di olio dal monoblocco.
+Soprattutto valori di compressione insufficienti e perdite d'olio dal blocco motore.
 
-## Test?
+## Quali controlli si eseguono?
 
-Eseguiamo prove di compressione del motore.
+Eseguiamo una prova di compressione.
 
 ## Perdite d'olio
 
-I più probabili sono la distribuzione e i coperchi bilancieri della parte inferiore, anche se la parte superiore è realizzata insieme.
+Le zone più soggette a perdite sono i coperchi della distribuzione e i coperchi delle punterie inferiori, anche se si controllano pure quelli superiori.
 
-Se le perdite d'olio provengono dal blocco, siamo costretti ad effettuare una riparazione completa del motore.
+Se l'olio arriva dal blocco, il motore va revisionato completamente.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Il motore 3.2 serie G come è arrivato in officina, sul cavalletto](/img/magazine/be4e380c-20240328_084511.jpg)

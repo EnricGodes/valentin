@@ -1,12 +1,12 @@
 ---
-title: "Restauro sistema di iniezione CIS completo (911 dal 1975 al 1982)"
+title: "Restauro completo dell'impianto di iniezione CIS (911 dal 1975 al 1982)"
 slugSquarespace: "restauracionsistemacis"
 slugFinal: "restauracion-sistema-inyeccion-cis"
 slugOriginal: "restauracionsistemacis"
 date: 2025-03-27T08:50:45.705000Z
 lang: it
 categories: ["articulos"]
-excerpt: "Restauro CIS"
+excerpt: "Restauro del CIS"
 metaDescripcion: "Restauro completo dell'impianto di iniezione CIS di una 911 dal 1975 al 1982: perché conta quanto la meccanica nella ricostruzione del motore."
 metaTitulo: "Restauro dell'impianto di iniezione CIS di una 911"
 author: "Jordi Edo"
@@ -18,19 +18,19 @@ ctas:
 ---
 ![Piatto sonda prima e dopo](/img/magazine/3c2d72f2-b4bd5275-558c-4eae-ba55-99ab322981e6.jpg)
 
-*Piatto sonda prima e dopo*
+*Il piatto sonda, prima e dopo*
 
-restauro completo del sistema CIS completo
+Il restauro completo di un impianto CIS.
 
-## Principali ragioni?
+## Per quali motivi?
 
-Quando ricostruiamo un motore completo, non ci limitiamo solo alle parti meccaniche, l'iniezione gioca un ruolo principale nell'intero processo e nell'operazione finale del lavoro.
+Quando revisioniamo un motore completo, la meccanica non è tutto: l'iniezione ha un ruolo di primo piano nel processo e nel funzionamento finale del motore.
 
-**EFFETTUIAMO RESTAURI IMPIANTI PER ALTRE OFFICINE**
+**Restauriamo questi impianti anche per altre officine**
 
 ## Componenti
 
-Intervenire sulla piastra della sonda, controllare l'iniettore freddo, pulire e ricostruire il distributore, sostituire membrane, guarnizioni, pulire il cilindro interno, ricostruire il regolatore, resistenza del regolatore, filtro, farfalla prima dell'avviamento, valvola aria ausiliaria e controllo al banco.
+Interveniamo sul piatto sonda e controlliamo gli iniettori di avviamento a freddo, puliamo e ricostruiamo il dosatore-distributore, sostituiamo membrane e guarnizioni, puliamo il pistone di comando, ricostruiamo il regolatore di riscaldamento, verifichiamo la resistenza del regolatore e il filtro, controlliamo la farfalla e la valvola dell'aria supplementare e proviamo tutto al banco.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Restauro completo di un'iniezione CIS (911 dal 1975 al 1982), 2](/img/magazine/3fc47bb8-9be26eb6-ca12-4ddb-9216-7d8916899168.jpg)

@@ -1,12 +1,12 @@
 ---
-title: "Restauro tramite incendio 911 930 turbo 1975"
+title: "Restauro dopo un incendio: 911 Turbo 930 del 1975"
 slugSquarespace: "restauracion-incendio-930-turbo-1976"
 slugFinal: "restauracion-incendio-930-turbo-1976"
 slugOriginal: "restauracion-incendio-930-turbo-1976"
 date: 2022-10-11T05:48:02.030000Z
 lang: it
 categories: ["restauraciones"]
-excerpt: "Segui il restauro di questo bellissimo 930, arrivato presso le nostre strutture dopo aver subito un incendio nell'area del motore."
+excerpt: "Seguite il restauro di questa splendida 930, arrivata da noi dopo un incendio nel vano motore."
 author: "Enric Godes"
 squarespaceId: "6344fd2a926bac6467fd8627"
 originalUrl: "https://www.valentinmotors.es/magazine/restauracion-incendio-930-turbo-1976"
@@ -17,29 +17,29 @@ ctas: []
 
 ## Lo stato iniziale
 
-Questo 930 è arrivato presso la nostra struttura dopo aver subito un incendio nella zona del motore, probabilmente a causa dell'età dei tubi o dei *raccordi* della benzina che hanno causato l'incendio che non è stato possibile domare se non dopo quaranta minuti.
+Questa 930 ci è arrivata dopo un incendio nel vano motore, probabilmente dovuto all'invecchiamento dei tubi della benzina o dei *raccordi*. Il fuoco è stato spento solo dopo quaranta minuti.
 
-Il tempo è fondamentale negli incendi e questa volta ha distrutto completamente il 75% dei componenti del motore, come può vedere nelle foto di smontaggio.
+In un incendio il tempo è decisivo; qui il fuoco ha distrutto completamente il 75% dei componenti del motore, come mostrano le foto dello smontaggio.
 
 ![Restauro 930 incendio](/img/magazine/0aa6bda0-f19.jpg)
 
-*Aspetto dell'unità recentemente arrivata nei nostri laboratori sulla Gran Via di Barcellona nel luglio 2022*
+*L'auto al suo arrivo nella nostra officina di Gran Via, a Barcellona, nel luglio 2022*
 
 ![Al volante di una Porsche in autostrada, nel tardo pomeriggio](/img/magazine/49e62d8d-IMG_5792.JPG)
 
-### L'opinione di Jordi
+### Il parere di Jordi
 
-Amiamo le sfide di questo tipo.
+Sfide di questo tipo ci motivano.
 
-Avere l'opportunità e la fiducia del cliente riposta nel nostro lavoro ci spinge a realizzare questi progetti che sono indubbiamente valorizzati nei dettagli.
+L'occasione di portare avanti questo progetto e la fiducia del cliente nel nostro lavoro ci spingono a realizzare restauri il cui valore sta nei dettagli.
 
-Una delle fasi è stata scoprire che rivestimento avesse di fabbrica, dato che in un precedente restauro tutti gli interni erano rivestiti in nero, poi abbiamo scoperto che i suoi interni erano nel bellissimo *rame* abbinato al nero e al bianco cielo che recupereremo.
+Una delle fasi è stata ritrovare la tappezzeria di fabbrica. In un restauro precedente tutti gli interni erano stati rifatti in nero, ma abbiamo scoperto che in origine erano *copper*, abbinati al nero e a un cielo bianco, che ripristineremo.
 
-La prima fase di smontaggio è importante per verificare lo stato di tutti i componenti e pianificare il restauro.
+La prima fase, lo smontaggio, è importante per verificare lo stato di ogni componente e pianificare il restauro.
 
-## Stato iniziale del processo
+## Il progetto agli inizi
 
-Qui mostriamo alcune immagini dello stato iniziale del progetto e della sua portata.
+Ecco alcune immagini del progetto nelle sue prime fasi e della sua portata.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![La 911 930 Turbo blu dopo l'incendio, con coda e parafango carbonizzati](/img/magazine/a5dee6d3-f-1.jpg)
@@ -64,7 +64,7 @@ Qui mostriamo alcune immagini dello stato iniziale del progetto e della sua port
 
 ## Meccanica: restauro del motore
 
-Lavori associati al processo di restauro del motore
+Lavori eseguiti nell'ambito del restauro del motore.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
 ![Basamento della 930 Turbo aperto con albero motore, bielle e catena](/img/magazine/8abff257-f25.jpg)
@@ -85,7 +85,7 @@ Lavori associati al processo di restauro del motore
 
 ## Carrozzeria e interni
 
-L'incendio ha causato ingenti danni alla carrozzeria ed è scomparsa quasi tutta la parte interna posteriore.
+L'incendio ha danneggiato gravemente la carrozzeria e distrutto quasi tutta la parte posteriore dell'abitacolo.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
 ![Restauro di una 911 930 Turbo del 1975 dopo un incendio, 35](/img/magazine/8e3c0ccc-restauraci-n_930-7-.jpeg)

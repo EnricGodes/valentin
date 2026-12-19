@@ -1,12 +1,12 @@
 ---
-title: "Motore della serie G 3.2"
+title: "Motore 3.2 della serie G"
 slugSquarespace: "porschem9738a40-y4b85"
 slugFinal: "motor-serie-g-32"
 slugOriginal: "porschem9738a40-y4b85"
 date: 2025-09-18T11:03:04.182000Z
 lang: it
 categories: ["articulos"]
-excerpt: "3.2 riabilitazione completa"
+excerpt: "Revisione completa di un motore 3.2"
 metaDescripcion: "Revisione completa del motore 3.2 di una 911 serie G: smontaggio, verifica di ogni componente e ricostruzione, fase per fase."
 author: "Jordi Edo"
 squarespaceId: "68cbbfc5f6f39476e82c54de"
@@ -17,7 +17,7 @@ ctas:
 ---
 ![Motore serie G 3.2 turbo finito, con ventola avorio e filtro conico rosso](/img/magazine/6da1e3ca-WhatsApp-Image-2025-09-10-at-18.05.26-1-.jpeg)
 
-Completare il revisione motore 3.2
+La revisione completa di un motore 3.2.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Basamento del motore 3.2 serie G richiuso, con le catene di distribuzione a penzoloni](/img/magazine/32fa31a1-WhatsApp-Image-2025-06-07-at-08.20.55.jpeg)

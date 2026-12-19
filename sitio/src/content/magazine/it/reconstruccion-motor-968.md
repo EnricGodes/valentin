@@ -1,12 +1,12 @@
 ---
-title: "Ricostruzione del motore 968"
+title: "Revisione del motore di una 968"
 slugSquarespace: "porsche968"
 slugFinal: "reconstruccion-motor-968"
 slugOriginal: "porsche968"
 date: 2026-01-23T14:38:06.787000Z
 lang: it
 categories: ["articulos"]
-excerpt: "motore 968"
+excerpt: "Motore di 968"
 metaDescripcion: "Ricostruzione del motore di una Porsche 968 che ha perso pressione dell'olio per un guasto alla pompa: diagnosi e processo completo."
 author: "Jordi Edo"
 squarespaceId: "697386404e017262ea3e3595"
@@ -17,13 +17,13 @@ ctas:
 ---
 ![Motore del 968 finito sul pallet, con volano bimassa e collettore di aspirazione montati](/img/magazine/387b36ed-d328efb7-553e-456e-9f8c-43ec749a173b.jpg)
 
-*Motore finito pronto per la consegna*
+*Il motore finito, pronto per la consegna*
 
-Processo completo di revisione motore di 968 a causa della mancanza di pressione dell'olio
+La revisione completa del motore di una 968 dopo una perdita di pressione dell'olio.
 
-## Principali ragioni?
+## Quali erano le cause?
 
-Mancanza di pressione dell'olio motore a causa di un guasto alla pompa
+Una perdita di pressione dell'olio motore dovuta a un guasto della pompa.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Monoblocco del motore del 968 aperto, con cilindri e cuscinetti a vista](/img/magazine/6e767ff7-0bbaf15e-eebb-456c-85f6-4d60cbe1fc13.jpg)

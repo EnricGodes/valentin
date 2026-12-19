@@ -1,12 +1,12 @@
 ---
-title: "996 M96 3.4: riparazione, albero intermedio IMS rotto"
+title: "996 M96 3.4: riparazione dopo la rottura dell'albero intermedio IMS"
 slugSquarespace: "porscheroturasmotorm96valentin"
 slugFinal: "996-m96-34-rotura-arbol-intermedio-ims"
 slugOriginal: "porscheroturasmotorm96valentin"
 date: 2024-01-23T18:02:45.751000Z
 lang: it
 categories: ["articulos"]
-excerpt: "Riparazione del motore 3.4"
+excerpt: "Riparazione di un motore 3.4"
 metaDescripcion: "Riparazione di un M96 3.4 dopo la rottura dell'albero intermedio e il distacco del cuscinetto IMS: sintomi, soluzioni e processo completo."
 metaTitulo: "Rottura dell'albero intermedio IMS su una 996 M96 3.4"
 author: "Jordi Edo"
@@ -18,31 +18,31 @@ ctas:
 ---
 ![monoblocco già chiuso](/img/magazine/ca4830fe-motor-1-7-.jpg)
 
-*monoblocco già chiuso*
+*Il blocco motore, già richiuso*
 
-Esistono diverse soluzioni alla rottura dell'albero intermedio con distacco delle sfere dal cuscinetto IMS
+Ci sono diversi modi di affrontare la rottura dell'albero intermedio, quando le sfere del cuscinetto IMS si staccano.
 
-Il primo sintomo potrebbe essere la presenza di particelle metalliche nell'olio.
+Il primo sintomo può essere la presenza di particelle metalliche nell'olio.
 
-Da Valentin Motors ripareremo i motori M96 e M97 con la migliore soluzione e garanzia.
+In Valentin Motors ripariamo i motori M96 e M97 con una nostra soluzione, coperta da garanzia.
 
-## Quale sintomo è chiaro?
+## Qual è il sintomo più evidente?
 
-Il ritrovamento di particelle metalliche nell'olio è un segnale di avvertimento per verificare fisicamente la zona.
+Le particelle metalliche nell'olio sono un campanello d'allarme: la zona va controllata fisicamente.
 
-Smonta la scatola e vedi la zona RMS + IMS
+Bisogna smontare il cambio e ispezionare la zona del RMS e dell'IMS.
 
-## Rumori?
+## Ci sono rumori?
 
-Ascoltare l'area tra il motore e la scatola per verificare eventuali ulteriori rumori di attrito.
+Ascoltate la zona tra motore e cambio per individuare un eventuale rumore di sfregamento.
 
 ## L'importanza delle testate
 
-Nei motori 3.4 soffrono soprattutto le testate.
+Sui motori 3.4 le testate soffrono in modo particolare.
 
-Dobbiamo prestare particolare attenzione nelle linee guida dei manutenzione alla verifica e alla pulizia dei radiatori, in particolare tra il condensatore e il radiatore per poter avere un flusso d'aria normale ed evitare che la temperatura dell'acqua superi gli 82 gradi in condizioni di circolazione lenta.
+La manutenzione merita un'attenzione speciale: controllare e pulire i radiatori, soprattutto lo spazio tra condensatore e radiatore, perché l'aria passi in quantità sufficiente e il liquido di raffreddamento resti sotto gli 82 gradi nel traffico.
 
-La chiave del processo è lo smontaggio completo delle testate dei cilindri e la realizzazione delle sedi e delle guide delle valvole.
+Lo smontaggio completo delle testate e la rettifica delle sedi e delle guide valvola sono passaggi chiave del processo.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Monoblocco M96 3.4 sul cavalletto, con i cilindri a vista](/img/magazine/fd76012d-foto-2.jpg)
@@ -62,16 +62,16 @@ La chiave del processo è lo smontaggio completo delle testate dei cilindri e la
 ![Monoblocco dell'M96 con lo scambiatore olio montato, sul cavalletto dell'officina](/img/magazine/3c3f99a1-PHOTO-2024-01-24-18-08-04.jpg)
 :::
 
-## Manutenzione dell'IMS
+## Manutenzione preventiva dell'IMS
 
-- Olio motore della massima qualità.
-- controllare ogni 2 anni o 20.000 kms l'IMS rinforzato
-- Conoscere la qualità dell'IMS inserito e del produttore
-- Sigillare il manutenzione con data e intervento.
-- Cambiare l'olio regolarmente **ogni 12 mesi.**
+- Usare un olio motore di primissima qualità.
+- Controllare l'IMS rinforzato ogni 2 anni o ogni 20.000 km.
+- Conoscere la qualità e il produttore dell'IMS montato.
+- Far timbrare il libretto di manutenzione con la data e i lavori eseguiti.
+- Cambiare l'olio regolarmente, **ogni 12 mesi.**
 
-## Quello che IMS ho in un nuovo monoblocco alleggerito.
+## Quale IMS monta un blocco motore nuovo alleggerito?
 
-Sebbene l'unità sia dal 1998 al 2004 con la prima e la seconda generazione IMS, un nuovo motore alleggerito arriverà a noi con la soluzione IMS di terza generazione.
+Anche se l'auto è del periodo 1998-2004 e monta un IMS di prima o seconda generazione, un motore nuovo alleggerito viene fornito con la soluzione IMS di terza generazione.
 
-Se desideri [ulteriori informazioni](/contacto), Ci contatti.
+Per [saperne di più](/it/contatti), contattateci.

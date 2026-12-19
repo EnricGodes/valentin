@@ -1,5 +1,5 @@
 ---
-title: "Club dei proprietari Porsche"
+title: "Club di proprietari Porsche"
 slugSquarespace: "club-de-propietarios-porsche"
 slugFinal: "club-de-propietarios-porsche"
 slugOriginal: "club-de-propietarios-porsche"
@@ -15,55 +15,55 @@ ctas: []
 ---
 ![Porsche Owners Club Porsche](/img/magazine/57b410fa-track_days.jpg)
 
-*Partenza per Catellolí*
+*Uscita a Castellolí*
 
-Qualche anno fa abbiamo iniziato a incontrarci sporadicamente per fare le uscite del fine settimana con alcuni clienti. A poco a poco l'interesse per queste uscite è cresciuto e oggi è diventato una scusa per farlo **riunire persone con preoccupazioni comuni** attorno ad un'attività.
+Qualche anno fa abbiamo iniziato a ritrovarci ogni tanto con alcuni clienti per un'uscita nel fine settimana. A poco a poco l'interesse per queste attività è cresciuto, e oggi sono l'occasione per **riunire persone che condividono gli stessi interessi** intorno a un'attività.
 
-La partecipazione **è aperta a tutti** ed è **gratuita**, le uniche spese sono quelle derivanti dall'attività: ristorazione, noleggio del circuito, noleggio del sistema di comunicazione, ecc.
+La partecipazione **è aperta a tutti** ed è **gratuita**; sono a carico dei partecipanti solo i costi di ciascuna attività: ristoranti, noleggio del circuito, noleggio delle radio, ecc.
 
 ## Le nostre attività
 
-Ogni due mesi, se le circostanze socio-sanitarie lo consentono, organizziamo un evento, alternando uscite culturali con corsi di guida o tratti di strada. **Non sono attività agonistiche**, cerchiamo momenti di socializzazione con possessori di Porsche con cui condividiamo affinità. Siamo diventati un gruppo di amici che di tanto in tanto organizzano una fuga.
+Ogni due mesi, se la situazione sanitaria lo permette, organizziamo un evento, alternando uscite culturali, corsi di guida e tappe su strada. **Non sono attività competitive**: cerchiamo momenti di convivialità con altri proprietari di Porsche che condividono i nostri gusti. Siamo diventati un gruppo di amici che ogni tanto organizza una gita.
 
-> "Il Club è un bel modo per condividere tempo con persone che hanno gli stessi gusti, la stessa passione. C'è sempre di mezzo la gastronomia, l'altra mia passione. Mi piace molto quando facciamo le tappe dei rally storici e come prepari i roadbook"
+> «Il Club è un ottimo modo per passare del tempo con persone che hanno gli stessi gusti e la stessa passione. C'è sempre una buona tavola alla fine, l'altra mia passione. Mi piace molto quando percorriamo prove speciali di rally storici, e il modo in cui preparate i roadbook.»
 
-> —Carlo A.
+> Carlos A.
 
-### Tieni traccia dei giorni
+### Track Days
 
-Di solito affittiamo un circuito a pochi chilometri da Barcellona dove facciamo corse, dove possiamo goderci la guida sportiva dei nostri veicoli. Abbiamo visitato quasi tutte le piste della Catalogna, abbiamo addirittura guidato all'interno di un aeroporto.
+Di solito noleggiamo un circuito a pochi chilometri da Barcellona e organizziamo turni per godere delle nostre auto nella guida sportiva. Siamo stati in quasi tutti i circuiti della Catalogna e abbiamo perfino girato in un aeroporto.
 
 ### Corsi di guida
 
-Realizziamo corsi di guida sportiva, corsi di guida sicura.. momenti in cui, guidati da professionisti, acquisiamo nuove competenze di guida.
+Organizziamo corsi di guida sportiva e di guida sicura in cui, seguiti da professionisti, impariamo nuove tecniche al volante.
 
-### Resistenza
+### Endurance
 
-Il format endurance consiste in un'uscita di uno o due giorni in cui si percorrono tratti leggendari di strade pubbliche a cui abbiniamo eventi gastronomici.
+Il formato endurance è un'uscita di uno o due giorni su tratti mitici di strade aperte, accompagnata da una buona tavola.
 
 ### Attività culturali
 
-Approfittando del fatto che siamo un gruppo di persone con interessi comuni, cerchiamo di combinare attività che non si concentrino esclusivamente sulla guida: visite a cantine, degustazioni di vini, visite a collezioni private,…
+Dato che siamo un gruppo con interessi comuni, ci piace unire la guida ad altre attività: visite a cantine, degustazioni di vino, visite a collezioni private, ecc.
 
-### Fuorilegge
+### Outlaws
 
-Un format di uscita in piccolo gruppo, solitamente durante la settimana, con una certa dose di improvvisazione.
+Uscite in piccolo gruppo, di solito in settimana e con una parte di improvvisazione.
 
 ## Come iscriversi
 
-L'unico requisito essenziale è **possedere un veicolo Porsche in perfette condizioni di guida**. Le attività non sono limitate a nessun modello specifico, chiunque può partecipare: classici, giovani, contemporanei.
-Annunceremo le attività in anticipo attraverso i nostri [social network](https://www.instagram.com/valentinmotors) o attraverso [la nostra newsletter](/contacto).
+L'unico requisito è **possedere una Porsche in perfetto stato di marcia**. Le attività non sono riservate a nessun modello in particolare: classiche, youngtimer e modelli attuali sono tutti benvenuti.
+Annunciamo le attività in anticipo sui nostri [social](https://www.instagram.com/valentinmotors) e tramite [la nostra newsletter](/it/contatti).
 
-## Cronologia delle partenze
+## Storico delle uscite
 
-### 9/11 Corsa ribelle
+### 9/11 Rebel Ride
 
 Data: novembre 2019
-Ubicazione: nell'entroterra della Catalogna
+Luogo: entroterra della Catalogna
 
-Sabato 11 novembre, da Valentin Motors abbiamo voluto rendere omaggio a questa data importante per noi, come amanti della Porsche quali siamo. Una giornata davvero speciale, visto che in questa occasione il **11/9** cadeva di sabato e, ovviamente, non potevamo perdere questa occasione. Abbiamo quindi riunito altri **"911** appassionati affinché si unissero a noi per questo evento unico, il **"9/11 Rebel Ride"**.
+Sabato 11 novembre Valentin Motors ha reso omaggio a una data importante per gli appassionati di Porsche. Questa volta il **9/11** cadeva di sabato: abbiamo quindi riunito altri **appassionati di 911** per celebrare la **«9/11 Rebel Ride»**.
 
-Né più né meno di **20 magnifici** veicoli ci hanno seguito lungo le strade dell'entroterra della Catalogna, in un percorso che abbiamo diviso in 5 sezioni spettacolari: Pinos, Hostalnou, Vilaredes, Taurons e La Bassa. Ci è piaciuto guidare, ad un ritmo molto buono, su strade belle e tecniche, adatte a tutti i conducenti. Una mattinata in cui abbiamo incontrato nebbia e nuvole, ma alla fine il sole ci ha sorriso per buona parte della giornata, che abbiamo concluso con un pasto presso il rinomato ristorante **Aligué**, una delizia per i nostri palati. La conclusione perfetta di una giornata così memorabile, perché era la nostra giornata.
+**20 auto** ci hanno accompagnato sulle strade dell'entroterra catalano. Il percorso aveva cinque tappe: Pinós, Hostalnou, Vilaredes, Taurons e La Bassa. Abbiamo goduto di strade tecniche alla portata di tutti i guidatori. La mattina è iniziata tra nebbia e nuvole, ma il sole si è fatto vedere per buona parte della giornata. Abbiamo concluso con un pranzo al ristorante **Aligué**.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Fila di Porsche parcheggiate in una via durante il 9/11 Rebel Ride, con una 991 Carrera bianca in primo piano](/img/magazine/63216172-1-images-911.REBELRIDE-WhatsApp-Image-2019-11-11-at-11.44.09.jpeg)
@@ -73,12 +73,12 @@ Né più né meno di **20 magnifici** veicoli ci hanno seguito lungo le strade d
 ![I partecipanti del 9/11 Rebel Ride attendono sulla banchina prima di ripartire](/img/magazine/d9699daa-1-images-911.REBELRIDE-WhatsApp-Image-2019-11-10-at-11.22.32-3-copia.jpeg)
 :::
 
-### VI Endurance "La connessione francese"
+### VI Endurance «The French Connection»
 
 Data: settembre 2019
-Località: Rossiglione, Francia
+Luogo: Rossiglione, Francia
 
-Dopo il briefing e una buona colazione, ci siamo messi in viaggio sotto una mattinata buia e piovosa, diretti al primo controllo di riordino presso la stazione di servizio **Q8 a Matadepera**. Da lì abbiamo continuato il nostro percorso attraverso paesaggi e montagne spettacolari, fino a raggiungere il ristorante **Mitic**, dove ci siamo fermati per riposarci e ricaricare le batterie con un pasto delizioso. Nel pomeriggio ci siamo diretti verso le bellissime distese francesi di **Vallespir**, terminando nella cittadina di **Le Boulou**. Non potevamo concludere l'intensa giornata se non con una cena nello spettacolare ristorante **Solomillo**, un lusso che la nostra VI Endurance merita.
+Dopo il briefing e la colazione siamo partiti, in una mattina scura e piovosa, verso il primo punto di ritrovo, la **stazione Q8 di Matadepera**. Da lì il percorso ha attraversato paesaggi di montagna fino al ristorante **Mitic**, dove ci siamo fermati per riposare e mangiare. Nel pomeriggio abbiamo percorso le prove speciali francesi del **Vallespir** per finire a **Le Boulou**. La giornata si è chiusa con una cena al ristorante **Solomillo**.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Briefing di partenza del VI Endurance in officina, con le auto pronte sullo sfondo](/img/magazine/00e9b3c7-1-images-VI.ENDURANCE-WhatsApp-Image-2019-09-21-at-09.24.22.jpeg)
@@ -89,14 +89,14 @@ Dopo il briefing e una buona colazione, ci siamo messi in viaggio sotto una matt
 ![Una 991 Carrera bianca chiude la fila su una strada tra i pini durante il VI Endurance](/img/magazine/eb7375bf-1-images-VI.ENDURANCE-WhatsApp-Image-2019-09-24-at-10.15.50.jpeg)
 :::
 
-### Il Grand Tour Tributo di VM
+### The Grand Tour Tribute by VM
 
 Data: maggio 2019
-Ubicazione: aeroporto La Seu d'Urgell
+Luogo: aeroporto di La Seu d'Urgell
 
-Questa volta abbiamo deciso di dare una svolta ai nostri mitici percorsi stradali e di fare qualcosa di diverso in un terreno molto speciale, un **aeroporto**, in particolare quello di La Seu d'Urgell. E perché non utilizzare una pista di atterraggio per creare una "**track day"** per la nostra Porsche? E così l'abbiamo fatto. Sabato 4 maggio si è svolto il nostro "The Grand Tour Tribute", nel corso di una mattinata ricca di divertimento e aneddoti che abbiamo vissuto insieme ai nostri partecipanti, dei grandissimi corridori.
+Questa volta abbiamo voluto cambiare le nostre abitudini di percorsi su strada e fare qualcosa di diverso su un terreno particolare: un **aeroporto**, quello di La Seu d'Urgell. Perché non usare una pista di atterraggio per creare un **track day** per le nostre Porsche? È quello che abbiamo fatto. Sabato 4 maggio abbiamo organizzato il nostro «The Grand Tour Tribute», una mattina di guida e di aneddoti con i partecipanti.
 
-Una splendida giornata di sole ci ha accompagnato per tutta la giornata, iniziata puntualmente alle 10 del mattino. Dopo il consueto briefing, i 3 gruppi in cui erano divisi i partecipanti, si sono recati ciascuno nella propria area. L'aeroporto è stato diviso **in 3 circuiti spettacolari**, uno più impegnativo, con un percorso più lungo e accompagnato da una curva passata nell'acqua, l'altro si è distinto per il suo divertente slalom, e infine l'ultimo e il più diverso, dove i nostri partecipanti hanno dovuto mettere da parte la Porsche per salire su un Maggiolino che abbiamo trasformato in una a trazione posteriore, dovendo fare un esercizio per imparare a farlo. il controsterzo, dato che l'asse posteriore aveva le ruote folli, una vera sfida. Una volta terminata la mattinata, andiamo a mangiare e riposare presso lo splendido Aravell Golf & Country Club, dove concludiamo la giornata.
+Una giornata splendida e soleggiata ci ha accompagnato fin dalla partenza, puntuale, alle 10. Dopo il consueto briefing i partecipanti si sono divisi in tre gruppi, ciascuno verso la propria zona. L'aeroporto era organizzato **in tre percorsi**: uno più impegnativo e più lungo, con una curva bagnata; un altro centrato sugli slalom; e un terzo in cui i partecipanti lasciavano la loro Porsche per un Maggiolino trasformato con ruote posteriori sterzanti. Lì si esercitavano nel controsterzo, con l'asse posteriore montato su ruote pivottanti. Finita la mattina siamo andati all'Aravell Golf & Country Club per pranzare e riposare, e lì si è chiusa la giornata.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Una 911 Turbo nera accanto a un aereo leggero in pista, con le montagne innevate sullo sfondo, al Grand Tour](/img/magazine/195d1c88-1-images-THEGRANDTOUR-WhatsApp-Image-2019-05-05-at-16.36.09.jpeg)
@@ -112,12 +112,12 @@ Una splendida giornata di sole ci ha accompagnato per tutta la giornata, iniziat
 ![Una 997 Carrera nera sul tracciato di coni con la catena innevata alle spalle, al Grand Tour](/img/magazine/b7608cc8-1-images-THEGRANDTOUR-WhatsApp-Image-2019-05-04-at-21.47.24.jpeg)
 :::
 
-### V Endurance "Banda di cacciatori di velocità"
+### V Endurance «Band of Speed Hunters»
 
 Data: aprile 2019
-Ubicazione: Solsonés e Cerdanya
+Luogo: Solsonès e Cerdanya
 
-Questa volta, il nostro tour si è concentrato su una mattinata intensa, di cui abbiamo approfittato per percorrere le spettacolari strade di **Solsonés**, passando per le pendici del **Cadí**, e arrivando così a **Seu D'Urgell**, con paesaggi che ci hanno lasciato senza fiato. Dopo un viaggio intenso ma gratificante, siamo arrivati a **El Paller de Queixans**, a Puigcerdà, per gustare la sua cucina tipica e poterci riposare, senza fretta né preoccupazioni, prima di ritornare a casa.
+Questa volta il nostro giro si è concentrato su una mattina sulle strade del **Solsonès**, ai piedi del **Cadí**, fino a **La Seu d'Urgell**. Poi siamo andati a **El Paller de Queixans**, a Puigcerdà, per gustarne la cucina e riposare prima del rientro.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Veduta aerea delle Porsche del V Endurance allineate sulla strada accanto a una chiesa romanica](/img/magazine/72eece4f-WhatsApp-Image-2019-03-30-at-17.31.34-3.jpeg)
@@ -126,12 +126,12 @@ Questa volta, il nostro tour si è concentrato su una mattinata intensa, di cui 
 ![Veduta dall'alto di una quindicina di Porsche del V Endurance parcheggiate, da una 930 Turbo bianca a una 991](/img/magazine/0d26e5d3-WhatsApp-Image-2019-03-30.jpeg)
 :::
 
-### IV Endurance "Il bacio alla francese"
+### IV Endurance «The French Kiss»
 
 Data: gennaio 2019
-Localizzazione: Vallespir e Francia meridionale
+Luogo: Vallespir e sud della Francia
 
-Un sabato molto intenso ma divertente, dove ci siamo divertiti molto sulle strade di Vallespir e del sud della Francia, con tratti più tecnici ma spettacolari.
+Un sabato intenso e divertente sulle strade del Vallespir e del sud della Francia, con prove speciali tecniche e paesaggi notevoli.
 
 :::galeria{diseno="pase" porFila="4" proporcion="square"}
 ![Le Porsche del IV Endurance parcheggiate in una piana tra le montagne, con una 964 Carrera rossa in primo piano](/img/magazine/8f3ff3a5-IMG_4316.jpg)
@@ -142,12 +142,12 @@ Un sabato molto intenso ma divertente, dove ci siamo divertiti molto sulle strad
 ![Code delle Porsche del IV Endurance parcheggiate in fila sul ciglio della strada](/img/magazine/5d5c6a9d-IMG_4346.jpg)
 :::
 
-### III Tour di resistenza "The Mods".
+### III Endurance «The Mods» Tour
 
 Data: dicembre 2018
-Località: Igualada
+Luogo: Igualada
 
-Abbiamo apprezzato moltissimo la giornata, con posti completamente coperti e grande partecipazione da parte dei nostri ciclisti. Un successo di cui siamo molto orgogliosi. Il tour è stato caratterizzato da un mix di strade di tutti i tipi intorno alla zona di Igualada, con un format più concentrato, che ha richiesto un maggiore coinvolgimento da parte dei corridori.
+Tutti i posti erano occupati e la partecipazione è stata alta. Il giro combinava ogni tipo di strada intorno a Igualada, in un formato più raccolto e più impegnativo per i partecipanti.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Le Porsche del III Endurance parcheggiate a un belvedere, con una 996 Turbo dai cerchi dorati in primo piano](/img/magazine/34867ce8-WhatsApp-Image-2018-12-17-at-10.59.49.jpeg)
@@ -158,14 +158,14 @@ Abbiamo apprezzato moltissimo la giornata, con posti completamente coperti e gra
 ![Code di 964 e 993 parcheggiate su uno spiazzo sterrato durante il III Endurance](/img/magazine/d5cb71ae-WhatsApp-Image-2018-12-17-at-10.59.40-1.jpeg)
 :::
 
-### II Tour di resistenza “Le Tech”
+### II Endurance Tour «Le Tech»
 
 Data: ottobre 2018
 Luogo: Rossiglione, Francia
 
-Diviso in due parti e **8 tappe** che coprono sezioni famose di collegamenti ben noti e con viste incredibili di questa bellissima zona del **Rossiglione**. Il format mattutino è più semplice con strade conosciute e spettacolari, mentre il settore pomeridiano è più tecnico e complesso, accompagnato da una parte finale con poca luce e **4 tappe molto tecniche**.
+Il percorso era diviso in due parti e **8 prove speciali** su note strade di collegamento, con belle viste su questa parte del **Rossiglione**. La parte del mattino era più facile, su strade conosciute; quella del pomeriggio più tecnica e impegnativa, con poca luce alla fine e **4 prove speciali più difficili**.
 
-Cerchiamo una giornata con “**un punto di durezza**”, adatta a tutti i livelli e con la garanzia di sicurezza delle nostre uscite guidate con road-book, sempre seguendo le basilari regole di sicurezza.
+Abbiamo pensato una giornata con **un pizzico di difficoltà**, adatta a tutti i livelli e guidata da roadbook, sempre nel rispetto delle regole di sicurezza di base.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Le Porsche del II Endurance parcheggiate lungo una cinta muraria, davanti una 991 GT3 RS argento](/img/magazine/d538038e-WhatsApp-Image-2018-10-29-at-10.34.11.jpeg)
@@ -178,16 +178,16 @@ Cerchiamo una giornata con “**un punto di durezza**”, adatta a tutti i livel
 ![Panoramica delle Porsche del II Endurance ferme su un'altura del percorso](/img/magazine/fd817d7a-Panoramica.jpeg)
 :::
 
-### I Tour di resistenza
+### I Endurance Tour
 
 Data: settembre 2018
 Luogo: Rossiglione, Francia
 
-Limitato a 10 veicoli e focalizzato sul *pilota sportivo* che vuole immergersi in un tour selezionato di due giorni entrando in Francia e visitando le sezioni più famose della regione francese di Vallespir.
+Limitato a 10 auto, l'evento si rivolgeva al *guidatore sportivo* che voleva immergersi in un giro di due giorni attraverso la Francia e le prove speciali più note del Vallespir.
 
-Le sezioni selezionate erano leggendarie nei test di motorsport nella zona. Sia per la sua bellezza e posizione, sia per la tecnicità nella sezione “Corsavy” o “Sant Marçal”.
+Le prove speciali scelte sono mitiche nel motorsport della zona, tanto per la loro bellezza e posizione quanto per la difficoltà tecnica, in particolare «Corsavy» e «Saint-Marsal».
 
-Il programma prevedeva la partenza di venerdì da Barcellona e si concludeva sabato alle 12:00h a Le Boulou. Percorso guidato con controlli di passaggio per controllare il tour.
+Il programma iniziava con la partenza da Barcellona il venerdì e terminava il sabato alle 12 a Le Boulou. Il percorso era guidato, con controlli di passaggio per seguire il giro.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Strada tortuosa vista dall'abitacolo di una Porsche, al I Endurance Tour](/img/magazine/38de7a2d-1-images-noticias-TIPS911-1consejos-viajar-porsche-911-paisaje-ruta-964.jpg)
@@ -198,13 +198,13 @@ Il programma prevedeva la partenza di venerdì da Barcellona e si concludeva sab
 Data: aprile 2018
 Luogo: La Rioja
 
-Un fine settimana emozionante e ricco di sorprese. Boutique hotel, paesaggi, strade perdute, cultura del vino, cucina locale e, soprattutto, ottimi compagni di viaggio..
+Un fine settimana di hotel di charme, paesaggi, strade secondarie, cultura del vino, cucina locale e buoni compagni di viaggio.
 
-Questa volta con destinazione **Rioja Alta**, accolti dai nostri clienti e amici **Iván** e **Fernando**. Ci hanno guidato attraverso la loro terra e abbiamo apprezzato moltissimo tutte le attività che abbiamo svolto.
+Questa volta la meta era la **Rioja Alta**, dove i nostri clienti e amici **Iván** e **Fernando** ci hanno accolto. Ci hanno fatto scoprire la loro terra e ci hanno accompagnato in ogni attività.
 
-Strade che Le permettono di godersi lo splendore del verde che si fonde perfettamente con i diversi **modelli di 911**. Conosce Haro (il quartiere della stazione), Briones (la città più bella della Spagna) e San Millán de la Cogolla.
+Le strade attraversavano paesaggi verdi che contrastavano con i diversi **modelli di 911**. Abbiamo visitato anche Haro e il suo Barrio de la Estación, Briones e San Millán de la Cogolla.
 
-Dopo questo viaggio possiamo assicurarvi che ci sono diversi appuntamenti irrinunciabili: Las Bodegas Rioja Alta, Restaurante 4 Arcos, Museo Vivanco e i Monasteri di Yuso e Suso. *Tra vini e costolette* scopriamo la nascita del castigliano, ovvero il santo patrono della Spagna: San Millán.
+Dopo questo viaggio possiamo consigliare alcune visite imperdibili: Bodegas Rioja Alta, il ristorante 4 Arcos, il museo Vivanco e i monasteri di Yuso e di Suso. *Tra vini e costolette d'agnello* abbiamo scoperto la culla della lingua spagnola e la figura di san Millán, patrono della Spagna.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Le Porsche dell'evento della Rioja Alta parcheggiate in una via con la chiesa sullo sfondo](/img/magazine/25c1bfa5-4-evento-taller-porsche-barcelona.jpeg)
@@ -212,22 +212,22 @@ Dopo questo viaggio possiamo assicurarvi che ci sono diversi appuntamenti irrinu
 ![Via affollata durante l'evento della Rioja Alta, con le Porsche in fila](/img/magazine/bb274302-3-evento-taller-porsche-barcelona.jpeg)
 :::
 
-### Giro invernale 2017: collezione Porsche
+### Winter Ride 2017: collezione Porsche
 
 Data: ottobre 2017
 Luogo: Pamplona
 
-Abbiamo apprezzato così tanto l'ultimo fine settimana di marzo che non abbiamo potuto fare a meno di tornare. In questa occasione, campo base a Pamplona, più precisamente presso l'Hotel Muga de Beloso. Ci hanno trattato meravigliosamente. Camere di charme, parcheggio privato e spa, ideali per rilassarsi dopo 500kms tour da Barcellona.
+L'ultimo fine settimana di marzo ci era piaciuto tanto che abbiamo deciso di tornarci. Questa volta abbiamo posto il nostro campo base a Pamplona, all'hotel Muga de Beloso, con camere piene di fascino, parcheggio privato e una spa per rilassarsi dopo 500 km da Barcellona.
 
-Tutti quei clienti che non hanno avuto l'opportunità di scappare con noi a marzo, in questa seconda occasione, non ci hanno pensato un solo istante. Ci piacciono gli eventi con un formato weekend. Nello stile più Porsche. Siamo più di un'officina specializzata in Porsche a Barcellona. Ci piace avere delle scuse per uscire in cerca di avventure. Abbiamo potuto verificare che itinerari e gastronomia sono la formula ottimale per scoprire nuove zone. Strade dalla spiccata personalità e natura nella sua forma più pura.
+I clienti che non avevano potuto accompagnarci a marzo questa volta non hanno esitato. Ci piacciono gli eventi di un fine settimana e cerchiamo ogni occasione per andare in esplorazione. Ancora una volta abbiamo visto che percorsi e buona tavola sono la formula giusta per scoprire nuove zone, strade di carattere e una natura intatta.
 
-Approfittando dell'occasione per incontrare nuovamente clienti di Logroño, Pamplona e Bilbao. Senza dubbio sono stati il nostro braccio destro. Leader che ci hanno fatto esplorare aree che Google Maps non conosce.
+Ne abbiamo approfittato per ritrovare clienti di Logroño, Pamplona e Bilbao. Sono stati le nostre guide e ci hanno aiutato a scoprire posti che Google Maps non conosce.
 
-Seguendo il suo consiglio siamo andati al Museo delle Streghe di Zugarramurdi. Circondati dalle storie e dalle leggende emerse attorno al processo inquisitorio del 1610 abbiamo effettuato la visita culturale con una guida.
+Su loro consiglio siamo andati al museo delle Streghe di Zugarramurdi e, circondati dalle storie e leggende nate dal processo dell'Inquisizione del 1610, abbiamo seguito una visita culturale guidata.
 
-Abbiamo anche visitato le cantine Otazu. Una cattedrale del vino che integra le tecnologie enologiche più avanzate. Una bella esperienza, visto che la visita non riguardava solo il vino in sé, ma anche tutte le opere d'arte che si trovano lungo il percorso.
+Abbiamo visitato anche le Bodegas Otazu, una cattedrale del vino che riunisce le tecniche di vinificazione più avanzate. La visita non riguardava solo il vino, ma anche le opere d'arte esposte lungo tutto il percorso.
 
-Scoprire Roncisvalle, la Sierra de Irati e lasciarsi trasportare dalle leggende della Valle del Baztan è un sogno diventato realtà. In sintesi; Compagnia e strade spettacolari, insieme ad una cucina squisita, hanno reso questo fine settimana unico.
+Attraversare Roncisvalle, la foresta di Irati e la valle del Baztan è stato uno dei momenti migliori. Nel complesso, la compagnia, le strade e la tavola ne hanno fatto un fine settimana indimenticabile.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Le Porsche del Winter Ride 2017 allineate sul prato davanti a un casale](/img/magazine/f707ed0b-IMG_0197.jpg)
@@ -239,23 +239,23 @@ Scoprire Roncisvalle, la Sierra de Irati e lasciarsi trasportare dalle leggende 
 ### Trackday Sensations: circuito di Castellolí
 
 Data: giugno 2017
-Ubicazione: Parcmotor Veloce Castellolí
+Luogo: Fast Parcmotor Castellolí
 
-Sabato scorso 17 giugno Valentin Motors ha organizzato un **Trackday Sensations** in cui i clienti dell'**officina specializzata Porsche a Barcellona** hanno potuto usufruire delle strutture del [**Fast Campus Parcmotor**](http://www.fastparcmotor.com/). Seguendo le istruzioni del team David Bosch, hanno eseguito le manovre in completa sicurezza, conoscendo le reazioni del veicolo e correggendo azioni errate al volante.
+Sabato 17 giugno Valentin Motors ha organizzato un **Trackday Sensations** in cui i clienti della nostra **officina specializzata Porsche a Barcellona** hanno potuto usare le strutture di [**Fast Parcmotor**](http://www.fastparcmotor.com/). Seguendo le indicazioni del team di David Bosch, hanno eseguito manovre in sicurezza, imparato come reagiscono le loro auto e corretto i propri errori al volante.
 
-Nel dare il benvenuto ai partecipanti sono stati presentati i *partner*. Personale sfollato da [**Michelin**](http://www.michelin.es/neumaticos/neumaticos-turismos?gclid=CjwKCAjwsqjKBRBtEiwAkWyN34Yje8y2clbwTmjbRvXYijK_CZ_91meSRRPMZECfLqvR0Nl00fq-GBoCOx0QAvD_BwE&gclsrc=aw.ds#type=type_2?xtor=SEC-3030-GOO-[[*Adgroup*]]--S-[%2Bmichelin]&xts=461138)ha spiegato la gamma sportiva. Far conoscere le diverse possibilità di assemblaggio dei veicoli del marchio.
+I *partner* sono stati presentati durante l'accoglienza dei partecipanti. Il team di [**Michelin**](http://www.michelin.es/neumaticos/neumaticos-turismos?gclid=CjwKCAjwsqjKBRBtEiwAkWyN34Yje8y2clbwTmjbRvXYijK_CZ_91meSRRPMZECfLqvR0Nl00fq-GBoCOx0QAvD_BwE&gclsrc=aw.ds#type=type_2?xtor=SEC-3030-GOO-[[*Adgroup*]]--S-[%2Bmichelin]&xts=461138) ha presentato la sua gamma di pneumatici sportivi e le opzioni di montaggio per le auto della casa.
 
-Successivamente, una ricognizione a piedi del tracciato guidata dal pilota professionista David Bosch dei diversi tracciati e asfalti. Una volta formati i tre gruppi identificati dal colore, blu, rosso e giallo, erano pronti e desiderosi di scendere in pista.
+Il pilota professionista David Bosch ha poi accompagnato i partecipanti alla scoperta dei diversi tracciati e fondi. Formati i tre gruppi, blu, rosso e giallo, i partecipanti erano pronti a scendere in pista.
 
-I partecipanti hanno avuto l'opportunità di testare gli pneumatici Pilot Sport Cup 2 sui cerchi 17 e 18 e Pilot Sport 2 sui cerchi 18 con marcatura Porsche (N). I tre giochi forniti da Michelin. Il loro cambio è stato effettuato ai box. Due tende fornite da [**KW**](http://www.iccpremiumstyling.com/kw_suspensions/index.html) dove tre meccanici di Valentin Motors hanno effettuato modifiche e controlli di pressione.
+I partecipanti hanno potuto provare pneumatici Pilot Sport Cup 2 da 17 e 18 pollici e Pilot Sport 2 da 18 pollici con marcatura Porsche (N). Michelin ha fornito i tre treni, cambiati ai box. Due tende fornite da [**KW**](http://www.iccpremiumstyling.com/kw_suspensions/index.html) ospitavano tre meccanici di Valentin Motors, incaricati dei cambi gomme e dei controlli delle pressioni.
 
-Inoltre due veicoli con i sospensioni KW V1 e V3 affinché i clienti possano testarli in pista e poter toccare con mano il comportamento di queste sospensioni.
+Erano disponibili anche due auto con i kit di sospensioni KW V1 e V3, perché i clienti potessero provarle in pista e sentirne direttamente il comportamento.
 
-Ancora una volta [**Mobil1**](https://mobiloil.com/en) era presente. In questa occasione, è essenziale realizzare livelli per quei veicoli che non hanno potuto passare attraverso l'officina prima di entrare nel circuito. Non dovrebbe trascurare il controllo dei livelli e delle pressioni per entrare in pista.
+Ancora una volta era presente [**Mobil1**](https://mobiloil.com/en), questa volta indispensabile per controllare i livelli delle auto che non erano passate in officina prima dell'evento. Livelli e pressioni non vanno mai trascurati prima di scendere in pista.
 
-Valentin Motors ha presentato per la prima volta l'ultimo **lavoro di ricostruzione su una Porsche** classica effettuato dal team. Montaggio sospensioni KW e sostituzione giunti sferici anteriori e posteriori. Ricostruzione completa del motore e sostituzione del set di scarico. Per quanto riguarda la vernice, i paraurti anteriore e posteriore, i cerchi *fuchs* in nero opaco e lucido. Etichettatura e vinile per soddisfare il cliente.
+Valentin Motors ha presentato l'ultimo lavoro del team nella **ricostruzione di Porsche classiche**: sospensioni KW, nuovi snodi anteriori e posteriori, revisione completa del motore e nuovo impianto di scarico. Quanto alla verniciatura, i paraurti anteriore e posteriore e i cerchi *Fuchs* sono stati rifiniti in nero opaco e lucido. Scritte e wrapping secondo i gusti del cliente.
 
-L'unità Porsche 3.2 dell'anno 72 è stata guidata da David e Jordi per confermare l'eccellente lavoro del team tecnico di Valentin Motors. Approfittando dell'occasione, è stato realizzato un servizio che presto apparirà in una delle edizioni dell'unica rivista spagnola specializzata in Porsche, [**9ONCE Plus.**](http://9onceplus.com/)
+David e Jordi hanno guidato la Porsche 3.2 del 1972 per verificare il lavoro del team tecnico di Valentin Motors. Per l'occasione è stato preparato un servizio che uscirà presto sulla rivista Porsche in spagnolo [**9ONCE Plus**](http://9onceplus.com/).
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Una 911 Targa argento con fascia arancione in pista a Castellolí](/img/magazine/5315f5e4-_EDC5602.jpg)
@@ -265,18 +265,18 @@ L'unità Porsche 3.2 dell'anno 72 è stata guidata da David e Jordi per conferma
 ![Una Porsche 968 gialla in piena curva sul circuito di Castellolí](/img/magazine/3aa18d1d-_EDC5580.jpg)
 :::
 
-### Giro estivo 2017: al livello successivo
+### Summer Ride 2017: Next Level
 
 Data: giugno 2017
-Luogo: Parcmotor Veloce di Castellolí
+Luogo: Fast Parcmotor Castellolí
 
-Passiamo al livello successivo. **Sabato 17 giugno** abbiamo preparato insieme al team **David Bosch** del [**Fast Parcmotor de Castellolí**](http://www.fastparcmotor.com/) un corso avanzato per **imparare a controllare il veicolo** in situazioni di rischio più complesse. Come effettuare una guida preventiva per evitare la perdita di controllo del veicolo e anticipare i rischi della guida.
+Siamo passati al livello successivo. **Sabato 17 giugno**, con il team di **David Bosch** al [**Fast Parcmotor Castellolí**](http://www.fastparcmotor.com/), abbiamo messo in piedi un corso avanzato per **imparare a dominare l'auto** in situazioni di rischio più complesse. L'obiettivo era esercitarsi nella guida difensiva per evitare la perdita di controllo e anticipare i rischi.
 
-È stata un'occasione ideale per tutti quei piloti che mirano ad aumentare la propria sicurezza di guida e conoscere il comportamento della propria unità. La partecipazione di piloti con unità diverse ci dà la possibilità di osservare le reazioni molto diverse che hanno i veicoli del marchio Porsche. È incredibile come 964 contro 997 disegni una curva nel circuito scolastico.
+Era l'occasione, per i partecipanti che volevano guadagnare sicurezza al volante, di capire il comportamento della propria auto. La presenza di modelli diversi ha permesso di vedere quanto le Porsche reagiscano in modo differente, e di confrontare come una 964 e una 997 affrontano una curva sul circuito di addestramento.
 
-A volte sulla strada ci troviamo in situazioni ad alto rischio e, ignorando il comportamento del veicolo, vengono messe in atto azioni errate. In pista e con i **consigli personalizzati** degli istruttori, le manovre potranno essere eseguite in tutta sicurezza. Poiché la pista è attrezzata per questo.
+Su strada capitano a volte situazioni ad alto rischio, e non conoscere il comportamento della propria auto può portare a reazioni sbagliate. In pista, con un **affiancamento personalizzato** degli istruttori, le manovre si possono provare in tutta sicurezza, perché la struttura è pensata per questo.
 
-I ciclisti riceveranno istruzioni e correzioni dagli istruttori tramite walkie-talkie.
+I piloti ricevono le indicazioni e le correzioni degli istruttori via walkie-talkie.
 
 :::galeria{diseno="pase" porFila="3" proporcion="standard"}
 ![Le Porsche del Summer Ride 2017 parcheggiate a bordo pista, tra i pini](/img/magazine/247b59fc-DSC_9196.jpg)

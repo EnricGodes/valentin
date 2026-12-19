@@ -1,12 +1,12 @@
 ---
-title: "Riabilitazione completa del motore 964 M64"
+title: "Revisione completa del motore M64 di una 964"
 slugSquarespace: "restauracion-motor-964-m64"
 slugFinal: "restauracion-motor-964-m64"
 slugOriginal: "restauracion-motor-964-m64"
 date: 2022-10-10T12:44:29.816000Z
 lang: it
 categories: ["restauraciones"]
-excerpt: "Revisione motore 964 tipo M64"
+excerpt: "Revisione del motore M64 di una 964"
 metaDescripcion: "Revisione completa di un motore M64: il boxer da 3.600 cc con doppia accensione montato da Porsche su tutta la generazione 964."
 author: "Enric Godes"
 squarespaceId: "634412c7d64dc3321938d332"
@@ -15,29 +15,29 @@ ctas: []
 ---
 ![Aspetto finale del motore 964.2](/img/magazine/18437657-mot-1.jpg)
 
-*Aspetto finale del motore 964.2*
+*Il motore della 964.2 finito*
 
 ## M64
 
-In tutta la generazione 964, la Porsche ha utilizzato il 3.600 cc che ha fornito così tanta affidabilità e soddisfazione ai suoi proprietari.
+Per tutta la generazione 964 Porsche ha usato il motore da 3.600 cc, che ha dato ai suoi proprietari affidabilità e soddisfazioni.
 
-Motore a 6 cilindri con disposizione boxer con 2 valvole per cilindro e doppia accensione.
+Un sei cilindri boxer con due valvole per cilindro e doppia accensione.
 
-Il blocco Mezger è lo standard di design e affidabilità sia utilizzato su strada che in competizione.
+Il basamento Mezger è un riferimento di progettazione e affidabilità, su strada come in gara.
 
 ## 964.2
 
-Alcune modifiche interne ed esterne hanno subito la generazione del motore 964.
+Il motore della generazione 964 ha ricevuto alcune modifiche interne ed esterne.
 
-La prima fase dello smontaggio è sempre importante per verificare lo stato di tutti i componenti e poter diagnosticare eventuali problemi nascosti.
+La prima fase, lo smontaggio, è sempre importante per verificare lo stato di ogni componente e individuare eventuali problemi nascosti.
 
-## Riabilitazione del motore
+## Revisione del motore
 
-È bene distinguere due diversi concetti:
+Bisogna distinguere due concetti:
 
--Revisione motore è quando effettuiamo lo smontaggio completo di tutti i componenti del motore, vite per vite e pezzo per pezzo per la successiva misurazione, pulizia, pesatura e montaggio per ottenere un motore con la massima compressione e km 0.
+- Revisione del motore: smontiamo ogni componente, vite per vite e pezzo per pezzo, per misurarlo, pulirlo e pesarlo. Poi il motore viene rimontato per ritrovare la massima compressione, come nuovo.
 
--Tagliando maggiore: qui a Valentin Motors chiamiamo tagliando maggiore il processo di intervento di disaccoppiamento del motore e del cambio e il protocollo di revisione dei sistemi completi ma senza smontare il motore completo.
+- Tagliando maggiore: in Valentin Motors chiamiamo così lo stacco del gruppo motore e cambio, seguito da un protocollo di controllo completo di ogni sistema, senza smontare del tutto il motore.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Revisione completa di un motore 964 M64, 2](/img/magazine/29529723-mot-2.jpg)

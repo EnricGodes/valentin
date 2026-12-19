@@ -1,13 +1,13 @@
 ---
-title: "Backdating base 964"
+title: "Backdating su base 964"
 slugSquarespace: "porscheroturasmotorm96valentin-9pb35"
 slugFinal: "backdating-base-964"
 slugOriginal: "porscheroturasmotorm96valentin-9pb35"
 date: 2024-03-20T19:47:41.988000Z
 lang: it
 categories: ["articulos"]
-excerpt: "Progetti BACKDATING"
-metaDescripcion: "Perché la 964 è una base ideale per il backdating: le linee della 911 dal 1965 al 1973 su un'auto adatta all'uso quotidiano. Progetto forest green."
+excerpt: "Progetti di backdating"
+metaDescripcion: "Perché la 964 è una base ideale per il backdating: le linee della 911 dal 1965 al 1973 su un'auto adatta all'uso quotidiano. Progetto in Forest Green."
 author: "Jordi Edo"
 squarespaceId: "65fb0b73ebc0ef381269b440"
 originalUrl: "https://www.valentinmotors.es/magazine/porscheroturasmotorm96valentin-9pb35"
@@ -17,25 +17,25 @@ ctas:
 ---
 ![backdating in verde bosco](/img/magazine/f3414aff-IMG_1221.jpg)
 
-*backdating in verde bosco*
+*Un backdating in Forest Green*
 
-Il cantante ha cambiato le regole del gioco
+Singer ha cambiato le regole del gioco.
 
-Una backdating consiste nell'unire la linea pura del 911 tra 1965 e 1973 con un 911 più portatile, un 964.
+Un backdating unisce le linee pure della 911 dal 1965 al 1973 a una 911 più facile da guidare: la 964.
 
-## Perché la base 964?
+## Perché una base 964?
 
-Il 964 è la piattaforma perfetta perché combina le linee classiche del 911 con caratteristiche e attrezzature più moderne.
+La 964 è la piattaforma ideale, perché riunisce le linee classiche della 911 con prestazioni e dotazioni più moderne.
 
-## Motore?
+## E il motore?
 
-Abbiamo diverse opzioni per quanto riguarda l'originale 3.6 da 250 hp, elevandolo a 3.8 da 300 hp o collegando al 3.6 un volumetrico compressore volumetrico che sviluppa 350 hp.
+Per il 3.6 originale da 250 CV ci sono diverse opzioni: portarlo a 3.8 e 300 CV, oppure aggiungere un compressore al 3.6 per arrivare a 350 CV.
 
-## Progettazione completa a cura del cliente.
+## Progettata interamente dal cliente
 
-Durante tutto questo processo guidiamo il cliente nella scelta degli interni, della moquette, della tappezzeria, della pelle e, soprattutto, del colore esterno personalizzato.
+Durante tutto il processo accompagniamo il cliente nella scelta degli interni, della moquette, della tappezzeria, delle pelli e, soprattutto, di un colore esterno su misura.
 
-Adattiamo le ruote che Le piacciono e che più si adattano insieme al design dei pannelli delle porte, dei sedili e delle parti del cruscotto.
+Montiamo i cerchi più adatti all'auto e disegniamo pannelli porta, sedili e alcune parti della plancia.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![La 911 backdating su base 964, in verde inglese, tre quarti anteriore](/img/magazine/7c7a3934-IMG_1221.jpg)
@@ -45,4 +45,4 @@ Adattiamo le ruote che Le piacciono e che più si adattano insieme al design dei
 ![La 911 backdating verde di profilo posteriore, con la linea di tetto serie F](/img/magazine/bf166a44-IMG_1226.jpg)
 :::
 
-Se desideri [ulteriori informazioni](/contacto), Ci contatti per un progetto simile, La aiuteremo.
+Per [saperne di più](/it/contatti) su un progetto simile, contattateci.

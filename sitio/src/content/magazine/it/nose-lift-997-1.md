@@ -1,12 +1,12 @@
 ---
-title: "Nose lift per 997.1, sollevamento dell’asse anteriore"
+title: "Nose lift per 997.1, sollevamento dell'avantreno"
 slugSquarespace: "porsche9971noselift-f3whn-trwdw"
 slugFinal: "nose-lift-997-1"
 slugOriginal: "porsche9971noselift-f3whn-trwdw"
 date: 2023-12-11T18:12:47.621000Z
 lang: it
 categories: ["articulos"]
-excerpt: "Sistema anteriore con sollevamento del naso"
+excerpt: "Sistema di sollevamento dell'avantreno"
 metaDescripcion: "Sistema di sollevamento dell'avantreno per 997.1: si attiva in due secondi per evitare che paraurti e front lip tocchino a terra. Vantaggi e installazione."
 metaTitulo: "Nose lift per Porsche 997.1: sollevamento dell'avantreno"
 author: "Jordi Edo"
@@ -18,23 +18,23 @@ ctas:
 ---
 ![sistema di sollevamento elettrico dell'asse anteriore](/img/magazine/5366029a-IMG_9767.jpg)
 
-*sistema di sollevamento elettrico dell'asse anteriore*
+*Sistema elettrico di sollevamento dell'avantreno*
 
-Per veicoli con sospensioni coilover o molle basse
+Per le auto con assetto a ghiera o molle ribassate.
 
-Se vogliamo preservare i bordi anteriori o semplicemente non danneggiare le parti inferiori del paraurti anteriore, questo sistema tramite un pulsante interno solleva l'asse anteriore in 2 secondi.
+Per non danneggiare lo spoiler anteriore né la parte bassa del paraurti, questo sistema solleva l'avantreno in 2 secondi premendo un pulsante nell'abitacolo.
 
-## Cosa otteniamo?
+## Che cosa si ottiene?
 
-Soprattutto, tranquillità se siamo tra coloro che soffrono costantemente di danni alla nostra Porsche poiché abbiamo aumentato l'altezza da terra di 100 mm.
+Soprattutto tranquillità per chi teme di rovinare la propria Porsche, perché aggiunge 100 mm di altezza da terra.
 
-## Perché farlo?
+## Perché montarlo?
 
-Nella variante s991 e 992 il produttore lo offre come optional di fabbrica e soprattutto, altamente raccomandato nella GT, S
+Sulle 991 e 992 Porsche lo offre come optional di fabbrica, ed è particolarmente consigliato sui modelli GT.
 
-## Influisce sul valore dell'unità?
+## Cambia il valore dell'auto?
 
-Siamo convinti che si tratti di un upgrade che non pregiudica l'originalità ma incide sul comfort del sistema.
+Siamo convinti che sia un miglioramento che non compromette l'originalità e rende l'auto più facile da vivere.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Ammortizzatori regolabili KW nella loro cassa, per il nose lift della 997.1](/img/magazine/a9e48a52-099977DF-48D2-4AAB-9D23-F30138669EED.JPG)

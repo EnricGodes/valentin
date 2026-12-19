@@ -1,33 +1,33 @@
 ---
-title: "9 undici fari per 964"
+title: "Fanali 9 eleven per la 964"
 slugSquarespace: "porscheclassicseries2023-z4gbf"
 slugFinal: "9-eleven-headlights-964"
 slugOriginal: "porscheclassicseries2023-z4gbf"
 date: 2023-05-10T07:07:15.135000Z
 lang: it
 categories: ["eventos"]
-excerpt: "9 undici fari"
+excerpt: "Fanali 9 eleven"
 metaDescripcion: "Fari anteriori e posteriori 9 eleven per 911 serie G e 964: illuminazione aggiornata nel rispetto delle linee originali. Montaggio da Valentín Motors."
 author: "Jordi Edo"
 squarespaceId: "645b3f4038fec05748ef15b6"
 originalUrl: "https://www.valentinmotors.es/magazine/porscheclassicseries2023-z4gbf"
 ctas: []
 ---
-## Disponibile nella serie G e nella gamma 964
+## Disponibili per la serie G e la 964
 
-### Bellezza, efficienza e aggiornamento.
+### Estetica, prestazioni e aggiornamento
 
-9 Eleven ha presentato la sua gamma di fanali posteriori per l'intera serie G e 964.
+9 eleven ha presentato la sua gamma di fanali posteriori per tutta la serie G e la 964.
 
-Il risultato in termini di qualità del prodotto e aspetto è spettacolare.
+Il prodotto offre un buon livello di qualità e un aspetto più attuale.
 
 ![Fanale posteriore a LED acceso su una 964 bianca, con la fascia PORSCHE illuminata](/img/magazine/31da80de-6d1eca3b-32a4-4a41-adff-b30c183d1cf0.jpg)
 
-### Installazione e montaggio
+### Montaggio
 
-Presso Valentin Motors abbiamo kit di installazione e prodotti.
+In Valentin Motors abbiamo il prodotto e i kit di montaggio a magazzino.
 
-## Cambio di look per 964
+## Un nuovo look per la 964
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Dettaglio del fanale a LED della 964 bianca visto da dietro, con parafango e paraurti](/img/magazine/fb8eae21-6d1eca3b-32a4-4a41-adff-b30c183d1cf0.jpg)

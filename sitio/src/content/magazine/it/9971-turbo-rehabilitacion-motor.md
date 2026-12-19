@@ -1,12 +1,12 @@
 ---
-title: "997.1 turbo (Riparazione del motore per guasto)"
+title: "997.1 Turbo: revisione del motore dopo un guasto"
 slugSquarespace: "porsche9971turbo"
 slugFinal: "9971-turbo-rehabilitacion-motor"
 slugOriginal: "porsche9971turbo"
 date: 2024-10-22T12:34:45.654000Z
 lang: it
 categories: ["articulos"]
-excerpt: "Riparazione del motore 997.1 turbo"
+excerpt: "Riparazione del motore di una 997.1 Turbo"
 metaDescripcion: "Revisione completa del motore di una 997.1 Turbo con rumore interno: diagnosi, smontaggio e ricostruzione nella nostra sala motori."
 author: "Jordi Edo"
 squarespaceId: "671772daf31416031694012b"
@@ -17,15 +17,15 @@ ctas:
 ---
 ![Il motore della 997.1 Turbo imballato su un pallet, dentro il furgone](/img/magazine/d42ebe6b-IMG-20240702-WA0005.jpeg)
 
-Processo completo di revisione motore di 997.1 turbo
+La revisione completa del motore di una 997.1 Turbo.
 
-## Principali ragioni?
+## Quali erano le cause?
 
-Rumore interno del motore
+Un rumore interno al motore.
 
-## Test?
+## Quali controlli si eseguono?
 
-Compressione del cilindro del motore e dell'endoscopio.
+Una prova di compressione e un'endoscopia dei cilindri.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Motore della 997.1 Turbo appena scaricato, con la scatola filtro sopra](/img/magazine/8ca378e5-20240315_143644.jpg)

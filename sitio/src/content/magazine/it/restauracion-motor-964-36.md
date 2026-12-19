@@ -1,12 +1,12 @@
 ---
-title: "Riabilitazione completa del motore 964 (M6401 3.6)"
+title: "Revisione completa del motore di una 964 (M64/01 3.6)"
 slugSquarespace: "restauracion-motor-964-36"
 slugFinal: "restauracion-motor-964-36"
 slugOriginal: "restauracion-motor-964-36"
 date: 2022-05-09T16:56:46.117000Z
 lang: it
 categories: ["restauraciones"]
-excerpt: "La cosa fastidiosa di stare con la 964 al minimo e osservare il fumo bianco che esce dal passaruota posteriore con il suo specifico odore di olio.."
+excerpt: "Il fastidio di stare al minimo con la 964 e vedere uscire fumo bianco dal passaruota posteriore, con il suo inconfondibile odore d'olio."
 author: "Enric Godes"
 squarespaceId: "62794409e5ff7861bb8fefde"
 originalUrl: "https://www.valentinmotors.es/magazine/restauracion-motor-964-36"
@@ -14,43 +14,43 @@ ctas: []
 ---
 ![Aspetto finale del motore già allegato](/img/magazine/0aad4e31-foto-14.jpg)
 
-*Aspetto finale del motore già allegato*
+*Il motore finito e installato*
 
-## M6401
+## M64/01
 
-In tutta la generazione 964, la Porsche ha utilizzato il 3.600 cc che ha fornito così tanta affidabilità e soddisfazione ai suoi proprietari.
+Per tutta la generazione 964 Porsche ha usato il motore da 3.600 cc, che ha dato ai suoi proprietari affidabilità e soddisfazioni.
 
-Motore a 6 cilindri con disposizione boxer con 2 valvole per cilindro e doppia accensione.
+Un sei cilindri boxer con due valvole per cilindro e doppia accensione.
 
-Il blocco Mezger è lo standard di design e affidabilità sia utilizzato su strada che in competizione.
+Il basamento Mezger è un riferimento di progettazione e affidabilità, su strada come in gara.
 
 ## Lo stato iniziale
 
-Qui abbiamo un esempio comune di massicce perdite di olio dal monoblocco che ci costringe ad aprire l'intero motore.
+Un caso tipico di forti perdite d'olio dal blocco motore, che obbligano ad aprirlo completamente.
 
 ![Al volante di una Porsche in autostrada, nel tardo pomeriggio](/img/magazine/49e62d8d-IMG_5792.JPG)
 
-### L'opinione di Jordi
+### Il parere di Jordi
 
-Se il nostro 964 perde già olio dal blocco, non abbiamo altra scelta che completare la riabilitazione.
+Se la nostra 964 perde già olio dal blocco, serve una revisione completa.
 
-Ciò richiede lo smontaggio completo del motore e la sostituzione delle parti interne soggette ad usura come fasce elastiche, cuscinetti di biella, cuscinetti di banco, semicuscinetti della pompa, catene e un set completo di guarnizioni superiori e inferiori.
+Significa smontare completamente il motore e sostituire le parti soggette a usura interne: fasce elastiche, bronzine di biella e di banco, bronzine della pompa dell'olio, catene e il kit completo di guarnizioni della parte alta e bassa del motore.
 
-Si consiglia di sostituire i prigionieri del blocco 24 con quelli “dilavar” per evitare la rottura inaspettata di uno di essi.
+Consigliamo di sostituire i 24 prigionieri dei cilindri con prigionieri Dilavar, perché nessuno si rompa all'improvviso.
 
-Le bombole Nicasil ci danno una vita quasi illimitata.
+I cilindri in Nikasil hanno una durata molto lunga.
 
-Nel nostro caso è fondamentale il processo di pulizia, decarbonizzazione, verifica e pesatura dei pezzi.
+Per noi pulire, decarbonizzare, controllare e pesare i pezzi è essenziale.
 
-La prima fase dello smontaggio è sempre importante per verificare lo stato di tutti i componenti e poter diagnosticare eventuali problemi nascosti.
+La prima fase, lo smontaggio, è sempre importante per verificare lo stato di ogni componente e individuare eventuali problemi nascosti.
 
-## Riabilitazione del motore
+## Revisione del motore
 
-È bene distinguere due diversi concetti:
+Bisogna distinguere due concetti:
 
--Revisione motore è quando effettuiamo lo smontaggio completo di tutti i componenti del motore, vite per vite e pezzo per pezzo per la successiva misurazione, pulizia, pesatura e montaggio per ottenere un motore con la massima compressione e km 0.
+- Revisione del motore: smontiamo ogni componente, vite per vite e pezzo per pezzo, per misurarlo, pulirlo e pesarlo. Poi il motore viene rimontato per ritrovare la massima compressione, come nuovo.
 
--Tagliando maggiore: qui a Valentin Motors chiamiamo tagliando maggiore il processo di intervento di disaccoppiamento del motore e del cambio e il protocollo di revisione dei sistemi completi ma senza smontare il motore completo.
+- Tagliando maggiore: in Valentin Motors chiamiamo così lo stacco del gruppo motore e cambio, seguito da un protocollo di controllo completo di ogni sistema, senza smontare del tutto il motore.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Boxer smontato sul telaietto, con collettore e scarico a vista](/img/magazine/ce5c9824-foto-1.jpg)
@@ -69,18 +69,18 @@ La prima fase dello smontaggio è sempre importante per verificare lo stato di t
 ![Revisione completa di un motore 964 (M64/01 3.6), 16](/img/magazine/1d0df587-foto-14.jpg)
 :::
 
-Processo di assemblaggio
+Il montaggio.
 
 ![Momento di accoppiamento motore](/img/magazine/ead23d0d-foto-12.jpg)
 
-*Momento di accoppiamento motore*
+*Il momento in cui il motore torna al suo posto*
 
 ![Revisione completa di un motore 964 (M64/01 3.6), 18](/img/magazine/776aa0e5-foto-jordi-2.jpg)
 
 ### Il consiglio tecnico di Jordi
 
-Consigliamo di sostituire sempre la cinghia delco che distribuisce le due accensioni.
+Consigliamo di sostituire sempre la cinghia del doppio spinterogeno che comanda le due accensioni.
 
-Ad oggi non viene fornito in origine ma è facilmente reperibile aftermarket.
+Non esiste ancora come ricambio originale, ma si trova facilmente come aftermarket.
 
-Realizzare sempre le guide e le sedi delle valvole e soprattutto le linee delle cocche.
+Guide e sedi valvola vanno sempre rettificate, e i condotti dell'olio verso le testate meritano un controllo attento.

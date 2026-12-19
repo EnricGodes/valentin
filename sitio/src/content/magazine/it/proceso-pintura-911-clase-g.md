@@ -1,12 +1,12 @@
 ---
-title: "Processo di verniciatura standard in 911 classe G"
+title: "Il processo di verniciatura standard su una 911 serie G"
 slugSquarespace: "porschepinturaclasica911"
 slugFinal: "proceso-pintura-911-clase-g"
 slugOriginal: "porschepinturaclasica911"
 date: 2025-02-12T09:09:51.840000Z
 lang: it
 categories: ["articulos"]
-excerpt: "processo di verniciatura standard in 911 G"
+excerpt: "Processo di verniciatura standard su una 911 serie G"
 metaDescripcion: "Il processo standard di carrozzeria e verniciatura su una 911 serie G, dalla preparazione al colore finale, documentato in ogni fase."
 author: "Jordi Edo"
 squarespaceId: "6761b49781b18979ffb114a9"
@@ -17,19 +17,19 @@ ctas:
 ---
 ![911 G](/img/magazine/6cec3ac3-dbe2351b-b7fc-4273-9b35-78f76f439dc0.jpg)
 
-*911 G*
+*911 serie G*
 
-Processo standard di carrozzeria e verniciatura nella classica 911
+Il processo standard di carrozzeria e verniciatura su una 911 classica.
 
-## Principali ragioni?
+## Per quali motivi?
 
-Restauri o rinfrescamento completo della vernice sulla classica 911 che già richiede questi lavori.
+I restauri o le riverniciature complete di 911 classiche che lo richiedono.
 
 ## Quando farlo?
 
-È forse una delle decisioni più complesse da prendere quando si effettua il rinnovo della vernice esterna sulla classica 911.
+È una delle decisioni più difficili quando si affronta una riverniciatura esterna su una 911 classica.
 
-Lavoro di smontaggio completo del veicolo per la corretta preparazione della carrozzeria e ancoraggio.
+Il lavoro richiede di smontare completamente l'auto per preparare bene la carrozzeria e i fondi.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Scocca di una 911 serie G mascherata nel reparto carrozzeria e verniciatura](/img/magazine/586a0656-3d27e9c7-2364-4e70-87d9-3c02b3fff360.jpg)

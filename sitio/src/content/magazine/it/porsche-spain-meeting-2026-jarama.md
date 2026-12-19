@@ -1,5 +1,5 @@
 ---
-title: "Porsche Spagna Meeting 2026 Jarama Madrid"
+title: "Porsche Spain Meeting 2026, Jarama, Madrid"
 slugSquarespace: "porsche968-abx98"
 slugFinal: "porsche-spain-meeting-2026-jarama"
 slugOriginal: "porsche968-abx98"

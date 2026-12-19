@@ -1,13 +1,13 @@
 ---
-title: "Motore da M97 3.8 a 4.0"
+title: "Motore M97, da 3.8 a 4.0"
 slugSquarespace: "porschem9738a40"
 slugFinal: "motor-m97-38-a-40"
 slugOriginal: "porschem9738a40"
 date: 2024-11-26T16:01:14.563000Z
 lang: it
 categories: ["articulos"]
-excerpt: "Da 3.8 a 4.0 M97"
-metaDescripcion: "Revisione di un motore M97 3.8 con bore scoring e passaggio a 4.0 litri: diagnosi, processo e ricostruzione completa."
+excerpt: "M97 da 3.8 a 4.0"
+metaDescripcion: "Revisione di un motore M97 3.8 con Bore Scoring e passaggio a 4.0 litri: diagnosi, processo e ricostruzione completa."
 author: "Jordi Edo"
 squarespaceId: "6740b22b8f9098290aa92659"
 originalUrl: "https://www.valentinmotors.es/magazine/porschem9738a40"
@@ -17,17 +17,17 @@ ctas:
 ---
 ![Motore finito, pronto per](/img/magazine/144374fd-ba3af457-d7d0-44c2-93c4-f9f1f38289b4.jpg)
 
-*Motore finito pronto per*
+*Il motore finito, pronto per il montaggio*
 
-Completare il revisione motore M97
+La revisione completa di un motore M97.
 
-## Principali ragioni?
+## Quali erano le cause?
 
-Bore Scoring
+Bore Scoring.
 
-## Test?
+## Quali controlli si eseguono?
 
-Compressione del motore e BS
+Una prova di compressione e un controllo del Bore Scoring.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Semicarter del motore M97 3.8 con tre cilindri e la catena montata](/img/magazine/9de21a34-2bbded00-2bc8-458e-95de-ca890ea35ef4.jpg)

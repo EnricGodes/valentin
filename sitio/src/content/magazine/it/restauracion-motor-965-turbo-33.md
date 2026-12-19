@@ -1,5 +1,5 @@
 ---
-title: "Restauro motore completo 965 (964 turbo 3.3)"
+title: "Restauro completo del motore 965 (964 Turbo 3.3)"
 slugSquarespace: "restauracion-motor-965-turbo-33"
 slugFinal: "restauracion-motor-965-turbo-33"
 slugOriginal: "restauracion-motor-965-turbo-33"
@@ -15,47 +15,47 @@ ctas: []
 ---
 ![Aspetto finale della custodia e della ventola](/img/magazine/884670f3-PHOTO-2022-03-11-10-45-30.jpg)
 
-*Aspetto finale del telaio e della ventola*
+*La chiocciola della turbina e la ventola, finite*
 
-## 964 Turbo una leggenda
+## La 964 Turbo, una leggenda
 
-Negli anni modello 1991-92, la 911 Turbo era alimentata da un motore sovralimentato da 3,3 litri e 320 CV. Nell'anno modello 1993 era equipaggiato con un motore da 3,6 litri con una potenza di 360 CV. Tra gli altri elementi, questa versione si distingueva per le pinze dei freni rosse.
+Per gli anni modello 1991 e 1992 la 911 Turbo montava un motore sovralimentato da 3,3 litri e 320 CV. Per l'anno modello 1993 passò a un 3,6 litri da 360 CV. Questa versione si riconosceva, tra l'altro, dalle pinze freno rosse.
 
 ## Lo stato iniziale
 
-Questo progetto ci è arrivato tramite un cliente del sud della Spagna che da tempo desiderava rinnovare le condizioni meccaniche della sua eccellente unità.
+Il progetto ci è arrivato da un cliente del sud della Spagna che da tempo voleva rimettere a punto la meccanica della sua auto.
 
-L'olio motore che gocciolava a terra e la mancanza di finezza e potenza del motore lo hanno incoraggiato a contattarci e mettersi al lavoro.
+Le gocce d'olio sotto il motore e un motore che aveva perso fluidità e potenza lo hanno convinto a contattarci e a fare il passo.
 
 ![Restauro completo di un motore 965 (964 Turbo 3.3), 2](/img/magazine/ff41b840-foto-jordi.jpg)
 
-### L'opinione di Jordi
+### Il parere di Jordi
 
-Se c'è una versione della generazione 911 che non La lascia indifferente, è la 964 turbo.
+Se c'è una versione della 911 che non lascia indifferente nessuno, è la 964 Turbo.
 
-Davvero e onestamente è una macchina selvaggia creata a Zuffenhausen.
+Una macchina di Zuffenhausen difficile da domare.
 
-Quando l'enorme turbo ha la giusta velocità intorno ai 2.800 rpm deve avere ben chiaro cosa sta facendo e dove si trova per non finire in guai seri.
+Quando il grosso turbo entra in azione, verso i 2.800 giri, bisogna sapere esattamente cosa si sta facendo e dove ci si trova, altrimenti ci si può mettere in seria difficoltà.
 
-Poche macchine emettono un sentimento di paura come questo.
+Poche macchine incutono un rispetto simile.
 
-La prima fase è sempre quella del testing, testando l'unità nello stato attuale e vedendo i punti che necessitano realmente di un lavoro approfondito o che hanno smesso di essere operativi nel tempo.
+La prima fase consiste sempre nel provare l'auto: la guidiamo nello stato in cui arriva e stabiliamo quali punti richiedono un lavoro a fondo o hanno smesso di funzionare con il tempo.
 
-Procediamo quindi a sganciare la capsula motore/cambio e a portarla nella sala motori.
+Poi stacchiamo il gruppo motore e cambio e lo portiamo all'officina motori.
 
-Il resto del veicolo è andato nella restauro per iniziare con cura lo smontaggio, mantenendo tutta la bulloneria bene e con il massimo ordine e pulizia.
+Il resto dell'auto è passato all'officina di restauro, dove è stato smontato con cura, con tutta la viteria riposta in un ordine rigoroso.
 
-Intanto in sala motori sono iniziati i lavori di smontaggio completo del motore, revisione completa del cambio e del kit trasmissione e frizione.
+Nel frattempo, all'officina motori, il team ha smontato completamente il motore, controllato il cambio e verificato la trasmissione e il kit frizione.
 
-L'assemblaggio del motore è stato effettuato secondo i più alti standard di qualità e originalità.
+Il motore è stato rimontato secondo criteri rigorosi di qualità e originalità.
 
-## Riabilitazione del motore
+## Revisione del motore
 
-È bene distinguere due diversi concetti:
+Bisogna distinguere due concetti:
 
--Revisione motore è quando effettuiamo lo smontaggio completo di tutti i componenti del motore, vite per vite e pezzo per pezzo per la successiva misurazione, pulizia, pesatura e montaggio per ottenere un motore con la massima compressione e km 0.
+- Revisione del motore: smontiamo ogni componente, vite per vite e pezzo per pezzo, per misurarlo, pulirlo e pesarlo. Poi il motore viene rimontato per ritrovare la massima compressione, come nuovo.
 
--Tagliando maggiore: qui a Valentin Motors chiamiamo tagliando maggiore il processo di intervento di disaccoppiamento del motore e del cambio e il protocollo di revisione dei sistemi completi ma senza smontare il motore completo.
+- Tagliando maggiore: in Valentin Motors chiamiamo così lo stacco del gruppo motore e cambio, seguito da un protocollo di controllo completo di ogni sistema, senza smontare del tutto il motore.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Restauro completo di un motore 965 (964 Turbo 3.3), 3](/img/magazine/4fd92095-PHOTO-2022-02-15-10-56-04.jpg)
@@ -71,16 +71,16 @@ L'assemblaggio del motore è stato effettuato secondo i più alti standard di qu
 ![Restauro completo di un motore 965 (964 Turbo 3.3), 13](/img/magazine/df72751a-PHOTO-2022-02-28-11-30-44.jpg)
 :::
 
-Finalmente il motore era in condizioni impeccabili, abbiamo un confronto prima/dopo:
+Alla fine il motore era in condizioni impeccabili. Il confronto qui sotto mostra il prima e il dopo:
 
 ![Stato del blocco già in fase di assemblaggio](/img/magazine/f907bdb4-PHOTO-2022-03-04-16-21-30.jpg)
 
-*Stato del blocco già in montaggio*
+*Il blocco durante il rimontaggio*
 
 ![Revisione completa di un motore 964 (M64/01 3.6), 18](/img/magazine/776aa0e5-foto-jordi-2.jpg)
 
 ### Il consiglio tecnico di Jordi
 
-La bellezza dei motori con un singolo turbo è il **LAG** che deve controllare e sentire nel momento e nella situazione in cui si trova.
+La particolarità di questi motori a turbina singola è il **turbo lag**, che va gestito e sentito a seconda del momento e della situazione.
 
-Ci sono opzioni per *“minimizzare”* questo **ritardo** come una molla di scarico speciale o la valvola di pressione, ma qui stiamo già adulterando l'essenza di questo motore.
+Ci sono modi per *«ridurre»* questo **turbo lag**, come una molla speciale della wastegate o una valvola di pressione, ma così si tocca l'essenza stessa del motore.

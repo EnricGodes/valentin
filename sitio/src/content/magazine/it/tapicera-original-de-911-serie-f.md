@@ -1,12 +1,12 @@
 ---
-title: "tappezzeria originale della 911 serie F"
+title: "La tappezzeria originale della 911 serie F"
 slugSquarespace: "tapicera-original-de-911-serie-f"
 slugFinal: "tapicera-original-de-911-serie-f"
 slugOriginal: "tapicera-original-de-911-serie-f"
 date: 2022-10-10T12:32:30.077000Z
 lang: it
 categories: ["restauraciones"]
-excerpt: "Il rivestimento di una 911 è una parte fondamentale del restauro."
+excerpt: "La tappezzeria di una 911 è una parte fondamentale del restauro."
 metaDescripcion: "Tappezzeria originale di una 911 serie F: ricerca e posa dei materiali corretti, un lavoro che incide direttamente sul valore finale della vettura."
 author: "Enric Godes"
 squarespaceId: "63440f878646c219817264fc"
@@ -15,19 +15,19 @@ ctas: []
 ---
 ![Aspetto finale del motore già allegato](/img/magazine/a9f21c0f-tap-8.jpg)
 
-*Aspetto finale del motore già allegato*
+*Gli interni finiti*
 
 ## Interni classici
 
-Il lavoro sugli interni della classica 911 è completo in termini di ricerca e qualità.
+Il lavoro sugli interni delle 911 classiche richiede una ricerca accurata e materiali di qualità.
 
-La scelta dei materiali e il loro posizionamento sono fondamentali e influiscono in larga misura sul valore dell'unità.
+La scelta dei materiali e il modo di applicarli sono decisivi, e pesano molto sul valore dell'auto.
 
 ![Al volante di una Porsche in autostrada, nel tardo pomeriggio](/img/magazine/49e62d8d-IMG_5792.JPG)
 
-### L'opinione di Jordi
+### Il parere di Jordi
 
-Uno dei momenti più delicati del restauro sono gli interni. Scegliere i tessuti, la qualità e il buon lavoro è un processo chiave in qualsiasi restauro.
+Gli interni sono una delle parti più delicate di un restauro. Scegliere i tessuti giusti, assicurarne la qualità e curare l'esecuzione sono aspetti essenziali in ogni progetto.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Tappezzeria originale di una 911 serie F, 3](/img/magazine/e26cff74-tap-2.jpg)
@@ -40,4 +40,4 @@ Uno dei momenti più delicati del restauro sono gli interni. Scegliere i tessuti
 ![Tappezzeria originale di una 911 serie F, 10](/img/magazine/c8547faf-tap-9.jpg)
 :::
 
-Processo di assemblaggio
+Il montaggio.

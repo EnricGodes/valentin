@@ -1,12 +1,12 @@
 ---
-title: "Restauro 2.7 S 1975 nazionale (N8 verde lime)"
+title: "Restauro di una 2.7 S del 1975 venduta in Spagna (N8 Lime Green)"
 slugSquarespace: "restauracion27stargalimegreen-kdlc4"
 slugFinal: "restauracion-27-s-targa-lime-green"
 slugOriginal: "restauracion27stargalimegreen-kdlc4"
 date: 2023-04-27T08:45:49.131000Z
 lang: it
 categories: ["restauraciones"]
-excerpt: "Segui il restauro di questa 2.7 s Targa del 1975"
+excerpt: "Seguite il restauro di questa 2.7 S Targa del 1975"
 metaDescripcion: "Restauro completo di carrozzeria, meccanica e interni di una 2.7 S Targa del 1975, consegnata in Spagna, unico proprietario, in N8 Lime Green."
 author: "Jordi Edo"
 squarespaceId: "644a3211c73932766a0c99fe"
@@ -15,27 +15,27 @@ ctas: []
 ---
 ## Lo stato iniziale
 
-Sì, esatto.. non ci sbagliamo anche se vedi questo marrone metallizzato, il colore originale di questa unità quando fu immatricolata per la prima volta a Barcellona era il bellissimo N8 Verde lime.
+Sì, avete letto bene: anche se qui la vedete marrone metallizzato, il colore originale di quest'auto alla prima immatricolazione a Barcellona era il N8 Lime Green.
 
-Abbiamo iniziato questo restauro di una 2.7 S Targa nazionale e unico proprietario dal primo giorno ad oggi.
+Abbiamo iniziato il restauro di questa 2.7 S Targa venduta nuova in Spagna, che ha avuto un solo proprietario dal primo giorno.
 
-La commessa per l'immobile prevede il restauro di carrozzeria, meccanica e interni.
+Il proprietario ci ha affidato un restauro completo di carrozzeria, meccanica e interni.
 
 ![Aspetto dell'unità in fase di smontaggio](/img/magazine/23f1922a-698a5e96-b02a-4c92-bfed-3aec1eab5c68.jpg)
 
-*Aspetto dell'unità in fase di smontaggio*
+*L'auto durante lo smontaggio*
 
-### L'opinione di Jordi
+### Il parere di Jordi
 
-Riportare queste unità al loro stato iniziale è sempre una sfida motivante.
+Riportare queste auto al loro stato originale è sempre una sfida stimolante.
 
-La proprietà unica di questo 2.7 può essere vista in ogni angolo del veicolo.
+In ogni angolo dell'auto si sente che questa 2.7 ha avuto un solo proprietario.
 
-La prima fase di smontaggio è importante per verificare lo stato di tutti i componenti e pianificare il restauro.
+La prima fase, lo smontaggio, è importante per verificare lo stato di ogni componente e pianificare il restauro.
 
-## Stato iniziale del processo
+## Il progetto agli inizi
 
-Qui mostriamo alcune immagini dello stato iniziale del progetto e della sua portata.
+Ecco alcune immagini del progetto nelle sue prime fasi e della sua portata.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Vano motore della Targa 2.7 S con il verde originale che affiora sotto la vernice marrone](/img/magazine/fdf35c04-7054c872-e6c3-4059-bb9b-ae010c7c23de.jpg)
@@ -44,7 +44,7 @@ Qui mostriamo alcune immagini dello stato iniziale del progetto e della sua port
 
 ## Meccanica: restauro del motore
 
-Lavori associati al processo di restauro del motore
+Lavori eseguiti nell'ambito del restauro del motore.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
 ![Il motore della Targa 2.7 S sul cavalletto, prima dello smontaggio](/img/magazine/c33888e6-b90aefc4-97a3-462b-b42c-5bb612f72fa6.jpg)
@@ -57,7 +57,7 @@ Lavori associati al processo di restauro del motore
 
 ## Carrozzeria
 
-Processo di smontaggio
+Lo smontaggio.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
 ![La Targa 2.7 S nella sala Valentín Motors, con la carrozzeria in marrone](/img/magazine/a54476d8-9fbcbc6f-aa9c-42be-bbcb-a236f87fa254.jpg)

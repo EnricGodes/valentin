@@ -1,14 +1,14 @@
 ---
-title: "Che cos’è l’IMS di Porsche?"
-metaTitulo: "IMS Porsche: come sapere se la tua auto è interessata e ripararla"
-metaDescripcion: "L’IMS interessa i motori M96 e M97 dal 1997 al 2008: 996, 997, Boxster e Cayman. Come sapere se la tua è interessata, come cede e la soluzione."
+title: "Che cos'è l'IMS di Porsche?"
+metaTitulo: "IMS Porsche: come sapere se la vostra auto è interessata e ripararla"
+metaDescripcion: "L'IMS riguarda i motori M96 e M97 dal 1997 al 2008: 996, 997, Boxster e Cayman. Come sapere se la vostra è interessata, come cede e la soluzione."
 slugSquarespace: "que-es-el-ims-de-porsche"
 slugFinal: "que-es-el-ims-de-porsche"
 slugOriginal: "que-es-el-ims-de-porsche"
 date: 2021-12-26T09:55:45.416000Z
 lang: it
 categories: ["articulos"]
-excerpt: "La prima generazione della serie 996/986, i M96 e successivamente i M97, presenta una debolezza meccanica nell’IMS, il cuscinetto che sostiene l’albero intermedio."
+excerpt: "La prima generazione delle 996/986, con i motori M96 e poi M97, ha un punto debole nell'IMS, il cuscinetto che sostiene l'albero intermedio."
 author: "Enric Godes"
 squarespaceId: "61c83178308f6460210c092c"
 originalUrl: "https://www.valentinmotors.es/magazine/que-es-el-ims-de-porsche"

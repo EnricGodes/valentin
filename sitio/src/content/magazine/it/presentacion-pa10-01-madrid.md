@@ -1,5 +1,5 @@
 ---
-title: "Presentazione dell'Evento PA10/01 a Madrid"
+title: "Presentazione della PA10/01 a Madrid"
 slugSquarespace: "presentacionpa10-01/madrid"
 slugFinal: "presentacion-pa10-01-madrid"
 slugOriginal: "presentacionpa10-01/madrid"
@@ -15,7 +15,7 @@ ctas: []
 ---
 ![L'auto coperta da un telo rosso mentre il PA10/01 viene presentato agli ospiti](/img/magazine/3994734b-DSC03536.jpg)
 
-**Valentin Motors Madrid** presenta il **PA10/01** nel suo nuovo evento: un capolavoro **unico**, la prima **Porsche 911** completamente reinventata nella capitale. Rappresentando la fusione tra l'eredità iconica della **911** e la visione contemporanea di **Valentin**, ogni elemento è stato progettato ed eseguito con un unico scopo: offrire un'esperienza irripetibile riservata a coloro che comprendono che la vera esclusività non si compra, si **crea**.
+**Valentin Motors Madrid** presenta la **PA10/01** in un nuovo evento. È un'auto **unica**, la prima **Porsche 911** completamente reinterpretata nella capitale. Il progetto unisce l'eredità della **911** alla visione contemporanea di **Valentin**. Ogni elemento è stato pensato e realizzato con un solo scopo: un'esperienza coerente e su misura, che non si compra semplicemente, ma si **crea**.
 
 :::galeria{diseno="cuadricula" porFila="4" proporcion="three-four-vertical" lightbox}
 ![Due 911 parcheggiate di notte sotto le luci di una terrazza](/img/magazine/a530bcb4-DSC03509.jpg)
@@ -38,8 +38,8 @@ ctas: []
 ![Un ospite posa accanto al PA10/01, con il manifesto da corsa sullo sfondo](/img/magazine/c5de310e-DSC03597.jpg)
 :::
 
-Il **PA10/01** è stato presentato in occasione del nostro evento privato presso gli **stabilimenti di Madrid**, riservato a clienti selezionati, stampa specializzata e appassionati di motori che condividono la nostra visione di eccellenza.
+La **PA10/01** è stata presentata in un evento privato nella nostra **sede di Madrid**, davanti a clienti, stampa specializzata e appassionati di automobili.
 
-Per ulteriori informazioni abbiamo un articolo specializzato nella nostra sezione **Rivista**.
+Per saperne di più, leggete l'articolo completo nel nostro **Magazine**.
 
 ![Coda del PA10/01 con la scritta 01|PA10 e le porte aperte](/img/magazine/007e1dae-DSC03555.jpg)

@@ -1,12 +1,12 @@
 ---
-title: "Restauro 3.0 SC Targa 1979"
+title: "Restauro di una 3.0 SC Targa del 1979"
 slugSquarespace: "restauracion-sctarga1979oakgreen"
 slugFinal: "restauracion-sctarga1979oakgreen"
 slugOriginal: "restauracion-sctarga1979oakgreen"
 date: 2023-03-31T08:34:36.240000Z
 lang: it
 categories: ["restauraciones"]
-excerpt: "Segui il restauro di questa SC Targa del 1979 che stiamo preparando per la vendita."
+excerpt: "Seguite il restauro di questa SC Targa del 1979 che stiamo preparando per la vendita."
 author: "Enric Godes"
 squarespaceId: "642696dfdbc15c2921d768d5"
 originalUrl: "https://www.valentinmotors.es/magazine/restauracion-sctarga1979oakgreen"
@@ -14,29 +14,29 @@ ctas: []
 ---
 ## Lo stato iniziale
 
-Questa SC 1979 ci ha attratto per la sua carrozzeria Targa e soprattutto per il suo bellissimo colore originale Verde Quercia.
+Questa SC del 1979 ha attirato la nostra attenzione per la carrozzeria Targa e, soprattutto, per la vernice Oak Green originale.
 
-Ha mantenuto uno stato mai restaurato, la patina originale e tutti i componenti del motore necessitavano di lavori urgenti.
+Non era mai stata restaurata e conservava la sua patina originale, ma tutte le parti del motore richiedevano un intervento urgente.
 
-Abbiamo deciso di effettuare un restauro in tutte le sezioni del veicolo.
+Abbiamo scelto un restauro completo di tutte le parti dell'auto.
 
 ![Aspetto dell'unità appena fuori dalla cabina di verniciatura](/img/magazine/3ba88f8b-efa871d3-06cd-4c03-ad1e-94aa3ed556e6.jpg)
 
-*Aspetto dell'unità appena fuori dalla cabina di verniciatura*
+*L'auto all'uscita dalla cabina di verniciatura*
 
 ![Al volante di una Porsche in autostrada, nel tardo pomeriggio](/img/magazine/49e62d8d-IMG_5792.JPG)
 
-### L'opinione di Jordi
+### Il parere di Jordi
 
-Riportare queste unità al loro stato iniziale è sempre una sfida motivante.
+Riportare queste auto al loro stato originale è sempre una sfida stimolante.
 
-Può discernere com'è stata la vita del veicolo, anche se ci sono stati periodi di poca manutenzione o di lavoro parziale.
+Si legge la vita che ha fatto l'auto, compresi periodi di poca manutenzione o di lavori parziali.
 
-La prima fase di smontaggio è importante per verificare lo stato di tutti i componenti e pianificare il restauro.
+La prima fase, lo smontaggio, è importante per verificare lo stato di ogni componente e pianificare il restauro.
 
-## Stato iniziale del processo
+## Il progetto agli inizi
 
-Qui mostriamo alcune immagini dello stato iniziale del progetto e della sua portata.
+Ecco alcune immagini del progetto nelle sue prime fasi e della sua portata.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Restauro di una 3.0 SC Targa del 1979, 3](/img/magazine/a74f02ce-6a3183d6-9711-45bd-9285-a64b611047fc.jpg)
@@ -55,7 +55,7 @@ Qui mostriamo alcune immagini dello stato iniziale del progetto e della sua port
 
 ## Meccanica: restauro del motore
 
-Lavori associati al processo di restauro del motore
+Lavori eseguiti nell'ambito del restauro del motore.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
 ![Restauro di una 3.0 SC Targa del 1979, 15](/img/magazine/a7ef1889-9a8ffddc-84d0-40cb-bec5-6e729aba9693.jpg)
@@ -68,7 +68,7 @@ Lavori associati al processo di restauro del motore
 
 ## Carrozzeria
 
-Risultato del lavoro di verniciatura
+Il risultato della verniciatura.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
 ![Restauro di una 3.0 SC Targa del 1979, 21](/img/magazine/d593e747-1a5482c8-c31b-4f14-ac74-5c676b4fe9e5.jpg)
