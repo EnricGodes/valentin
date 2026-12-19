@@ -21,7 +21,6 @@
       "nivel": 2,
       "titulo": "Comptem amb experiència reparant motors clàssics de qualsevol marca",
       "parrafos": [
-        "Un motor M64 només revela el seu abast real quan s'obre, es neteja i es mesura peça a peça.",
         "Un dels departaments dels que estem més orgullosos és la nostra sala de motors, on restaurem i actualitzem les unitats de potència i caixes de canvi de tots els 911 i altres clàssics Porsche.",
         "De fet, el nostre nom comercial, Valentín Motors, prové del nom del fundador i de «motors», com a símbol de la capacitat tècnica que la nostra empresa ha tingut des de 1979.",
         "Una sala de motors requereix una inversió considerable en recursos tècnics i coneixement. De fet, ni tan sols els concessionaris oficials de les marques en disposen.",
@@ -42,16 +41,10 @@
         "Jordi Edo"
       ],
       "items": [],
-      "imagenes": []
-    },
-    {
-      "nivel": 3,
-      "titulo": "Rehabilitació completa del motor 964",
-      "parrafos": [
-        "En tota la generació 964 Porsche va usar el bloc de 3.600 cc que tanta fiabilitat i satisfaccions va proporcionar als seus propietaris."
-      ],
-      "items": [],
-      "imagenes": []
+      "imagenes": [],
+      "cita": {
+        "rol": "Director"
+      }
     },
     {
       "nivel": 2,
@@ -72,15 +65,6 @@
           "alt": "Motor bòxer refrigerat per aire sobre el seu banc, vist de a prop"
         }
       ]
-    },
-    {
-      "nivel": 3,
-      "titulo": "Restauració completa del motor 965 (964 turbo)",
-      "parrafos": [
-        "L'any 1991 el model 911 turbo s'impulsava amb un motor sobrealimentat de 3,3 litres i 320 CV."
-      ],
-      "items": [],
-      "imagenes": []
     },
     {
       "nivel": 2,
@@ -133,24 +117,60 @@
     {
       "nivel": 2,
       "titulo": "Entrevista amb Iván Bascuñana, motorista en cap",
-      "parrafos": [
-        "Quin és el moment més crucial o genera més estrès en el procés? El moment de comprovar la pressió d'oli amb el motor ja acoblat i, després, durant l'arrencada quan s'observa el resultat del treball complet. Tot el procés comporta un alt grau de responsabilitat, ja que els costos són elevats. Quina és la qualitat principal d'un motorista? Principalment, la passió i la cerca contínua de la perfecció.",
-        "Quina metodologia és clau per a tu? L'ordre i la metodologia de processos són fonamentals per al resultat final. La sala de motors és un espai tancat i pulcre on tot està en harmonia.",
-        "Què és més important per a tu, experiència o tècnica? La suma de totes dues és clau. Cada dia suposa una cerca de la perfecció i planteja un nou repte.",
-        "Quins són els processos que es fan a la sala de motors? Desmuntatge, diagnòstic de cada peça i comprovació de tots els elements del motor.",
-        "Quina és la fase més important del desmuntatge o muntatge d'un motor? La fase més important del desmuntatge és la recopilació d'informació sobre el motor: fer un diagnòstic previ ajudarà a orientar el procés. En el muntatge, el més important és verificar les toleràncies del motor: les dels pistons i cilindres, així com la folgança d'oli entre el cigonyal i la biela.",
-        "Quin tipus de mesuraments es fan? Tots els mesuraments són igualment importants. Entre les principals hi ha les toleràncies entre pistó i cilindre, la folgança d'oli i l'alçada de les vàlvules.",
-        "Podem modificar els paràmetres de fàbrica amb seguretat? En general, tots els motors tenen un marge de seguretat. El fabricant fa servir un marge de material que es pot optimitzar sense problemes.",
-        "Quins avantatges té un taller amb sala de motors? El principal avantatge és no dependre de tercers, un factor clau per a la garantia i la qualitat. Això repercuteix directament en la qualitat que volem oferir al client.",
-        "Quin procés és el de més complexitat? Sens dubte, la distribució, en concret el seu calat durant el muntatge."
-      ],
+      "parrafos": [],
       "items": [],
       "imagenes": [
         {
           "url": "/img/paginas/f09b0a71-965.jpg",
           "alt": "Primer pla del ventilador de refrigeració pintat en daurat i la seva corretja, en un motor turbo"
         }
-      ]
+      ],
+      "entrevista": {
+        "nombre": "Iván Bascuñana",
+        "destacado": "La passió i la cerca contínua de la perfecció.",
+        "pares": [
+          {
+            "pregunta": "Quin és el moment més crucial o genera més estrès en el procés?",
+            "respuesta": "El moment de comprovar la pressió d'oli amb el motor ja acoblat i, després, durant l'arrencada quan s'observa el resultat del treball complet. Tot el procés comporta un alt grau de responsabilitat, ja que els costos són elevats."
+          },
+          {
+            "pregunta": "Quina és la qualitat principal d'un motorista?",
+            "respuesta": "Principalment, la passió i la cerca contínua de la perfecció."
+          },
+          {
+            "pregunta": "Quina metodologia és clau per a tu?",
+            "respuesta": "L'ordre i la metodologia de processos són fonamentals per al resultat final. La sala de motors és un espai tancat i pulcre on tot està en harmonia."
+          },
+          {
+            "pregunta": "Què és més important per a tu, experiència o tècnica?",
+            "respuesta": "La suma de totes dues és clau. Cada dia suposa una cerca de la perfecció i planteja un nou repte."
+          },
+          {
+            "pregunta": "Quins són els processos que es fan a la sala de motors?",
+            "respuesta": "Desmuntatge, diagnòstic de cada peça i comprovació de tots els elements del motor."
+          },
+          {
+            "pregunta": "Quina és la fase més important del desmuntatge o muntatge d'un motor?",
+            "respuesta": "La fase més important del desmuntatge és la recopilació d'informació sobre el motor: fer un diagnòstic previ ajudarà a orientar el procés. En el muntatge, el més important és verificar les toleràncies del motor: les dels pistons i cilindres, així com la folgança d'oli entre el cigonyal i la biela."
+          },
+          {
+            "pregunta": "Quin tipus de mesuraments es fan?",
+            "respuesta": "Tots els mesuraments són igualment importants. Entre les principals hi ha les toleràncies entre pistó i cilindre, la folgança d'oli i l'alçada de les vàlvules."
+          },
+          {
+            "pregunta": "Podem modificar els paràmetres de fàbrica amb seguretat?",
+            "respuesta": "En general, tots els motors tenen un marge de seguretat. El fabricant fa servir un marge de material que es pot optimitzar sense problemes."
+          },
+          {
+            "pregunta": "Quins avantatges té un taller amb sala de motors?",
+            "respuesta": "El principal avantatge és no dependre de tercers, un factor clau per a la garantia i la qualitat. Això repercuteix directament en la qualitat que volem oferir al client."
+          },
+          {
+            "pregunta": "Quin procés és el de més complexitat?",
+            "respuesta": "Sens dubte, la distribució, en concret el seu calat durant el muntatge."
+          }
+        ]
+      }
     },
     {
       "nivel": 2,

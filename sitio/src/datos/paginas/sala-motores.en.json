@@ -21,7 +21,6 @@
       "nivel": 2,
       "titulo": "We have extensive experience repairing classic engines from any marque",
       "parrafos": [
-        "An M64 engine only reveals its true condition once it is opened, cleaned, and measured component by component.",
         "One of the departments we are most proud of is our engine shop, where we restore and upgrade power units and gearboxes for all 911 models and other classic Porsches.",
         "In fact, our trade name, Valentín Motors, combines the founder's name with \"Motors\"—symbolizing the technical expertise our company has possessed since 1979.",
         "An engine shop requires a significant investment in technical resources and know-how. Indeed, even official brand dealerships do not have one.",
@@ -42,16 +41,10 @@
         "Jordi Edo"
       ],
       "items": [],
-      "imagenes": []
-    },
-    {
-      "nivel": 3,
-      "titulo": "Complete 964 engine rebuild",
-      "parrafos": [
-        "Across the entire 964 generation, Porsche utilized the 3.600 cc engine block that delivered such reliability and satisfaction to its owners."
-      ],
-      "items": [],
-      "imagenes": []
+      "imagenes": [],
+      "cita": {
+        "rol": "Managing Director"
+      }
     },
     {
       "nivel": 2,
@@ -72,15 +65,6 @@
           "alt": "Air-cooled boxer engine on its stand, seen close up"
         }
       ]
-    },
-    {
-      "nivel": 3,
-      "titulo": "Complete 965 (964 Turbo) engine rebuild",
-      "parrafos": [
-        "In 1991, the 911 Turbo model was powered by a supercharged 3,3-liter, 320 hp engine."
-      ],
-      "items": [],
-      "imagenes": []
     },
     {
       "nivel": 2,
@@ -133,24 +117,60 @@
     {
       "nivel": 2,
       "titulo": "Interview with Iván Bascuñana, Head Engine Technician",
-      "parrafos": [
-        "What is the most crucial or stressful moment in the process? Checking the oil pressure once the engine is assembled, and then the startup, when you see the result of the entire job. The whole process carries a high level of responsibility, given the high costs involved. What is the main quality of an engine technician? Above all, passion and a constant pursuit of perfection.",
-        "What methodology is key for you? Order and a structured process are fundamental to the final result. The engine workshop is a clean, enclosed space where everything is in harmony.",
-        "What is more important to you: experience or technique? A combination of both is key. Every day involves a quest for perfection and presents a new challenge.",
-        "What processes are carried out in the engine workshop? Disassembly, diagnosis of each part, and inspection of all engine components.",
-        "What is the most important phase of engine disassembly or assembly? The most important phase of disassembly is gathering information about the engine; performing a preliminary diagnosis helps guide the process. During assembly, the crucial step is verifying engine tolerances—specifically those of the pistons and cylinders, as well as the oil clearance between the crankshaft and the connecting rod.",
-        "What types of measurements are taken? All measurements are equally important. Key measurements include piston-to-cylinder tolerances, oil clearance, and valve lift.",
-        "Can we safely modify the factory parameters? Generally, all engines have a safety margin. Manufacturers build in a margin that can be optimized without issues.",
-        "What are the advantages of a workshop with a dedicated engine workshop? The main advantage is not relying on third parties—a key factor for warranty and quality. This directly impacts the quality we aim to offer the customer.",
-        "Which process is the most complex? Undoubtedly, the timing system—specifically, setting the timing during assembly."
-      ],
+      "parrafos": [],
       "items": [],
       "imagenes": [
         {
           "url": "/img/paginas/f09b0a71-965.jpg",
           "alt": "Close up of the gold-painted cooling fan and its belt on a turbo engine"
         }
-      ]
+      ],
+      "entrevista": {
+        "nombre": "Iván Bascuñana",
+        "destacado": "Passion and a constant pursuit of perfection.",
+        "pares": [
+          {
+            "pregunta": "What is the most crucial or stressful moment in the process?",
+            "respuesta": "Checking the oil pressure once the engine is assembled, and then the startup, when you see the result of the entire job. The whole process carries a high level of responsibility, given the high costs involved."
+          },
+          {
+            "pregunta": "What is the main quality of an engine technician?",
+            "respuesta": "Above all, passion and a constant pursuit of perfection."
+          },
+          {
+            "pregunta": "What methodology is key for you?",
+            "respuesta": "Order and a structured process are fundamental to the final result. The engine workshop is a clean, enclosed space where everything is in harmony."
+          },
+          {
+            "pregunta": "What is more important to you: experience or technique?",
+            "respuesta": "A combination of both is key. Every day involves a quest for perfection and presents a new challenge."
+          },
+          {
+            "pregunta": "What processes are carried out in the engine workshop?",
+            "respuesta": "Disassembly, diagnosis of each part, and inspection of all engine components."
+          },
+          {
+            "pregunta": "What is the most important phase of engine disassembly or assembly?",
+            "respuesta": "The most important phase of disassembly is gathering information about the engine; performing a preliminary diagnosis helps guide the process. During assembly, the crucial step is verifying engine tolerances—specifically those of the pistons and cylinders, as well as the oil clearance between the crankshaft and the connecting rod."
+          },
+          {
+            "pregunta": "What types of measurements are taken?",
+            "respuesta": "All measurements are equally important. Key measurements include piston-to-cylinder tolerances, oil clearance, and valve lift."
+          },
+          {
+            "pregunta": "Can we safely modify the factory parameters?",
+            "respuesta": "Generally, all engines have a safety margin. Manufacturers build in a margin that can be optimized without issues."
+          },
+          {
+            "pregunta": "What are the advantages of a workshop with a dedicated engine workshop?",
+            "respuesta": "The main advantage is not relying on third parties—a key factor for warranty and quality. This directly impacts the quality we aim to offer the customer."
+          },
+          {
+            "pregunta": "Which process is the most complex?",
+            "respuesta": "Undoubtedly, the timing system—specifically, setting the timing during assembly."
+          }
+        ]
+      }
     },
     {
       "nivel": 2,

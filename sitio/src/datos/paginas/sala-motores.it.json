@@ -21,7 +21,6 @@
       "nivel": 2,
       "titulo": "Abbiamo esperienza nella riparazione di motori classici di qualsiasi marca.",
       "parrafos": [
-        "Un motore M64 rivela il suo vero potenziale solo quando viene aperto, pulito e misurato pezzo per pezzo.",
         "Uno dei reparti di cui andiamo più fieri è la nostra sala motori, dove restauriamo e aggiorniamo i propulsori e i cambi di tutte le 911 e altre Porsche classiche.",
         "Infatti, il nostro nome commerciale, Valentín Motorsderiva dal nome del fondatore e da \"motori\", a simboleggiare le capacità tecniche che la nostra azienda possiede fin dal 1979.",
         ". Una sala motori richiede un considerevole investimento in risorse tecniche e competenze. Infatti, nemmeno le concessionarie ufficiali dei marchi ne possiedono una.",
@@ -42,16 +41,10 @@
         "Jordi Edo"
       ],
       "items": [],
-      "imagenes": []
-    },
-    {
-      "nivel": 3,
-      "titulo": "Ricostruzione completa del motore 964",
-      "parrafos": [
-        "Per tutta la 964 generazione, Porsche ha utilizzato il blocco motore da 3.600 cc che ha offerto tanta affidabilità e soddisfazione ai suoi proprietari."
-      ],
-      "items": [],
-      "imagenes": []
+      "imagenes": [],
+      "cita": {
+        "rol": "Direttore"
+      }
     },
     {
       "nivel": 2,
@@ -72,15 +65,6 @@
           "alt": "Motore boxer raffreddato ad aria sul suo supporto, visto da vicino"
         }
       ]
-    },
-    {
-      "nivel": 3,
-      "titulo": "Restauro completo del motore 965 (964 turbo)",
-      "parrafos": [
-        "Nell'anno 1991 il modello 911 turbo era equipaggiato con un motore turbocompresso da 3,3 litri e 320 CV."
-      ],
-      "items": [],
-      "imagenes": []
     },
     {
       "nivel": 2,
@@ -133,24 +117,60 @@
     {
       "nivel": 2,
       "titulo": "Intervista a Iván Bascuñana, capo meccanico",
-      "parrafos": [
-        "Qual è il momento più critico o stressante del processo? Il momento del controllo della pressione dell'olio con il motore già assemblato e, successivamente, durante l'avviamento, quando si osserva il risultato del lavoro completato. L'intero processo comporta un alto grado di responsabilità, dato l'elevato costo. Qual è la qualità principale di uno specialista di motori? Prima di tutto, la passione e la continua ricerca della perfezione.",
-        "Qual è la metodologia più importante per Lei? L’ordine e un metodo basato sui processi sono fondamentali per il risultato finale. La sala motori è uno spazio chiuso e pulito in cui tutto è in armonia.",
-        "Che cosa conta di più per Lei, l’esperienza o la tecnica? La combinazione di entrambe è essenziale. Ogni giorno è una ricerca della perfezione e presenta una nuova sfida.",
-        "Quali processi vengono eseguiti nella sala motori? Smontaggio, diagnosi di ogni parte e collaudo di tutti i componenti del motore.",
-        "Qual è la fase più importante dello smontaggio o del montaggio di un motore? La fase più importante dello smontaggio è la raccolta di informazioni sul motore: eseguire una diagnosi preliminare aiuterà a guidare il processo. Durante l'assemblaggio, la cosa più importante è verificare le tolleranze del motore: quelle dei pistoni e dei cilindri, nonché il gioco dell'olio tra albero motore e biella.",
-        "Che tipo di misurazioni vengono effettuate? Tutte le misurazioni sono ugualmente importanti. Tra le più importanti ci sono le tolleranze pistone-cilindro, il gioco dell'olio e l'alzata delle valvole.",
-        "Possiamo modificare in sicurezza i parametri di fabbrica? In genere, tutti i motori hanno un margine di sicurezza. Il costruttore utilizza una tolleranza di materiale che può essere ottimizzata senza problemi.",
-        "Quali sono i vantaggi di un'officina con sala motori? Il vantaggio principale è non dipendere da terzi, un fattore chiave per la garanzia e la qualità. Questo ha un impatto diretto sulla qualità che vogliamo offrire al cliente.",
-        "Qual è il processo più complesso? Senza dubbio, la fasatura, in particolare la sua regolazione durante l'assemblaggio."
-      ],
+      "parrafos": [],
       "items": [],
       "imagenes": [
         {
           "url": "/img/paginas/f09b0a71-965.jpg",
           "alt": "Primo piano della ventola di raffreddamento verniciata d'oro e della sua cinghia, su un motore turbo"
         }
-      ]
+      ],
+      "entrevista": {
+        "nombre": "Iván Bascuñana",
+        "destacado": "La passione e la continua ricerca della perfezione.",
+        "pares": [
+          {
+            "pregunta": "Qual è il momento più critico o stressante del processo?",
+            "respuesta": "Il momento del controllo della pressione dell'olio con il motore già assemblato e, successivamente, durante l'avviamento, quando si osserva il risultato del lavoro completato. L'intero processo comporta un alto grado di responsabilità, dato l'elevato costo."
+          },
+          {
+            "pregunta": "Qual è la qualità principale di uno specialista di motori?",
+            "respuesta": "Prima di tutto, la passione e la continua ricerca della perfezione."
+          },
+          {
+            "pregunta": "Qual è la metodologia più importante per Lei?",
+            "respuesta": "L’ordine e un metodo basato sui processi sono fondamentali per il risultato finale. La sala motori è uno spazio chiuso e pulito in cui tutto è in armonia."
+          },
+          {
+            "pregunta": "Che cosa conta di più per Lei, l’esperienza o la tecnica?",
+            "respuesta": "La combinazione di entrambe è essenziale. Ogni giorno è una ricerca della perfezione e presenta una nuova sfida."
+          },
+          {
+            "pregunta": "Quali processi vengono eseguiti nella sala motori?",
+            "respuesta": "Smontaggio, diagnosi di ogni parte e collaudo di tutti i componenti del motore."
+          },
+          {
+            "pregunta": "Qual è la fase più importante dello smontaggio o del montaggio di un motore?",
+            "respuesta": "La fase più importante dello smontaggio è la raccolta di informazioni sul motore: eseguire una diagnosi preliminare aiuterà a guidare il processo. Durante l'assemblaggio, la cosa più importante è verificare le tolleranze del motore: quelle dei pistoni e dei cilindri, nonché il gioco dell'olio tra albero motore e biella."
+          },
+          {
+            "pregunta": "Che tipo di misurazioni vengono effettuate?",
+            "respuesta": "Tutte le misurazioni sono ugualmente importanti. Tra le più importanti ci sono le tolleranze pistone-cilindro, il gioco dell'olio e l'alzata delle valvole."
+          },
+          {
+            "pregunta": "Possiamo modificare in sicurezza i parametri di fabbrica?",
+            "respuesta": "In genere, tutti i motori hanno un margine di sicurezza. Il costruttore utilizza una tolleranza di materiale che può essere ottimizzata senza problemi."
+          },
+          {
+            "pregunta": "Quali sono i vantaggi di un'officina con sala motori?",
+            "respuesta": "Il vantaggio principale è non dipendere da terzi, un fattore chiave per la garanzia e la qualità. Questo ha un impatto diretto sulla qualità che vogliamo offrire al cliente."
+          },
+          {
+            "pregunta": "Qual è il processo più complesso?",
+            "respuesta": "Senza dubbio, la fasatura, in particolare la sua regolazione durante l'assemblaggio."
+          }
+        ]
+      }
     },
     {
       "nivel": 2,

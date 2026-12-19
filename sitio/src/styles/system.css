@@ -2503,6 +2503,48 @@ section { position: relative; }
   .testimonio-comilla { left: 4px; top: -16px; font-size: 84px; }
 }
 
+/* ── Entrevista: pregunta y respuesta, como en una revista ──────────────── */
+/* La pregunta en sans y blanco, con su numero en mono; la respuesta en la
+   serif de las citas, que es la voz del entrevistado. A media lectura, una
+   frase suya sacada en grande entre filetes de bronce. */
+.entrevista .bloque-fotos { margin-top: 8px; margin-bottom: 24px; }
+.entrevista-pares { margin-top: 16px; }
+.entrevista-par {
+  display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 24px;
+  padding: 36px 0; border-top: 1px solid var(--linea);
+}
+.entrevista-par:first-child { border-top: 0; }
+.entrevista-num {
+  grid-row: 1 / 3; padding-top: 5px;
+  font-family: var(--mono); font-size: var(--t-label); letter-spacing: var(--tr-label);
+  color: var(--bronce);
+}
+.entrevista-pregunta {
+  font-size: 17px; font-weight: 600; line-height: 1.45; color: var(--blanco);
+  margin-bottom: 14px; text-wrap: pretty;
+}
+.entrevista-respuesta {
+  font-family: var(--serif); font-weight: 300;
+  font-size: clamp(19px, 1.9vw, 22px); line-height: 1.55;
+  color: var(--concreto); text-wrap: pretty; max-width: 58ch;
+}
+.entrevista-destacado {
+  margin: 8px 0 8px 88px; padding: 48px 0;
+  border-top: 1px solid var(--linea-bronce); border-bottom: 1px solid var(--linea-bronce);
+}
+.entrevista-destacado blockquote { margin: 0; }
+.entrevista-destacado p {
+  font-family: var(--serif); font-weight: 300; font-style: italic;
+  font-size: clamp(28px, 3.6vw, 44px); line-height: 1.2; letter-spacing: -0.01em;
+  color: var(--blanco); text-wrap: balance; max-width: 22ch;
+}
+.entrevista-destacado + .entrevista-par { border-top: 0; }
+@media (max-width: 720px) {
+  .entrevista-par { grid-template-columns: 1fr; padding: 28px 0; }
+  .entrevista-num { grid-row: auto; padding: 0 0 10px; }
+  .entrevista-destacado { margin-left: 0; padding: 36px 0; }
+}
+
 /* ── La opinion de Jordi en el Magazine: retrato y testimonio ────────────── */
 .post-cuerpo > .jordi-nota {
   display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 48px; align-items: start;

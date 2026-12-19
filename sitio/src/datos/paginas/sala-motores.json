@@ -21,7 +21,6 @@
       "nivel": 2,
       "titulo": "Contamos con experiencia reparando motores clásicos de cualquier marca",
       "parrafos": [
-        "Un motor M64 solo revela su alcance real cuando se abre, se limpia y se mide pieza a pieza.",
         "Uno de los departamentos de los que estamos más orgullosos es nuestra sala de motores, donde restauramos y actualizamos las unidades de potencia y cajas de cambio de todos los 911 y demás clásicos Porsche.",
         "De hecho, nuestro nombre comercial, Valentín Motors, proviene del nombre del fundador y de «motores», como símbolo de la capacidad técnica que nuestra empresa ha tenido desde 1979.",
         "Una sala de motores requiere una inversión considerable en recursos técnicos y conocimiento. De hecho, ni siquiera los concesionarios oficiales de las marcas disponen de una.",
@@ -42,16 +41,10 @@
         "Jordi Edo"
       ],
       "items": [],
-      "imagenes": []
-    },
-    {
-      "nivel": 3,
-      "titulo": "Rehabilitación completa del motor 964",
-      "parrafos": [
-        "En toda la generación 964 Porsche usó el bloque de 3.600 cc que tanta fiabilidad y satisfacciones proporcionó a sus propietarios."
-      ],
-      "items": [],
-      "imagenes": []
+      "imagenes": [],
+      "cita": {
+        "rol": "Director"
+      }
     },
     {
       "nivel": 2,
@@ -72,15 +65,6 @@
           "alt": "Motor bóxer refrigerado por aire sobre su bancada, visto de cerca"
         }
       ]
-    },
-    {
-      "nivel": 3,
-      "titulo": "Restauración completa del motor 965 (964 turbo)",
-      "parrafos": [
-        "En el año 1991 el modelo 911 turbo se impulsaba con un motor sobrealimentado de 3,3 litros y 320 CV."
-      ],
-      "items": [],
-      "imagenes": []
     },
     {
       "nivel": 2,
@@ -133,24 +117,60 @@
     {
       "nivel": 2,
       "titulo": "Entrevista con Iván Bascuñana, motorista jefe",
-      "parrafos": [
-        "¿Qué momento es el más crucial o genera más estrés en el proceso? El momento de comprobar la presión de aceite con el motor ya ensamblado y, después, durante el arranque, cuando se observa el resultado del trabajo completo. Todo el proceso conlleva un alto grado de responsabilidad, ya que los costes son elevados. ¿Cuál es la principal cualidad de un motorista? Principalmente, la pasión y la búsqueda continua de la perfección.",
-        "¿Qué metodología es clave para ti? El orden y una metodología de procesos son fundamentales para el resultado final. La sala de motores es un espacio cerrado y pulcro en el que todo está en armonía.",
-        "¿Qué es más importante para ti, la experiencia o la técnica? La suma de ambas es clave. Cada día supone una búsqueda de la perfección y plantea un nuevo reto.",
-        "¿Cuáles son los procesos que se realizan en la sala de motores? Desmontaje, diagnóstico de cada pieza y comprobación de todos los elementos del motor.",
-        "¿Cuál es la fase más importante del desmontaje o del montaje de un motor? La fase más importante del desmontaje es la recopilación de información sobre el motor: realizar un diagnóstico previo ayudará a orientar el proceso. En el montaje, lo fundamental es verificar las tolerancias del motor: las de los pistones y cilindros, así como la holgura de aceite entre el cigüeñal y la biela.",
-        "¿Qué tipo de mediciones se realizan? Todas las mediciones son igualmente importantes. Entre las principales están las tolerancias entre pistón y cilindro, la holgura de aceite y la alzada de las válvulas.",
-        "¿Podemos modificar los parámetros de fábrica con seguridad? Por lo general, todos los motores tienen un margen de seguridad. El fabricante emplea un margen de material que puede optimizarse sin problemas.",
-        "¿Qué ventajas tiene un taller con sala de motores? La principal ventaja es no depender de terceros, un factor clave para la garantía y la calidad. Esto repercute directamente en la calidad que queremos ofrecer al cliente.",
-        "¿Qué proceso es el de mayor complejidad? Sin duda, la distribución, en concreto su calado durante el montaje."
-      ],
+      "parrafos": [],
       "items": [],
       "imagenes": [
         {
           "url": "/img/paginas/f09b0a71-965.jpg",
           "alt": "Primer plano del ventilador de refrigeración pintado en dorado y su correa, en un motor turbo"
         }
-      ]
+      ],
+      "entrevista": {
+        "nombre": "Iván Bascuñana",
+        "destacado": "La pasión y la búsqueda continua de la perfección.",
+        "pares": [
+          {
+            "pregunta": "¿Qué momento es el más crucial o genera más estrés en el proceso?",
+            "respuesta": "El momento de comprobar la presión de aceite con el motor ya ensamblado y, después, durante el arranque, cuando se observa el resultado del trabajo completo. Todo el proceso conlleva un alto grado de responsabilidad, ya que los costes son elevados."
+          },
+          {
+            "pregunta": "¿Cuál es la principal cualidad de un motorista?",
+            "respuesta": "Principalmente, la pasión y la búsqueda continua de la perfección."
+          },
+          {
+            "pregunta": "¿Qué metodología es clave para ti?",
+            "respuesta": "El orden y una metodología de procesos son fundamentales para el resultado final. La sala de motores es un espacio cerrado y pulcro en el que todo está en armonía."
+          },
+          {
+            "pregunta": "¿Qué es más importante para ti, la experiencia o la técnica?",
+            "respuesta": "La suma de ambas es clave. Cada día supone una búsqueda de la perfección y plantea un nuevo reto."
+          },
+          {
+            "pregunta": "¿Cuáles son los procesos que se realizan en la sala de motores?",
+            "respuesta": "Desmontaje, diagnóstico de cada pieza y comprobación de todos los elementos del motor."
+          },
+          {
+            "pregunta": "¿Cuál es la fase más importante del desmontaje o del montaje de un motor?",
+            "respuesta": "La fase más importante del desmontaje es la recopilación de información sobre el motor: realizar un diagnóstico previo ayudará a orientar el proceso. En el montaje, lo fundamental es verificar las tolerancias del motor: las de los pistones y cilindros, así como la holgura de aceite entre el cigüeñal y la biela."
+          },
+          {
+            "pregunta": "¿Qué tipo de mediciones se realizan?",
+            "respuesta": "Todas las mediciones son igualmente importantes. Entre las principales están las tolerancias entre pistón y cilindro, la holgura de aceite y la alzada de las válvulas."
+          },
+          {
+            "pregunta": "¿Podemos modificar los parámetros de fábrica con seguridad?",
+            "respuesta": "Por lo general, todos los motores tienen un margen de seguridad. El fabricante emplea un margen de material que puede optimizarse sin problemas."
+          },
+          {
+            "pregunta": "¿Qué ventajas tiene un taller con sala de motores?",
+            "respuesta": "La principal ventaja es no depender de terceros, un factor clave para la garantía y la calidad. Esto repercute directamente en la calidad que queremos ofrecer al cliente."
+          },
+          {
+            "pregunta": "¿Qué proceso es el de mayor complejidad?",
+            "respuesta": "Sin duda, la distribución, en concreto su calado durante el montaje."
+          }
+        ]
+      }
     },
     {
       "nivel": 2,

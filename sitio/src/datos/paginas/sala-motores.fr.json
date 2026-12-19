@@ -21,7 +21,6 @@
       "nivel": 2,
       "titulo": "Nous avons l'expérience de la réparation de moteurs classiques de toutes marques.",
       "parrafos": [
-        "Un moteur M64 ne révèle son véritable potentiel que lorsqu'il est ouvert, nettoyé et mesuré pièce par pièce.",
         "L'un des départements dont nous sommes le plus fiers est notre atelier moteurs, où nous restaurons et améliorons les groupes motopropulseurs et les boîtes de vitesses de toutes les 911 Porsche classiques et autres.",
         "En fait, notre nom commercial, Valentín Motorsprovient du nom du fondateur et du mot « moteurs », symbolisant les compétences techniques que notre entreprise possède depuis 1979.",
         ". Un atelier de moteurs exige un investissement considérable en ressources techniques et en expertise. De fait, même les concessions officielles des marques n'en possèdent pas.",
@@ -42,16 +41,10 @@
         "Jordi Edo"
       ],
       "items": [],
-      "imagenes": []
-    },
-    {
-      "nivel": 3,
-      "titulo": "Reconstruction complète du moteur 964",
-      "parrafos": [
-        "Tout au long de la 964 génération, Porsche a utilisé le bloc moteur 3.600 cc qui a offert une fiabilité et une satisfaction exceptionnelles à ses propriétaires."
-      ],
-      "items": [],
-      "imagenes": []
+      "imagenes": [],
+      "cita": {
+        "rol": "Directeur"
+      }
     },
     {
       "nivel": 2,
@@ -74,19 +67,10 @@
       ]
     },
     {
-      "nivel": 3,
-      "titulo": "Restauration complète du moteur 965 (964 turbo)",
-      "parrafos": [
-        "En l'an 1991 le modèle 911 turbo était équipé d'un moteur turbocompressé de 3,3 litres et 320 ch."
-      ],
-      "items": [],
-      "imagenes": []
-    },
-    {
       "nivel": 2,
       "titulo": "Éléments mesurés avant ouverture.",
       "parrafos": [
-        "Une atelier moteurs dédiée permet d'intégrer le diagnostic, les mesures, l'usinage, le remontage et les essais dans une même démarche technique."
+        "Un atelier moteurs dédié permet d'intégrer le diagnostic, les mesures, l'usinage, le remontage et les essais dans une même démarche technique."
       ],
       "items": [
         "Symptômes antérieurs.",
@@ -133,24 +117,60 @@
     {
       "nivel": 2,
       "titulo": "Interview d'Iván Bascuñana, chef mécanicien",
-      "parrafos": [
-        "Quel est le moment le plus crucial ou stressant du processus ? Le contrôle de la pression d'huile moteur remonté, puis, au démarrage, lorsque l'on constate le résultat de l'ensemble des travaux. L'ensemble du processus implique une grande responsabilité, compte tenu des coûts élevés. Quelle est la principale qualité d'un spécialiste moteur ? Avant tout, la passion et la recherche constante de la perfection.",
-        "Quelle méthodologie est essentielle pour vous ? L'ordre et une méthodologie rigoureuse sont fondamentaux pour le résultat final. La atelier moteurs est un espace propre et clos où tout est en harmonie.",
-        "Qu'est-ce qui est le plus important pour vous : l'expérience ou la technique ? La combinaison des deux est essentielle. Chaque jour est une quête de perfection et présente un nouveau défi.",
-        "Quels sont les processus réalisés en atelier moteurs ? Le démontage, le diagnostic de chaque pièce et le contrôle de tous les composants du moteur.",
-        "Quelle est la phase la plus importante du démontage ou du remontage d'un moteur ? La phase la plus importante du démontage est la collecte d'informations sur le moteur : un diagnostic préliminaire permet d'orienter le processus. Lors de l'assemblage, il est primordial de vérifier les tolérances du moteur : celles des pistons et des cylindres, ainsi que le jeu d'huile entre le vilebrequin et la bielle.",
-        "Quelles mesures sont effectuées ? Toutes les mesures sont importantes. Parmi les plus importantes figurent les tolérances piston-cylindre, le jeu d'huile et la levée des soupapes.",
-        "Peut-on modifier sans risque les paramètres d'usine ? En général, tous les moteurs présentent une marge de sécurité. Le constructeur utilise une tolérance de matière qui peut être optimisée sans problème.",
-        "Quels sont les avantages d'un atelier disposant d'un atelier moteurs ? Le principal avantage est l'indépendance vis-à-vis des sous-traitants, un facteur clé pour la garantie et la qualité. Cela influe directement sur la qualité que nous souhaitons offrir au client.",
-        "Quel est le processus le plus complexe ? Sans aucun doute, le calage, et plus précisément son réglage lors de l'assemblage."
-      ],
+      "parrafos": [],
       "items": [],
       "imagenes": [
         {
           "url": "/img/paginas/f09b0a71-965.jpg",
           "alt": "Gros plan sur le ventilateur de refroidissement peint en doré et sa courroie, sur un moteur turbo"
         }
-      ]
+      ],
+      "entrevista": {
+        "nombre": "Iván Bascuñana",
+        "destacado": "La passion et la recherche constante de la perfection.",
+        "pares": [
+          {
+            "pregunta": "Quel est le moment le plus crucial ou stressant du processus ?",
+            "respuesta": "Le contrôle de la pression d'huile moteur remonté, puis, au démarrage, lorsque l'on constate le résultat de l'ensemble des travaux. L'ensemble du processus implique une grande responsabilité, compte tenu des coûts élevés."
+          },
+          {
+            "pregunta": "Quelle est la principale qualité d'un spécialiste moteur ?",
+            "respuesta": "Avant tout, la passion et la recherche constante de la perfection."
+          },
+          {
+            "pregunta": "Quelle méthodologie est essentielle pour vous ?",
+            "respuesta": "L'ordre et une méthodologie rigoureuse sont fondamentaux pour le résultat final. L'atelier moteurs est un espace propre et clos où tout est en harmonie."
+          },
+          {
+            "pregunta": "Qu'est-ce qui est le plus important pour vous : l'expérience ou la technique ?",
+            "respuesta": "La combinaison des deux est essentielle. Chaque jour est une quête de perfection et présente un nouveau défi."
+          },
+          {
+            "pregunta": "Quels sont les processus réalisés en atelier moteurs ?",
+            "respuesta": "Le démontage, le diagnostic de chaque pièce et le contrôle de tous les composants du moteur."
+          },
+          {
+            "pregunta": "Quelle est la phase la plus importante du démontage ou du remontage d'un moteur ?",
+            "respuesta": "La phase la plus importante du démontage est la collecte d'informations sur le moteur : un diagnostic préliminaire permet d'orienter le processus. Lors de l'assemblage, il est primordial de vérifier les tolérances du moteur : celles des pistons et des cylindres, ainsi que le jeu d'huile entre le vilebrequin et la bielle."
+          },
+          {
+            "pregunta": "Quelles mesures sont effectuées ?",
+            "respuesta": "Toutes les mesures sont importantes. Parmi les plus importantes figurent les tolérances piston-cylindre, le jeu d'huile et la levée des soupapes."
+          },
+          {
+            "pregunta": "Peut-on modifier sans risque les paramètres d'usine ?",
+            "respuesta": "En général, tous les moteurs présentent une marge de sécurité. Le constructeur utilise une tolérance de matière qui peut être optimisée sans problème."
+          },
+          {
+            "pregunta": "Quels sont les avantages d'un atelier disposant d'un atelier moteurs ?",
+            "respuesta": "Le principal avantage est l'indépendance vis-à-vis des sous-traitants, un facteur clé pour la garantie et la qualité. Cela influe directement sur la qualité que nous souhaitons offrir au client."
+          },
+          {
+            "pregunta": "Quel est le processus le plus complexe ?",
+            "respuesta": "Sans aucun doute, le calage, et plus précisément son réglage lors de l'assemblage."
+          }
+        ]
+      }
     },
     {
       "nivel": 2,

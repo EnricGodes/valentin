@@ -15,8 +15,11 @@ const t = traductor(idioma);
    voz ajena en medio del texto, y se pinta como tal, en serif y con firma.
    Se reconoce por la forma (las comillas cambian por idioma: “ « „ "). */
 const COMILLAS = /^[“”"«»„]+|[“”"«»„]+$/g;
-const esTestimonio = (s: SeccionPagina) =>
-  s.nivel === 3 && /^[“"«„]/.test(s.titulo.trim()) && !s.items.length && !s.imagenes.length;
+const esTestimonio = (s: SeccionPagina) => !!s.cita ||
+  (s.nivel === 3 && /^[“"«„]/.test(s.titulo.trim()) && !s.items.length && !s.imagenes.length);
+/* En la entrevista, la frase destacada corta la lectura hacia la mitad. */
+const corte = (n: number) => Math.ceil(n / 2) - 1;
+const dos = (n: number) => String(n + 1).padStart(2, '0');
 const firma = (s: SeccionPagina) =>
   s.parrafos.map((p) => p.replace(/<[^>]+>/g, '').replace(/^[\s—–-]+/, '').trim())
             .filter(Boolean).join(' · ');
@@ -34,9 +37,34 @@ const utiles = secciones.filter((s, i) =>
         <p>{s.titulo.trim().replace(COMILLAS, '').trim()}</p>
       </blockquote>
       {firma(s) && (
-        <figcaption class="testimonio-firma">{firma(s)} &middot; {t('testimonio.rol')}</figcaption>
+        <figcaption class="testimonio-firma">{firma(s)} &middot; {s.cita?.rol ?? t('testimonio.rol')}</figcaption>
       )}
     </figure>
+  ) : s.entrevista ? (
+    <section class="bloque entrevista">
+      <p class="section-label reveal">{t('entrevista.etiqueta')}</p>
+      <h2 class="bloque-titulo reveal">{s.titulo}</h2>
+      {s.imagenes.length > 0 && (
+        <div class={`bloque-fotos bloque-fotos--${Math.min(s.imagenes.length, 3)}`}>
+          {s.imagenes.map((im) => <img src={im.url} alt={im.alt} loading="lazy" decoding="async" class="reveal-scale">)}
+        </div>
+      )}
+      <div class="entrevista-pares">
+        {s.entrevista.pares.map((p, j) => (<>
+          <div class="entrevista-par reveal">
+            <span class="entrevista-num" aria-hidden="true">{dos(j)}</span>
+            <h3 class="entrevista-pregunta">{p.pregunta}</h3>
+            <p class="entrevista-respuesta" set:html={p.respuesta} />
+          </div>
+          {s.entrevista!.destacado && j === corte(s.entrevista!.pares.length) && (
+            <figure class="entrevista-destacado reveal">
+              <blockquote><p>{s.entrevista!.destacado}</p></blockquote>
+              <figcaption class="testimonio-firma">{s.entrevista!.nombre}</figcaption>
+            </figure>
+          )}
+        </>))}
+      </div>
+    </section>
   ) : (<>
     <section class={`bloque${s.imagenes.length ? ' bloque--con-foto' : ''}`}>
       <div class="bloque-texto">

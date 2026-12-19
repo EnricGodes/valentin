@@ -17,6 +17,17 @@ export interface SeccionPagina {
   fotosGrandes?: boolean;
   /** Modulo interactivo que va detras de la seccion: "calculadora-ims". */
   modulo?: string;
+  /** Cita de alguien de la casa (Jordi en la sala de motores): el titulo es
+      la frase, el unico parrafo la firma, y `rol` va detras de la firma. Se
+      pinta como el testimonio de un cliente, pero sin «Cliente». */
+  cita?: { rol: string };
+  /** Entrevista a pregunta y respuesta, con formato editorial. `destacado`
+      es una frase de las respuestas que se saca en grande a media lectura. */
+  entrevista?: {
+    nombre: string;
+    destacado?: string;
+    pares: { pregunta: string; respuesta: string }[];
+  };
 }
 
 export interface Acordeon {

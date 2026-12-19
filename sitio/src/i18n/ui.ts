@@ -250,6 +250,7 @@ export const UI = {
   'casos.chipGuia': { es: 'Magazine · Guía', en: 'Magazine · Guide', fr: 'Magazine · Guide', it: 'Magazine · Guida', de: 'Magazine · Ratgeber', ca: 'Magazine · Guia' },
   'casos.leer':     { es: 'Leer el artículo', en: 'Read the article', fr: 'Lire l’article', it: 'Leggi l’articolo', de: 'Artikel lesen', ca: 'Llegir l’article' },
   'testimonio.rol': { es: 'Cliente', en: 'Customer', fr: 'Client', it: 'Cliente', de: 'Kunde', ca: 'Client' },
+  'entrevista.etiqueta': { es: 'Entrevista', en: 'Interview', fr: 'Entretien', it: 'Intervista', de: 'Interview', ca: 'Entrevista' },
   'tarifas.verFamilia': { es: 'Más información', en: 'More information', fr: 'Plus d’informations', it: 'Maggiori informazioni', de: 'Mehr erfahren', ca: 'Més informació' },
   'tarifas.todas':      { es: 'Todas las familias y modelos', en: 'All families and models', fr: 'Toutes les familles et modèles', it: 'Tutte le famiglie e i modelli', de: 'Alle Familien und Modelle', ca: 'Totes les famílies i models' },
   'tarifas.pideCita':   { es: 'Pide una cita', en: 'Book an appointment', fr: 'Prendre rendez-vous', it: 'Prenota un appuntamento', de: 'Termin vereinbaren', ca: 'Demana una cita' },

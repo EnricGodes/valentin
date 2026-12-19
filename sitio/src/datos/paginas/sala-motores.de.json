@@ -21,7 +21,6 @@
       "nivel": 2,
       "titulo": "Wir haben Erfahrung in der Reparatur klassischer Motoren aller Marken.",
       "parrafos": [
-        "Ein Motor M64 entfaltet sein wahres Potenzial erst, wenn er geöffnet, gereinigt und Stück für Stück vermessen wird.",
         "Eine unserer Abteilungen, auf die wir besonders stolz sind, ist unsere Motorenwerkstatt. Hier restaurieren und optimieren wir die Antriebseinheiten und Getriebe aller 911 und anderer klassischer Porsche.",
         "Tatsächlich ist unser Firmenname Valentín Motorsleitet sich vom Namen des Gründers und dem Wort „Motoren“ ab und symbolisiert die technischen Kompetenzen unseres Unternehmens seit jeher. 1979.",
         "Eine eigene Motorenwerkstatt erfordert erhebliche Investitionen in technische Ressourcen und Expertise. Tatsächlich verfügen nicht einmal offizielle Porsche-Vertragshändler über einen solchen.",
@@ -42,16 +41,10 @@
         "Jordi Edo"
       ],
       "items": [],
-      "imagenes": []
-    },
-    {
-      "nivel": 3,
-      "titulo": "Komplette Motorüberholung 964",
-      "parrafos": [
-        "Während der gesamten 964 Generation verwendete Porsche den 3.600 cm³ großen Motorblock, der seinen Besitzern so viel Zuverlässigkeit und Zufriedenheit bot."
-      ],
-      "items": [],
-      "imagenes": []
+      "imagenes": [],
+      "cita": {
+        "rol": "Geschäftsführer"
+      }
     },
     {
       "nivel": 2,
@@ -72,15 +65,6 @@
           "alt": "Luftgekühlter Boxermotor auf dem Montagebock, aus der Nähe"
         }
       ]
-    },
-    {
-      "nivel": 3,
-      "titulo": "Komplette Motorrestaurierung 965 (964 Turbo)",
-      "parrafos": [
-        "Im Jahr 1991 wurde das Modell 911 Turbo von einem Turbomotor mit 3,3 Litern und 320 PS angetrieben."
-      ],
-      "items": [],
-      "imagenes": []
     },
     {
       "nivel": 2,
@@ -133,24 +117,60 @@
     {
       "nivel": 2,
       "titulo": "Interview mit Iván Bascuñana, Werkstattmeister",
-      "parrafos": [
-        "Was ist der kritischste oder stressigste Moment im Prozess? Der Moment der Öldruckprüfung bei bereits montiertem Motor und später beim Start, wenn das Ergebnis der gesamten Arbeit sichtbar wird. Der gesamte Prozess ist aufgrund der hohen Kosten mit großer Verantwortung verbunden. Was ist die wichtigste Eigenschaft eines Motorenspezialisten? Vor allem Leidenschaft und das ständige Streben nach Perfektion.",
-        "Welche Methodik ist für Sie entscheidend? Ordnung und eine prozessorientierte Vorgehensweise sind grundlegend für das Endergebnis. Der Maschinenraum ist ein sauberer, abgeschlossener Raum, in dem alles harmonisch zusammenwirkt.",
-        "Was ist Ihnen wichtiger, Erfahrung oder Technik? Die Kombination aus beidem ist entscheidend. Jeder Tag ist ein Streben nach Perfektion und bringt neue Herausforderungen mit sich.",
-        "Welche Prozesse werden im Maschinenraum durchgeführt? Demontage, Diagnose jedes einzelnen Teils und Prüfung aller Motorkomponenten.",
-        "Was ist die wichtigste Phase bei der Demontage bzw. Montage eines Motors? Die wichtigste Phase der Demontage ist die Informationsbeschaffung über den Motor: Eine Vorabdiagnose hilft, den Prozess zu steuern. Bei der Montage ist die Überprüfung der Motortoleranzen von größter Bedeutung: die Toleranzen von Kolben und Zylindern sowie das Ölspiel zwischen Kurbelwelle und Pleuelstange.",
-        "Welche Messungen werden durchgeführt? Alle Messungen sind gleichermaßen wichtig. Zu den wichtigsten zählen die Kolben-Zylinder-Toleranzen, das Ölspiel und der Ventilhub.",
-        "Können die Werksparameter bedenkenlos verändert werden? Generell verfügen alle Motoren über eine Sicherheitsmarge. Der Hersteller verwendet eine Materialzugabe, die problemlos optimiert werden kann.",
-        "Welche Vorteile bietet eine Werkstatt mit eigenem Motorraum? Der Hauptvorteil liegt in der Unabhängigkeit von Dritten – ein Schlüsselfaktor für Gewährleistung und Qualität. Dies wirkt sich direkt auf die Qualität aus, die wir dem Kunden bieten möchten.",
-        "Welcher Prozess ist der komplexeste? Zweifellos die Steuerzeiten, insbesondere deren Einstellung während der Montage."
-      ],
+      "parrafos": [],
       "items": [],
       "imagenes": [
         {
           "url": "/img/paginas/f09b0a71-965.jpg",
           "alt": "Nahaufnahme des goldlackierten Kühlgebläses mit Riemen an einem Turbomotor"
         }
-      ]
+      ],
+      "entrevista": {
+        "nombre": "Iván Bascuñana",
+        "destacado": "Leidenschaft und das ständige Streben nach Perfektion.",
+        "pares": [
+          {
+            "pregunta": "Was ist der kritischste oder stressigste Moment im Prozess?",
+            "respuesta": "Der Moment der Öldruckprüfung bei bereits montiertem Motor und später beim Start, wenn das Ergebnis der gesamten Arbeit sichtbar wird. Der gesamte Prozess ist aufgrund der hohen Kosten mit großer Verantwortung verbunden."
+          },
+          {
+            "pregunta": "Was ist die wichtigste Eigenschaft eines Motorenspezialisten?",
+            "respuesta": "Vor allem Leidenschaft und das ständige Streben nach Perfektion."
+          },
+          {
+            "pregunta": "Welche Methodik ist für Sie entscheidend?",
+            "respuesta": "Ordnung und eine prozessorientierte Vorgehensweise sind grundlegend für das Endergebnis. Der Maschinenraum ist ein sauberer, abgeschlossener Raum, in dem alles harmonisch zusammenwirkt."
+          },
+          {
+            "pregunta": "Was ist Ihnen wichtiger, Erfahrung oder Technik?",
+            "respuesta": "Die Kombination aus beidem ist entscheidend. Jeder Tag ist ein Streben nach Perfektion und bringt neue Herausforderungen mit sich."
+          },
+          {
+            "pregunta": "Welche Prozesse werden im Maschinenraum durchgeführt?",
+            "respuesta": "Demontage, Diagnose jedes einzelnen Teils und Prüfung aller Motorkomponenten."
+          },
+          {
+            "pregunta": "Was ist die wichtigste Phase bei der Demontage bzw. Montage eines Motors?",
+            "respuesta": "Die wichtigste Phase der Demontage ist die Informationsbeschaffung über den Motor: Eine Vorabdiagnose hilft, den Prozess zu steuern. Bei der Montage ist die Überprüfung der Motortoleranzen von größter Bedeutung: die Toleranzen von Kolben und Zylindern sowie das Ölspiel zwischen Kurbelwelle und Pleuelstange."
+          },
+          {
+            "pregunta": "Welche Messungen werden durchgeführt?",
+            "respuesta": "Alle Messungen sind gleichermaßen wichtig. Zu den wichtigsten zählen die Kolben-Zylinder-Toleranzen, das Ölspiel und der Ventilhub."
+          },
+          {
+            "pregunta": "Können die Werksparameter bedenkenlos verändert werden?",
+            "respuesta": "Generell verfügen alle Motoren über eine Sicherheitsmarge. Der Hersteller verwendet eine Materialzugabe, die problemlos optimiert werden kann."
+          },
+          {
+            "pregunta": "Welche Vorteile bietet eine Werkstatt mit eigenem Motorraum?",
+            "respuesta": "Der Hauptvorteil liegt in der Unabhängigkeit von Dritten – ein Schlüsselfaktor für Gewährleistung und Qualität. Dies wirkt sich direkt auf die Qualität aus, die wir dem Kunden bieten möchten."
+          },
+          {
+            "pregunta": "Welcher Prozess ist der komplexeste?",
+            "respuesta": "Zweifellos die Steuerzeiten, insbesondere deren Einstellung während der Montage."
+          }
+        ]
+      }
     },
     {
       "nivel": 2,
