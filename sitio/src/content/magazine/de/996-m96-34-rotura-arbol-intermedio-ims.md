@@ -1,12 +1,12 @@
 ---
-title: "996 M96 3.4 Motorreparatur aufgrund gebrochener Zwischenwelle IMS"
+title: "996 M96 3.4: Motorreparatur nach Bruch der IMS-Zwischenwelle"
 slugSquarespace: "porscheroturasmotorm96valentin"
 slugFinal: "996-m96-34-rotura-arbol-intermedio-ims"
 slugOriginal: "porscheroturasmotorm96valentin"
 date: 2024-01-23T18:02:45.751000Z
 lang: de
 categories: ["articulos"]
-excerpt: "Motorreparatur 3.4"
+excerpt: "Motorreparatur am 3.4"
 metaDescripcion: "Reparatur eines M96 3.4 nach Bruch der Zwischenwelle und gelöstem IMS-Lager: Symptome, Lösungen und vollständiger Ablauf."
 metaTitulo: "Bruch der IMS-Zwischenwelle bei einem 996 M96 3.4"
 author: "Jordi Edo"
@@ -16,62 +16,62 @@ ctas:
   - texto: "Mit der Werkstatt sprechen"
     href: "/contacto"
 ---
-![Motorblock bereits geschlossen](/img/magazine/ca4830fe-motor-1-7-.jpg)
+![Der bereits geschlossene Motorblock](/img/magazine/ca4830fe-motor-1-7-.jpg)
 
-*Motorblock bereits geschlossen*
+*Der bereits geschlossene Motorblock*
 
-Für den Bruch der Zwischenwelle mit Ablösung der Kugeln vom Lager IMS gibt es mehrere Lösungen
+Bei einem Bruch der Zwischenwelle, bei dem sich die Kugeln des IMS-Lagers lösen, gibt es mehrere Lösungen.
 
-Das erste Symptom kann das Auffinden von Metallpartikeln im Öl sein.
+Das erste Symptom können Metallpartikel im Öl sein.
 
-Bei Valentin Motors reparieren wir die Motoren M96 und M97 mit der besten Lösung und Garantie.
+Bei Valentin Motors reparieren wir M96- und M97-Motoren mit einer eigenen Lösung und mit Garantie.
 
-## Welches Symptom ist klar?
+## Was ist das deutlichste Symptom?
 
-Das Auffinden metallischer Partikel im Öl ist ein Warnsignal für die physische Überprüfung des Bereichs.
+Metallpartikel im Öl sind ein Alarmsignal und verlangen eine körperliche Prüfung des Bereichs.
 
-Zerlegen Sie die Box und sehen Sie sich RMS-Zone + IMS an
+Getriebe ausbauen und den Bereich von RMS und IMS prüfen.
 
-## Geräusche?
+## Gibt es Geräusche?
 
-Hören Sie auf den Bereich zwischen Motor und Getriebe, um eventuelle zusätzliche Reibungsgeräusche festzustellen.
+Den Bereich zwischen Motor und Getriebe abhören, um jedes zusätzliche Reibgeräusch zu erkennen.
 
-## Die Bedeutung von Zylinderköpfen
+## Die Bedeutung der Zylinderköpfe
 
-Bei 3.4-Motoren leiden besonders die Zylinderköpfe.
+Bei den 3.4-Motoren leiden die Zylinderköpfe besonders.
 
-In den Richtlinien für Wartung müssen wir besonders auf die Überprüfung und Reinigung der Heizkörper achten, insbesondere zwischen dem Kondensator und dem Heizkörper, um einen normalen Luftstrom zu gewährleisten und zu verhindern, dass die Wassertemperatur bei langsamer Zirkulation 82 Grad überschreitet.
+Die Wartung verdient besondere Aufmerksamkeit: Kühler prüfen und reinigen, vor allem den Raum zwischen Kondensator und Kühler, damit genug Luft durchströmt und die Wassertemperatur bei langsamer Fahrt nicht über 82 Grad steigt.
 
-Der Schlüssel zum Prozess liegt in der vollständigen Demontage von Zylinderköpfen und der Herstellung von Ventilsitzen und -führungen.
+Die Zylinderköpfe komplett zu zerlegen und Ventilsitze und Führungen zu bearbeiten, sind entscheidende Schritte.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
-![M96 3.4 Motorblock auf dem Ständer, mit freiliegenden Zylindern](/img/magazine/fd76012d-foto-2.jpg)
-![Zylinderkopf, Steuerkette und Krümmer des M96 auf der Wanne geordnet](/img/magazine/192ae06b-foto-3.jpg)
-![Vollständige M96-Zerlegung in Wannen sortiert: Nockenwellen, Zylinderkopf und Schrauben](/img/magazine/dc331b3b-foto-4.jpg)
-![Gereinigte M96-Ölwanne auf dem Messprotokoll des Motors](/img/magazine/3ebd1ae2-foto-5.jpg)
-![Abkleben des M96-Zylinderkopfs vor dem Auftragen des Reinigers](/img/magazine/564aff33-foto-6.jpg)
-![Detail der Zwischenwellenaufnahme, des Bauteils hinter dem Schaden](/img/magazine/68709cb8-foto-7.jpg)
-![Der M96 3.4 Block in der Vorrichtung gespannt, bereit zum Zusammenbau](/img/magazine/eb9deec1-foto-portada.jpg)
-![996 M96 3.4 Motorreparatur aufgrund gebrochener Zwischenwelle IMS, 9](/img/magazine/6ab79100-motor-1-1-.jpg)
-![996 M96 3.4 Motorreparatur aufgrund gebrochener Zwischenwelle IMS, 10](/img/magazine/fd0e476a-motor-1-2-.jpg)
-![996 M96 3.4 Motorreparatur aufgrund gebrochener Zwischenwelle IMS, 11](/img/magazine/4ad02b71-motor-1-3-.jpg)
-![996 M96 3.4 Motorreparatur aufgrund gebrochener Zwischenwelle IMS, 12](/img/magazine/093b6de3-motor-1-4-.jpg)
-![996 M96 3.4 Motorreparatur aufgrund gebrochener Zwischenwelle IMS, 13](/img/magazine/0d8fcbb1-motor-1-5-.jpg)
-![996 M96 3.4 Motorreparatur aufgrund gebrochener Zwischenwelle IMS, 14](/img/magazine/ff38cc20-motor-1-6-.jpg)
-![996 M96 3.4 Motorreparatur aufgrund gebrochener Zwischenwelle IMS, 15](/img/magazine/103ca9b7-motor-1-7-.jpg)
-![M96-Block mit montiertem Ölkühler auf dem Werkstattständer](/img/magazine/3c3f99a1-PHOTO-2024-01-24-18-08-04.jpg)
+![Motorblock des M96 3.4 auf dem Bock, mit sichtbaren Zylindern](/img/magazine/fd76012d-foto-2.jpg)
+![Zylinderkopf, Steuerkette und Krümmer des M96 geordnet auf der Ablage](/img/magazine/192ae06b-foto-3.jpg)
+![Der komplett zerlegte M96, sortiert in Schalen: Nockenwellen, Zylinderkopf und Schrauben](/img/magazine/dc331b3b-foto-4.jpg)
+![Gereinigte Ölwanne des M96 auf dem Messprotokoll des Motors](/img/magazine/3ebd1ae2-foto-5.jpg)
+![Abkleben des Zylinderkopfs des M96 vor dem Auftragen des Reinigungsmittels](/img/magazine/564aff33-foto-6.jpg)
+![Detail der Aufnahme der Zwischenwelle, des Teils, das den Schaden verursacht](/img/magazine/68709cb8-foto-7.jpg)
+![Der Block des M96 3.4 in der Montagevorrichtung, bereit zum Aufbau](/img/magazine/eb9deec1-foto-portada.jpg)
+![Motorreparatur eines 996 M96 3.4 nach Bruch der IMS-Zwischenwelle, 9](/img/magazine/6ab79100-motor-1-1-.jpg)
+![Motorreparatur eines 996 M96 3.4 nach Bruch der IMS-Zwischenwelle, 10](/img/magazine/fd0e476a-motor-1-2-.jpg)
+![Motorreparatur eines 996 M96 3.4 nach Bruch der IMS-Zwischenwelle, 11](/img/magazine/4ad02b71-motor-1-3-.jpg)
+![Motorreparatur eines 996 M96 3.4 nach Bruch der IMS-Zwischenwelle, 12](/img/magazine/093b6de3-motor-1-4-.jpg)
+![Motorreparatur eines 996 M96 3.4 nach Bruch der IMS-Zwischenwelle, 13](/img/magazine/0d8fcbb1-motor-1-5-.jpg)
+![Motorreparatur eines 996 M96 3.4 nach Bruch der IMS-Zwischenwelle, 14](/img/magazine/ff38cc20-motor-1-6-.jpg)
+![Motorreparatur eines 996 M96 3.4 nach Bruch der IMS-Zwischenwelle, 15](/img/magazine/103ca9b7-motor-1-7-.jpg)
+![Block des M96 mit montiertem Ölkühler auf dem Werkstattbock](/img/magazine/3c3f99a1-PHOTO-2024-01-24-18-08-04.jpg)
 :::
 
-## Wartung des IMS
+## Vorbeugende Wartung des IMS
 
-- Motoröl höchster Qualität.
-- Überprüfen Sie alle 2 Jahre oder 20.000 kms das verstärkte IMS
-- Kennen Sie die Qualität des eingesetzten IMS und des Herstellers
-- Wartung mit Datum und Eingriff versiegeln.
-- Wechseln Sie das Öl regelmäßig **alle 12 Monate.**
+- Motoröl höchster Qualität verwenden.
+- Das verstärkte IMS alle zwei Jahre oder 20.000 km prüfen.
+- Qualität und Hersteller des verbauten IMS kennen.
+- Das Serviceheft mit Datum und Arbeit abstempeln lassen.
+- Regelmäßiger Ölwechsel, **alle 12 Monate.**
 
-## Welches IMS ich in einem neuen, leichteren Motorblock habe.
+## Welches IMS hat ein neuer, erleichterter Motorblock?
 
-Obwohl das Gerät von 1998 bis 2004 mit der ersten und zweiten IMS-Generation stammt, wird mit der IMS-Lösung der dritten Generation eine neue, leichtere Engine zu uns kommen.
+Auch wenn das Auto von 1998 bis 2004 stammt und ein IMS der ersten oder zweiten Generation hat, kommt ein neuer, erleichterter Motor mit der IMS-Lösung der dritten Generation.
 
-Wenn Sie [weitere Informationen](/contacto) wünschen, kontaktieren Sie uns.
+Wenn Sie [mehr erfahren](/de/kontakt) möchten, sprechen Sie uns an.
