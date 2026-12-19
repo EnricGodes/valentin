@@ -139,23 +139,18 @@ Ver `design_system.md` para todos los detalles visuales. Resumen:
 ### Porsche 356 B Cabriolet (356.html)
 1. **Motor no matching**: el motor 800.350 corresponde a su época pero no es el original de fábrica — ya indicado en la ficha con precisión
 2. **Tonneau cover**: la fuente escribe "tuneeau" — normalizado a "tonneau cover" en la web
-3. **100 km**: aparece como kilómetros desde restauración — validar con Valentin si es el dato comercial correcto
-4. **Garantía**: unificada como "garantía mecánica de motor y caja de cambios, 12 meses"
-5. **Carrocería KAAN**: es KAAN, el especialista austriaco. No es Karmann. Confirmado por Enric el 2026-09-01; queda cerrado, no volver a plantearlo
-6. **356 B 1600 S (T5), 75 hp, chasis 153.320** (2026-12-16, rectificado por Enric; la web decía 90 hp). El régimen y el par (5.000 rpm, 117 Nm a 3.700) son cifras de catálogo del 1600 S. 75 hp confirmado de nuevo por Enric tras avisarle de que el n.º de motor 800.350 parece de la serie Super 90: queda cerrado
+3. **Garantía**: unificada como "garantía mecánica de motor y caja de cambios, 12 meses"
+4. **Carrocería KAAN**: es KAAN, el especialista austriaco. No es Karmann. Confirmado por Enric el 2026-09-01; queda cerrado, no volver a plantearlo
+5. **356 B 1600 S (T5), 75 hp, chasis 153.320** (2026-12-16, rectificado por Enric; la web decía 90 hp). El régimen y el par (5.000 rpm, 117 Nm a 3.700) son cifras de catálogo del 1600 S. 75 hp confirmado de nuevo por Enric tras avisarle de que el n.º de motor 800.350 parece de la serie Super 90: queda cerrado
 
 ### Porsche 997 RUF Kompressor R (ruf.html)
 1. **Archivo fotográfico** (2026-10-06, ampliado 2026-10-14): 73 fotos extra (`docs/coches/ruf/extras` y `extras2`, sesión "mottatrece") en `img/ruf/extras/` (1400 px) y `img/ruf/extras/mini/` (900 px), en seis grupos: exterior, detalles, maletero, motor, interior, cabina. Están en `ruf.html` (sección `#fotografias`, con visor propio) y en `sitio/` (bloque `fotografias` del JSON, seis idiomas). Los textos de `ruf.html` se generaron desde el JSON en castellano: si se cambian, cambiar los dos
-2. **Kilómetros**: el cuentakilómetros de las fotos marca 52.665 km; la ficha dice 52.492. Validar con Valentin cuál es el dato comercial
 
 ### Porsche 911 Carrera 2.8 RSR Tribute (911rsr.html)
 1. Añadido el 2026-11-26. Ficha fuente en `docs/coches/porsche_911_rsr/` junto con las fotos originales. En `sitio/` tiene ficha en seis idiomas (slug `porsche-911-carrera-2-8-rsr-tribute`), traducida a mano. Segundo en el catálogo, detrás del RUF. Sale en la landing del 911 clásico
 2. **Es un homenaje, no un RSR de fábrica**: así se dice en la web
 3. **Sin año, kilómetros ni precio**: la ficha no da año ni kilometraje; precio a consultar. No inventarlos
-4. **Neumáticos fuera de la web**: la ficha da 18/60 R15 y 26/61 R15 (TB5R), pero en las fotos se lee 245/45 ZR 16. Validar con Valentin neumáticos y diámetro de llanta (la web dice 9J y 11J x 15)
-5. **Vías fuera de la web**: la ficha da "360 / 1.342 mm", la delantera es errónea
-6. **Color "gris azulado"** e interior en pata de gallo: salen de las fotos. Validar el nombre comercial
-7. **Sin opinión de Jordi**: la ficha no la trae y no se inventa
+4. **Sin opinión de Jordi**: la ficha no la trae y no se inventa
 
 ### Porsche 997.1 Carrera 4S Tiptronic 2006 (997c4stiptronic.html)
 1. Añadido el 2026-11-20. Ficha fuente en `docs/porsche_997_1_carrera_4s_tiptronic_2006.md`; fotos originales en `docs/Web/997.1 Carrera 4S Tiptronic 2006/`. En `sitio/` tiene ficha en seis idiomas (slug `porsche-997-carrera-4s-tiptronic-2006`), traducida a mano. Tercero en el catálogo, detrás del RUF y del 911 RSR Tribute
@@ -169,15 +164,13 @@ Ver `design_system.md` para todos los detalles visuales. Resumen:
 1. Añadido el 2026-11-20. Ficha fuente en `docs/porsche_boxster_s_987_manual.md`; fotos originales en `docs/Web/Boxster S 987 Manual/`. En `sitio/` tiene ficha en seis idiomas (slug `porsche-boxster-s-987-manual-2005`), traducida a mano. Sale en la landing del 987
 2. **Precio 36.500 €**: puesto por Enric el 2026-11-27 (la ficha lo daba a consultar)
 3. **3,2 L / 280 CV / 320 Nm / 6 velocidades**: cifras de catálogo del Boxster S 987, no vienen en la ficha. El código de motor de la ficha (9626) es el del motor original y no está en la web, porque lleva motor nuevo de 2026
-4. **Color "Plata 92T"** e **interior gris**: el código sale de la ficha, el nombre y el interior de las fotos. Validar con Valentin el nombre comercial del color
-5. **Sin opinión de Jordi**: la ficha no la trae y no se inventa
+4. **Sin opinión de Jordi**: la ficha no la trae y no se inventa
 
 ### Porsche 997.1 Carrera Coupé Tiptronic 2006 (997carrera.html)
 1. Ficha fuente en `docs/porsche_997_1_carrera_coupe_tiptronic_2006.md`; fotos originales en `docs/Web/997carrera/`. En `sitio/` tiene ficha en seis idiomas (slug `porsche-997-carrera-coupe-tiptronic-2006`), traducida a mano. Cuarto en el catálogo
 2. **3,6 L / 325 CV / 370 Nm**: cifras de catálogo del Carrera 997.1, no vienen en la ficha. Confirmadas por Enric el 2026-10-24; queda cerrado
 3. **Códigos 022 y 233**: la ficha los da sin descripción legible; no están en la web. La ficha Partslink24 tiene una segunda página que no tenemos: no añadir equipamiento sin ella, y no mencionarlo nunca en la web
 4. **Sin opinión de Jordi**: la ficha no la trae y no se inventa
-5. **113.244 km**: lectura del cuadro en las fotos. Confirmar con Valentin que sigue siendo la actual
 
 ### Porsche 991 Carrera S Cabrio y 997.1 Carrera 4S Tiptronic
 - Vendidos (2026-10-06). Fuera del catálogo; `991scabrio.html` y `997tiptronic.html` se quedan marcados como vendidos. En `sitio/` siguen sus fichas con estado vendido en seis idiomas
