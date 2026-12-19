@@ -16,124 +16,124 @@ ctas: []
 ---
 ![Porsche 911 Carrera from the G series in profile on a white background](/img/magazine/guia-porsche-911g-hero.jpg)
 
-*Porsche 911 G, the reference profile for this generation.*
+*Porsche 911 G, the reference profile of the generation.*
 
-The G series maintained the silhouette of the 911 with bellows bumpers for sixteen years, but under that appearance 2.7, Carrera 3.0, SC 3.0 and Carrera 3.2 engines coexist, as well as different gearboxes, injection systems and trim. The commercial name is not enough to buy parts or to anticipate common faults; first establish the model year, market and configuration.
+For sixteen years the G series kept the 911 silhouette with bellows bumpers, but beneath that look sit 2.7, Carrera 3.0, SC 3.0 and Carrera 3.2 engines, along with different gearboxes, injection systems and trims. The model name alone is not enough to buy parts or predict faults; first you need to pin down the model year, market and specification.
 
-In the workshop, the most expensive problems usually come from three areas: corrosion or accidents repaired decades ago, an engine dismantled without documentation and deferred maintenance on fuel, ignition and gearbox. A restored car is not automatically better. It is important that dimensions, internal protections, torques and tolerances have been respected, and that there is evidence of the process.
+In the workshop, the most expensive problems usually come from three areas: corrosion or accident damage repaired decades ago, an engine opened up without documentation, and deferred maintenance on fuel, ignition and gearbox. A restored car is not automatically better. What matters is that dimensions, internal protection, torques and tolerances were respected, and that there is evidence of the process.
 
-This guide excludes the 930 Turbo, which has its own guide. Its objective is to help you separate the particularities of each naturally aspirated version and prepare a useful pre-purchase inspection: cold start, lift, engine measurements, gearbox test and full body inspection.
+This guide excludes the 930 Turbo, which has its own guide. Its aim is to help you separate the particular traits of each naturally aspirated version and prepare a useful pre-purchase inspection: cold start, lift, engine measurements, gearbox test and a complete reading of the bodywork.
 
 ## Porsche 911 G at a glance
 
 :::ficha
 - **Years** · 1974-1989
 - **Body styles** · Coupé, Targa, Cabriolet and Speedster
-- **Engine** · Air-cooled six-cylinder boxer, 2,7-3,2 l
-- **Power** · 150-231 CV in main European versions
-- **Transmission** · 915 5-speed manual; G50 since 1987
-- **Production** · Approximately 198.000 units
+- **Engine** · Air-cooled flat-six, 2.7-3.2 l
+- **Power** · 150-231 hp in the main European versions
+- **Gearbox** · 915 5-speed manual; G50 from 1987
+- **Production** · Around 198,000 cars
 :::
 
-## Which Porsche 911 G should you choose?
+## Which Porsche 911 G to choose?
 
 ### 911 2.7
 
-From 1974 to 1977, with different powers per market and version. Magnesium crankcase, temperature, studs and emissions make it especially important to know specification and previous rebuilds.
+From 1974 to 1977, with outputs varying by market and version. The magnesium crankcase, temperatures, studs and emissions equipment make it especially important to know the specification and any previous rebuilds.
 
 ### Carrera 2.7
 
-The European version retains 210 CV and the mechanical injection related to the RS. Its scarcity requires verification of identity, engine, intake system, bodywork and period components.
+The European version keeps 210 hp and the mechanical injection shared with the RS. Its rarity means identity, engine, intake system, bodywork and period components must all be verified.
 
 ### Carrera 3.0
 
-From 1976 to 1977, 200 CV, aluminium crankcase and CIS injection. It's a rare transition between Carrera 2.7 and SC; it should not be confused with a modified SC.
+From 1976 to 1977, 200 hp, an aluminium crankcase and CIS injection. A rare transition between the Carrera 2.7 and the SC; it should not be confused with a modified SC.
 
 ### 911 SC
 
-From 1978 to 1983, 3.0 engine and CIS injection, with European power that evolved from 180 to 204 CV. Sturdy when properly adjusted, but sensitive to air inlets, studs and system maintenance.
+From 1978 to 1983, a 3.0 engine with CIS injection, with European output rising from 180 to 204 hp. Robust when properly set up, but sensitive to air leaks, studs and system maintenance.
 
 ### Carrera 3.2
 
-From 1984 to 1989, Motronic injection and up to 231 CV in Europe. It uses a 915 gearbox at the beginning and G50 since 1987; monitor valve guides, fuel lines, DME and gearbox condition.
+From 1984 to 1989, Motronic injection and up to 231 hp in Europe. It used the 915 gearbox at first and the G50 from 1987; watch the valve guides, fuel lines, DME and gearbox condition.
 
 ### Speedster and special editions
 
-Speedster, Club Sport, 3.2 WTL and commemorative series have specific elements and productions. The premium is only justified after authenticating options and ruling out a subsequent recreation.
+The Speedster, Club Sport, 3.2 Turbo-look (WTL) and anniversary series have specific parts and production numbers. The premium is only justified once the options have been authenticated and a later recreation ruled out.
 
 ![Porsche 911 Carrera from the G series](/img/magazine/guia-porsche-911g-01.jpg)
 
-*Porsche 911 Carrera from the G series. Photo: Charles from Port Chester, New York, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_Cabriolet_(1985)_(52561680635).jpg).*
+*G-series Porsche 911 Carrera. Photo: Charles from Port Chester, New York, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_Cabriolet_(1985)_(52561680635).jpg).*
 
-## What should you check before buying a Porsche 911 G?
+## What to check before buying a Porsche 911 G?
 
-Contrast VIN, engine and gearbox number, paint plate, market and options with the announced configuration. Over such a long period, engines, interiors, wings and gearboxes have been exchanged. Differentiate a reversible improvement from a unit that has lost identity without documentation.
+Check the VIN, engine and gearbox numbers, paint plate, market and options against the advertised specification. Over such a long period, engines, interiors, wings and gearboxes have been swapped. Tell a reversible upgrade apart from a car that has lost its identity without documentation.
 
-Check battery and front panel, suspension support, wheel arches, pillar bases, side skirts, heating pipes, floors, window frame, rear tray and torsion bar supports. Look for corrosion from both sides and signs of recent welding or sealant.
+Inspect the battery area and front panel, suspension mounts, wheel arches, pillar bases, sills, heater tubes, floors, window frames, rear shelf and torsion bar mounts. Look for corrosion from both sides and for signs of recent welding or sealer.
 
-Cold start without first cleaning the engine. Watch for smoke, noise, pressure and leaks. Measure compression and leaks, examine spark plugs and confirm that the crankcase, heads, cylinders and studs correspond to the invoices if the engine was rebuilt.
+Start it cold, without the engine having been cleaned beforehand. Watch for smoke, noises, oil pressure and leaks. Measure compression and leak-down, examine the plugs and, if the engine has been rebuilt, confirm that the crankcase, heads, cylinders and studs match the invoices.
 
 ![Porsche 911 Carrera from the G series](/img/magazine/guia-porsche-911g-02.jpg)
 
-*Porsche 911 Carrera from the G series. Photo: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1985_Porsche_911_Carrera_3.2_(95273).jpg).*
+*G-series Porsche 911 Carrera. Photo: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1985_Porsche_911_Carrera_3.2_(95273).jpg).*
 
-In CIS it checks system and control pressure, intake sealing, starter injector and accumulator. An SC that only starts either cold or hot is not tuned. In Carrera 3.2 check the DME relay, sensors, flow meter and fuel lines.
+On CIS, check system and control pressure, intake sealing, the cold-start injector and the accumulator. An SC that only starts well cold or only hot is not set up correctly. On a Carrera 3.2, check the DME relay, sensors, air flow meter and fuel lines.
 
-Test the gearbox completely warm. On a 915, the pattern and effort are particular, but scratching or ejecting a gear is not normal. In G50 check hydraulic clutch and flywheel. Separate bushings and external adjustment from worn internal synchronizers.
+Test the gearbox fully warm. The 915 has its own shift pattern and effort, but crunching or jumping out of gear is not normal. On the G50, check the hydraulic clutch and the flywheel. Separate bushes and external adjustment from worn internal synchros.
 
-Check brakes, tyres, shock absorbers, ball joints and bushings before judging performance. In Targa and Cabriolet check door fit, reinforcements, soft top, drains and leaks. A floppy or crooked body is not corrected with an alignment.
+Check the brakes, tyres, dampers, ball joints and bushes before judging the handling. On a Targa or Cabriolet, check the door fit, reinforcements, hood, drains and leaks. A flexing or twisted body cannot be put right with an alignment.
 
-## Known Porsche 911 G faults
+## Known Porsche 911 G problems
 
 ### Hidden corrosion and old accident damage
 
-Bubbles around the window frames or sills are usually the visible part of a larger area. Removing rubber or protections at selected points and measuring diagonals allows you to budget honestly. Covering rust reduces value and can weaken suspension anchors.
+Bubbles at a window or a sill are usually the visible part of a larger area. Removing seals or covers at chosen points and measuring the diagonals allows an honest quote. Covering up rust reduces value and can weaken the suspension mounts.
 
 ### 2.7: temperature, crankcase and studs
 
-Loss of compression, leaks and stripped studs require checking magnesium crankcase flatness and threads. In cars with thermal systems in certain markets, temperature history is key. A correct rebuild includes machining and justified improvements, not just joints.
+Loss of compression, leaks and pulled studs mean checking the flatness and threads of the magnesium crankcase. On cars with the thermal reactor systems of certain markets, the temperature history is key. A proper rebuild includes machining and justified upgrades, not just gaskets.
 
-### CIS and airbox backfire damage
+### CIS and the exploding airbox
 
-Difficult starting, uneven mixture or backfiring can end up damaging the air intake chamber. A relief valve reduces consequences, but does not correct pressures, ignition or air intakes. First diagnose the cause of the kickback.
+Hard starting, an uneven mixture or backfiring can end up damaging the airbox. A pop-off valve limits the consequences, but does not correct pressures, ignition or air leaks. Diagnose the cause of the backfire first.
 
 ### Studs and chain tensioners
 
-Clicking, leaking at the base of the cylinder or chain noise when starting deserve immediate inspection. Updated turnbuckles are a known improvement, but their presence does not demonstrate the condition of chains, ramps or studs. Ignoring noise can disrupt the engine's timing system and cause internal contact.
+Clicking, a leak at the cylinder base or chain noise on start-up deserve immediate inspection. Updated tensioners are a well-known improvement, but their presence says nothing about the condition of the chains, ramps or studs. Ignoring noise can upset the timing and cause internal contact.
 
-### Carrera 3.2: valve guides and fuel system
+### Carrera 3.2: guides and fuel
 
-Oil consumption and smoke during overrun can indicate guidelines; Odor or humidity in upper lines requires immobilization. The engine may continue to run with an aged line, but a leak on a hot block makes preventive maintenance a safety issue.
+Oil consumption and smoke on the overrun can point to the guides; a smell or damp on the upper lines means the car should not be driven. The engine can keep running with an aged line, but a leak onto a hot engine turns preventive maintenance into a safety issue.
 
 ### 915 or G50 gearbox
 
-Scraping in second gear, vague selection, noise or heavy clutch requires distinguishing linkage, bushings, cable or hydraulic, clutch and synchronizers. Forcing the lever accelerates wear. Repairing early usually preserves more reusable components.
+Crunching into second, vague selection, noise or a heavy clutch mean distinguishing between linkage, bushes, cable or hydraulics, clutch and synchros. Forcing the lever speeds up wear. Repairing early usually saves more reusable parts.
 
-These are the workshop areas that step in once the diagnosis confirms it: [paint and bodywork](/en/porsche-workshop/paint-bodywork), [engines](/en/porsche-workshop/engines) and [gearboxes](/en/porsche-workshop/gearboxes).
+These are the workshop departments involved when the diagnosis confirms it: [paint and bodywork](/en/porsche-workshop/paint-bodywork), [engines](/en/porsche-workshop/engines) and [gearboxes](/en/porsche-workshop/gearboxes).
 
-## How is a Porsche 911 G serviced?
+## How to maintain a Porsche 911 G?
 
-Check oil and filter at least once a year, check screens or plugs depending on version and record pressure and consumption. Check for leaks on exchangers and hoses towards the radiator. Warm up by driving with a low load, not at prolonged idling.
+Change the oil and filter at least once a year, check the screens or plugs depending on the version, and record oil pressure and consumption. Watch for leaks on the heat exchangers and the hoses to the oil cooler. Warm the engine by driving gently, not by long idling.
 
-Complete maintenance service includes valves, spark plugs, ignition, belts, filters and fuel system testing. In CIS it measures pressures; in Motronic it checks sensors and mixture. Checking fuel lines for age is as important as mileage.
+The major service includes valves, plugs, ignition, belts, filters and a fuel system test. On CIS, measure the pressures; on Motronic, check the sensors and mixture. Checking fuel lines by age is as important as mileage.
 
-Renew brake fluid, inspect calipers, flexible tubes, discs, bearings and handbrake. Lubricates and adjusts pedals, controls and closures. Gearbox and differential have specific oil and must be checked for leaks and particles.
+Renew the brake fluid and inspect the calipers, hoses, discs, bearings and handbrake. Lubricate and adjust pedals, controls and catches. The gearbox and differential take a specific oil and should be checked for leaks and particles.
 
-Maintain suspension as a whole and align after correcting clearances and heights. Protect cavities and drains, especially after a repair. If the car is used little, it takes care of the battery and fuel and performs complete tours regularly.
+Treat the suspension as a whole and align it after correcting play and ride heights. Protect cavities and drains, especially after a repair. If the car is used little, look after the battery and fuel and take it on proper drives regularly.
 
-The [911 servicing rates](/en/porsche-911-servicing) give an idea of the scope of each service. The final quote depends on what turns up on the car.
+Our [911 servicing prices](/en/porsche-911-servicing) give an idea of the scope of each service. The final quote depends on what the car reveals.
 
 ## What we have done at Valentín Motors
 
-The Magazine includes rehabilitations of 2.2, 2.7 and 3.2 engines, restoration of the CIS system, painting of a 911 G and complete projects on Targa of this generation.
+The Magazine covers rebuilds of 2.2, 2.7 and 3.2 engines, restoration of the CIS system, the paintwork on a 911 G and complete projects on Targas of this generation.
 
-The documentation allows you to compare how the diagnosis changes between an early engine, an SC with CIS and a Carrera 3.2, without turning a solution into a universal recipe.
+The documentation lets you compare how the diagnosis differs between an early engine, a CIS-injected SC and a Carrera 3.2, without turning one solution into a universal recipe.
 
 ## Who is a Porsche 911 G for?
 
-It is suitable for those who want an air-cooled 911 with spare parts and specialists available, and are willing to prioritise the mechanical generation over colour. The SC is a balanced starting point; 3.2 facilitates diagnosis; the earlier 2.7 and Carrera require more research and may offer more historical character.
+It suits drivers who want an air-cooled 911 with parts and specialists readily available, and are willing to choose the sub-generation before the colour. The SC is a balanced base; the 3.2 makes diagnosis easier; the early 2.7 and Carrera models require more research and can offer more historic character.
 
-It is not suitable for those who expect modern driving, effective air conditioning without refurbishment or the absence of rust due to living in a dry climate. A 964 adds ABS and power steering; a 911 F is lighter and older; a 996 offers everyday use for less money, with different mechanical risks.
+It does not suit anyone expecting modern driving, effective air conditioning without setting up, or no rust because the car has lived in a dry climate. A 964 adds ABS and power steering; an F-series 911 is lighter and older; a 996 offers everyday use for less money, with different mechanical risks.
 
 ## Related work
 

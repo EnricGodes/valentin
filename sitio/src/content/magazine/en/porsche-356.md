@@ -14,124 +14,124 @@ ctas: []
 ---
 ![Classic Porsche 356 in profile on a white background](/img/magazine/guia-porsche-356-hero.jpg)
 
-*Porsche 356, the reference profile for this generation.*
+*Porsche 356, the reference profile of the generation.*
 
-The Porsche 356 seems mechanically simple, but buying one requires more discipline than buying a modern classic. Its monocoque body depends on side members, floors, cross members and suspension points that may have suffered corrosion and various restorations. An engine that starts well does not compensate for a structure repaired without correct alignment.
+The Porsche 356 looks mechanically simple, but buying one demands more discipline than buying a modern classic. Its monocoque body relies on sills, floors, crossmembers and suspension mounts that may have suffered corrosion and several restorations. An engine that starts well does not make up for a structure repaired without regard to geometry.
 
-The name covers Pre-A, A, B and C, as well as coupé, Cabriolet, Speedster, Roadster and the rare four-cam Carrera versions. During production they changed brakes, gearboxes, engines, windscreens and hundreds of details. Authenticity should be judged against a specific chassis and date, not a generic image of a 356.
+The name covers the Pre-A, A, B and C, plus the coupé, Cabriolet, Speedster, Roadster and the rare four-cam Carrera versions. Brakes, gearboxes, engines, windscreens and hundreds of details changed during production. Authenticity has to be judged against a specific chassis and date, not a generic image of a 356.
 
-From a workshop perspective, the best buy is a unit that allows you to see what was done: photographs of the bare metal, measurements, invoices, numbers and parts removed. An aged but honest restoration may be preferable to fresh paint over unknown welds. This guide sets out the inspection sequence, but a valuable car needs a lift and a specialist.
+From the workshop's point of view, the best buy is a car that lets you see what was done: photographs of the bare metal, measurements, invoices, numbers and parts removed. An older but honest restoration can be preferable to fresh paint over unknown welds. This guide puts the inspection in order, but a valuable car needs a lift and a specialist.
 
 ## Porsche 356 at a glance
 
 :::ficha
 - **Years** · 1948-1965
 - **Body styles** · Coupé, Cabriolet, Speedster, Convertible D and Roadster
-- **Engine** · Air-cooled four-cylinder boxer, 1,1-2,0 l
-- **Power** · 40-130 CV depending on street version
-- **Transmission** · 4 speed manual
-- **Production** · Approximately 76.000 units
+- **Engine** · Air-cooled flat-four, 1.1-2.0 l
+- **Power** · 40-130 hp depending on the road version
+- **Gearbox** · 4-speed manual
+- **Production** · Around 76,000 cars
 :::
 
-## Which Porsche 356 should you choose?
+## Which Porsche 356 to choose?
 
 ### 356 and Pre-A
 
-From 1948 to 1955, with split or curved windscreen depending on the stage and low displacement engines. Scarcity and craft variations make it essential to confirm numbers and details with expert documentation.
+From 1948 to 1955, with a split or bent windscreen depending on the period and small-capacity engines. Their rarity and hand-built variations make it essential to confirm numbers and details with expert documentation.
 
 ### 356 A
 
-From 1955 to 1959, already with T1 and T2 bodywork, 1300 and 1600 engines and various powers. Includes Speedster and Convertible D, highly reproduced and transformed.
+From 1955 to 1959, now with T1 and T2 bodies, 1300 and 1600 engines and several power outputs. Includes the Speedster and Convertible D, both widely replicated and converted.
 
 ### 356 B
 
-From 1959 to 1963, T5 and T6 bodies with visible changes in bumpers, hoods and windows. It offers Normal, Super and Super 90, as well as Roadster and Carrera.
+From 1959 to 1963, T5 and T6 bodies with visible changes to bumpers, lids and glass. Available as Normal, Super and Super 90, plus Roadster and Carrera.
 
 ### 356 C
 
-From 1963 to 1965, it incorporated disc brakes on all four wheels and 75 CV 1600 C or 95 CV SC engines. It is usually the easiest to integrate into current traffic.
+From 1963 to 1965, with disc brakes on all four wheels and 1600 C engines with 75 hp or SC engines with 95 hp. Usually the easiest to use in today's traffic.
 
 ### Speedster and Roadster
 
-Light open bodies with great value premium. Check frame, reinforcements, windscreen, seats, soft top and documentation to rule out a coupé conversion or replica.
+Light open bodies that command a big premium. Check the chassis, reinforcements, windscreen, seats, hood and paperwork to rule out a converted coupé or a replica.
 
 ### Carrera
 
-Four-shaft Fuhrmann engines, from 1,5 to 2,0 litres and much higher powers. Its complexity, pieces and value require a specific specialist; it should not be budgeted as a 1600 rod.
+Fuhrmann four-cam engines from 1.5 to 2.0 litres with far higher outputs. Their complexity, parts and value call for a dedicated specialist; never budget for one as you would for a pushrod 1600.
 
 ![Classic Porsche 356](/img/magazine/guia-porsche-356-01.jpg)
 
 *Classic Porsche 356. Photo: Berthold Werner, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_356_BW_2017-07-16_12-53-19.jpg).*
 
-## What should you check before buying a Porsche 356?
+## What to check before buying a Porsche 356?
 
-Authenticate chassis, identification plate, engine and gearbox numbers, and compare them with available certificates and registrations. Distinguish matching numbers, period-correct engine and simply functional engine. In Speedster, Carrera and early series, a documentary difference substantially changes the value.
+Authenticate the chassis, plate, engine and gearbox numbers, and compare them with the certificates and records available. Distinguish between matching numbers, a correct period engine and an engine that merely works. On a Speedster, a Carrera or an early series, a difference in the paperwork changes the value substantially.
 
-Inspect with lift and meter: battery tray, front, side members, floors, cross members, thresholds, pillar bases, wheel arches, front axle support and rear anchors. Look for laps, beads, new sheet metal without interior primer, and closed drains.
+Inspect on a lift with a paint gauge: battery tray, front end, sills, floors, crossmembers, kick panels, pillar bases, wheel arches, front axle mount and rear mounts. Look for overlapping panels, weld beads, new metal without primer on the inside and blocked drains.
 
-Measure diagonals and observe door clearances with the car supported and raised. A door that changes adjustment when lifting reveals flexing. Check wheel camber, axle position and symmetry; a beautiful body can be out of geometry due to corrosion or accident.
+Measure the diagonals and watch the door gaps with the car on its wheels and raised. A door whose fit changes when the car is lifted reveals flex. Check wheel camber, axle position and symmetry; a beautiful body can be out of true because of rust or an accident.
 
 ![Classic Porsche 356](/img/magazine/guia-porsche-356-02.jpg)
 
 *Classic Porsche 356. Photo: Alexander Migl, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_356-2_Coupe_in_the_Porsche-Museum_(2009)_1X7A0322.jpg).*
 
-Cold start, checks pressure, smoke and noise, and measures compression, leaks and axial play. Examine leaks in the pulley, tubes, covers and crankcase joint. Check carburettors, linkages, heaters and ignition advance without compensating for wear with excessive mixture.
+Start it cold, check oil pressure, smoke and noises, and measure compression, leak-down and crankshaft end float. Look for leaks at the pulley, tubes, covers and crankcase joint. Check the carburettors, linkage, heater boxes and ignition advance, without masking wear with an over-rich mixture.
 
-Try all four gears and reductions. Scratching can come from synchronizers, clutch or adjustment, but should not be accepted as normal. Check axle tubes, supports and leaks. Please confirm that the ratio and casing correspond to the version if originality matters.
+Try all four gears and the downshifts. Crunching may come from the synchros, clutch or adjustment, but should not be accepted as normal. Check the axle tubes, mounts and leaks. If originality matters, confirm that the ratios and casing match the version.
 
-With drum brakes, check for pulling, out-of-round drums and correct adjustment; on the C, check for leaks and inspect the calipers. Test the 6-volt system, charging, starting, lights and earth connections. Correctly sized tyres and sound dampers matter more than fitting a mismatched selection of modern components.
+With drum brakes, look for pulling, ovality and adjustment; on the C, leaks and calipers. Check the 6-volt system, charging, starting, lights and earths. Correct-size tyres and healthy dampers matter more than fitting modern components that do not belong.
 
-## Known Porsche 356 faults
+## Known Porsche 356 problems
 
 ### Structural corrosion
 
-Rust on floors rarely ends up in the visible area. If it affects side members, front support or pillar bases, rigidity and geometry change. Before estimating, remove sealant at representative points and measure. Replacing panels without a base or references can leave a shiny car that does not drive straight.
+Rust in the floors rarely stops where you can see it. If it reaches the sills, the front mount or the pillar bases, stiffness and geometry change. Before quoting, remove sealer at representative points and measure. Replacing panels without a jig or reference points can leave a shiny car that will not drive straight.
 
-### Crankshaft end float and engine wear
+### End float and engine wear
 
-Slipping pulley, hot low pressure, smoke and excessive crankcase ventilation require measuring before adjusting. Continuing may damage the crankcase, crankshaft and bearings. A correct rebuild includes dimensions, balancing and evaluation of cylinder heads, not just segments and gaskets.
+A pulley that moves, low oil pressure when hot, smoke and excessive crankcase breathing call for measuring before adjusting. Carrying on can damage the crankcase, crankshaft and bearings. A proper rebuild includes measurements, balancing and an assessment of the heads, not just rings and gaskets.
 
 ### Cylinder heads, valves and studs
 
-Loss of compression, blowing, changing settings or uneven spark plugs can indicate seat, guide, crack or fixation. Frequent adjustment will not correct a sagging valve. Diagnosing early prevents a loose part from damaging the piston and chamber.
+Loss of compression, blow-by, valve clearances that keep changing or uneven plugs may point to a seat, guide, crack or fixing. Frequent adjustment does not fix a valve that is sinking. Early diagnosis prevents a loose part from damaging the piston and combustion chamber.
 
 ### Carburettors and ignition
 
-Difficult starting, backfiring, black spark plugs or high temperature can come from timing, floats, jets, air intakes or advance. Adjusting carburettors on a worn ignition or engine produces temporary results and high consumption.
+Hard starting, backfiring, black plugs or high temperatures can come from synchronisation, floats, jets, air leaks or advance. Adjusting carburettors on a worn ignition or engine gives temporary results and high fuel consumption.
 
 ### Gearbox and linkage
 
-Scraping in second gear, imprecise lever or noise during overrun must separate the bushings, clutch, supports and synchronizers. Forcing a cold gearbox accelerates wear. The right oil and a tight linkage help, but they don't rebuild worn surfaces.
+Crunching into second, a vague lever or jumping out of gear means separating bushes, clutch, mounts and synchros. Forcing a cold gearbox speeds up wear. The right oil and an adjusted linkage help, but they do not rebuild worn surfaces.
 
-### Brakes and 6-volt electrical system
+### Brakes and the 6-volt system
 
-A poorly centred drum or a wet cylinder causes deviation; A poor earth connection reduces light and starting speed. Both systems require correct method and components. Converting to 12 volts or discs may be practical, but must be documented and weighed against originality.
+A badly centred drum or a damp wheel cylinder makes the car pull; a poor earth reduces lighting and cranking speed. Both systems need method and correct components. Converting to 12 volts or discs can be practical, but it should be documented and weighed against originality.
 
-These are the workshop areas that step in once the diagnosis confirms it: [paint and bodywork](/en/porsche-workshop/paint-bodywork), [engines](/en/porsche-workshop/engines) and [gearboxes](/en/porsche-workshop/gearboxes).
+These are the workshop departments involved when the diagnosis confirms it: [paint and bodywork](/en/porsche-workshop/paint-bodywork), [engines](/en/porsche-workshop/engines) and [gearboxes](/en/porsche-workshop/gearboxes).
 
-## How is a Porsche 356 serviced?
+## How to maintain a Porsche 356?
 
-In a 356, frequency matters: oil, lubrication of planned points, valves, ignition, carburettors and leaks must be checked at short intervals and also by time. Record the setting of each valve; a trend is worth more than a sheet that only says review done.
+With a 356, frequency is what matters: oil, the specified grease points, valves, ignition, carburettors and leaks should be checked at short intervals and by time as well as mileage. Record each valve clearance; a trend is worth more than a sheet that simply says "serviced". Also check that the parts fitted match the year and the documented engine type.
 
-Clean meshes, check the fan motor belt and its shims, air ducts and compartment sealing. An air-cooled engine depends on plates, perimeter rubber and thermostat being present and mounted. Chrome parts or paint do not compensate for recirculated hot air.
+Clean the screens, check the fan belt and its shims, the air ducts and the engine bay seal. An air-cooled engine depends on the tinware, perimeter seal and thermostat being present and fitted. Chrome parts or paint do not make up for recirculated hot air.
 
-Renew brake fluid on time, adjust drums when appropriate and check bearings, pivots, shock absorbers and steering. Lubricates hinges, closures and cables. In a 6 volt system, keep batteries, grounds and cable sections in their original working condition.
+Renew the brake fluid by time, adjust the drums when due and check the bearings, kingpins, dampers and steering. Lubricate hinges, catches and cables. On the 6-volt system, keep the batteries, earths and cable sections in their original working condition.
 
-Use the car regularly and reach temperature without demanding it when cold. Before long periods, it protects fuel and battery and prevents humidity. An annual inspection of cavities and drains allows corrosion to be treated before it requires opening the body.
+Use the car regularly and let it reach temperature before pushing it. Before long lay-ups, protect the fuel and battery and keep damp away. An annual inspection of the cavities and drains lets you treat corrosion before the body has to be opened up.
 
-The [911 servicing rates](/en/porsche-911-servicing) give an idea of the scope of each service. The final quote depends on what turns up on the car.
+Our [911 servicing prices](/en/porsche-911-servicing) give an idea of the scope of each service. The final quote depends on what the car reveals.
 
 ## What we have done at Valentín Motors
 
-The restoration processes published by Valentín Motors show the criteria applicable to the 356: document disassembly, eliminate corrosion instead of covering it and check dimensions before closing and painting.
+The restoration processes Valentín Motors has published show the approach that applies to the 356: document the strip-down, remove corrosion rather than cover it, and check dimensions before closing up and painting.
 
-For a particular unit, the range should be decided after inspecting metal, numbers and mechanics. We don't automatically move the budget from another classic to a 356.
+For a specific car, the scope should be decided after inspecting the metal, numbers and mechanicals. We never simply transfer the budget for another classic to a 356.
 
 ## Who is a Porsche 356 for?
 
-It is suitable for those who enjoy light and engaging driving at moderate speeds, accept frequent maintenance and value documentation and restoration quality over power. A 356 C usually makes it easier to use; an A, Speedster or Carrera adds rarity and more demanding research.
+It suits drivers who enjoy light, involving driving at moderate speeds, accept frequent maintenance and value documentation and restoration quality over power. A 356 C is usually easier to use; an A, Speedster or Carrera adds rarity and calls for more demanding research.
 
-It is not suitable for those who need protection, air conditioning and braking in a modern car or want to leave it unattended for months. A 911 F offers more performance while retaining classic character; a 912 can give similar sensations at a different valuation; a replica must be purchased and insured for what it is.
+It does not suit anyone who needs the protection, air conditioning and braking of a modern car, or wants to leave it unattended for months. An F-series 911 offers more performance in a classic idiom; a 912 can feel similar with a different valuation; a replica should be bought and insured as exactly that.
 
 ## Related work
 

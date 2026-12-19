@@ -14,126 +14,126 @@ ctas: []
 ---
 ![Porsche 911 from the 992 generation in profile on a white background](/img/magazine/guia-porsche-992-hero.jpg)
 
-*Porsche 992, the reference profile for this generation.*
+*Porsche 992, the reference profile of the generation.*
 
-The Porsche 992 retains the architecture of the 911 and expands its daily usability with a wide body, more assistance and a more extensive electronic network. The first phase offers Carrera twin-turbo, Turbo and naturally aspirated engines in GT3; update 992.2 introduces, among other variants, the T-Hybrid system in Carrera GTS. That is why the exact name and model year determine any inspection.
+The Porsche 992 keeps the 911's architecture and extends its everyday usability with a wide body, more driver assistance and a deeper electronic network. The first phase offers the twin-turbo Carrera, the Turbo and naturally aspirated engines in the GT3; the 992.2 update introduced, among other variants, the T-Hybrid system in the Carrera GTS. That is why the exact model name and model year shape any inspection.
 
-Being a recent generation, the purchase usually includes warranty, campaigns, software and digital records. This is not a substitute for checking for wear and damage. A car with few kilometres may have accumulated track wear, underbody damage, damaged ceramic brakes or long periods with a low battery. Diagnostic readings should be checked against the physical condition.
+As a recent generation, a purchase usually comes with warranty, recalls, software and digital records. None of that replaces checking for wear and damage. A low-mileage car may have built up track use, underbody impacts, abused ceramic brakes or long periods with a flat battery. The electronic read-out must be cross-checked with a physical inspection.
 
-This guide focuses on used cars and avoids presenting as a common fault what does not yet have a sufficient pattern. Warnings must be diagnosed by VIN, version and code; Product updates are ongoing. Before buying, confirm open campaigns and the current specification of the specific car with an authorised dealer.
+This guide focuses on used cars and avoids presenting as a common fault anything that does not yet have a clear enough pattern. Warnings must be diagnosed by VIN, version and code; product updates are ongoing. Before buying, confirm with the official network any open recalls and the current specification of the specific car.
 
 ## Porsche 992 at a glance
 
 :::ficha
 - **Years** · 2019-present
 - **Body styles** · Coupé, Cabriolet and Targa
-- **Engine** · Six-cylinder boxer, 3,0-4,0 l; turbo, naturally aspirated or T-Hybrid
-- **Power** · From 385 CV; depends on version and model year
-- **Transmission** · 6 or 7-speed manual and 8-speed PDK
-- **Production** · In progress
+- **Engine** · Flat-six, 3.0-4.0 l; turbocharged, naturally aspirated or T-Hybrid
+- **Power** · From 385 hp; depends on version and model year
+- **Gearbox** · 6- or 7-speed manual and 8-speed PDK
+- **Production** · Ongoing
 :::
 
-## Which Porsche 992 should you choose?
+## Which Porsche 992 to choose?
 
 ### Carrera 992.1
 
-3,0 twin-turbo engine, 385 CV in Carrera and 450 CV in Carrera S at launch. Available with propulsion or all-wheel drive, Coupé and Cabriolet, and PDK or manual depending on version.
+A 3.0 twin-turbo engine, with 385 hp in the Carrera and 450 hp in the Carrera S at launch. Available with rear- or all-wheel drive, as Coupé or Cabriolet, and with PDK or manual depending on the version.
 
 ### Carrera 992.2
 
-Update started in 2024, with engine, aerodynamics, instrument cluster and infotainment changes. The powers and combinations evolve by year; Always confirm factory details by VIN.
+An update that began in 2024, with changes to the engine, aerodynamics, instruments and infotainment. Outputs and combinations change by year; always confirm the factory specification by VIN.
 
 ### Carrera GTS T-Hybrid
 
-The 992.2 GTS combines a 3,6 six-cylinder with an electric turbocharger and a high-performance hybrid system, with 541 CV of system power at launch. Its diagnosis and safety require specific training.
+The 992.2 GTS combines a 3.6 six-cylinder with an electric turbocharger and a high-performance hybrid system, with 541 hp of system output at launch. Its diagnosis and safety call for specific training.
 
 ### Targa
 
-All-wheel drive, characteristic arch and automated roof. The complete cycle, glass adjustment, drains, sensors and possible noises must be tested several times, without obstacles or low voltage.
+All-wheel drive, the characteristic roll bar and an automated roof. The full cycle, window adjustment, drains, sensors and any noises should be tested several times, with no obstructions and no low voltage.
 
 ### Turbo and Turbo S
 
-All-wheel drive, PDK, active aerodynamics and enormous thermal load. Power and technology vary with the evolution of the 992; check specification, cooling, brakes and any modifications.
+All-wheel drive, PDK, active aerodynamics and a huge thermal load. Power and technology vary as the 992 evolves; check the specification, cooling, brakes and any modifications.
 
 ### GT3, GT3 RS, S/T and Dakar
 
-Variants with very different uses, from circuit to limited series or high height. Authenticity, campaigns, centre-lock wheels, underbody, brakes, hours and configuration outweigh comparing power alone.
+Variants with very different uses, from track to limited series or raised ride height. Authenticity, recalls, centre locks, underside, brakes, hours and specification matter more than simply comparing power.
 
 ![Porsche 911 from the 992 generation](/img/magazine/guia-porsche-992-01.jpg)
 
-*Porsche 911 from the 992 generation. Photo: Alexander Migl, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_992_Carrera_S_coupe_IMG_5843.jpg).*
+*992-generation Porsche 911. Photo: Alexander Migl, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_992_Carrera_S_coupe_IMG_5843.jpg).*
 
-## What should you check before buying a Porsche 992?
+## What to check before buying a Porsche 992?
 
-Get the list of options and model year from the VIN. Verify campaigns, updates and remaining warranty with documentation. Differentiate a software-resolved notice from a replaced part; ask for a repair order and not just verbal confirmation.
+Get the options list and model year from the VIN. Verify recalls, updates and remaining warranty with documentation. Tell a warning resolved by software from a replaced part; ask for the repair order, not just verbal confirmation.
 
-Perform complete diagnosis without erasing memory: present and historical faults, hours, operating counters, temperatures, misfires, pressure, PDK and chassis systems. On manual models, check over-rev events ranges; in GT it relates data to circuit usage.
+Carry out full diagnostics without clearing the memory: current and historic faults, hours, operating counters, temperatures, misfires, pressure, PDK and chassis systems. On a manual, check the over-rev ranges; on a GT, relate the data to track use.
 
-Inspect front end, radiators, condensers, underbody aerodynamics, wheel arches and lift points. In cars with nose lift, check for leaks, symmetrical height and repeated cycle. Underbody scraping can affect actuators or ducts even if the exterior bumper is intact.
+Inspect the front end, radiators, condensers, aerodynamic undertrays, wheel arches and jacking points. On cars with nose lift, check for leaks, even ride height and repeated cycling. An underbody scrape can affect actuators or ducts even if the outer bumper is intact.
 
 ![Porsche 911 from the 992 generation](/img/magazine/guia-porsche-992-02.jpg)
 
-*Porsche 911 from the 992 generation. Photo: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024_Porsche_911_992_Carrera_S.jpg).*
+*992-generation Porsche 911. Photo: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024_Porsche_911_992_Carrera_S.jpg).*
 
-Try PDK from cold: selection, slow maneuver, exit, smooth shifting and response to warm-up. Any knock or warning requires adaptation and diagnostic values, not assuming software behaviour. On manual models, check clutch, selector and consistency of recorded use.
+Test the PDK from cold: selection, slow manoeuvring, pulling away, smooth shifts and response as it warms up. Any thump or warning calls for adaptation values and diagnosis, not an assumption that it is just the software. On a manual, check the clutch, selector and that the recorded use is consistent.
 
-Check PASM, PDCC, rear steering, active aerodynamics, exhaust, cameras, climate control, PCM, connectivity, lock and Targa or Cabriolet. The battery should be tested under real load: a discharged unit can generate a cascade of codes and hide the original fault.
+Check PASM, PDCC, rear-axle steering, active aerodynamics, exhaust, cameras, climate control, PCM, connectivity, locking and the Targa or Cabriolet roof. The battery must be tested under a real load: a flat battery can trigger a cascade of codes and hide the original fault.
 
-Measure discs, pads, tyres and rims. At PCCB look for impacts and use appropriate measurement; in central closure confirms tool, procedure and torques. A set of Turbo or GT consumables changes the initial cost even if the car is within tolerance.
+Measure the discs, pads, tyres and wheels. On PCCB, look for impacts and use the proper measurement; on centre-lock wheels, confirm the tool, procedure and torques. A set of Turbo or GT consumables changes the initial cost even if the car is within tolerance.
 
-## Known Porsche 992 faults
+## Known Porsche 992 problems
 
 ### Low voltage and multiple warnings
 
-Simultaneous messages after weeks of shutdown usually require testing battery, load and consumption before condemning units. Clearing codes without stabilizing voltage removes context. A degraded battery can alter roofs, parking brake, chassis and communication between modules.
+Simultaneous messages after weeks off the road usually call for testing the battery, charging and current draw before condemning any unit. Clearing codes without stabilising the voltage removes the context. A degraded battery can upset the roofs, parking brake, chassis and communication between modules.
 
-### Cooling system and control valves
+### Cooling and control valves
 
-Odor, residue, frequent fans or inconsistent temperature call for pressure testing and guided activation of pumps and valves. The front accumulates debris and can lose efficiency. In high load versions, a small anomaly quickly becomes relevant.
+A smell, residue, frequent fan operation or an inconsistent temperature call for a pressure test and guided activation of the pumps and valves. The front end collects debris and can lose efficiency. On high-load versions, a small anomaly quickly becomes significant.
 
 ### PDK and drivetrain
 
-Shock when selecting, shaking when maneuvering or limp-home mode may come from software, adaptation, flywheel, clutches, hydraulics or support. The diagnosis must retain codes and conditions of appearance. Continuing to drive in limp-home mode can increase damage and temperature.
+A thump on selection, judder when manoeuvring or limp mode can come from software, adaptation, flywheel, clutches, hydraulics or mounts. The diagnosis must preserve the codes and the conditions in which they appear. Driving repeatedly in limp mode can increase damage and temperature.
 
 ### Active systems and sensors
 
-PASM, PDCC, rear steering, aerodynamics and elevator share sensors and communications. A fault can deactivate several functions without all of them being damaged. Checking power, network and calibration avoids replacing modules due to correlation.
+PASM, PDCC, rear-axle steering, aerodynamics and front axle lift share sensors and communications. One fault can disable several functions without all of them being faulty. Checking power supply, network and calibration avoids replacing modules by correlation.
 
 ### Targa or Cabriolet roof and drains
 
-Asymmetric movement, noise, humidity or position warning forces you to stop the cycle and locate the adjustment, sensor, cable or drain. Forcing the mechanism can damage panels and actuators. Preventive cleaning reduces water ingress into modules.
+Asymmetric movement, noise, damp or a position warning mean stopping the cycle and finding the adjustment, sensor, cable or drain at fault. Forcing the mechanism can damage panels and actuators. Preventive cleaning reduces water getting into the modules.
 
 ### T-Hybrid and high voltage
 
-The Carrera GTS 992.2 incorporates high voltage components and an electric turbocharger. A warning should not be treated like a conventional 12 volt system. Immobilization, diagnosis and repair require procedures and qualified personnel to avoid damage and risks.
+The 992.2 Carrera GTS includes high-voltage components and an electric turbocharger. A warning should not be treated like a conventional 12-volt system. Immobilisation, diagnosis and repair require qualified staff and procedures to avoid damage and risk.
 
-These are the workshop areas that step in once the diagnosis confirms it: [gearboxes](/en/porsche-workshop/gearboxes).
+These are the workshop departments involved when the diagnosis confirms it: [gearboxes](/en/porsche-workshop/gearboxes).
 
-## How is a Porsche 992 serviced?
+## How to maintain a Porsche 992?
 
-Follow the plan corresponding to the VIN and record jobs by date and mileage. For short trips or sport use, an annual oil, filter, brake, tyre, cooling and underbody inspection provides a baseline even if the official interval is longer.
+Follow the schedule for the VIN and record work by date and mileage. For short trips or sporting use, an annual inspection of oil, filter, brakes, tyres, cooling and underside gives a baseline even if the official interval is longer.
 
-The full service includes spark plugs, filters and version-specific checks. PDK, all-wheel drive and differentials have their own fluids and procedures. Do not extend an interval just because the car indicates few kilometres if time has passed or it has worked on the circuit.
+The major service includes plugs, filters and version-specific checks. The PDK, all-wheel drive and differentials have their own fluids and procedures. Do not stretch an interval just because the car shows low mileage if time has passed or it has been used on track.
 
-Keep software updates and service campaigns documented, and support the battery with compatible equipment during storage. Clean radiators and drains, calibrate driver aids after wheel alignment and check cameras or sensors after bumper removal. Work on T-Hybrid systems requires the correct high-voltage training and safe isolation procedures.
+Keep software and recalls documented, and the battery on a compatible maintainer during lay-ups. Clean the radiators and drains, calibrate the driver aids after a geometry check and check cameras or sensors after removing a bumper. On a T-Hybrid, respect the training and isolation procedures for high voltage.
 
-Check tyres for age, specification and wear differences, especially in all-wheel drive. Measure PCCB or iron discs with correct method. In GT and Turbo it registers centre-lock wheels torques and reduces intervals depending on temperature and use.
+Monitor tyres for age, specification and differences in wear, especially with all-wheel drive. Measure PCCB or iron discs with the correct method. On GT and Turbo models, record the centre-lock torques and shorten intervals according to temperature and use.
 
-Keep a diagnostic report before and after each major intervention. In a generation still current, this traceability helps distinguish a software update, a campaign and a mechanical repair, and avoids interpreting the following notice without context.
+Keep a diagnostic report before and after every major job. On a generation still in production, that traceability helps tell a software update, a recall and a mechanical repair apart, and avoids reading the next warning without context.
 
-The [911 servicing rates](/en/porsche-911-servicing) give an idea of the scope of each service. The final quote depends on what turns up on the car.
+Our [911 servicing prices](/en/porsche-911-servicing) give an idea of the scope of each service. The final quote depends on what the car reveals.
 
 ## What we have done at Valentín Motors
 
-The essential elements inspection published by Valentín Motors represents the starting point: identifying wear and warnings before turning a routine inspection into indiscriminate replacement.
+The essentials check published by Valentín Motors represents the starting point: identify wear and warnings before turning a routine inspection into wholesale replacement.
 
-Being an evolving generation, any case must be associated with VIN, model year and campaign. We avoid extrapolating an isolated failure to all 992.
+As this generation is still evolving, any case must be linked to a VIN, model year and recall. We avoid extrapolating an isolated fault to every 992.
 
 ## Who is a Porsche 992 for?
 
-It is suitable for those who want a 911 for frequent use, travel and high performance with current aids, and agrees to maintain software, battery, active systems and consumables. Carrera usually covers more uses; Turbo and GT only justify their cost if they will be used and cared for as such.
+It suits drivers who want a 911 for frequent use, touring and high performance with today's driver aids, and accept looking after software, battery, active systems and consumables. The Carrera covers most uses; the Turbo and GT models only justify their cost if they will be used and cared for as such.
 
-It is not suitable for those looking for analogue simplicity or who plan to keep the car without battery support and long-term maintenance. A 991 offers a slightly less complex modern experience; a 997 reduces size and electronics; a 718 can provide more space and balance for a different budget.
+It does not suit anyone seeking analogue simplicity or planning to store the car without battery support and time-based maintenance. A 991 offers a modern experience with a little less complexity; a 997 is smaller with less electronics; a 718 can offer more space and balance for a different budget.
 
 ## Related work
 

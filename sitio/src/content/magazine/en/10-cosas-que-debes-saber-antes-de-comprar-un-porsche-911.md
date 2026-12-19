@@ -14,98 +14,98 @@ squarespaceId: "61b09080eb819c495a74a928"
 originalUrl: "https://www.valentinmotors.es/magazine/10-cosas-que-debes-saber-antes-de-comprar-un-porsche-911"
 ctas: []
 ---
-Drivers are swayed by price or design before purchasing a car, but there are other important factors to consider. Below we list 10 tips for purchasing a second-hand 911.
+Buyers tend to be swayed by price or design, but there are other important factors to weigh up. Here are 10 tips for buying a used 911.
 
 ![10 things you should know](/img/magazine/0d369871-10cosassaberantesdecomprar.jpg)
 
-*Tips to acquire the dream car*
+*Tips for buying the car of your dreams*
 
 ## 1. The service book
 
-The **servicing** booklet of the car usually contains the conservation and servicing of the car. It is a record of **all interventions carried out**, duly sealed by the workshops. It is, in short, the service history as well as a guide to know the current life of a vehicle. It will give us clues about:
+The car's **service book** usually contains its maintenance instructions. It records **all the work carried out**, duly stamped by the workshops. In short, it is the service history and a guide to the car's life. It tells us:
 
-1. The **care** provided by the owner.
-2. If it has been reviewed by **specialized workshops**.
-3. If the manufacturer's **specifications** have been followed.
+1. How well the owner has **looked after** the car.
+2. Whether it has been serviced by **specialist workshops**.
+3. Whether the manufacturer's **specifications** have been followed.
 
-Be wary, therefore, of books that are not sealed or whose activity is not consistent with the recommended revisions.
+So be wary of books that are not stamped, or whose entries do not match the recommended service intervals.
 
-## 2. Pre-purchase check
+## 2. Pre-purchase inspection
 
-In **Valentín Motores we carry out prior reviews** When purchasing vehicles, we look for possible mechanical failures or non-visible incidents that go unnoticed in the eyes of those not specialized in Porsche.
-If you want to review a Porsche 911 On your own, these are some of the points you should check:
+At **Valentín Motors we carry out pre-purchase inspections**. We look for mechanical faults or hidden issues that can easily go unnoticed by anyone without specialist Porsche knowledge.
+If you want to check a Porsche 911 yourself, these are some of the points you should look at:
 
-1. **Mileage**. The annual average of a vehicle is approximately 20.000 kilometers. Be wary of vehicles with unjustifiably low mileage.
-2. **Paint**. Signs may appear around the exhaust pipe, on trim, and on windows that indicate whether a car has been repainted.
-3. Vehicles that have suffered a **collision**. If the body joints are misaligned, the vehicle has surely suffered an accident. Roughness on the contours of the body panels is indicative that it has been repaired. Also inspect the condition of the moldings, bumpers and grill.
-4. **Leaks**. The only liquid losses that a vehicle should suffer are those that come from the condenser. If you have a chance, check the bass.
-5. **Tires**. Check that the wear is symmetrical. If not, it may indicate that it requires wheel balancing or wheel alignment.
-6. **Oxidation**. Any sign of rust represents a problem since there is no economical solution to stop its advance.
-7. **Dampers**. By applying strong pressure to one end of your car, the body should lower and return to its original position slowly and without bouncing.
-8. **Inside**. Inspect the interior carefully. Some wear is within reason, but reupholstery on soft seats, new pedal covers or worn armrests are suspicious. Lift the mats for evidence of water leaks or rust. New welds indicate recent repairs.
-9. **Hoses**. Inspect the hoses for wear or weak spots.
-10. **Battery**. A low electrolyte level, corroded terminals or a cracked base indicate a lack of servicing.
-11. **Radiator and antifreeze**. Look for corrosion or rust around the radiator, indicative of a leak. Dirt in the antifreeze indicates lack of servicing.
-12. **Air filter**. A dirty air filter usually means a lack of servicing.
-13. **Spark plug wires**. Check the spark plug wires for cracks, burnt spots, or wear.
-14. **Oil level**. If the oil level is low, it may indicate that the engine is consuming oil.
-15. **Exhaust**. Check the color of the exhaust smoke. Blue smoke is usually produced by oil consumption, black smoke by poor combustion, and white smoke by a serious problem in the engine, perhaps in the cylinder head.
+1. **Mileage**. A car covers roughly 20,000 kilometres a year on average. Be wary of cars with an unjustifiably low mileage.
+2. **Paint**. Around the exhaust, the trims and the windows there may be signs that a car has been repainted.
+3. **Accident damage**. If the panel gaps are uneven, the car has very likely been in an accident. Rough edges on body panels show it has been repaired. Also check the condition of the trims, bumpers and grille.
+4. **Leaks**. The only acceptable fluid leak is condensation from the air conditioning. If you get the chance, look underneath.
+5. **Tyres**. Check that the wear is even. If not, the car may need balancing or a wheel alignment.
+6. **Rust**. Any sign of rust is a problem, as there is no cheap way to stop it spreading.
+7. **Shock absorbers**. When you press down hard on one end of the car, the body should go down and come back slowly to its position, without bouncing.
+8. **Interior**. Inspect the interior carefully. Some wear is reasonable, but soft, re-trimmed seats, new pedal rubbers or worn armrests are suspicious. Lift the mats to look for signs of water leaks or rust. Fresh welds point to recent repairs.
+9. **Hoses**. Check the hoses for wear or weak spots.
+10. **Battery**. A low electrolyte level, corroded terminals or a cracked base point to a lack of maintenance.
+11. **Radiator and coolant**. Look for corrosion or rust around the radiator, which may indicate a leak. Dirty coolant points to a lack of maintenance.
+12. **Air filter**. A dirty air filter usually indicates a lack of preventive maintenance.
+13. **Spark plug leads**. Check the leads for cracks, burn marks or wear.
+14. **Oil level**. A low oil level may mean the engine burns oil.
+15. **Exhaust**. Check the colour of the exhaust smoke. Blue smoke usually means the engine is burning oil; black smoke, poor combustion; and white smoke, a serious engine problem, possibly in the cylinder head.
 
-## 3. Engine service hours
+## 3. Engine operating hours
 
-On units from 996 you can check **the engine service hours**, this will give us an idea of the real mileage. If it does not match what the odometer shows, be suspicious.
+On cars from the 996 onwards you can read **the engine's operating hours**, which give an idea of the real mileage. If they do not match the odometer, be wary.
 
 ## 4. IMS
 
-The Intermediate Shaft, better known as IMS is the bearing that holds the intermediate shaft and transmits the movement to the chains that go to each of the cylinder heads. In engines type M96 from 1998 to 2004 and type M97 from 2004 to 2006 **the bearing fails and can cause the motor to break** due to timing and interference. Before purchasing a 911 manufactured between 1998 to 2006 it is necessary to check the status of the IMS.
+The intermediate shaft, better known as the IMS, is the bearing that supports the intermediate shaft and drives the chains to each cylinder head. On M96 engines from 1998 to 2004 and M97 engines from 2004 to 2006, **the intermediate bearing can fail and destroy the engine** through a timing failure and valve-to-piston contact. Before buying a 911 built between 1998 and 2006, the condition of the IMS must be checked.
 
-At Valentín Motors we have great experience [checking and changing IMS](/magazine/que-es-el-ims-de-porsche).
+At Valentín Motors we have long experience in [checking and replacing the IMS](/en/magazine/que-es-el-ims-de-porsche).
 
-## 5. Owner History
+## 5. Ownership history
 
-On the following page of the DGT [https://sede.dgt.gob.es/es/vehiculos/informe-de-vehiculo/](https://sede.dgt.gob.es/es/vehiculos/informe-de-vehiculo/) it is possible to request the **detailed report of a vehicle**, upon payment of 9 euros. In it we will obtain a report with the public information available to the DGT, among other things it includes:
+On this page of the Spanish traffic authority (DGT), [https://sede.dgt.gob.es/es/vehiculos/informe-de-vehiculo/](https://sede.dgt.gob.es/es/vehiculos/informe-de-vehiculo/), you can request a **detailed vehicle report** for 9 euros. It brings together the public information held by the DGT, including:
 
-1. Administrative situation: If it is **authorized to circulate** or if it has any negative incident that prevents its transfer, if the ITV is up to date.
-2. Owner information: **owner** and co-owners if they exist.
-3. **Identification** of the vehicle: License plate, chassis number, make, model, date registration, service, etc.
-4. If it has been **re-registered**, inform us and the date, or if the vehicle is rented.
-5. **Technical information** of the vehicle.
-6. **Insurance** data: also indicates whether the vehicle has current insurance.
-7. **Loads** or liens: know if the vehicle has any load, embargo, seal or there is non-payment of the IVTM and date.
-8. **Owner history**: type of owner, company or individual, and the dates of the period.
-9. History of **technical inspections** (ITV): all technical inspections, with result and date.
-10. **mileage** history: since recorded by the ITV station
-11. History of **leaves**: Indicates the leave or withdrawals if any, reason and dates.
-12. **environmental** information.
-13. **Security** of the vehicle.
+1. Administrative status: whether the car is **authorised to be driven**, whether anything prevents its transfer and whether its roadworthiness test (ITV) is up to date.
+2. Registered keeper: the **owner** and any co-owners.
+3. Vehicle **identification**: registration, chassis number, make, model, date of registration, type of use, etc.
+4. Whether it has been **re-registered**, and when, or whether it is a leased car.
+5. **Technical information** on the car.
+6. **Insurance** details, including whether the car is currently insured.
+7. **Charges** or liens: whether the car is subject to any charge, seizure or impoundment, or unpaid road tax, and since when.
+8. **Ownership history**: type of owner, company or private individual, and the dates.
+9. **Roadworthiness test** history (ITV): every inspection, with its result and date.
+10. **Mileage** history: readings recorded at the ITV station.
+11. **De-registration** history: any de-registrations, their reason and dates.
+12. **Environmental** information.
+13. Vehicle **safety**.
 
-As this is official information, it cannot be altered and can explain how a vehicle has been used and whether its characteristics match the seller's offer.
+As this is official information, it cannot be altered, and it shows how a car has been used and whether its details match the seller's description.
 
-## 6. Consult a specialist
+## 6. Ask a specialist
 
-The first Porsche 911 was built in 1964. Since then, many models with completely different characteristics have been manufactured. How are you going to use the vehicle? What kind of sensations are you looking for? What is your quote? Do you know the story behind each model? A specialist will be able to guide you through the complex process of **selecting the right model** based on your requirements. At Valentín Motors we can advise you thanks to our extensive experience in the marketing of 911.
+The first Porsche 911 was built in 1964. Since then a great many models with very different characteristics have been produced. How will you use the car? What kind of driving experience are you after? What is your budget? Do you know the history of each model? A specialist can guide you through the complex process of **choosing the right model** for your needs. At Valentín Motors our experience in selling 911s means we can advise you.
 
-## 7. Imported units
+## 7. Imported cars
 
-Units imported from European countries usually have attractive prices and high levels of equipment. But you have to keep an eye on the following details:
+Cars imported from other European countries are often attractively priced and well equipped. Even so, watch out for the following:
 
-1. They usually come from countries with high rainfall rates and it is not unusual to find **rust on its bottom**.
-2. Likewise, it is possible that if you come from a country where it snows in winter, it is not strange to find **salt accumulation** which is used to clear snow from the road.
-3. It is worth buying the license plate or the number of the chassis number to discover **if it has been stolen or damaged**.
-4. Some buying/selling **they manipulate the odometer** or the data of registration.
+1. They often come from countries with high rainfall, and it is not unusual to find **rust underneath**.
+2. Likewise, if they come from a country where it snows in winter, it is not unusual to find **salt deposits** from gritted roads.
+3. It is worth checking the registration or chassis number to find out **whether the car has been stolen or damaged**.
+4. Some dealers **tamper with the odometer** or the registration details.
 
-## 8. Accident free
+## 8. Accident-free
 
-A car that has suffered a serious accident may have its chassis affected. If it has been poorly repaired it will not have the same level of passive safety. What you should examine in a car:
+A car that has had a serious accident may have chassis damage. If it was badly repaired, it will not offer the same level of passive safety. This is what to look for:
 
-1. **Paint**: if the thickness is excessive it indicates that it has suffered a blow at that point. Using a magnet it is possible to check if there are areas with a lot of putty or with various layers of paint.
-2. **Sheet metal pieces**: all sheet metal elements must have the same clearance and not be out of square. The screws that support them are usually painted at the factory, so if they have another color it should raise suspicions.
-3. **Interior**: interior panels and moldings must be attached and not be out of alignment. The door rubbers must be tight and leave no free spaces. If the airbag covers on the steering wheel or dashboard are a different color or are new, they may have been used.
+1. **Paint**: excessive thickness shows the car has been hit at that point. A magnet will reveal areas with a lot of filler or several layers of paint.
+2. **Panels**: every panel should have the same gap and sit square. The bolts that hold them are usually painted at the factory, so a different colour should raise suspicion.
+3. **Interior**: interior panels and trims should be firmly attached and properly aligned. Door seals should fit snugly with no gaps. If the airbag covers on the steering wheel or dashboard are a different colour or new, the airbags may have been deployed.
 
-## 9. factory engine
+## 9. Original engine
 
-The term *matching numbers*is applied when the chassis number matches the **engine and gearbox number** with which the vehicle left the factory. Units with mismatched numbers have a lower appreciation value or are indicative of major repairs.
+*Matching numbers* means that the chassis number matches the **engine and gearbox numbers** the car left the factory with. Cars whose numbers do not match are worth less and may have undergone major repairs.
 
-## 10. Try it.
+## 10. Drive it
 
-Demands **test drive**. It is only through a *test drive* where you can check the response of the engine, the firmness of the steering, the reliability of the brakes, and the general behavior. In addition to confirming what you have been able to observe externally, it will help you know if you love the car. **Remember that purchasing a Porsche is done from the heart.**
+It is worth **driving the car**. Only on a *test drive* can you check the engine response, the steering, the brakes and the overall behaviour. As well as confirming what you have seen from the outside, it will help you judge whether the car suits you. **The decision should rest as much on these checks as on how the car feels from behind the wheel.**

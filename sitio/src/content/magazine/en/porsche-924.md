@@ -14,130 +14,130 @@ ctas: []
 ---
 ![Front-engined Porsche 924 in profile on a white background](/img/magazine/guia-porsche-924-hero.jpg)
 
-*Porsche 924, the reference profile for this generation.*
+*Porsche 924, the reference profile of the generation.*
 
-The Porsche 924 inaugurated the front-engine, rear-gearbox transaxle family. Its balance and practicality still make sense, but the range contains two different mechanical families: the 2.0 with shared mechanical origins and the 924 S with a Porsche 2.5 engine related to the 944. The inspection priorities and timing systems differ.
+The Porsche 924 started the transaxle family, with a front engine and a rear gearbox. Its balance and practicality still make sense, but the range contains two distinct mechanical families: the 2.0 of shared origin, and the 924 S with a Porsche 2.5 engine related to the 944. The purchase plan and the timing belt work are not interchangeable.
 
-Its low value for years favored deferred maintenance, modifications and inexpensive electrical repairs. A complete, dry and well-fitted unit usually costs less in the medium term than a freshly painted one with no bills. In Turbo and Carrera GT, identity and originality also change the value radically.
+Its low value for many years encouraged deferred maintenance, modifications and cheap electrical repairs. A complete, dry and well-adjusted car usually costs less in the medium term than a freshly painted one without invoices. On the Turbo and Carrera GT, identity and originality also change the value radically.
 
-The review should prioritise fuel safety, hot and cold starting, clutch and transmission, corrosion and water. In a healthy 924, the steering is light and the car maintains speed by balance; Lack of power, vibration or excessive heat require diagnosis, not resignation due to age.
+The inspection should put fuel safety first, then hot and cold starting, clutch and drivetrain, corrosion and water. On a healthy 924 the steering is light and the car carries its speed through balance; lack of power, vibration or excessive heat call for a diagnosis, not resignation to its age.
 
 ## Porsche 924 at a glance
 
 :::ficha
 - **Years** · 1976-1988
-- **Body styles** · 2+2 hatchback coupe
-- **Engine** · Four-cylinder front, 2,0 or 2,5 l; naturally aspirated or turbo
-- **Power** · 125-210 CV in main European versions
-- **Transmission** · 4/5-speed manual or 3-speed automatic
-- **Production** · More than 150.000 units
+- **Body styles** · 2+2 coupé with hatchback
+- **Engine** · Front-mounted four-cylinder, 2.0 or 2.5 l; naturally aspirated or turbo
+- **Power** · 125-210 hp in the main European versions
+- **Gearbox** · 4/5-speed manual or 3-speed automatic
+- **Production** · More than 150,000 cars
 :::
 
-## Which Porsche 924 should you choose?
+## Which Porsche 924 to choose?
 
 ### 924 2.0
 
-Since 1976, CIS injection and 125 CV in Europe in its best-known configuration. Simple, but sensitive to fuel pressure, air intakes and accumulated repairs.
+From 1976, CIS injection and 125 hp in Europe in its best-known form. Simple, but sensitive to fuel pressure, air leaks and accumulated repairs.
 
 ### 924 Turbo
 
-Launched in 1978/1979, with 170 CV and later 177 CV. Turbo, lubrication, temperature, fuel and ignition should be checked under load, not just at idle.
+Launched in 1978/1979, with 170 hp and later 177 hp. The turbo, lubrication, temperature, fuel and ignition must be checked under load, not just at idle.
 
 ### Carrera GT
 
-Homologation from 1980 with 210 CV, wings and numerous specific components. Its rarity requires authenticating the chassis, engine, intercooler, body, interior and documentation.
+The 1980 homologation model with 210 hp, flared wings and many specific components. Its rarity calls for authenticating the chassis, engine, intercooler, bodywork, interior and paperwork.
 
 ### Carrera GTS and GTR
 
-Extremely rare and powerful competition or road evolutions. They require dedicated historical and technical expertise; This general guide is not enough to value a unit.
+Extremely rare and powerful competition or road evolutions. They need a dedicated historical and technical appraisal; this general guide is not enough to value one.
 
 ### 924 S
 
-From 1985/1986, Porsche 2.5 engine with 150 CV and later 160 CV. Change the valve timing system plan: belt, balancing, rollers and pump must have recent evidence.
+From 1985/1986, the Porsche 2.5 engine with 150 hp and later 160 hp. The timing plan changes: the belt, balance shaft belt, rollers and water pump must have recent evidence.
 
-### Market-specific editions
+### Market editions
 
-Le Mans and other series combine specific colours and equipment, not always more power. Check codes and original finish before assuming that added decoration identifies the edition.
+The Le Mans and other series combine specific colours and equipment, not always more power. Verify codes and the original trim before assuming that added decals identify the edition.
 
 ![Front-engined Porsche 924](/img/magazine/guia-porsche-924-01.jpg)
 
 *Front-engined Porsche 924. Photo: Vauxford, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1981_Porsche_924_2.0_Side.jpg).*
 
-## What should you check before buying a Porsche 924?
+## What to check before buying a Porsche 924?
 
-Please confirm if it is 2.0, Turbo or 924 S via VIN and engine. Do not buy a replacement for the year of registration only. In Carrera GT or limited edition, compare numbers, welds, wings, glass, interior and documentation with a specific reference.
+Confirm whether it is a 2.0, Turbo or 924 S from the VIN and engine. Do not buy parts by registration year alone. On a Carrera GT or limited edition, cross-check numbers, welds, wings, glass, interior and paperwork against a specific reference.
 
-In 2.0 it measures CIS pressures with the engine cold and hot, tests the accumulator, pumps, injectors, air inlets and ignition. A long hot start is not inevitable. Fuel odour or hardened hoses must be resolved before testing.
+On the 2.0, measure the CIS pressures hot and cold, and test the accumulator, pumps, injectors, air leaks and ignition. A long hot start is not inevitable. A smell of fuel or hardened hoses must be dealt with before the test drive.
 
-In 924 S, an invoice for the belt, engine valve timing system, balancing, rollers and water pump with date and kilometres is required. If it does not exist, budget it as immediate. In Turbo check oil, pressure, hoses, wastegate, exhaust and any modification.
+On a 924 S, insist on an invoice for the timing belt, balance shaft belt, rollers and water pump with date and mileage. If there is none, budget for it straight away. On a Turbo, check the oil, boost, hoses, wastegate, exhaust and any modifications.
 
 ![Front-engined Porsche 924](/img/magazine/guia-porsche-924-02.jpg)
 
 *Front-engined Porsche 924. Photo: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1982_Porsche_924_(16992).jpg).*
 
-Test clutch, torque tube, transaxle and joints in acceleration and overrun. The vibration can come from mounts, clutch, bearings or wheels. Listen hot and check gearbox oil for level, leak and particles.
+Test the clutch, torque tube, transaxle and joints under acceleration and on the overrun. Vibration can come from the mounts, clutch, bearings or wheels. Listen when hot and check the gearbox oil for level, leaks and particles.
 
-Inspect battery tray, side sills, lifting points, wheel arches, floors, window instrument cluster and tailgate. The rear glass seal may separate. Interior humidity damages instrument cluster, fuses, connectors and upholstery although exterior rust appears limited.
+Inspect the battery tray, sills, jacking points, wheel arches, floors, windscreen frame and hatch. The rear glass seal can come apart. Damp inside damages the instruments, fuses, connectors and upholstery even if the outer rust seems limited.
 
-Check retractable headlights, fan, heating, windscreen wipers, instrument cluster, windows and roof. Look for oversized splices and fuses. Tyres, brakes and shock absorbers must be evaluated before concluding that the chassis has a defect.
+Check the pop-up headlights, fan, heating, wipers, instruments, windows and sunroof. Look for spliced wiring and oversized fuses. Tyres, brakes and dampers should be assessed before concluding that the chassis has a defect.
 
-## Known Porsche 924 faults
+## Known Porsche 924 problems
 
 ### CIS and hot starting
 
-Insufficient residual pressure, accumulator, pump, injector or air inlet can prolong starting. Adjusting the mixture without pressure gauges only displaces the symptom and can lead to poor load. Measuring system pressure, control and overrun orders the diagnosis.
+Insufficient residual pressure, the accumulator, pump, an injector or an air leak can lengthen starting. Adjusting the mixture without gauges just moves the symptom and can run it lean under load. Measuring system, control and residual pressure puts the diagnosis in order.
 
 ### Fuel lines
 
-Odor, stains or undated hoses in the tank, underbody or opening require immobilization. Replace sections with compatible material and keep the route away from heat and movement. A leak on the exhaust or turbo can cause a fire.
+A smell, stains or undated hoses at the tank, underside or engine bay mean the car should be parked. Replace sections with compatible material and keep the routing away from heat and movement. A leak onto the exhaust or turbo can start a fire.
 
 ### 924 S: timing belt and water pump
 
-Roller noise, leakage or unknown history requires immediate service. Engine belt breakage causes internal contact. Tension and balance must be checked procedurally, and the pump is not discarded just because it has not yet leaked.
+Roller noise, a leak or an unknown history call for immediate service. A broken belt causes internal contact. Tension and the balance shaft must be checked by the procedure, and the pump should not be ruled out just because it is not yet leaking.
 
-### Turbo: lubrication and boost system
+### Turbo: lubrication and boost
 
-Smoke, lack of pressure, whistling or oil in the intake requires checking the turbo, return, leaks and engine. Increase pressure to compensate for worse temperature and mixture response. First recover the base specification and measure under load.
+Smoke, low pressure, whistling or oil in the intake call for checking the turbo, return line, leaks and engine. Raising the boost to compensate for poor response makes temperature and mixture worse. First restore the base specification and measure under load.
 
 ### Clutch, torque tube and transaxle
 
-Knocking when changing load, slipping, vibration or hum must be located by component. Continuing can transfer wear to bearings and seals. A linkage adjustment improves selection, but does not correct damaged synchronizers.
+A thump when the load changes, slipping, vibration or humming must be traced component by component. Carrying on can shift the wear to bearings and joints. Adjusting the linkage improves selection, but it does not fix damaged synchros.
 
-### Water ingress, tailgate and electrics
+### Water, hatch and electrics
 
-Clogged drains and peeling glass introduce moisture near connectors and upholstery. Intermittent failures and musty smell justify removing coatings. Sealing the outside without cleaning drains can divert water to another cavity.
+Blocked drains and a detached rear glass let damp in near the connectors and upholstery. Intermittent faults and a damp smell justify removing the trim. Sealing from outside without clearing the drains can divert the water into another cavity.
 
-These are the workshop areas that step in once the diagnosis confirms it: [engines](/en/porsche-workshop/engines) and [gearboxes](/en/porsche-workshop/gearboxes).
+These are the workshop departments involved when the diagnosis confirms it: [engines](/en/porsche-workshop/engines) and [gearboxes](/en/porsche-workshop/gearboxes).
 
-## How is a Porsche 924 serviced?
+## How to maintain a Porsche 924?
 
-Annual oil and filter, coolant and brake fluid by time are the starting point. In 2.0 it adds CIS measurement and ignition; in Turbo it controls oil and pressure; on 924 S manages belts by date and mileage.
+An annual oil and filter change, with coolant and brake fluid by time, is the starting point. On the 2.0, add CIS and ignition measurements; on the Turbo, monitor oil and boost; on the 924 S, manage the belts by date and mileage.
 
-Check fuel at each relevant service and replace lines for age and condition. Keep radiator, fans and thermostat capable of controlling traffic and heat. A stable needle does not demonstrate that the system retains thermal margin.
+Check the fuel system at every significant service and replace lines by age and condition. Keep the radiator, fans and thermostat able to cope with traffic and heat. A steady needle does not prove that the system still has a thermal margin.
 
-Gearbox, differential, torque tube and gaskets require oil, mounts and check for leaks. Clutch or hydraulic adjustment depending on version. Keep brakes and suspension as a set and perform geometry only after eliminating clearances.
+The gearbox, differential, torque tube and joints need oil, mounts and leak checks. Adjust the clutch or its hydraulics according to the version. Treat brakes and suspension as a whole and only set the geometry after removing play.
 
-Clean roof and tailgate drains, protect battery and earth connections and test load. With sporadic use avoid brief engine starts. Complete routes preserve injection, brakes and transmission better than leaving the car immobile with a new battery.
+Clear the roof and hatch drains, look after the battery and earths and test the charging. With occasional use, avoid brief starts. Complete drives keep the injection, brakes and drivetrain in better shape than leaving the car standing with a new battery.
 
-Keep references of filters, belts, pumps and assembled CIS components. In a range with changes in supplier and market, documenting which part works avoids adapting the car at each service. If the ignition or pump is modified, also keep the original component.
+Keep the part numbers of the filters, belts, pumps and CIS components fitted. In a range with changes of supplier and market, documenting which part works avoids adapting the car at every service. If the ignition or pump is modified, keep the original component too.
 
-After purchasing a unit with no history, establish a baseline with fluids, fuel pressure, ignition, indicative compression, brakes, tyres and electrical condition. This way you can separate immediate needs, next year's work and optional improvements.
+After buying a car without a history, establish a baseline with fluids, fuel pressure, ignition, indicative compression, brakes, tyres and electrical condition. That lets you separate immediate needs, next year's work and optional improvements.
 
-Also check the manufacturing date of the tyres, spare wheel, jack and support points. A transaxle that has been lifted by the wrong heel cup may hide deformation under plating; Documenting it before repair helps to regain shape and anti-corrosion protection.
+Also check the tyre manufacturing dates, spare wheel, jack and jacking points. A transaxle car lifted from the wrong part of the sill can hide deformation under the trim; documenting it before repair helps restore its shape and corrosion protection.
 
-The [transaxle servicing rates](/en/porsche-transaxle-servicing) give an idea of the scope of each service. The final quote depends on what turns up on the car.
+Our [transaxle servicing prices](/en/porsche-transaxle-servicing) give an idea of the scope of each service. The final quote depends on what the car reveals.
 
 ## What we have done at Valentín Motors
 
-Magazine's essential inspections and brake restorations show the priority applicable to the 924: fluid safety, steering and braking before finishing.
+The essentials checks and brake restorations in the Magazine show the priority that applies to the 924: fluid safety, steering and braking before cosmetics.
 
-The guide does not attribute to the 924 published works on other transaxle. When there is a specific project, its slug can be added without altering the technical content.
+This guide does not attribute work published on other transaxle cars to the 924. When there is a specific project, it can be added without changing the technical content.
 
 ## Who is a Porsche 924 for?
 
-It is suitable for those looking for a light, practical and well-balanced classic, and willing to take the time to restore the CIS and electrical systems to specification. 2.0 is the simple entry; the 924 S offers more performance; Turbo and Carrera GT require superior knowledge and budget.
+It suits drivers looking for a light, practical, well-balanced classic who accept spending time bringing the CIS and electrics back to specification. The 2.0 is the simple entry point; the 924 S offers more performance; the Turbo and Carrera GT call for more knowledge and a bigger budget.
 
-It is not suitable for those who expect performance from a 944 Turbo or are not willing to overhaul the old fuel system. A 944 offers more power and width; a 968 refines the formula at a higher cost; a 986 changes to a mid-engine and convertible with different maintenance.
+It does not suit anyone expecting 944 Turbo performance or unwilling to deal with an old fuel system. A 944 offers more power and width; a 968 refines the formula at a higher cost; a 986 switches to a mid-engined convertible with different maintenance.
 
 ## Related work
 

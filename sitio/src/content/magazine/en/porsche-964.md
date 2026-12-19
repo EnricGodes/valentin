@@ -16,124 +16,124 @@ ctas: []
 ---
 ![Porsche 911 from the 964 generation in profile on a white background](/img/magazine/guia-porsche-964-hero.jpg)
 
-*Porsche 964, the reference profile for this generation.*
+*Porsche 964, the reference profile of the generation.*
 
-The Porsche 964 maintains the size and appearance of a classic 911, but introduced a much more modern technical foundation: power steering, ABS, more complex air conditioning, automatic rear spoiler and, in the Carrera 4, all-wheel drive. This combination explains its current appeal, although it also means that an apparently simple car can accumulate electrical, hydraulic and air conditioning faults that do not exist in previous generations.
+The Porsche 964 keeps the size and visual language of a classic 911, but it introduced a far more modern technical base: power steering, ABS, more complex climate control, an automatic rear spoiler and, on the Carrera 4, all-wheel drive. That combination explains its appeal today, but it also means that an apparently simple car can build up electrical, hydraulic and climate faults that did not exist in earlier generations.
 
-From a workshop perspective, the key is how the car has been driven and documented, rather than an advertised low mileage. A regularly used 964 with controlled oil leaks, a serviced twin-ignition system and renewed suspension is usually a more sensible purchase than one stored for years and prepared only for sale. The inspection should distinguish tolerable oil misting from an active leak, and genuine preservation from cosmetic restoration.
+From the workshop's point of view, the decisive fact is not whether the car advertises low mileage, but how those miles were covered and documented. A 964 used regularly, with leaks kept in check, its twin ignition looked after and its suspension brought up to date, is usually a wiser buy than one laid up for years and prepared only for sale. The inspection must separate tolerable seepage from an active leak, and genuine preservation from a cosmetic restoration.
 
-This guide is for comparing versions and ordering an inspection before purchasing. It is not a substitute for measuring compression and leaks, inspecting the underbody and checking numbers, history and equipment on the specific car. On a 964, a small difference in condition can mean a big difference in budget during the first few years of ownership.
+This guide is for comparing versions and organising a pre-purchase inspection. It does not replace measuring compression and leak-down, inspecting the underside and verifying numbers, history and equipment on the specific car. On a 964, a small difference in condition can mean a big difference in costs during the first years of ownership.
 
 ## Porsche 964 at a glance
 
 :::ficha
 - **Years** · 1989-1994
 - **Body styles** · Coupé, Cabriolet, Targa and Speedster
-- **Engine** · Air-cooled six-cylinder boxer, 3,6 l; Turbo 3,3 and 3,6 l
-- **Power** · 250-381 CV according to European version
-- **Transmission** · 5-speed manual or 4-speed Tiptronic
-- **Production** · 63.762 units, all variants
+- **Engine** · Air-cooled flat-six, 3.6 l; Turbo 3.3 and 3.6 l
+- **Power** · 250-381 hp depending on the European version
+- **Gearbox** · 5-speed manual or 4-speed Tiptronic
+- **Production** · 63,762 cars, all variants
 :::
 
-## Which Porsche 964 should you choose?
+## Which Porsche 964 to choose?
 
 ### Carrera 4
 
-First introduced for the 1989 model year, with 3,6 litres and 250 CV. Its mechanical all-wheel-drive system provides safety, but adds transmission, actuators and maintenance that must be checked methodically.
+Launched first, for model year 1989, with 3.6 litres and 250 hp. Its mechanical torque split adds security, but also adds a drivetrain, actuators and maintenance that must be checked methodically.
 
 ### Carrera 2
 
-Since the 1990 model year, with 250 CV, rear propulsion and manual or Tiptronic transmission. It is the most direct base for those looking for regular use and a less complex architecture than that of the Carrera 4.
+From model year 1990, with 250 hp, rear-wheel drive and a manual or Tiptronic gearbox. The most direct base for regular use, with a less complex layout than the Carrera 4.
 
 ### Carrera RS
 
-Lightened version from 1992, with 260 CV in European specification; the later RS 3.8 reached 300 CV. Suspension, brakes, bodywork and authenticity weigh as much as the condition of the engine.
+The lightened 1992 version, with 260 hp in European specification; the later RS 3.8 reached 300 hp. Suspension, brakes, bodywork and authenticity matter as much as engine condition.
 
 ### Turbo 3.3
 
-Manufactured since 1990 with 320 CV; the Turbo S reached 381 CV in very limited-production configurations. Retains the power delivery of the 930 family and requires checking turbo, CIS, ignition and temperature.
+Built from 1990 with 320 hp; the Turbo S reached 381 hp in very rare configurations. It keeps the power delivery of the 930 family and calls for checks on the turbo, CIS, ignition and temperature.
 
 ### Turbo 3.6
 
-Launched for 1993 with 360 CV and greater torque. Its value makes it especially important to verify identity, factory equipment, structural repairs and engine and gearbox correspondence.
+Launched for 1993 with 360 hp and more torque. Its value makes it especially important to verify identity, factory equipment, structural repairs and matching engine and gearbox.
 
-### Speedster and special editions
+### Speedster and special series
 
-The 1993 Speedster and editions like the 30 Jahre have limited production and specific details. Before paying the premium, it is advisable to document that these elements do not come from a subsequent transformation.
+The 1993 Speedster and editions such as the 30 Jahre have limited production and specific details. Before paying the premium, document that those parts did not come from a later conversion.
 
 ![Porsche 911 from the 964 generation](/img/magazine/guia-porsche-964-01.jpg)
 
-*Porsche 911 from the 964 generation. Photo: Jeremy from Sydney, Australia, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1990_Porsche_911_Carrera_(964)_2_coupe_(28022712266).jpg).*
+*964-generation Porsche 911. Photo: Jeremy from Sydney, Australia, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1990_Porsche_911_Carrera_(964)_2_coupe_(28022712266).jpg).*
 
-## What should you check before buying a Porsche 964?
+## What to check before buying a Porsche 964?
 
-Ask for invoices, not just service-book stamps. Look for dates for adjustments, clutch and dual-mass flywheel, maintenance of the double distributor, shock absorbers, flexible tubes, air conditioning and leak repair. A coherent dossier makes it possible to distinguish credible mileage from an odometer reading without context.
+Ask for invoices, not just stamps. Look for the dates of valve adjustments, clutch and dual-mass flywheel, twin distributor maintenance, dampers, brake hoses, air conditioning and leak repairs. A consistent file lets you tell a credible mileage from an odometer reading without context.
 
-With the engine cold, observe engine cranking, smoke, and timing system noises. Then measure compression and cylinder leaks, examines spark plugs and checks hot oil pressure. The state is not decided by a photograph of the clean block or by a single compression figure.
+With the engine cold, watch the start, the smoke and any timing noise. Then measure compression and leak-down on each cylinder, examine the plugs and check oil pressure when hot. Condition is not judged from a photo of a clean engine or a single compression figure.
 
-Check cylinder head and cylinder joints, rocker covers, return pipes, seals and area between engine and gearbox. The first M64 engines without a head gasket deserve special attention, but not all of them need to be opened: real loss, gases, oil consumption and evolution must be assessed.
+Check the head-to-cylinder joints, rocker covers, return tubes, seals and the area between engine and gearbox. Early M64 engines without a head gasket deserve particular attention, but not all of them need opening up: assess the actual leakage, blow-by, oil consumption and how it is evolving.
 
 ![Porsche 911 from the 964 generation](/img/magazine/guia-porsche-964-02.jpg)
 
-*Porsche 911 from the 964 generation. Photo: Charles from Port Chester, New York, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_2_Targa_(964,_1990)_(52873974569).jpg).*
+*964-generation Porsche 911. Photo: Charles from Port Chester, New York, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_2_Targa_(964,_1990)_(52873974569).jpg).*
 
-Check that both rotors receive spark and that the distributor has proper ventilation. A broken internal belt can leave the engine running on a single ignition, raise temperatures and cause detonation without the driver immediately realizing the cause.
+Check that both rotors are producing a spark and that the distributor has the correct ventilation. A broken internal belt can leave the engine running on a single ignition, raising temperatures and causing detonation without the driver immediately noticing why.
 
-Measure paint thicknesses and examine turrets, wings, cross members, window frames, rain gutters, floors and lifting points. Corrosion is usually hidden under rubber or old repairs. Irregular alignments can indicate a poorly resolved shot.
+Measure paint thickness and examine the suspension turrets, wings, crossmembers, window frames, gutters, floors and jacking points. Corrosion tends to hide under seals or old repairs. Uneven panel alignment can point to a badly repaired impact.
 
-Test the heating, air conditioning, fans, automatic spoiler, roof and electric windows. On the Carrera 4, check the differential locks, warning lights and absence of judder. On Tiptronic models, check that every gear engages smoothly and that the oil does not smell burnt.
+Test the heating, air conditioning, fans, automatic spoiler, sunroof and windows. On a Carrera 4, check the locks, warning lights and that there is no snatching; on a Tiptronic, that it selects every gear without thumps and the fluid does not smell burnt.
 
-## Known Porsche 964 faults
+## Known Porsche 964 problems
 
-### Oil leaks and sealing problems
+### Oil leaks and loss of sealing
 
-A light oil film does not equal a puddle after each stop. The smell of burnt oil, smoke from the exchangers, fresh drops or dirt that reappears after cleaning requires the source to be located. Ignoring it deteriorates hoses, fouls the cooling and can turn an exterior repair into a major intervention.
+A light film is not the same as a puddle after every stop. A smell of burning oil, smoke from the heat exchangers, fresh drips or dirt that returns after cleaning mean the source must be found. Ignoring it damages hoses, fouls the cooling system and can turn an external repair into a major job.
 
-### Twin-distributor belt
+### Twin distributor belt
 
-The engine can continue to start when one of the two banks of spark plugs has stopped firing. Strange idling, unresponsiveness, or an uneven spark check warrant stopping the diagnosis. Maintaining ventilation and checking the belt avoids working with inadequate temperatures and combustion.
+The engine can keep starting after one of the two banks of spark plugs has stopped firing. A strange idle, poor response or an uneven spark test are reasons to stop and diagnose. Keeping the ventilation in place and checking the belt avoids running with the wrong temperatures and combustion.
 
 ### Dual-mass flywheel, clutch and G50 gearbox
 
-Vibration at idle, rattling when shutting off, uneven pedal, slipping clutch or scratching gears point to different wear. The test must be done with the engine cold and hot; Continuing to drive can damage synchronizers, support and transmission, in addition to making clutch replacement more expensive.
+Vibration at idle, rattling on switch-off, an uneven pedal, a slipping clutch or crunching gears point to different kinds of wear. The test must be done cold and hot; carrying on driving can damage the synchros, mounts and drivetrain, and make a clutch replacement more expensive.
 
 ### Ageing suspension and steering
 
-Original shock absorbers, hardened rubber bushes and loose ball joints make a 964 seem nervous or imprecise. It is not corrected with an alignment if the clearances are not first eliminated. An update restores stability and prevents abnormal tyre wear.
+Original dampers, hardened bushes and ball joints with play make a 964 feel nervous or imprecise. An alignment will not fix it unless the play is removed first. A refresh restores stability and prevents abnormal tyre wear.
 
-### Climate control, servos and spoiler
+### Climate control, actuators and spoiler
 
-Different temperatures between outlets, fans that only work at one speed, a battery that discharges or a spoiler that does not complete its journey require electrical diagnosis. Changing parts by trial and error is usually expensive and does not resolve damaged connectors, relays, sensors or control units.
+Different temperatures from each vent, fans that only work on one speed, a battery that drains or a spoiler that does not complete its travel call for electrical diagnosis. Replacing parts by trial and error is usually expensive and does not fix deteriorated connectors, relays, sensors or control units.
 
 ### Rust and body repairs
 
-Bubbles under the rubber, humidity in the trunk or thick filler are rarely an isolated defect. You must open the inspection area and assess the extent of the corrosion before budgeting for paint. Covering it without removing the corrosion compromises structure and value.
+A bubble under a seal, damp in the luggage compartment or thick filler is rarely an isolated defect. Open up the inspection area and assess how far the corrosion goes before quoting for paint. Covering it without proper repair compromises structure and value.
 
-These are the workshop areas that step in once the diagnosis confirms it: [engines](/en/porsche-workshop/engines), [gearboxes](/en/porsche-workshop/gearboxes) and [paint and bodywork](/en/porsche-workshop/paint-bodywork).
+These are the workshop departments involved when the diagnosis confirms it: [engines](/en/porsche-workshop/engines), [gearboxes](/en/porsche-workshop/gearboxes) and [paint and bodywork](/en/porsche-workshop/paint-bodywork).
 
-## How is a Porsche 964 serviced?
+## How to maintain a Porsche 964?
 
-Have an annual inspection even if the car only travels a few kilometres. Oil and filter, leaks, pressure, belts, ignition, brakes, tyres, lights and levels offer a repeatable snapshot of the condition. In cars with sporadic use, time ages fuel, tyres, brake fluid and connections even if the odometer does not advance.
+Service the car every year even if it covers few miles. Oil and filter, leaks, pressure, belts, ignition, brakes, tyres, lights and levels give a repeatable picture of its condition. On cars used only occasionally, time ages fuel, rubber, brake fluid and connections even when the odometer stands still.
 
-Alternate basic and major maintenance service depending on history and usage. The major should include spark plugs, filters, valve adjustment when applicable, inspection of the double distributor, belts, fuel lines, transmission and planned retightening. The rate guides the scope; the final budget depends on the findings.
+Alternate minor and major services according to history and use. The major one should include plugs, filters, valve adjustment where due, twin distributor inspection, belts, fuel lines, drivetrain and scheduled re-torquing. The price list gives the scope; the final quote depends on what is found.
 
-Renew brake fluid for time and monitor flexes, calipers and discs. In Carrera 4 it adds fluids and integral transmission checks. At Tiptronic, don't treat oil as permanent: check level, colour, leaks and documented service to the correct specification.
+Renew the brake fluid by time and keep an eye on hoses, calipers and discs. On a Carrera 4, add the all-wheel-drive fluids and checks. On a Tiptronic, do not treat the fluid as lifetime: check its level, colour, leaks and a documented service with the correct specification.
 
-If the car spends weeks stopped, maintain the battery with appropriate equipment, fill it with fresh fuel and avoid starting it for just a few minutes. It is preferable to complete a route that brings oil and exhaust to temperature and allows the brakes, bearings, air conditioning and spoiler to be moved.
+If the car sits for weeks, keep the battery on a suitable maintainer, fill up with fresh fuel and avoid starting it for just a few minutes. It is better to complete a drive that brings oil and exhaust up to temperature and gets the brakes, bearings, climate control and spoiler moving.
 
-The [911 servicing rates](/en/porsche-911-servicing) give an idea of the scope of each service. The final quote depends on what turns up on the car.
+Our [911 servicing prices](/en/porsche-911-servicing) give an idea of the scope of each service. The final quote depends on what the car reveals.
 
 ## What we have done at Valentín Motors
 
-At Valentín Motors we have documented the restoration of M64 engines, including measurement, machining, assembly and post-testing, as well as complete projects on the 964 Turbo.
+At Valentín Motors we have documented the restoration of M64 engines, including measuring, machining, assembly and testing, as well as complete projects on 964 Turbos.
 
-These works show why prior diagnosis matters: two cars with the same symptom can require anything from a peripheral repair to a rebuild, and the budget should not be decided before measuring.
+That work shows why the initial diagnosis matters: two cars with the same symptom can need anything from a peripheral repair to a rebuild, and the budget should not be set before measuring.
 
 ## Who is a Porsche 964 for?
 
-It is suitable for those who want a classic 911 that can cope with touring and modern traffic, accept specialist maintenance and value a verifiable history more than a specific colour combination. A manual Carrera 2 is the most direct option; a Carrera 4 provides traction in exchange for complexity; Turbo and RS demand another scale of budget and authentication.
+It suits drivers who want a classic 911 that can cope with trips and today's traffic, accept specialist maintenance and value a verifiable history over a particular colour combination. A manual Carrera 2 is the most direct choice; a Carrera 4 adds traction at the cost of complexity; the Turbo and RS call for another scale of budget and authentication.
 
-It is not suitable for those looking for the costs of an economical car, long periods of non-use or a purchase based solely on appreciation. If you prefer lighter driving sensations and earlier mechanicals, look at a 911 F or G; if you need easier climate control and daily use, a well-serviced 993 or 996 may be a better fit.
+It does not suit anyone looking for runabout running costs, long periods of disuse or a purchase based purely on appreciation. If you prefer a lighter feel and older mechanicals, look at an F- or G-series 911; if you need simpler air conditioning and daily use, a well-inspected 993 or 996 may suit you better.
 
 ## Related work
 

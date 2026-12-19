@@ -14,124 +14,124 @@ ctas: []
 ---
 ![Porsche 911 Turbo from the 930 generation in profile on a white background](/img/magazine/guia-porsche-930-hero.jpg)
 
-*Porsche 930 Turbo, the reference profile for this generation.*
+*Porsche 930 Turbo, the reference profile of the generation.*
 
-The Porsche 930 turned the 911 Turbo into a production model and retained very particular mechanics for years: pronounced turbo lag, air-cooled engine, CIS injection and, until 1988, a four-speed gearbox. It's not a Carrera with wide wings. The thermal load, fuel lines, turbocharger and torque delivery force you to check and drive differently.
+The Porsche 930 turned the 911 Turbo into a production model and kept a very particular set of mechanicals for years: strong turbo lag, an air-cooled engine, CIS injection and, until 1988, a four-speed gearbox. It is not a Carrera with wide wings. The thermal load, fuel lines, turbocharger and torque delivery mean it has to be inspected and driven differently.
 
-Its current value has favored excellent restorations and also reconstructions made to appear correct in photographs. The purchase requires authenticating chassis, engine, gearbox, colour, equipment and original market, measuring the body and documenting any specification changes. A visually transformed 911 G does not thereby acquire the identity of a 930.
+Its current value has encouraged excellent restorations, and also rebuilds made to look right in photographs. Buying one means authenticating the chassis, engine, gearbox, colour, equipment and country, measuring the body and documenting any change of specification. A G-series 911 given the look of a Turbo does not acquire the identity of a 930.
 
-From a workshop perspective, the priority is safety before power: fuel and oil system sealing, ignition, mixture, control pressure, brakes, tyres and structure. Only then does it make sense to evaluate boost pressure or improvements. A poor CIS adjustment can cause a car to start and still run dangerously under load.
+From the workshop's point of view, safety comes before power: fuel and oil tightness, ignition, mixture, control pressure, brakes, tyres and structure. Only after that does it make sense to look at boost pressure or upgrades. A lean CIS setting can let a car start and still run dangerously under load.
 
 ## Porsche 930 Turbo at a glance
 
 :::ficha
 - **Years** · 1975-1989
 - **Body styles** · Coupé; Targa, Cabriolet and Slantnose in later years
-- **Engine** · Air-cooled turbo flat-six, 3,0 and 3,3 l
-- **Power** · 260-330 CV in European production versions
-- **Transmission** · 4-speed manual; 5-speed G50 in 1989
-- **Production** · Approximately 21.500 units
+- **Engine** · Air-cooled turbocharged flat-six, 3.0 and 3.3 l
+- **Power** · 260-330 hp in European production versions
+- **Gearbox** · 4-speed manual; 5-speed G50 in 1989
+- **Production** · Around 21,500 cars
 :::
 
-## Which Porsche 930 Turbo should you choose?
+## Which Porsche 930 Turbo to choose?
 
 ### Turbo 3.0
 
-From 1975 to 1977, with 260 CV in Europe, rear spoiler and specific initial brakes. Its low production makes authenticity and respect for period components essential.
+From 1975 to 1977, with 260 hp in Europe, the rear spoiler and its own early brakes. Low production makes authenticity and respect for period components essential.
 
 ### Turbo 3.3
 
-Since 1978, 300 CV, intercooler and redesigned spoiler. It evolves over more than a decade, so brakes, air conditioning, wheels and details must be compared to the exact year.
+From 1978, 300 hp, an intercooler and a redesigned spoiler. It evolved over more than a decade, so brakes, air conditioning, wheels and details must be checked against the exact year.
 
 ### Turbo 3.3 with catalytic converter
 
-Some markets received different powers and anti-pollution systems. Import, compression ratio, exhaust and CIS must be identified before comparing figures or ordering parts.
+Some markets received different outputs and emissions systems. Import status, compression ratio, exhaust and CIS must be identified before comparing figures or ordering parts.
 
 ### Targa and Cabriolet
 
-The open bodies arrived in the final stage. Check reinforcements, door fit, soft top, drains and corrosion; Poor structural behaviour is not resolved with new shock absorbers.
+The open versions arrived in the final years. Check the reinforcements, door fit, hood, drains and corrosion; poor structural behaviour is not solved with new dampers.
 
 ### Slantnose
 
-Factory Flachbau variants are rare and widely copied. Headlights, wings, intakes, option codes and source documentation should be verified by someone familiar with these series.
+Factory Flachbau variants are rare and widely copied. Headlights, wings, intakes, option codes and original paperwork must be verified by someone familiar with these series.
 
 ### 1989 model with G50
 
-Last year, five-speed gearbox and hydraulic clutch. The market premium requires confirmation that the set is original; the driving changes, but does not eliminate engine and bodywork revisions.
+The final year, with a five-speed gearbox and hydraulic clutch. The market premium means confirming that the whole package is original; the driving changes, but engine and body checks still apply.
 
 ![Porsche 911 Turbo from the 930 generation](/img/magazine/guia-porsche-930-01.jpg)
 
-*Porsche 911 Turbo from the 930 generation. Photo: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_911_Turbo_930.jpg).*
+*930-generation Porsche 911 Turbo. Photo: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_911_Turbo_930.jpg).*
 
-## What should you check before buying a Porsche 930 Turbo?
+## What to check before buying a Porsche 930 Turbo?
 
-Start with identity. VIN contrast, engine number, gearbox, paint plate, options and import documentation. Check that spoilers, wings, brakes, interior and wheels correspond to the year. Photograph stamps and look for signs of re-engraving or undocumented substitution.
+Start with identity. Check the VIN, engine and gearbox numbers, paint plate, options and import documents. Confirm that the spoilers, wings, brakes, interior and wheels match the year. Photograph the stampings and look for signs of re-stamping or undocumented replacement.
 
-Measure thickness and geometry, inspect front panel, battery housing, turrets, wheel arches, side sills, pillar base, rear tray and lifting points. An old blow may have displaced anchors even though the outside clearances appear uniform.
+Measure paint thickness and geometry, and inspect the front panel, battery box, suspension turrets, wheel arches, sills, pillar bases, rear shelf and jacking points. An old impact may have moved mounting points even if the outer panel gaps look even.
 
-Examine fuel lines from the tank to the engine, accumulator, pump, CIS connections and injectors. Odor, humidity or undated hoses prevent a demanding test. In a hot and supercharged space, a small leak has disproportionate consequences.
+Examine the fuel lines from tank to engine, the accumulator, pump, CIS connections and injectors. A smell, damp or undated hoses rule out a demanding test drive. In a hot, turbocharged engine bay, a small leak has disproportionate consequences.
 
 ![Porsche 911 Turbo from the 930 generation](/img/magazine/guia-porsche-930-02.jpg)
 
-*Porsche 911 Turbo from the 930 generation. Photo: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1988_Porsche_911_930_Turbo.jpg).*
+*930-generation Porsche 911 Turbo. Photo: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1988_Porsche_911_930_Turbo.jpg).*
 
-Start cold and repeat hot. Measure fuel and control pressures, mixture under load, compression and leaks. Observe smoke before and after deceleration with closed throttle, oil pressure and turbo return. Do not adjust mixture to hide a pressure, vacuum or ignition problem.
+Start it cold and again hot. Measure fuel and control pressures, mixture under load, compression and leak-down. Watch for smoke before and after the overrun, oil pressure and the turbo oil return. Never adjust the mixture to hide a pressure, vacuum or ignition problem.
 
-Check turbo for clearance, leaks, response and pressure, as well as intercooler, wastegate, exhaust and modifications. A car that delivers a high peak power is not necessarily healthy; it can run lean, suffer detonation or exceed the expected pressure.
+Check the turbo for play, leaks, response and boost, along with the intercooler, wastegate, exhaust and any modifications. A car that delivers a high peak output is not necessarily healthy; it may run lean, detonate or exceed the intended boost.
 
-Test gearbox and clutch that are already warm. In four gears, use synchronizers without forcing; in G50, pedal, cylinders and selection. Check brakes, hoses, bearings, shock absorbers and tyre age before exploring features.
+Test the gearbox and clutch warm. On the four-speed, assess the synchros without forcing; on the G50, the pedal, cylinders and selection. Check the brakes, hoses, bearings, dampers and tyre age before exploring its performance.
 
-## Known Porsche 930 Turbo faults
+## Known Porsche 930 Turbo problems
 
-### Fuel system leaks and ageing
+### Leaks and an ageing fuel system
 
-Odor, difficult starting, moisture in fittings or cracked hoses require immobilization and pressure testing. The consequence is not only loss of performance: the fuel can reach ignition, exhaust or turbo. Replace lines with correct material and routing, not a makeshift solution.
+A smell, hard starting, damp at the unions or cracked hoses mean the car should be parked and the pressure tested. The consequence is not just lost performance: fuel can reach the ignition, exhaust or turbo. Replace lines with the correct material and routing, not an improvised fix.
 
-### CIS adjustment and incorrect fuel pressure
+### CIS out of adjustment or at the wrong pressure
 
-Prolonged hot starts, fluctuating idle, jerks and lack of fuel under load can come from the accumulator, regulator, air intakes, pumps or injectors. Turning the mixture screw without measuring can hide the symptom at idle and worsen safety at full load.
+Long hot starts, a hunting idle, hesitation and fuel starvation under load can come from the accumulator, regulator, air leaks, pumps or injectors. Turning the mixture screw without measuring can hide the symptom at idle and make full load less safe.
 
 ### Turbo, seals and oil return
 
-Persistent blue smoke, oil in intake or exhaust and abnormal response require checking turbo, return, crankcase pressure and engine condition. Changing the turbocharger without correcting the drainage or the cause of overpressure can repeat the fault.
+Persistent blue smoke, oil in the intake or exhaust and abnormal response call for checking the turbo, oil return, crankcase pressure and engine condition. Replacing the turbocharger without correcting the drain or the cause of over-pressure can bring the fault back.
 
 ### Studs, cylinder heads and oil leaks
 
-Knocking, cylinder base leak, loss of compression or broken studs call for a complete evaluation. Continuing to increase turbo pressure accelerates the damage. If it is opened, the crankcase, cylinders, cylinder heads, engine valve timing system and lubrication must be measured before defining the scope.
+Knocking, a leak at the cylinder base, loss of compression or broken studs call for a full assessment. Raising the boost further speeds up the damage. If the engine is opened, the crankcase, cylinders, heads, timing and lubrication must be measured before deciding the scope.
 
-### Synchromesh and clutch
+### Synchros and clutch
 
-Grinding when downshifting, a gear that doesn't stay in gear, or a clutch that slips under boost are not part of the 930's character. Forcing changes damages teeth and selectors. An early diagnosis separates adjustment, clutch, linkage and gearbox rebuild.
+Crunching on downshifts, a gear that will not stay engaged or a clutch that slips under boost are not part of the 930's character. Forcing shifts damages teeth and selectors. An early diagnosis separates adjustment, clutch, linkage and gearbox rebuild.
 
 ### Corrosion and accident repairs
 
-The width of the wings and the value of the model make repairs and conversions frequent. Welds, sealant, point symmetry and thicknesses tell the story. New paint without documentation should prompt more inspection, not more trust.
+The wide wings and the model's value make repairs and conversions common. Welds, sealer, symmetry of mounting points and paint thickness tell the story. New paint without documentation should prompt more inspection, not more confidence.
 
-These are the workshop areas that step in once the diagnosis confirms it: [engines](/en/porsche-workshop/engines), [gearboxes](/en/porsche-workshop/gearboxes) and [paint and bodywork](/en/porsche-workshop/paint-bodywork).
+These are the workshop departments involved when the diagnosis confirms it: [engines](/en/porsche-workshop/engines), [gearboxes](/en/porsche-workshop/gearboxes) and [paint and bodywork](/en/porsche-workshop/paint-bodywork).
 
-## How is a Porsche 930 Turbo serviced?
+## How to maintain a Porsche 930 Turbo?
 
-Check oil and filter at least every year and control consumption, pressure and temperature under comparable conditions. Inspect screens or plugs when applicable, ducts to the radiator, turbo return and exhaust leaks. Allow temperatures to stabilize before applying load and allow the temperature to drop after intense use.
+Change the oil and filter at least once a year and monitor consumption, pressure and temperature under comparable conditions. Inspect the screens or plugs where applicable, the lines to the oil cooler, the turbo return and any leaks onto the exhaust. Let temperatures settle before applying load, and let them come down after hard use.
 
-The complete maintenance service should cover valve timing, spark plugs, ignition, filters, CIS pressures, injectors, belts, turbo and exhaust. Modern fuel and long periods of standstill justify monitoring tanks, pumps and accumulator more frequently.
+The major service should cover valve clearances, plugs, ignition, filters, CIS pressures, injectors, belts, turbo and exhaust. Modern fuel and long periods off the road justify checking the tank, pumps and accumulator more often.
 
-Renew brake fluid for time and check calipers, discs, flexible tubes and bearings. The power does not compensate for old tyres or exhausted shocks. Adjust geometry and heights after eliminating clearances, respecting the specification and use.
+Renew the brake fluid by time and check the calipers, discs, hoses and bearings. Power does not make up for old tyres or worn-out dampers. Set the geometry and ride heights after removing play, respecting the specification and intended use.
 
-Gearbox, differential and clutch need inspection for leaks and correct lubricant. In 1989 it added a hydraulic clutch. If there is power preparation, reduce intervals and document mixture, pressure, temperature and components; an undocumented modification complicates both diagnosis and resale.
+The gearbox, differential and clutch need checking for leaks and the correct lubricant. On 1989 cars, add the clutch hydraulics. If the engine has been tuned, shorten the intervals and document mixture, boost, temperature and components; an undocumented modification complicates both diagnosis and resale.
 
-The [Turbo servicing rates](/en/porsche-turbo-servicing) give an idea of the scope of each service. The final quote depends on what turns up on the car.
+Our [Turbo servicing prices](/en/porsche-turbo-servicing) give an idea of the scope of each service. The final quote depends on what the car reveals.
 
 ## What we have done at Valentín Motors
 
-Valentín Motors has published restorations of 930 Turbo 3.0 and 3.3 engines, a complete restoration of 930 and the recovery of a unit affected by fire.
+Valentín Motors has published restorations of 930 Turbo 3.0 and 3.3 engines, a complete 930 restoration and the recovery of a car damaged by fire.
 
-These cases illustrate two priorities of this guide: check fuel and heat before looking for performance, and measure the body until the real limit of the damage is found.
+These cases illustrate two priorities of this guide: check fuel and heat before chasing performance, and measure the body until you find the real extent of the damage.
 
 ## Who is a Porsche 930 Turbo for?
 
-It suits a driver who understands the delivery of a classic turbo, will warm up the mechanics, maintain brakes and tyres at the highest level and accepts a technical inspection before pursuing aesthetic originality. The 3.3 offers more availability; a 3.0 or Flachbau requires a more rigorous specialist assessment.
+It suits a driver who understands the delivery of a classic turbo, will warm the engine up, keep the brakes and tyres in top condition and accepts a technical inspection before chasing cosmetic originality. The 3.3 is easier to find; a 3.0 or Flachbau calls for a stricter appraisal.
 
-It is not suitable as a first classic if you are looking for progressive reactions, predictable costs or frequent urban use. A naturally aspirated 911 G is more linear; a 964 Turbo adds aids and five gears, although it remains specialist; a 996 Turbo offers much more ease of use with a different architecture.
+It is not a first classic for anyone looking for progressive reactions, predictable costs or frequent city use. A naturally aspirated G-series 911 is more linear; a 964 Turbo adds driver aids and five gears, though it remains a specialist car; a 996 Turbo is far easier to live with, with a different architecture.
 
 ## Related work
 

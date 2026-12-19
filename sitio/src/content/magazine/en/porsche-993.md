@@ -14,124 +14,124 @@ ctas: []
 ---
 ![Porsche 911 from the 993 generation in profile on a white background](/img/magazine/guia-porsche-993-hero.jpg)
 
-*Porsche 993, the reference profile for this generation.*
+*Porsche 993, the reference profile of the generation.*
 
-The Porsche 993 is the last air-cooled production 911 and the first with a multi-link rear axle that clearly changed its behaviour. It retains compact dimensions, but its bodywork, air conditioning, electronics and suspension are more complex than in a 964. This mix explains why a car with shiny paint may require a significant investment beneath rubber seals, covers and wheel arches.
+The Porsche 993 is the last air-cooled production 911 and the first with a multi-link rear axle, which clearly changed its handling. It keeps compact dimensions, but its body, climate control, electronics and suspension are more complex than a 964's. That mix explains why a car with shiny paint may need significant investment under the seals, covers and wheel arches.
 
-The buying decision depends less by the reputation of robustness than by the execution of maintenance. Leaks, valve guides, dual ignition, dual-mass flywheel, evaporator and rubber bushes age in different ways. On high value cars, options, colour, numbers and structural repairs must also be authenticated before discussing whether a mileage is low.
+The purchase depends less on its reputation for robustness than on how well it has been maintained. Leaks, valve guides, twin ignition, dual-mass flywheel, evaporator and bushes age in different ways. On high-value cars, options, colour, numbers and structural repairs must also be authenticated before arguing over whether a mileage is low.
 
-The pre-purchase inspection must begin cold, continue on the lift and end with diagnosis and road testing. A 993 can tolerate small traces of use; it is not advisable to treat as normal persistent smoke, rust in the structure, loose steering or disabled air conditioning because its repair is laborious.
+The pre-purchase inspection should start cold, continue on a lift and finish with diagnostics and a road test. A 993 can tolerate small signs of use; persistent smoke, structural rust, play in the steering or disabled air conditioning should not be accepted as normal just because the repair is laborious.
 
 ## Porsche 993 at a glance
 
 :::ficha
 - **Years** · 1994-1998
 - **Body styles** · Coupé, Cabriolet and Targa
-- **Engine** · Air-cooled six-cylinder boxer, 3,6-3,8 l
-- **Power** · 272-450 CV according to European version
-- **Transmission** · 6-speed manual or 4-speed Tiptronic S
-- **Production** · 68.881 units
+- **Engine** · Air-cooled flat-six, 3.6-3.8 l
+- **Power** · 272-450 hp depending on the European version
+- **Gearbox** · 6-speed manual or 4-speed Tiptronic S
+- **Production** · 68,881 cars
 :::
 
-## Which Porsche 993 should you choose?
+## Which Porsche 993 to choose?
 
 ### Carrera
 
-3,6 litres, 272 CV at the start and 285 CV with Varioram from 1995/1996 depending on market and model year. Rear propulsion, manual or Tiptronic transmission and narrow body.
+3.6 litres, 272 hp at first and 285 hp with Varioram from 1995/1996 depending on market and model year. Rear-wheel drive, manual or Tiptronic gearbox and the narrow body.
 
 ### Carrera 4
 
-Lighter and simpler all-wheel drive than the 964 Carrera 4, with the same naturally aspirated power. Check bellows, front transmission, equivalent tyres and absence of tension or noise.
+All-wheel drive that is lighter and simpler than the 964 Carrera 4's, with the same naturally aspirated power. Check the gaiter, front drivetrain, matching tyres and that there is no binding or noise.
 
 ### Carrera S and 4S
 
-Turbo look wide body. The 4S incorporates all-wheel drive and equipment close to the Turbo; the Carrera S maintains propulsion. The premium requires verification that it is not an aesthetic conversion.
+The wide body with the Turbo look. The 4S has all-wheel drive and equipment close to the Turbo; the Carrera S keeps rear-wheel drive. The premium means verifying that it is not a cosmetic conversion.
 
 ### Targa
 
-It uses a dedicated sliding glass roof, not the classic removable panel. Its operation, guides, curtain, sealing and parts availability deserve a full test.
+It uses a specific sliding glass roof, not the classic removable panel. Its operation, guides, blind, sealing and parts availability deserve a full test.
 
 ### Turbo
 
-Since 1995, twin-turbo, all-wheel drive and 408 CV; the Turbo S reached 450 CV. Check turbos, leaks, transmission, brakes, ducts and authenticity of any preparation.
+From 1995, twin-turbo, all-wheel drive and 408 hp; the Turbo S reached 450 hp. Check the turbos, leaks, drivetrain, brakes, pipes and the authenticity of any tuning.
 
 ### Carrera RS and GT2
 
-The RS 3.8 delivers 300 CV; the GT2 starts at 430 CV and evolves to 450 CV. They are rare cars where sports history, bodywork, light parts and numbers require specialist expertise.
+The RS 3.8 delivers 300 hp; the GT2 started at 430 hp and rose to 450 hp. These are rare cars in which competition history, bodywork, lightweight parts and numbers call for a specialist appraisal.
 
 ![Porsche 911 from the 993 generation](/img/magazine/guia-porsche-993-01.jpg)
 
-*Porsche 911 from the 993 generation. Photo: Charles from Port Chester, New York, [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_S_(993,_1998)_(54873234736).jpg).*
+*993-generation Porsche 911. Photo: Charles from Port Chester, New York, [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_S_(993,_1998)_(54873234736).jpg).*
 
-## What should you check before buying a Porsche 993?
+## What to check before buying a Porsche 993?
 
-Check VIN, option tags, colour of origin, and engine and gearbox numbers when value depends on authenticity. Look for job invoices, mileage readings and previous photos. A sealed book without detail does not prove which gaskets, guides, clutch or suspension have been renewed.
+Verify the VIN, option labels, original colour and engine and gearbox numbers when the value depends on authenticity. Look for invoices, mileage readings and earlier photographs. A stamped book without detail does not prove which seals, guides, clutch or suspension parts have been renewed.
 
-Completely cold start and see smoke, tappets, idle and pressure. When hot, test overrun and acceleration, measure leaks and compression if there are doubts and check documented consumption. Smoke after a long overrun can lead to valve guides, but external oil, seals and internal wear must be separated.
+Start it completely cold and watch for smoke, tappet noise, idle and oil pressure. When hot, test the overrun and acceleration, measure leak-down and compression if in doubt, and check the documented oil consumption. Smoke after a long overrun can point to the valve guides, but external oil, seals and internal wear must be told apart.
 
-Inspect engine valve timing system covers, rocker covers, returns and engine-gearbox connection. Check the double distributor, its belt and ventilation. Checking the spark in the twelve spark plugs and the condition of the cables prevents accepting an engine that is partially working as normal.
+Inspect the timing covers, rocker covers, return lines and the engine-to-gearbox joint. Check the twin distributor, its belt and ventilation. Confirming a spark at all twelve plugs and the condition of the leads avoids accepting as normal an engine that is only partly firing.
 
 ![Porsche 911 from the 993 generation](/img/magazine/guia-porsche-993-02.jpg)
 
-*Porsche 911 from the 993 generation. Photo: OSX, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1997_Porsche_911_Carrera_(993)_convertible_(2011-11-18)_02.jpg).*
+*993-generation Porsche 911. Photo: OSX, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1997_Porsche_911_Carrera_(993)_convertible_(2011-11-18)_02.jpg).*
 
-Carefully lift windscreen and rear window rubber, check frames, rain gutters, wing bases, rear wheel arches, bumper supports, floors and lifting points. On doors, check the door check-strap mounting: a poorly repaired crack in the pillar reopens.
+Carefully lift the windscreen and rear window seals, and check the frames, gutters, wing bases, rear arches, bumper mounts, floors and jacking points. On the doors, check the check-strap mounting: a badly repaired crack in the pillar opens up again.
 
-Test air conditioning for sufficient time. The evaporator can leak without leaving an obvious puddle and replacing it takes many hours. Also check fans, heating, spoiler, windows, lock, roof and parasitic battery consumption.
+Run the air conditioning for long enough. The evaporator can leak without leaving an obvious puddle, and replacing it takes many hours. Also check the fans, heating, spoiler, windows, central locking, sunroof and any parasitic battery drain.
 
-On the road, look for stability when braking, centred steering and progressive supports. Dry knocks or drift indicate arms, ball joints, shock absorbers or geometry; Old tyres can disguise or amplify the problem. Tiptronic requires smooth operation with the engine cold and hot.
+On the road, look for stability under braking, centred steering and progressive weight transfer. Sharp knocks or wandering point to arms, ball joints, dampers or geometry; old tyres can mask or amplify the problem. On a Tiptronic, insist on smooth operation hot and cold.
 
-## Known Porsche 993 faults
+## Known Porsche 993 problems
 
 ### Oil leaks
 
-Odor in heating, smoke when stopping or drops on exchangers require locating the leak. Covers and seals can be repaired without opening the engine, while other losses are consistent with internal wear. Cleaning, applying tracer if necessary and checking afterwards avoids estimates based on old dirt.
+A smell through the heating, smoke when stopping or drips on the heat exchangers mean the leak has to be found. Covers and seals can be repaired without opening the engine, while other leaks go with internal wear. Cleaning, using a tracer dye where appropriate and checking again avoids quotes based on old dirt.
 
 ### Valve guides and oil consumption
 
-Blueish smoke during overrun or when accelerating again, increasing consumption and deposits on the spark plugs justify measurements. Allowing wear to progress increases consumption, fouls chambers and catalytic converters and may end up requiring a more extensive cylinder head inspection.
+Bluish smoke on the overrun or when accelerating again, rising consumption and deposits on the plugs justify measurements. Letting the wear advance raises consumption, fouls the combustion chambers and catalytic converters, and may end up requiring wider work on the heads.
 
 ### Twin distributor and ignition
 
-A faulty internal belt or cable can take part of the dual ignition out of service. The engine still runs, but combustion and temperature worsen. Proper ventilation and periodic inspection are more economical than repairing detonation damage.
+An internal belt or a faulty lead can put part of the twin ignition out of action. The engine still runs, but combustion and temperature get worse. Correct ventilation and regular inspection cost less than repairing detonation damage.
 
-### Rust around frames and mounting points
+### Rust in frames and mounts
 
-Bubbles next to windows, humidity, recent sealant or weakened bumper supports require partial disassembly before evaluating. Overpainting retains corrosion and can hide a structural repair. The invoice depends on the actual extent, not the visible size.
+Bubbles next to the glass, damp, fresh sealer or weakened bumper mounts call for partial dismantling before any assessment. Painting over it traps corrosion and can hide a structural repair. The bill depends on the real extent, not the visible size.
 
 ### Multi-link suspension and steering
 
-Hardened rubber bushes, ball joints and worn shock absorbers reduce the precision that distinguishes the 993. If the car ruts, hits or wears tyres unevenly, correct clearances before aligning. Mixing new and spent components produces an inconsistent result.
+Hardened bushes, worn ball joints and tired dampers take away the precision that sets the 993 apart. If the car tramlines, knocks or wears its tyres unevenly, remove the play before aligning. Mixing new and worn-out components gives an inconsistent result.
 
-### Evaporator and air conditioning
+### Evaporator and climate control
 
-Recharging the air conditioning every season does not repair a leak. Dropping pressure, odour, irregular fans or lack of heat must be diagnosed by circuit. Postponing the evaporator does not usually break the motor, but it affects use, defrosting and value, and should be included in the purchase price.
+Regassing every season does not fix a leak. Falling pressure, a smell, erratic fans or lack of heat must be diagnosed circuit by circuit. Putting off the evaporator will not usually damage the engine, but it affects usability, demisting and value, and should be reflected in the purchase price.
 
-These are the workshop areas that step in once the diagnosis confirms it: [engines](/en/porsche-workshop/engines) and [paint and bodywork](/en/porsche-workshop/paint-bodywork).
+These are the workshop departments involved when the diagnosis confirms it: [engines](/en/porsche-workshop/engines) and [paint and bodywork](/en/porsche-workshop/paint-bodywork).
 
-## How is a Porsche 993 serviced?
+## How to maintain a Porsche 993?
 
-Program oil and filter at least once a year for occasional use and record pressure, leaks and consumption. A repeated visual check allows you to know if sweating remains stable. Check fuel and oil lines, belts and ignition elements for age.
+Schedule an oil and filter change at least once a year for occasional use, and record oil pressure, leaks and consumption. Repeated visual checks tell you whether seepage is stable. Check fuel and oil lines, belts and ignition parts by age.
 
-The complete maintenance service includes spark plugs, filters, valve adjustment when applicable, double distributor and leak analysis. Varioram must operate without losses or failures. Do not attribute a lack of power to age until checking ignition, intake and compression.
+The major service should include plugs, filters, valve adjustment where due, the twin distributor and a leak analysis. Varioram must operate without leaks or faults. Do not put a lack of power down to age until ignition, intake and compression have been checked.
 
-Renew brake fluid for time and check calipers, discs, hoses and handbrake. Gearboxes and differentials need correct lubricant and leak control; in Carrera 4, it adds front transmission. In Tiptronic it documents service, temperature and fluid status.
+Renew the brake fluid by time and check the calipers, discs, hoses and handbrake. Gearboxes and differentials need the correct lubricant and leak checks; on a Carrera 4, add the front drivetrain. On a Tiptronic, document the service, temperature and fluid condition.
 
-The suspension is maintained as a whole: arms, shock absorbers, mounts, ball joints, heights and geometry. After any intervention, fit tyres of a consistent age and specification. A battery maintainer helps, but is not a substitute for regular drives long enough to reach operating temperature.
+The suspension is maintained as a whole: arms, dampers, top mounts, ball joints, ride heights and geometry. After any work, fit tyres of a consistent age and specification. A battery maintainer helps, but it is no substitute for regular, complete drives.
 
-The [911 servicing rates](/en/porsche-911-servicing) give an idea of the scope of each service. The final quote depends on what turns up on the car.
+Our [911 servicing prices](/en/porsche-911-servicing) give an idea of the scope of each service. The final quote depends on what the car reveals.
 
 ## What we have done at Valentín Motors
 
-The engine and body works published by Valentín Motors on air-cooled generations teach the same method applicable to the 993: disassemble only after diagnosing, measuring before ordering parts and documenting each phase.
+The engine and bodywork projects Valentín Motors has published on air-cooled generations show the same method that applies to the 993: dismantle only after diagnosis, measure before ordering parts and document every stage.
 
-When a specific model article does not exist, we avoid presenting another project as if it were. The inspection of the 993 is based on its own architecture and the condition of the specific car.
+Where there is no article specific to the model, we do not present another project as if it were. Inspecting a 993 relies on its own architecture and the condition of the specific car.
 
 ## Who is a Porsche 993 for?
 
-It suits those who want the last air-cooled 911 with a more stable chassis and reasonable ergonomics for touring. Carrera and Carrera 4 are usable; S, 4S and Turbo add value, width, consumables and need to authenticate. Condition and traceability justify the premium more than a low odometer reading.
+It suits drivers who want the last air-cooled 911, with a more stable chassis and ergonomics reasonable enough for touring. The Carrera and Carrera 4 are usable; the S, 4S and Turbo add value, width, consumables and the need to authenticate. Condition and traceability justify the premium more than a low odometer reading.
 
-It is not suitable for those who avoid hidden body work or intend to maintain it without a specialist. A 964 offers earlier experience and more classic steering; a 996 costs less and has better air conditioning, but uses water cooling and needs a different inspection checklist.
+It does not suit anyone who wants to avoid hidden bodywork or intends to maintain it without a specialist. A 964 offers an older experience and more classic steering; a 996 costs less and has better air conditioning, but it switches to water cooling and opens up a different inspection list.
 
 ## Related work
 
