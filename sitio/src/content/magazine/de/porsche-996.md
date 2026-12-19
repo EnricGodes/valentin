@@ -16,122 +16,122 @@ ctas: []
 
 *Porsche 996, Referenzprofil der Generation.*
 
-Der Porsche 996 war der erste in Serie gefertigte 911 mit wassergekühltem Motor. Er teilt den industriellen Ansatz mit dem ersten Boxster, behält aber einen Heckmotor, Rücksitze und eine Palette, die vom 300 CV starken Carrera bis zum Turbo, GT3 und GT2 reicht. Heute bietet es voll nutzbare Funktionen und eine kompakte Größe, obwohl der Einstiegspreis eine aufgeschobene Wartung verbergen kann.
+Der Porsche 996 war der erste in großer Serie gebaute 911 mit wassergekühltem Motor. Er teilt das industrielle Konzept mit dem ersten Boxster, behält aber den Heckmotor, die Rücksitze und eine Palette, die vom Carrera mit 300 PS bis zu Turbo, GT3 und GT2 reicht. Heute bietet er voll nutzbare Fahrleistungen bei kompakten Abmessungen, doch sein niedriger Einstiegspreis kann aufgeschobene Wartung verbergen.
 
-In der Werkstatt empfiehlt es sich, die Familie in zwei Teile zu teilen. Carrera, Carrera 4 und Targa verwenden M96-Motoren, vorbehaltlich spezifischer Diskussionen zu IMS, bore scoring und Kühlsystem. Turbo, GT2 und GT3 verwenden eine andere Architektur, die vom Wettbewerbsmotor abgeleitet ist und als Mezger bekannt ist. Sie verfügen zwar nicht über das gleiche abgedichtete IMS-Lager, haben aber selbst kostspielige Anforderungen. Zu sagen, dass alle 996 das gleiche Problem haben, führt zu schlecht geplanten Anschaffungen und Reparaturen.
+In der Werkstatt teilt man die Familie am besten in zwei. Carrera, Carrera 4 und Targa haben M96-Motoren, bei denen IMS, bore scoring und Kühlsystem ein eigenes Thema sind. Turbo, GT2 und GT3 nutzen eine andere, vom Rennmotor abgeleitete Architektur, bekannt als Mezger; sie haben nicht dasselbe gekapselte IMS-Lager, aber eigene, teure Anforderungen. Wer sagt, alle 996 hätten dasselbe Problem, plant Käufe und Reparaturen falsch.
 
-Ein gutes Gerät zeichnet sich nicht durch eine beworbene Lösung aus, sondern durch das Ganze: Betriebsdaten, analysiertes Öl, gegebenenfalls überprüfte Zylinder, saubere Kühlung, spielfreie Aufhängung und konsistente Rechnungen. Der Vorkauf muss das spezifische Risiko identifizieren und ihm einen Kontext geben und darf kein Nullrisiko versprechen.
+Ein gutes Exemplar erkennt man nicht an einer beworbenen Lösung, sondern am Gesamtbild: Betriebsdaten, analysiertes Öl, wenn nötig geprüfte Zylinder, saubere Kühlung, ein Fahrwerk ohne Spiel und stimmige Rechnungen. Die Ankaufsuntersuchung soll das konkrete Risiko benennen und einordnen, nicht ein Risiko von null versprechen.
 
-## Datenblatt zum Porsche 996
+## Steckbrief Porsche 996
 
 :::ficha
 - **Baujahre** · 1997-2005
-- **Karosserievarianten** · Coupé, Cabriolet und Targa
+- **Karosserien** · Coupé, Cabriolet und Targa
 - **Motor** · Wassergekühlter Sechszylinder-Boxer, 3,4-3,6 l; Turbo 3,6 l
-- **Leistung** · 300-483 CV je nach europäischer Version
+- **Leistung** · 300-483 PS je nach europäischer Version
 - **Getriebe** · 6-Gang-Schaltgetriebe oder 5-Gang-Tiptronic
-- **Produktion** · Ungefähr 175.000 Einheiten
+- **Produktion** · Rund 175.000 Exemplare
 :::
 
-## Welche Version des Porsche 996 sollten Sie wählen?
+## Welcher Porsche 996 soll es sein?
 
 ### Carrera 3.4
 
-Die erste Baureihe von 1997 bis 2001 leistete 300 CV und wurde mit Antrieb oder Allradantrieb angeboten. Sein Alter reicht nicht aus, um den IMS-Typ zu identifizieren: Der Motor und die tatsächliche Konfiguration müssen überprüft werden.
+Die erste Serie von 1997 bis 2001 leistet 300 PS und wurde mit Hinterrad- oder Allradantrieb angeboten. Das Baujahr allein verrät nicht, welches IMS verbaut ist: Motor und tatsächliche Konfiguration müssen geprüft werden.
 
 ### Carrera 3.6
 
-Das 996.2-Update aus dem Jahr 2001 steigerte die Leistung auf 320 CV und übernahm die Turbo-Front. Beinhaltet Carrera 2, Carrera 4, Cabriolet und Targa, mit Unterschieden in Gewicht und Komplexität.
+Mit dem 996.2 stieg die Leistung ab 2001 auf 320 PS, und die Front des Turbo wurde übernommen. Dazu gehören Carrera 2, Carrera 4, Cabriolet und Targa, mit Unterschieden bei Gewicht und Komplexität.
 
 ### Carrera 4S
 
-Es kombiniert eine breite Karosserie, Bremsen und ein turbonahes Erscheinungsbild mit einem 320 CV starken Saugmotor. Seine Attraktivität beseitigt nicht die Risiken des M96 und fügt mehr Übertragungselemente und teurere Reifen hinzu.
+Er verbindet die breite Karosserie, die Bremsen und die Optik des Turbo mit dem 320-PS-Saugmotor. Sein Reiz nimmt die Risiken des M96 nicht weg und bringt mehr Antriebsteile und teurere Reifen mit.
 
 ### Turbo und Turbo S
 
-Der Turbo leistet 420 CV bzw. 450 CV beim X50 und im letzten Turbo S. Sein Motor verwendet nicht das versiegelte IMS des Carrera; Kühlmittelleitungen, Turbos, Kupplung, Spoiler und Integralgetriebe müssen überprüft werden.
+Der Turbo leistet 420 PS, mit X50 und im späten Turbo S 450 PS. Sein Motor hat nicht das gekapselte IMS der Carrera; zu prüfen sind Kühlmittelleitungen, Turbolader, Kupplung, Heckspoiler und Allradantrieb.
 
 ### GT3
 
-360 CV in der ersten Serie und 381 CV in der zweiten, mit Mezger-Motor, Schaltgetriebe und fokussiertem Fahrwerk. Es ist wichtig, die Betriebsstunden und Überdreherbereiche abzulesen und zu prüfen, ob die Schaltung entsprechend gewartet wurde.
+360 PS in der ersten Serie und 381 PS in der zweiten, mit Mezger-Motor, Schaltgetriebe und konsequentem Fahrwerk. Betriebsstunden und Überdrehzahl-Bereiche müssen ausgelesen werden, und es ist zu prüfen, ob der Einsatz auf der Rennstrecke die entsprechende Wartung hatte.
 
 ### GT2
 
-Heckantrieb, Biturbomotor und 462 CV, in der finalen Evolution bis zu 483 CV. Authentizität, baulicher Zustand und Nutzungsgeschichte überwiegen eine oberflächliche Sichtprüfung.
+Hinterradantrieb, Biturbo und 462 PS, in der letzten Ausbaustufe bis zu 483 PS. Echtheit, Zustand der Struktur und Nutzungshistorie wiegen schwerer als eine oberflächliche Sichtprüfung.
 
 ![Porsche 911 der Generation 996](/img/magazine/guia-porsche-996-01.jpg)
 
 *Porsche 911 der Generation 996. Foto: OSX, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1999_Porsche_911_Carrera_(996)_coupe_(2011-05-26).jpg).*
 
-## Was sollten Sie vor dem Kauf eines Porsche 996 prüfen?
+## Was vor dem Kauf eines Porsche 996 zu prüfen ist
 
-Identifizieren Sie Version, Modelljahr, Motor- und Getriebecode anhand der VIN und der Tags und gleichen Sie diese mit den Rechnungen ab. Ziehen Sie das IMS-Lager nicht bis zum Registrierungsdatum ab: Ein Motor wurde möglicherweise ersetzt, geöffnet oder ausgetauscht, und die einzigen nützlichen Daten sind die aktuelle und dokumentierte Konfiguration.
+Bestimmen Sie Version, Modelljahr, Motor- und Getriebecode über FIN und Typenschilder und gleichen Sie sie mit den Rechnungen ab. Schließen Sie nicht vom Zulassungsdatum auf das IMS-Lager: Ein Motor kann getauscht, geöffnet oder ersetzt worden sein, und nur die heutige, dokumentierte Konfiguration zählt.
 
-Verbinden Sie beim Carrera mit Saugmotor das Auslesen der Diagnose mit einer Ölfilterkontrolle, Ölanalyse und Endoskopie, wenn Ölverbrauch, Rauch, Geräusche oder Verdacht auf bore scoring bestehen. Untersuchen Sie alle Zylinder mit derselben Methode und bewerten Sie die Spuren zusammen mit Kompression, Druckverlust und Motorlauf.
+Bei den Carrera-Saugmotoren gehören Fehlerspeicher, Ölfilterkontrolle, Ölanalyse und, bei Ölverbrauch, Rauch, Geräuschen oder Verdacht auf bore scoring, eine Endoskopie zusammen. Prüfen Sie alle Zylinder mit derselben Methode und setzen Sie die Spuren in Bezug zu Kompression, Druckverlust und Verhalten.
 
-Überprüfen Sie Kaltstart, Druck, Rasseln, Rauch und Leerlaufstabilisierung. Beobachten Sie im heißen Zustand den Öldruck, die Temperatur und die Rauchentwicklung nach dem Abbremsen bei geschlossener Drosselklappe. Eine Mischung aus Öl und Kühlmittel, Metallpartikel oder ein mit der Last wechselndes Klopfen führen dazu, dass der Betrieb bis zur Diagnose gestoppt werden muss.
+Prüfen Sie im kalten Zustand Start, Öldruck, Klappern, Rauch und wie sich der Leerlauf einpendelt. Im warmen Zustand achten Sie auf Öldruck, Temperatur und Rauch nach dem Schiebebetrieb. Öl im Kühlmittel, Metallpartikel oder ein Klopfen, das sich mit der Last ändert, sind ein Grund, den Kauf bis zur Diagnose anzuhalten.
 
 ![Porsche 911 der Generation 996](/img/magazine/guia-porsche-996-02.jpg)
 
 *Porsche 911 der Generation 996. Foto: Ghost2112376, [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en), über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_911_996_Turbo_Coupe_Black.jpg).*
 
-Überprüfen Sie Kühler und Kondensatoren hinter den Stoßstangen, Wasserpumpe, Ausgleichsbehälter, Deckel und Kühlmittelreste. Angesammelte Blätter begünstigen Korrosion und Leistungsverlust; eine lockere Pumpe kann Material freisetzen und zu Überhitzung führen.
+Prüfen Sie Kühler und Kondensatoren hinter den Stoßfängern, Wasserpumpe, Ausgleichsbehälter, Deckel und Kühlmittelspuren. Angesammeltes Laub fördert Korrosion und senkt den Wirkungsgrad; eine Pumpe mit Spiel kann Material verlieren und den Motor überhitzen.
 
-Lesen Sie die Betriebsstunden und Drehzahlbereiche von Fahrzeugen mit Schaltgetriebe ab und prüfen Sie, ob Kilometerstand, Innenverschleiß und Historie konsistent sind. Bei Turbo und GT werden außerdem festsitzende oder festsitzende Rohre, Turbos, Ladeluftkühler, Kupplung und mögliche Leistungsvorbereitungen überprüft.
+Lesen Sie bei Schaltwagen Betriebsstunden und Überdrehzahl-Bereiche aus und prüfen Sie, ob Kilometerstand, Verschleiß im Innenraum und Historie zusammenpassen. Bei Turbo und GT kommen verklebte oder gesicherte Leitungen, Turbolader, Ladeluftkühler, Kupplung und mögliche Leistungssteigerungen hinzu.
 
-Testen Sie die Federung auf unebenem Untergrund, die Geschwindigkeitsbremsen, die Klimaanlage, die Fenster, die Verschlüsse, das Dach und den Spoiler. Alternde Arme, Motorlager, Stoßdämpfer und Lagerschalen verändern die Stabilität; Tiptronic erfordert saubere Änderungen, ohne Verzögerungen oder Stöße.
+Testen Sie das Fahrwerk auf schlechtem Belag, die Bremsen aus höherem Tempo, Klimaanlage, Fensterheber, Schlösser, Dach und Heckspoiler. Gealterte Querlenker, Motorlager, Stoßdämpfer und Domlager verändern die Stabilität; bei der Tiptronic müssen die Schaltvorgänge sauber sein, ohne Verzögerung oder Schläge.
 
 ## Bekannte Schwachstellen des Porsche 996
 
-### IMS-Lager in M96-Motoren
+### IMS-Lager bei den M96-Motoren
 
-Partikel im Filter, Undichtigkeiten im Wellenbereich, abnormale Synchronisierung oder Geräusche sollten nicht auf die nächste Inspektion warten. Das Risiko und die Lösung hängen vom eingebauten Lager, dem Zustand des Motors und davon ab, ob das Getriebe ausgebaut werden muss. Der Austausch eines Teils ohne Prüfung des Rests macht den Motor nicht neu.
+Partikel im Filter, Undichtigkeiten im Bereich der Welle, auffällige Steuerzeiten oder Geräusche sollten nicht bis zur nächsten Inspektion warten. Risiko und Lösung hängen vom verbauten Lager, vom Zustand des Motors und davon ab, ob das Getriebe ohnehin ausgebaut wird. Ein Teil zu tauschen, ohne den Rest zu prüfen, macht den Motor nicht neu.
 
 ### Bore scoring
 
-Ein erhöhter Ölverbrauch, Rauchen aus der Bank, ungleichmäßige Rußbildung im Auspuff und heißes Klopfen können zu Zylinderverschleiß führen. Die Endoskopie bestätigt und lokalisiert, ihre Interpretation muss jedoch mit Messungen kombiniert werden. Die fortgesetzte Nutzung des Fahrzeugs verschlimmert die Verschmutzung von Kolben, Laufbuchse und Öl.
+Steigender Ölverbrauch, Rauch aus einer Zylinderbank, ungleicher Ruß in den Endrohren und Klopfen im warmen Zustand können mit Riefen in den Zylindern einhergehen. Die Endoskopie bestätigt und lokalisiert den Schaden, ihre Deutung muss aber mit Messungen verbunden werden. Wer weiterfährt, verschlimmert den Schaden an Kolben und Laufbahn und verunreinigt das Öl.
 
 ### RMS, AOS und Unterdrucklecks
 
-Ein Tropfen zwischen Motor und Getriebe kann von der hinteren Dichtung herrühren, aber starke Rauchentwicklung nach dem Leerlauf, Pfeifen und übermäßiger Unterdruck führen zum Ölabscheider. Eine reflexartige Änderung des RMS, ohne die Quelle zu lokalisieren, kann einen zweimaligen Abstieg erforderlich machen. Ein fehlerhaftes AOS verunreinigt auch den Einlass und die Katalysatoren.
+Ein Tropfen zwischen Motor und Getriebe kann vom hinteren Kurbelwellendichtring kommen; starker Rauch nach dem Leerlauf, Pfeifen und zu hoher Unterdruck deuten dagegen auf den Ölabscheider. Den RMS aus Reflex zu tauschen, ohne die Quelle zu finden, kann zweimaliges Zerlegen bedeuten. Ein defekter AOS verschmutzt außerdem Ansaugtrakt und Katalysatoren.
 
 ### Wasserpumpe und Kühlkreislauf
 
-Instabile Temperaturen, süßer Geruch, häufiges Lüftern oder rosafarbene Rückstände erfordern eine Druckprüfung. Laufrad, Thermostat, Ausgleichsbehälter, Schläuche und Kühler funktionieren als System; Das Ignorieren eines kleinen Lecks kann zu Überhitzung und Verformung der Zylinderköpfe führen.
+Schwankende Temperatur, süßlicher Geruch, häufig laufende Lüfter oder rosa Rückstände verlangen eine Druckprüfung. Pumpenrad, Thermostat, Ausgleichsbehälter, Schläuche und Kühler arbeiten als System; wer ein kleines Leck ignoriert, riskiert Überhitzung und verzogene Zylinderköpfe.
 
 ### Fahrwerk, Lager und Bremsen
 
-Starke Stöße, eine schwebende Lenkung, innerer Reifenverschleiß oder Motorbewegungen beim Beschleunigen deuten auf unterschiedliche Lüftspiele hin. Überprüfen Sie vor dem Ausrichten Arme, Gestänge, Lagerschalen, Stoßdämpfer, Stützen und Lager. Ein intaktes Fahrwerk hilft auch dabei, eine schlecht reparierte Karosserie zu erkennen.
+Trockene Schläge, eine schwammige Lenkung, Verschleiß an der Reifeninnenseite oder ein Motor, der sich beim Beschleunigen bewegt, deuten auf unterschiedliches Spiel. Prüfen Sie vor der Achsvermessung Querlenker, Koppelstangen, Domlager, Stoßdämpfer, Motorlager und Radlager. Ein gesundes Fahrwerk hilft außerdem, eine schlecht reparierte Karosserie zu erkennen.
 
-### Leitungen und Nebenaggregate bei Turbo und GT
+### Leitungen und Anbauteile bei Turbo und GT
 
-Bei Mezger-Motoren müssen Kühlmittelanschlüsse, Ölleitungen, Stellglieder, Turbos und Kupplung überprüft werden. Verlust unter Last, Kühlmittelgeruch oder Rauch sind keine normalen Merkmale einer leistungsstarken Version; ein Leck bei starker Beanspruchung kann den Kreislauf schnell entleeren.
+Bei den Mezger-Motoren sind Kühlmittelverbindungen, Ölleitungen, Steller, Turbolader und Kupplung zu prüfen. Leistungsverlust unter Last, Kühlmittelgeruch oder Rauch sind bei einer starken Version nicht normal; ein Leck bei hoher Belastung kann den Kreislauf schnell leeren.
 
-Das sind die Werkstattbereiche, die eingreifen, sobald die Diagnose es bestätigt: [IMS-Reparatur](/de/porsche-werkstatt/ims-reparatur), [bore scoring](/de/porsche-werkstatt/bore-scoring) und [Motoren](/de/porsche-werkstatt/motoren).
+Das sind die Bereiche der Werkstatt, die eingreifen, wenn die Diagnose es bestätigt: [IMS-Reparatur](/de/porsche-werkstatt/ims-reparatur), [bore scoring](/de/porsche-werkstatt/bore-scoring) und [Motoren](/de/porsche-werkstatt/motoren).
 
 ## Wie wird ein Porsche 996 gewartet?
 
-Eine jährliche Öl- und Filterinspektion ermöglicht es Ihnen, den Filter zu öffnen, Partikel zu kontrollieren und einen Verbrauchs- und Leckagetrend festzustellen. Die Kilometerleistung allein schützt ein stehendes Auto nicht: Bremsflüssigkeit, Kühlmittel, Riemen, Reifen, Dichtungen und Kraftstoff altern ebenfalls.
+Bei einer jährlichen Inspektion mit Öl und Filter lässt sich der Filter öffnen, auf Partikel prüfen und ein Verlauf von Ölverbrauch und Undichtigkeiten aufbauen. Der Kilometerstand allein schützt ein stehendes Auto nicht: Bremsflüssigkeit, Kühlmittel, Riemen, Reifen, Dichtungen und Kraftstoff altern ebenfalls.
 
-Der komplette Wartungsservice sollte Zündkerzen, Filter, Zusatzriemen, Spulen, Unterboden, Bremsen und Kühlkreislauf umfassen. Passen Sie das Intervall für den Stadtverkehr, Rundstrecken oder Kurzstrecken an. Wenn keine Vorgeschichte vorliegt, erstellen Sie eine Ausgangsbasis, bevor Sie in kosmetische Verbesserungen investieren.
+Die große Inspektion sollte Zündkerzen, Filter, Nebenaggregate-Riemen, Zündspulen, Unterboden, Bremsen und Kühlkreislauf umfassen. Passen Sie das Intervall an Stadtverkehr, Rennstrecke oder Kurzstrecken an. Fehlt die Historie, schaffen Sie eine Ausgangsbasis, bevor Sie in Optik investieren.
 
-Überprüfen Sie bei Tiptronic, Schaltgetriebe und Differentialen den Schmierstoffstand, die Lecks und das Datum. Bei Turbo und GT werden Ladedruck, Ansaugdichtung und Rohrbefestigung hinzugefügt. Durch einen Ölwechsel lassen sich verschlissene Synchronisierungen oder ein defekter Wandler nicht beheben, aber er hilft, das Problem frühzeitig zu erkennen.
+Prüfen Sie bei Tiptronic, Schaltgetriebe und Differenzialen Füllstand, Undichtigkeiten und Alter des Öls. Bei Turbo und GT kommen Ladedruck, Dichtheit der Ansaugung und Befestigung der Leitungen hinzu. Ein Ölwechsel repariert keine verschlissenen Synchronringe oder einen defekten Wandler, hilft aber, das Problem früh zu entdecken.
 
-Reinigen Sie Kühler und Abflüsse regelmäßig, ohne die Lamellen zu beschädigen, und überprüfen Sie den Raum zwischen Kühler und Kondensator. Sorgen Sie für einen einheitlichen Reifendruck und ein einheitliches Alter pro Achse. Führen Sie nach der Zwischenaufhängung eine Geometrie mit korrekten Höhen und Lasten durch.
+Reinigen Sie Kühler und Abläufe regelmäßig, ohne die Lamellen zu beschädigen, und kontrollieren Sie den Raum zwischen Kühler und Kondensator. Halten Sie Reifendruck und Reifenalter pro Achse gleich. Nach Arbeiten am Fahrwerk folgt eine Achsvermessung mit korrekter Höhe und Beladung.
 
-Die [Wartungspreise für den 911](/de/porsche-911-wartung) geben den Umfang jeder Inspektion vor. Der endgültige Kostenvoranschlag hängt davon ab, was sich am Fahrzeug zeigt.
+Die [Wartungspreise für den 911](/de/porsche-911-wartung) zeigen den Umfang jeder Inspektion. Der endgültige Kostenvoranschlag hängt davon ab, was am Auto zum Vorschein kommt.
 
 ## Was wir bei Valentín Motors gemacht haben
 
-Wir haben den Bruch der Zwischenwelle an einem M96 3.4 und den anschließenden Wiederaufbauprozess dokumentiert. Der Fall ermöglicht es uns, Schäden, Messungen und Entscheidungen zu erkennen, die eine allgemeine Beschreibung des IMS nicht zeigt.
+Wir haben den Bruch der Zwischenwelle an einem M96 3.4 und die anschließende Überholung dokumentiert. Der Fall zeigt Schäden, Messungen und Entscheidungen, die eine allgemeine Beschreibung des IMS nicht zeigt.
 
-Wir überprüfen auch die Kühlung, die bore scoring und die Übertragung, bevor wir einen Eingriff empfehlen. Die Priorität besteht darin, zu wissen, ob der Motor in Ordnung ist, vor Ort repariert werden kann oder überholt werden muss.
+Außerdem prüfen wir Kühlung, bore scoring und Antrieb, bevor wir einen Eingriff empfehlen. Zuerst gilt es zu wissen, ob der Motor gesund ist, sich örtlich reparieren lässt oder überholt werden muss.
 
 ## Für wen eignet sich ein Porsche 996?
 
-Es eignet sich für alle, die in einen modernen 911 in angemessener Größe einsteigen möchten, diesen nutzen und Budget für ein diagnosebasiertes Wartungsupdate reservieren. Ein einfacher manueller Carrera bietet das wesentliche Erlebnis; ein 4S legt Wert auf Aussehen und Traktion; ein Turbo ist eine andere Architektur und eine andere Größenordnung von Verbrauchsmaterialien.
+Für alle, die in einen modernen 911 mit vernünftigen Abmessungen einsteigen, ihn fahren wollen und ein Budget für eine Bestandsaufnahme auf Basis einer Diagnose einplanen. Ein einfacher Carrera mit Schaltgetriebe bietet das Wesentliche; ein 4S setzt auf Optik und Traktion; ein Turbo ist eine andere Architektur mit anderen Verschleißkosten.
 
-Es ist nicht für diejenigen geeignet, die erwarten, dass durch die Installation eines IMS alle Risiken beseitigt werden, oder die das günstigste Gerät ohne Inspektion kaufen. Wenn Sie auf der Suche nach einem luftgekühlten Charakter sind, sind der 964 oder der 993 teurere Alternativen; Wenn Sie einen moderneren Innenraum und runde Scheinwerfer bevorzugen, vergleichen Sie mit einem 997, ohne zu vergessen, dass dieser auch eine spezifische Motorrevision erfordert.
+Nicht für alle, die glauben, ein neues IMS beseitige jedes Risiko, oder die das billigste Exemplar ohne Prüfung kaufen. Wer luftgekühlten Charakter sucht, findet im 964 oder 993 teurere Alternativen; wer einen moderneren Innenraum und runde Scheinwerfer möchte, vergleicht mit einem 997, der aber ebenfalls eine eigene Motorprüfung braucht.
 
 ## Verwandte Arbeiten
 
