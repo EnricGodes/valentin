@@ -4,14 +4,14 @@
   "realce": "realce--911targa",
   "meta": {
     "titulo": "Porsche 911 2.2 T Targa Tangerine · Valentín Motors",
-    "descripcion": "Porsche 911 2.2 T Targa in Tangerine, 5-Gang-Schalter. Restaurierung von Karosserie, Motor, Getriebe, Bremsen und Innenraum. Preis: 94.000 €.",
+    "descripcion": "Porsche 911 2.2 T Targa in Tangerine, 5-Gang-Schaltgetriebe, restauriert an Karosserie, Motor, Getriebe, Bremsen und Innenraum. Preis: 94.000 €.",
     "ogImagen": "/img/911targa/exterior1.jpg"
   },
   "hero": {
     "eyebrow": "Porsche · 911 2.2 T · Targa",
     "subtitulo": "Porsche 911 2.2 T",
     "titulo": "Targa",
-    "claim": "Tangerine. 5-Gang-Schaltgetriebe. Restaurierung.",
+    "claim": "Tangerine. 5-Gang-Schaltgetriebe. Umfassend restauriert.",
     "imagen": "/img/911targa/hero.jpg",
     "precio": "",
     "precioLabel": "",
@@ -19,12 +19,12 @@
   },
   "intro": {
     "etiqueta": "Fahrzeughistorie",
-    "titulo": "Ein unverzichtbarer<br/><strong>Klassiker aus dem ersten 911,<br/>komplett restauriert.</strong>",
+    "titulo": "Ein Klassiker<br/><strong>aus der Frühzeit des 911,<br/>komplett restauriert.</strong>",
     "parrafos": [
-      "Dieser <strong>Porsche 911 2.2 T Targa</strong> vereint Heckmotorarchitektur, Schaltgetriebe und eine Karosserie Targa, die es Ihnen ermöglicht, offenes Fahren zu genießen, ohne auf die charakteristische Silhouette des Modells zu verzichten. Es wurde im <strong>Januar 1971</strong> hergestellt und ist mit einem <strong>Boxer mit 2,2 Litern</strong> und einem <strong>Schaltgetriebe mit 5 Gängen</strong> ausgestattet.",
+      "Dieser <strong>Porsche 911 2.2 T Targa</strong> verbindet Heckmotor, Schaltgetriebe und eine Targa-Karosserie, mit der man offen fahren kann, ohne auf die typische Silhouette des Modells zu verzichten. Gebaut im <strong>Januar 1971</strong>, hat er einen <strong>2,2-Liter-Boxer</strong> und ein <strong>5-Gang-Schaltgetriebe</strong>.",
       "Karosserie und Lack wurden <strong>2014</strong> vollständig restauriert, Motor und Getriebe <strong>2015</strong>, die Bremsanlage <strong>2021</strong>. Der <strong>schwarze</strong> Innenraum ist sehr gut erhalten."
     ],
-    "cita": "Eine klassische Konfiguration des ersten 911: Karosserie Tangerine, Targa Dach, fünf Gänge und eine Mechanik, die zum Mitmachen auffordert. In seinen Hauptteilen restauriert und voll funktionsfähig.",
+    "cita": "Eine klassische Konfiguration des frühen 911: Karosserie in Tangerine, Targa-Dach, fünf Gänge und eine Mechanik, die den Fahrer fordert. In den wichtigsten Bereichen restauriert und voll funktionsfähig.",
     "datos": [
       {
         "clave": "Modell",
@@ -37,33 +37,33 @@
         "acento": false
       },
       {
-        "clave": "Fahrgestellnummer",
+        "clave": "FIN",
         "valor": "9111111582",
         "acento": false
       },
       {
         "clave": "Motor",
-        "valor": "Bóxer trasero · 2,2 litros",
+        "valor": "Heck-Boxer · 2,2 Liter",
         "acento": false
       },
       {
-        "clave": "Übertragung",
-        "valor": "Manual de 5 velocidades",
+        "clave": "Getriebe",
+        "valor": "5-Gang-Schaltgetriebe",
         "acento": false
       },
       {
-        "clave": "Boxtyp",
+        "clave": "Getriebetyp",
         "valor": "911/01 · 7115778 / 901",
         "acento": false
       },
       {
         "clave": "Farbe",
-        "valor": "Tangerine 2310 · Interior negro",
+        "valor": "Tangerine 2310 · Innenraum schwarz",
         "acento": false
       },
       {
-        "clave": "Status",
-        "valor": "Estadio 2",
+        "clave": "Zustand",
+        "valor": "Stufe 2",
         "acento": false
       },
       {
@@ -75,48 +75,48 @@
   },
   "galeria": {
     "etiqueta": "Galerie",
-    "titulo": "Tangerine.<br/><strong>Targa und fünf<br/>manuelle Geschwindigkeiten.</strong>",
+    "titulo": "Tangerine.<br/><strong>Targa und fünf<br/>Gänge von Hand.</strong>",
     "fotos": [
       {
         "src": "/img/911targa/exterior1.jpg",
-        "alt": "Vordere Außenseite 3/4",
+        "alt": "Front 3/4",
         "ancho": 1400,
         "alto": 788,
-        "caption": "Vorne 3/4 · Tangerine · Dach Targa schwarz"
+        "caption": "Front 3/4 · Tangerine · Schwarzes Targa-Dach"
       },
       {
         "src": "/img/911targa/exterior2.jpg",
-        "alt": "Profil Targa",
+        "alt": "Targa-Profil",
         "ancho": 1400,
         "alto": 788,
-        "caption": "Vollständiges Profil · Targa-Schleife und PORSCHE-Streifen"
+        "caption": "Komplettes Profil · Targa-Bügel und PORSCHE-Schriftzug"
       },
       {
         "src": "/img/911targa/exterior3.jpg",
-        "alt": "Rückansicht 3/4",
+        "alt": "Heck 3/4",
         "ancho": 1400,
         "alto": 788,
-        "caption": "Hinten 3/4 · Kühlergrill und Aufschriften 911T"
+        "caption": "Heck 3/4 · Gitter und Schriftzüge 911T"
       },
       {
         "src": "/img/911targa/interior1.jpg",
-        "alt": "Restaurierte Hütte",
+        "alt": "Restaurierter Innenraum",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Schwarze Kabine · Restaurierung"
+        "caption": "Schwarzer Innenraum · Komplett restauriert"
       },
       {
         "src": "/img/911targa/exterior4.jpg",
-        "alt": "Direkte Frontansicht",
+        "alt": "Front von vorn",
         "ancho": 1400,
         "alto": 788,
-        "caption": "Direkt vorne · Chrom und runder Scheinwerfer"
+        "caption": "Frontansicht · Chrom und runder Scheinwerfer"
       }
     ]
   },
   "ingenieria": {
     "etiqueta": "Motor und Mechanik",
-    "titulo": "Mechanik<br/><strong>Boxerhinten.</strong><br/>Keine Filter.",
+    "titulo": "Mechanik<br/><strong>mit Boxer im Heck.</strong><br/>Ungefiltert.",
     "stats": [
       {
         "valor": "2.2",
@@ -128,7 +128,7 @@
       {
         "valor": "5",
         "animado": false,
-        "unidad": "vel",
+        "unidad": "Gänge",
         "etiqueta": "Schaltgetriebe",
         "destacada": false
       },
@@ -136,7 +136,7 @@
         "valor": "911/01",
         "animado": false,
         "unidad": "",
-        "etiqueta": "Boxtyp",
+        "etiqueta": "Getriebetyp",
         "destacada": false
       },
       {
@@ -148,166 +148,166 @@
       }
     ],
     "parrafos": [
-      "Der Motor <strong>Boxer Hintern 2,2 Liter</strong> Es behält die luftgekühlte Architektur bei, die die technische Identität des 911 definiert. Die Kiste <strong>Fünfgang-Schaltgetriebe</strong>, identifiziert als <strong>Geben Sie 911/01 / 7115778 / 901 ein</strong>, verstärkt den analogen Charakter des Geräts.",
-      "Der Motor und das Getriebe wurden <strong>im 2015</strong> restauriert und sind nach vorliegenden Informationen in einwandfreiem Zustand. Das Bremssystem wurde zuletzt im <strong>2021</strong> restauriert.",
-      "Das Gerät verfügt ab Werk über <strong>Stabilisatoren vorne und hinten</strong> (Code 405), die die Kontrolle über die Karosserie in einem leichten und kompakten Auto verstärken."
+      "Der <strong>2,2-Liter-Boxer im Heck</strong> bewahrt die luftgekühlte Bauweise, die die technische Identität des 911 ausmacht. Das <strong>5-Gang-Schaltgetriebe</strong>, <strong>Typ 911/01 / 7115778 / 901</strong>, unterstreicht den analogen Charakter des Autos.",
+      "Motor und Getriebe wurden <strong>2015 restauriert</strong> und funktionieren nach den vorliegenden Informationen einwandfrei. Die Bremsanlage wurde zuletzt <strong>2021</strong> restauriert.",
+      "Ab Werk hat das Auto <strong>Stabilisatoren vorn und hinten</strong> (Code 405), die die Karosserie bei diesem leichten, kompakten Auto besser im Griff halten."
     ],
     "tags": [
-      "Boxer hinten",
-      "Manuelle 5 Geschwindigkeit.",
+      "Heck-Boxer",
+      "5-Gang-Schaltgetriebe",
       "Luftkühlung",
       "Stabilisatoren 405",
-      "Klassisch"
+      "Klassiker"
     ]
   },
   "kit": {
-    "etiqueta": "Restaurierung nach Abschnitten · 2014, 2015 und 2021",
-    "titulo": "Chronologie<br/><strong>der Restaurierung dokumentiert.</strong>",
+    "etiqueta": "Restaurierung in Etappen · 2014, 2015 und 2021",
+    "titulo": "Chronologie<br/><strong>einer dokumentierten Restaurierung.</strong>",
     "ancla": "restauracion",
-    "precio": "94.000 € · Estadio 2",
+    "precio": "94.000 € · Stufe 2",
     "categorias": [
       {
         "titulo": "Karosserie · 2014",
         "items": [
-          "Restaurierung von Karosserie und Lack",
+          "Komplette Restaurierung von Karosserie und Lack",
           "Farbe Tangerine, Code 2310",
-          "Treue zum Original des ersten 911"
+          "Originalgetreu zum frühen 911"
         ]
       },
       {
-        "titulo": "Motor & Getriebe · 2015",
+        "titulo": "Motor und Getriebe · 2015",
         "items": [
-          "Restaurierter Boxer 2,2-Liter-Motor",
+          "2,2-Liter-Boxer restauriert",
           "5-Gang-Schaltgetriebe, Typ 911/01",
-          "Dokumentierter korrekter Betrieb"
+          "Einwandfreie Funktion dokumentiert"
         ]
       },
       {
         "titulo": "Bremsen · 2021",
         "items": [
           "Bremsanlage restauriert",
-          "Letzter mechanischer Eingriff",
+          "Jüngster technischer Eingriff",
           "Stabilisatoren vorne und hinten"
         ]
       },
       {
         "titulo": "Innenraum",
         "items": [
-          "Restauriertes schwarzes Interieur",
-          "Polsterung perforiert und gerippt",
-          "Vintage Blaupunkt Radio"
+          "Schwarzer Innenraum restauriert",
+          "Gelochte und gesteppte Polsterung",
+          "Blaupunkt-Radio der Epoche"
         ]
       }
     ]
   },
   "exterior": {
-    "etiqueta": "Außen",
-    "titulo": "Tangerine.<br/><strong>Eine unverkennbare Präsenz der Siebzigerjahre<br/>.</strong>",
-    "texto": "Die Farbe <strong>Tangerine 2310</strong> definiert dieses Gerät optisch und verstärkt seinen historischen Charakter. Der orangerote Farbton bildet einen starken Kontrast zum schwarzen Dachpaneel <strong>arch Targa</strong> Metall, Chromleisten und schwarzer Seitenstreifen mit Aufschrift <strong>PORSCHE</strong>. Durch die Restaurierung der Karosserie und Lackierung von 2014 können Sie die kompakten Oberflächen und die optische Leichtigkeit des frühen 911 deutlich erkennen.",
+    "etiqueta": "Exterieur",
+    "titulo": "Tangerine.<br/><strong>Unverkennbar<br/>siebziger Jahre.</strong>",
+    "texto": "Die Farbe <strong>Tangerine 2310</strong> prägt dieses Auto optisch und unterstreicht seinen Zeitcharakter. Der rötliche Orangeton steht in starkem Kontrast zum schwarzen Dachteil, zum metallenen <strong>Targa-Bügel</strong>, zu den Chromleisten und zum schwarzen Seitenstreifen mit dem Schriftzug <strong>PORSCHE</strong>. Nach der Restaurierung von Karosserie und Lack 2014 sieht man die kompakten Flächen und die optische Leichtigkeit der frühen 911 besonders deutlich.",
     "fotos": [
       {
         "src": "/img/911targa/close-up1.jpg",
         "alt": "Detail vorne",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Frontdetail · Runder Scheinwerfer und Chrom"
+        "caption": "Detail vorn · Runder Scheinwerfer und Chrom"
       },
       {
         "src": "/img/911targa/close-up2.jpg",
-        "alt": "Rückendetail",
+        "alt": "Detail hinten",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Hinterer Kühlergrill · Aufschriften PORSCHE und 911T"
+        "caption": "Heckgitter · Schriftzüge PORSCHE und 911T"
       },
       {
         "src": "/img/911targa/close-up3.jpg",
         "alt": "Motorraum",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Motorraum · Boxer 2,2 Liter"
+        "caption": "Motorraum · 2,2-Liter-Boxer"
       },
       {
         "src": "/img/911targa/close-up4.jpg",
-        "alt": "Vorne 3/4",
+        "alt": "Front 3/4",
         "ancho": 1400,
         "alto": 788,
-        "caption": "Vorne 3/4 · Fuchs-Räder von 14 Zoll"
+        "caption": "Front 3/4 · Fuchs-Felgen in 14 Zoll"
       }
     ]
   },
   "interior": {
     "etiqueta": "Innenraum",
-    "titulo": "Schwarzes Interieur.<br/><strong>Einfach<br/>und mechanisch.</strong>",
+    "titulo": "Schwarzer Innenraum.<br/><strong>Einfach<br/>und mechanisch.</strong>",
     "fotos": [
       {
         "src": "/img/911targa/interior1.jpg",
-        "alt": "Komplette Kabine",
+        "alt": "Kompletter Innenraum",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Kabine · Polsterung"
+        "caption": "Innenraum · Gelochte schwarze Polsterung"
       },
       {
         "src": "/img/911targa/interior2.jpg",
-        "alt": "Fahrposition",
+        "alt": "Fahrerplatz",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Fahrerposition · Tisch mit fünf Uhren"
+        "caption": "Fahrerplatz · Fünf Rundinstrumente"
       },
       {
         "src": "/img/911targa/interior3.jpg",
-        "alt": "Dashboard und Instrumentierung",
+        "alt": "Armaturenbrett und Instrumente",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Armaturenbrett · Klassisches Lenkrad und langer Hebel"
+        "caption": "Armaturenbrett · Klassisches Lenkrad und langer Schalthebel"
       }
     ],
-    "editorial": "Der schwarze Innenraum behält den funktionalen Ansatz des ersten 911 bei. Das horizontale Armaturenbrett, das Fünf-Zifferblatt, das Lenkrad mit dünnem Lenkradkranz und der lange Handhebel platzieren alle wichtigen Bedienelemente rund um den Fahrer. Den Angaben zufolge wurde der Innenraum restauriert und ist in einwandfreiem Zustand."
+    "editorial": "Der schwarze Innenraum folgt dem funktionalen Konzept der frühen 911. Das waagerechte Armaturenbrett, die fünf Rundinstrumente, das Lenkrad mit dünnem Kranz und der lange Schalthebel bringen alle wichtigen Bedienelemente um den Fahrer herum. Nach den vorliegenden Angaben wurde der Innenraum restauriert und ist in gutem Zustand."
   },
   "procedencia": {
     "etiqueta": "Dokumentation und Herkunft",
-    "titulo": "Restaurierung<br/><strong>dokumentiert.<br/>2014, 2015 und 2021.</strong>",
+    "titulo": "Dokumentierte<br/><strong>Restaurierung.<br/>2014, 2015 und 2021.</strong>",
     "hitos": [
       {
-        "anio": "2014 · Carrocería y pintura",
-        "titulo": "Restaurierung der Karosserie",
-        "cuerpo": "Das Gerät erhielt einen umfassenden Eingriff im Außenbereich, einschließlich Karosserie und Lackierung in der Farbe <strong>Tangerine, Code 2310</strong>.",
+        "anio": "2014 · Karosserie und Lack",
+        "titulo": "Komplette Restaurierung der Karosserie",
+        "cuerpo": "Das Auto wurde außen umfassend überarbeitet, mit Karosserie und Lackierung in <strong>Tangerine, Code 2310</strong>.",
         "badge": "Karosserie und Lackierung"
       },
       {
-        "anio": "2015 · Motor y caja de cambios",
-        "titulo": "Restaurierung des Motors und des Getriebe",
-        "cuerpo": "Die Hauptmechanik wurde ein Jahr nach der Karosserie restauriert. Nach den bereitgestellten Informationen ist der aktuelle Betrieb korrekt. <strong>5-Gang-Schaltgetriebe, Typ 911/01</strong>.",
+        "anio": "2015 · Motor und Getriebe",
+        "titulo": "Restaurierung von Motor und Getriebe",
+        "cuerpo": "Die wichtigsten mechanischen Baugruppen wurden ein Jahr nach der Karosserie restauriert. Nach den vorliegenden Angaben funktionieren sie heute einwandfrei. <strong>5-Gang-Schaltgetriebe, Typ 911/01</strong>.",
         "badge": "Motor und Getriebe restauriert"
       },
       {
-        "anio": "2021 · Sistema de frenos",
-        "titulo": "Restaurierung des Bremssystems",
-        "cuerpo": "Der letzte dokumentierte Eingriff betrifft die Bremsanlage. Die Einheit befindet sich derzeit in der <strong>Stufe 2</strong> der Erhaltung, wobei einige spezifische Punkte verbessert werden könnten.",
+        "anio": "2021 · Bremsanlage",
+        "titulo": "Restaurierung der Bremsanlage",
+        "cuerpo": "Der jüngste dokumentierte Eingriff betrifft die Bremsanlage. Das Auto befindet sich derzeit in einem Erhaltungszustand der <strong>Stufe 2</strong>, mit einigen konkreten Punkten, die sich noch verbessern lassen.",
         "badge": "94.000 €"
       }
     ]
   },
   "specs": {
     "etiqueta": "Technisches Datenblatt",
-    "titulo": "Spezifikationen<br/><strong>vollständig.</strong>",
+    "titulo": "Vollständige<br/><strong>Daten.</strong>",
     "grupos": [
       {
         "titulo": "Motor",
         "filas": [
           {
             "clave": "Typ",
-            "valor": "Bóxer trasero"
+            "valor": "Heck-Boxer"
           },
           {
             "clave": "Hubraum",
-            "valor": "2,2 litros"
+            "valor": "2,2 Liter"
           },
           {
             "clave": "Kühlung",
-            "valor": "Por aire"
+            "valor": "Luftgekühlt"
           },
           {
-            "clave": "Restaurierung-Engine",
+            "clave": "Motorrestaurierung",
             "valor": "2015"
           }
         ]
@@ -317,31 +317,31 @@
         "filas": [
           {
             "clave": "Getriebe",
-            "valor": "Manual 5 velocidades"
+            "valor": "5-Gang-Schaltgetriebe"
           },
           {
-            "clave": "Boxtyp",
+            "clave": "Getriebetyp",
             "valor": "911/01"
           },
           {
-            "clave": "Box-Referenz",
+            "clave": "Getriebereferenz",
             "valor": "7115778 / 901"
           },
           {
-            "clave": "Geben Sie Karosserie ein",
+            "clave": "Karosserieform",
             "valor": "Targa"
           }
         ]
       },
       {
-        "titulo": "Karosserie und Allgemein",
+        "titulo": "Karosserie und allgemeine Daten",
         "filas": [
           {
             "clave": "Produktion",
             "valor": "01/1971"
           },
           {
-            "clave": "Fahrgestellnummer",
+            "clave": "FIN",
             "valor": "9111111582"
           },
           {
@@ -350,11 +350,11 @@
           },
           {
             "clave": "Innenraum",
-            "valor": "Negro restaurado"
+            "valor": "Schwarz, restauriert"
           },
           {
-            "clave": "Reifen",
-            "valor": "Aluminio 5½ × 14\""
+            "clave": "Felgen",
+            "valor": "Aluminium 5½ × 14\""
           }
         ]
       },
@@ -366,7 +366,7 @@
             "valor": "2014"
           },
           {
-            "clave": "Motor und Box",
+            "clave": "Motor und Getriebe",
             "valor": "2015"
           },
           {
@@ -374,12 +374,12 @@
             "valor": "2021"
           },
           {
-            "clave": "Staat angegeben",
-            "valor": "Estadio 2"
+            "clave": "Angegebener Zustand",
+            "valor": "Stufe 2"
           },
           {
             "clave": "Innenraum",
-            "valor": "Restaurado"
+            "valor": "Restauriert"
           }
         ]
       },
@@ -388,7 +388,7 @@
         "filas": [
           {
             "clave": "405",
-            "valor": "Estabilizadora del. y tras."
+            "valor": "Stabilisator vorn und hinten"
           },
           {
             "clave": "452 / 470",
@@ -396,11 +396,11 @@
           },
           {
             "clave": "568 / 571",
-            "valor": "Cristales tintados / antiniebla"
+            "valor": "Getönte Scheiben / Nebelscheinwerfer"
           },
           {
             "clave": "975",
-            "valor": "Llantas aluminio 14\""
+            "valor": "Aluminiumfelgen 14\""
           }
         ]
       },
@@ -413,7 +413,7 @@
           },
           {
             "clave": "Mechanischer Zustand",
-            "valor": "Funcionamiento correcto"
+            "valor": "Einwandfrei"
           },
           {
             "clave": "Fahrbereit",
@@ -424,44 +424,44 @@
     ]
   },
   "opinion": {
-    "etiqueta": "Jordis Meinung",
-    "titulo": "Die Vision<br/><strong>des Experten.</strong>",
+    "etiqueta": "Jordis Einschätzung",
+    "titulo": "Der Blick<br/><strong>des Experten.</strong>",
     "foto": "/img/ruf/jordi.jpg",
     "fotoAncho": 800,
     "fotoAlto": 999,
     "nombre": "Jordi Edo",
-    "rol": "Spezialist Porsche · Valentin Motors",
-    "bio": "Mehr als 25 Jahre Erfahrung mit Sammler-Porsche. Er hat Hunderte von Sonderfahrzeugkäufen und -verkäufen betreut, mit besonderem Schwerpunkt auf den Gründungsklassikern der Marke.",
+    "rol": "Porsche-Spezialist · Valentin Motors",
+    "bio": "Mehr als 25 Jahre Erfahrung mit Sammler-Porsche. Er hat Hunderte von Käufen und Verkäufen besonderer Fahrzeuge begleitet, mit Schwerpunkt auf den Klassikern aus den Anfangsjahren der Marke.",
     "intro": "„Der 2.2 T Targa ist der 911 in seiner direktesten Form: ohne Filter, ohne Zugeständnisse, mit offenem Dach.“",
     "parrafos": [
-      "Der <strong>911 2.2 T</strong> stellt eine der wesentlichsten Interpretationen des klassischen 911 dar. Ohne die Raffinesse der S-Versionen bietet es eine Mechanik, die Mitarbeit erfordert, und eine Kabine, die um die grundlegenden Bedienelemente herum aufgebaut ist: Lenkrad, Hebel und fünf Uhren. Sonst nichts.",
-      "Die Karosserie <strong>Targa</strong> verleiht dem Erlebnis eine besondere Dimension. Das abnehmbare Dachpaneel ermöglicht das Öffnen des Fahrgastraums, während der hintere Bogen ein sofort erkennbares Bild und eine eigene visuelle Struktur innerhalb der 911-Reihe beibehält.",
-      "Die Farbe <strong>Tangerine</strong> verstärkt den historischen Charakter des Geräts und macht die ursprünglichen Formen der Karosserie, des Chroms und den Kontrast zum schwarzen Dach, dem Targa-Bogen und dem Seitenstreifen besonders sichtbar.",
-      "Dieses Gerät wird mit einer klaren und dokumentierten Chronologie der Restaurierung geliefert: Karosserie im 2014, Motor und Getriebe im 2015 und Bremsen im 2021. Eine ehrliche Stufe 2 mit Raum für Verbesserungen, keine Wettbewerbsübung."
+      "Der <strong>911 2.2 T</strong> ist eine der ursprünglichsten Interpretationen des klassischen 911. Ohne die Raffinesse der S-Versionen bietet er eine Mechanik, die den Fahrer fordert, und einen Innenraum, der um die wesentlichen Bedienelemente herum gebaut ist: Lenkrad, Schalthebel und fünf Rundinstrumente. Mehr nicht.",
+      "Die <strong>Targa</strong>-Karosserie gibt dem Fahren eine eigene Note. Mit dem abnehmbaren Dachteil lässt sich der Innenraum öffnen, während der Bügel ein sofort erkennbares Bild und eine eigene Linie innerhalb der 911-Palette bewahrt.",
+      "Die Farbe <strong>Tangerine</strong> unterstreicht den Zeitcharakter des Autos und bringt die originalen Formen der Karosserie, die Chromteile und den Kontrast zu schwarzem Dach, Targa-Bügel und Seitenstreifen besonders zur Geltung.",
+      "Dieses Auto kommt mit einer klaren, dokumentierten Chronologie der Restaurierung: Karosserie 2014, Motor und Getriebe 2015, Bremsen 2021. Es ist ein ehrlicher Zustand der Stufe 2, mit Raum für Feinschliff, kein Concours-Fahrzeug."
     ],
     "prosTitulo": "Das Beste",
     "pros": [
-      "Targa-Konfiguration in der Farbe Tangerine, sehr fotogen",
-      "Fünfgang-Schaltgetriebe, Typ 911/01",
-      "Restaurierung dokumentiert an Karosserie, Motor, Getriebe und Bremsen",
-      "Werksseitige Stabilisatoren vorne und hinten",
-      "Zeitgenössische hintere Boxer-Mechanik, ohne Filter"
+      "Targa in Tangerine, sehr fotogen",
+      "5-Gang-Schaltgetriebe, Typ 911/01",
+      "Dokumentierte Restaurierung von Karosserie, Motor, Getriebe und Bremsen",
+      "Stabilisatoren vorn und hinten ab Werk",
+      "Boxer-Heckmotor der Epoche, ungefiltert"
     ],
     "contrasTitulo": "Zu bedenken",
     "contras": [
-      "Einheit in Stufe 2, mit einigen spezifischen Verbesserungspunkten",
-      "Jahresangabe (1970/1971) und Kilometerstand müssen vor dem Besuch überprüft werden"
+      "Zustand Stufe 2, mit einigen konkreten Verbesserungspunkten",
+      "Modelljahr (1970/1971) und Kilometerstand vor der Besichtigung zu prüfen"
     ]
   },
   "cierre": {
     "imagen": "/img/911targa/exterior5.jpg",
-    "cita": "Ein Porsche 911 2.2 T Targa in der Farbe <em>Tangerine</em>, mit Fünfgang-Schaltgetriebe und dokumentierten Restaurierungen an Karosserie, Mechanik, Getriebe, Bremsen und anderen Innenraum.",
+    "cita": "Ein Porsche 911 2.2 T Targa in <em>Tangerine</em>, mit 5-Gang-Schaltgetriebe und dokumentierten Restaurierungen an Karosserie, Mechanik, Getriebe, Bremsen und Innenraum.",
     "precio": "94.000 €",
     "precioTachado": false,
     "precioLabel": "Porsche 911 2.2 T Targa · Tangerine · 1971",
     "aviso": "",
     "nota": "",
-    "ctaTexto": "Weitere Informationen",
+    "ctaTexto": "Mehr erfahren",
     "ctaHref": "https://www.valentinmotors.es/contacto"
   },
   "catalogo": {
@@ -470,7 +470,7 @@
     "marca": "Porsche · 911T",
     "nombre": "911 2.2 T Targa",
     "detalle": "1971 · Tangerine",
-    "descripcion": "Boxer 2,2 L · 5 Dach Targa. Restaurierung von Karosserie (2014), Motor und Getriebe (2015) und Bremsen (2021). Stadion 2.",
+    "descripcion": "2,2-Liter-Boxer · 5-Gang-Schaltgetriebe · Targa-Dach. Restaurierung von Karosserie (2014), Motor und Getriebe (2015) und Bremsen (2021). Stufe 2.",
     "precio": "94.000 €",
     "precioPorConsultar": false,
     "imagen": "/img/911targa/exterior1.jpg",

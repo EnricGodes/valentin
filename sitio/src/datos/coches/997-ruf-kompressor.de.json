@@ -4,14 +4,14 @@
   "realce": "realce--ruf",
   "meta": {
     "titulo": "Porsche 997 RUF Kompressor R · Valentín Motors",
-    "descripcion": "Porsche 997 Carrera 4S von RUF, Kompressor R, Irish Green, Schaltgetriebe und dokumentierte Historie. Bei Valentín Motors.",
+    "descripcion": "Porsche 997 Carrera 4S, von RUF auf Kompressor-R-Spezifikation umgebaut. Irish Green, Schaltgetriebe, dokumentierte Historie, bei Valentín Motors erhältlich.",
     "ogImagen": "/img/ruf/exterior1.jpg"
   },
   "hero": {
-    "eyebrow": "Valentin Motors · Porsche Spezialist seit 1979",
+    "eyebrow": "Valentin Motors · Porsche-Spezialist seit 1979",
     "subtitulo": "Porsche 997",
     "titulo": "RUF<br/>Kompressor R",
-    "claim": "Porsche 997. Irish Green. Ingenieurwesen RUF Kompressor.",
+    "claim": "Porsche 997. Irish Green. RUF-Kompressor-Technik.",
     "imagen": "/img/ruf/hero.jpg",
     "precio": "",
     "precioLabel": "",
@@ -19,13 +19,13 @@
   },
   "intro": {
     "etiqueta": "Fahrzeughistorie",
-    "titulo": "Ein dokumentiertes <br/><strong> Kapitel des <br/>RUF-Erbes.</strong>",
+    "titulo": "Ein dokumentiertes<br/><strong>Kapitel des<br/>RUF-Erbes.</strong>",
     "parrafos": [
-      "Dieser 911 Carrera 4S wurde ursprünglich 2007 über <strong>Porsche Zentrum Essen</strong> ausgeliefert. Die 997-Generation begann ihre Reise als hochentwickelter Gran Turismo in <strong>Meteor Grey Metallic (LM7W)</strong> mit einer <strong>klassischen dunkelbraunen</strong> Lederausstattung.",
-      "Im 2011, mit nur <strong>12.234 km</strong> auf dem Tacho, schickte sein erster Besitzer das Auto zur <strong>RUF Automobilwerkstatt in Pfaffenhausen</strong> für eine umfassende Umrüstung <strong>Kompressor R</strong>-Spezifikation. Diese Transformation mit Kosten von <strong>55.000 €</strong> wird sorgfältig durch die Originalrechnung RUF dokumentiert.",
-      "Das Auto behält seine ursprüngliche Fahrgestellnummer von Porsche. Die <strong>ursprüngliche Fahrgestellnummer</strong>."
+      "Dieser 911 Carrera 4S der Generation 997 wurde 2007 über das <strong>Porsche Zentrum Essen</strong> ausgeliefert und begann sein Leben als feiner Gran Turismo in <strong>Meteor Grey Metallic (LM7W)</strong> mit Lederausstattung in <strong>Classic Dark Brown</strong>.",
+      "2011, mit erst <strong>12.234 km</strong> auf dem Tacho, brachte der Erstbesitzer das Auto zu <strong>RUF Automobile nach Pfaffenhausen</strong>, für einen kompletten Umbau auf die Spezifikation <strong>Kompressor R</strong>. Der Umbau kostete <strong>55.000 €</strong> und ist mit der Originalrechnung von RUF belegt.",
+      "Das Auto trägt weiterhin seine originale Porsche-Fahrgestellnummer, die <strong>Original-FIN</strong>."
     ],
-    "cita": "Es ist nicht nur ein vorbereiteter Porsche. Es handelt sich um einen dokumentierten RUF-Umbau, der in Pfaffenhausen durchgeführt wurde und dessen ursprüngliche Porsche-Fahrgestellnummer erhalten blieb.",
+    "cita": "Nicht einfach ein getunter Porsche. Ein dokumentierter RUF-Umbau, ausgeführt in Pfaffenhausen, mit der originalen Porsche-FIN.",
     "datos": [
       {
         "clave": "Modell",
@@ -54,12 +54,12 @@
       },
       {
         "clave": "Innenraum",
-        "valor": "Piel · cuero marrón",
+        "valor": "Leder · Braun",
         "acento": false
       },
       {
         "clave": "Getriebe",
-        "valor": "Manual 6 vel.",
+        "valor": "6-Gang-Schaltgetriebe",
         "acento": false
       },
       {
@@ -71,53 +71,53 @@
   },
   "galeria": {
     "etiqueta": "Galerie",
-    "titulo": "Irish Green.<br/><strong>Karosserie verifiziert<br/>von Valentin Motors.</strong>",
+    "titulo": "Irish Green.<br/><strong>Karosserie geprüft<br/>von Valentin Motors.</strong>",
     "fotos": [
       {
         "src": "/img/ruf/exterior1.jpg",
-        "alt": "Vorne 3/4",
+        "alt": "Front 3/4",
         "ancho": 1600,
         "alto": 900,
-        "caption": "Vorderseite 3/4 · Irish Green"
+        "caption": "Front 3/4 · Irish Green"
       },
       {
         "src": "/img/ruf/exterior2.jpg",
         "alt": "Seitenprofil",
         "ancho": 1600,
         "alto": 900,
-        "caption": "Seitenprofil · Felgen RUF 19\""
+        "caption": "Seitenprofil · RUF-Felgen 19\""
       },
       {
         "src": "/img/ruf/exterior3.jpg",
-        "alt": "Hinten 3/4",
+        "alt": "Heck 3/4",
         "ancho": 1600,
         "alto": 900,
-        "caption": "Hinten 3/4 · Spoiler RUF Rt 12"
+        "caption": "Heck 3/4 · RUF-Heckflügel Rt 12"
       },
       {
         "src": "/img/ruf/exterior4.jpg",
         "alt": "Draufsicht",
         "ancho": 1600,
         "alto": 900,
-        "caption": "Draufsicht · Stoßstange RUF"
+        "caption": "Draufsicht · RUF-Stoßfänger"
       },
       {
         "src": "/img/ruf/exterior5.jpg",
-        "alt": "Außendetails",
+        "alt": "Detail außen",
         "ancho": 1600,
         "alto": 900,
-        "caption": "Außendetails · Glas-Out-Lackierung"
+        "caption": "Detail außen · Komplettlackierung mit ausgebauten Scheiben"
       }
     ]
   },
   "ingenieria": {
     "etiqueta": "Motor und Leistung",
-    "titulo": "Engineering<br/><strong>RUF Kompressor.</strong><br/>Keine Verzögerung.",
+    "titulo": "RUF-<br/><strong>Kompressor-Technik.</strong><br/>Ohne Turboloch.",
     "stats": [
       {
         "valor": 435,
         "animado": true,
-        "unidad": "CV",
+        "unidad": "PS",
         "etiqueta": "Leistung",
         "destacada": true
       },
@@ -138,139 +138,139 @@
       {
         "valor": "6",
         "animado": false,
-        "unidad": "vel",
+        "unidad": "Gänge",
         "etiqueta": "Schaltgetriebe",
         "destacada": false
       }
     ],
     "parrafos": [
-      "Das <strong>RUF Kompressor</strong>-System verändert den Charakter des Sechszylinder-Boxers ohne die abrupte Reaktion eines klassischen Turbo. Mit Kompressor-Aufladung und Ladeluftkühler erzielte RUF eine <strong>lineare Leistungsentfaltung ohne Verzögerung</strong> herkömmlicher Turbolader.",
-      "Die Leistung wird sofort und präzise abgegeben und verstärkt den <strong>Gran Turismo-Sportwagen</strong>-Charakter der Basis 997 Carrera 4S.",
+      "Das <strong>RUF-Kompressor</strong>-System verändert den Charakter des Sechszylinder-Boxers, ohne die schroffere Reaktion eines klassischen Turbos. Mit Kompressoraufladung und Ladeluftkühler erreichte RUF eine <strong>lineare Leistungsentfaltung ohne das Turboloch</strong> herkömmlicher Turbolader.",
+      "Die Leistung steht sofort und präzise an und unterstreicht den Charakter des 997 Carrera 4S als <strong>sportlicher Gran Turismo</strong>.",
       "Getriebe: <strong>6-Gang-Schaltgetriebe</strong>. Antrieb: <strong>AWD-Allradantrieb</strong>."
     ],
     "tags": [
       "Kompressor",
       "Ladeluftkühler",
-      "Boxer 6 Zyl.",
+      "6-Zylinder-Boxer",
       "Allradantrieb",
       "Schaltgetriebe",
-      "Keine Verzögerung"
+      "Ohne Turboloch"
     ]
   },
   "kit": {
-    "etiqueta": "2011 · RUF Kompressor R Kit",
-    "titulo": "Umfangreicher Umbau<br/><strong>in Pfaffenhausen durchgeführt.</strong>",
+    "etiqueta": "2011 · RUF-Kit Kompressor R",
+    "titulo": "Kompletter Umbau<br/><strong>in Pfaffenhausen.</strong>",
     "ancla": "rufkit",
-    "precio": "55.113,42 € · Factura original RUF",
+    "precio": "55.113,42 € · RUF-Originalrechnung",
     "categorias": [
       {
         "titulo": "Mechanik",
         "items": [
-          "Kit Kompressor RUF 435 CV / 320 kW",
-          "Ladeluftkühler RUF",
-          "Auspuffsatz RUF",
-          "Batterieabdeckung RUF"
+          "RUF-Kompressorkit 435 PS / 320 kW",
+          "RUF-Ladeluftkühler",
+          "RUF-Auspuffanlage",
+          "RUF-Batterieabdeckung"
         ]
       },
       {
-        "titulo": "Dynamik",
+        "titulo": "Fahrdynamik",
         "items": [
-          "Fahrwerk Bilstein Sport RUF",
-          "Bremssystem RUF",
-          "Radsatz RUF 19\""
+          "Bilstein-RUF-Sportfahrwerk",
+          "RUF-Bremsanlage",
+          "RUF-Felgensatz 19\""
         ]
       },
       {
         "titulo": "Ästhetik",
         "items": [
-          "Frontstoßstange RUF Rt 12",
-          "Heckspoiler RUF Rt 12",
-          "Hintere Stoßstange RUF Rt 12",
-          "Türschwellen RUF"
+          "RUF-Frontstoßfänger Rt 12",
+          "RUF-Heckspoiler Rt 12",
+          "RUF-Heckstoßfänger Rt 12",
+          "RUF-Einstiegsleisten"
         ]
       },
       {
         "titulo": "Innenraum",
         "items": [
-          "Besetzung RUF",
-          "Sportlenkrad RUF"
+          "RUF-Instrumente",
+          "RUF-Sportlenkrad"
         ]
       }
     ]
   },
   "exterior": {
-    "etiqueta": "Außen",
-    "titulo": "Irish Green.<br/><strong>Glas-Out neu lackiert<br/>bei Valentin Motors.</strong>",
-    "texto": "Im 2024 erlebte dieser RUF bei <strong>Valentin Motors</strong> eine kosmetische Wiedergeburt. Mit einer Investition von mehr als <strong>30.000 €</strong> wurde das Fahrzeug komplett zerlegt und im ikonischen <strong>Irish Green</strong> neu lackiert, einem Farbton, der dem legendärsten Erbe von RUF und Porsche Tribut zollt. Das Irish Green verwandelt diese Einheit in ein optisch zurückhaltendes, aber dennoch wiedererkennbares Stück.",
+    "etiqueta": "Exterieur",
+    "titulo": "Irish Green.<br/><strong>Komplett neu lackiert<br/>bei Valentin Motors.</strong>",
+    "texto": "2024 wurde dieser RUF bei <strong>Valentin Motors</strong> optisch erneuert. Mit einer Investition von mehr als <strong>30.000 €</strong> wurde das Fahrzeug komplett zerlegt und in <strong>Irish Green</strong> neu lackiert, einem Farbton, der das Erbe von RUF und Porsche würdigt. Das Irish Green macht dieses Exemplar zu einem zurückhaltenden und zugleich unverwechselbaren Auto.",
     "fotos": [
       {
         "src": "/img/ruf/close-up1.jpg",
-        "alt": "Hinten RUF",
+        "alt": "Heck RUF",
         "ancho": 1600,
         "alto": 900,
-        "caption": "Hinten RUF Rt 12 · Vierfacher Auspuff"
+        "caption": "Heck RUF Rt 12 · Vierrohr-Auspuff"
       },
       {
         "src": "/img/ruf/close-up2.jpg",
         "alt": "Seitenprofil",
         "ancho": 1600,
         "alto": 900,
-        "caption": "Seitenprofil · RUF 19\"-Felgen · Gelbe Bremssättel"
+        "caption": "Seitenprofil · RUF-Felgen 19\" · Gelbe Bremssättel"
       },
       {
         "src": "/img/ruf/close-up3.jpg",
-        "alt": "Vorne 3/4",
+        "alt": "Front 3/4",
         "ancho": 1600,
         "alto": 900,
-        "caption": "Vorne 3/4 · Stoßstange RUF Rt 12"
+        "caption": "Front 3/4 · RUF-Stoßfänger Rt 12"
       },
       {
         "src": "/img/ruf/close-up4.jpg",
         "alt": "Detail vorne",
         "ancho": 1600,
         "alto": 900,
-        "caption": "Scheinwerfer Gelber Bremssattel"
+        "caption": "Scheinwerfer · Gelber Bremssattel"
       }
     ]
   },
   "interior": {
     "etiqueta": "Innenraum",
-    "titulo": "Braunes Leder.<br/><strong>Handwerkskunst RUF<br/>in jedem Detail.</strong>",
+    "titulo": "Braunes Leder.<br/><strong>RUF-Handwerk<br/>in jedem Detail.</strong>",
     "fotos": [
       {
         "src": "/img/ruf/interior1.jpg",
-        "alt": "Schwelle RUF und Kabine",
+        "alt": "RUF-Einstiegsleiste und Cockpit",
         "ancho": 1600,
         "alto": 900,
-        "caption": "Metallschwelle RUF · Kabine von der Tür aus"
+        "caption": "RUF-Einstiegsleiste aus Metall · Cockpit von der Tür aus"
       },
       {
         "src": "/img/ruf/interior2.jpg",
-        "alt": "Dashboard RUF",
+        "alt": "RUF-Instrumente",
         "ancho": 1600,
         "alto": 900,
-        "caption": "Instrumentierung RUF · Grünes Zifferblatt · Rote Zeiger"
+        "caption": "RUF-Instrumente · Grünes Zifferblatt · Rote Zeiger"
       },
       {
         "src": "/img/ruf/interior3.jpg",
-        "alt": "Volle Kabine",
+        "alt": "Cockpit",
         "ancho": 1600,
         "alto": 900,
-        "caption": "Komplette Kabine · Pedale und Handhebel"
+        "caption": "Cockpit · Pedale und Schalthebel"
       },
       {
         "src": "/img/ruf/interior4.jpg",
         "alt": "Armaturenbrett und Getriebe",
         "ancho": 1600,
         "alto": 900,
-        "caption": "Armaturenbrett · Holzknauf · Manuelle Schaltung"
+        "caption": "Armaturenbrett · Holzknauf · Schaltgetriebe"
       }
     ],
-    "editorial": "Der Innenraum kombiniert die Schlichtheit von braunem Leder mit grünen Textildetails und spezifischen RUF-Komponenten. Die Instrumentierung, das Lenkrad und die Schweller verwandeln den Innenraum in eine direkte Fortsetzung des Kompressor R-Umbaus und bewahren so eine handwerkliche und technische Lesart."
+    "editorial": "Der Innenraum verbindet schlichtes braunes Leder mit grünen Stoffdetails und RUF-spezifischen Teilen. Instrumente, Lenkrad und Einstiegsleisten machen das Cockpit zur direkten Fortsetzung des Kompressor-R-Umbaus, handwerklich und technisch zugleich."
   },
   "fotografias": {
     "etiqueta": "Fotoarchiv",
-    "titulo": "73 Fotografien.<br/><strong>Jedes Detail<br/>im Blick.</strong>",
+    "titulo": "73 Fotos.<br/><strong>Jedes Detail<br/>im Blick.</strong>",
     "grupos": [
       {
         "id": "exterior",
@@ -288,26 +288,26 @@
           {
             "src": "/img/ruf/extras/exterior-02.jpg",
             "mini": "/img/ruf/extras/mini/exterior-02.jpg",
-            "alt": "Front 3/4 · RUF Rt 12 Stoßfänger",
+            "alt": "Front 3/4 · RUF-Stoßfänger Rt 12",
             "ancho": 1400,
             "alto": 788,
-            "caption": "Front 3/4 · RUF Rt 12 Stoßfänger"
+            "caption": "Front 3/4 · RUF-Stoßfänger Rt 12"
           },
           {
             "src": "/img/ruf/extras/exterior-03.jpg",
             "mini": "/img/ruf/extras/mini/exterior-03.jpg",
-            "alt": "Front 3/4 · RUF 19\" Felgen",
+            "alt": "Front 3/4 · RUF-Felgen 19\"",
             "ancho": 1400,
             "alto": 788,
-            "caption": "Front 3/4 · RUF 19\" Felgen"
+            "caption": "Front 3/4 · RUF-Felgen 19\""
           },
           {
             "src": "/img/ruf/extras/exterior-04.jpg",
             "mini": "/img/ruf/extras/mini/exterior-04.jpg",
-            "alt": "Front · RUF Rt 12 Stoßfänger",
+            "alt": "Front · RUF-Stoßfänger Rt 12",
             "ancho": 1400,
             "alto": 787,
-            "caption": "Front · RUF Rt 12 Stoßfänger"
+            "caption": "Front · RUF-Stoßfänger Rt 12"
           },
           {
             "src": "/img/ruf/extras/exterior-05.jpg",
@@ -328,18 +328,18 @@
           {
             "src": "/img/ruf/extras/exterior-07.jpg",
             "mini": "/img/ruf/extras/mini/exterior-07.jpg",
-            "alt": "Heck 3/4 · RUF Rt 12 Heckflügel",
+            "alt": "Heck 3/4 · RUF-Heckflügel Rt 12",
             "ancho": 1400,
             "alto": 787,
-            "caption": "Heck 3/4 · RUF Rt 12 Heckflügel"
+            "caption": "Heck 3/4 · RUF-Heckflügel Rt 12"
           },
           {
             "src": "/img/ruf/extras/exterior-08.jpg",
             "mini": "/img/ruf/extras/mini/exterior-08.jpg",
-            "alt": "Heck 3/4 · RUF Rt 12 Stoßfänger",
+            "alt": "Heck 3/4 · RUF-Stoßfänger Rt 12",
             "ancho": 1400,
             "alto": 787,
-            "caption": "Heck 3/4 · RUF Rt 12 Stoßfänger"
+            "caption": "Heck 3/4 · RUF-Stoßfänger Rt 12"
           },
           {
             "src": "/img/ruf/extras/exterior-09.jpg",
@@ -368,10 +368,10 @@
           {
             "src": "/img/ruf/extras/exterior-12.jpg",
             "mini": "/img/ruf/extras/mini/exterior-12.jpg",
-            "alt": "Hintere Flanke · RUF 19\" Felge",
+            "alt": "Hintere Flanke · RUF-Felge 19\"",
             "ancho": 933,
             "alto": 1400,
-            "caption": "Hintere Flanke · RUF 19\" Felge"
+            "caption": "Hintere Flanke · RUF-Felge 19\""
           },
           {
             "src": "/img/ruf/extras/exterior-13.jpg",
@@ -384,41 +384,41 @@
           {
             "src": "/img/ruf/extras/exterior-14.jpg",
             "mini": "/img/ruf/extras/mini/exterior-14.jpg",
-            "alt": "Front · RUF Felge und Scheinwerfer",
+            "alt": "Front · RUF-Felge und Scheinwerfer",
             "ancho": 933,
             "alto": 1400,
-            "caption": "Front · RUF Felge und Scheinwerfer"
+            "caption": "Front · RUF-Felge und Scheinwerfer"
           }
         ]
       },
       {
         "id": "detalles",
         "etiqueta": "Karosserie, Felgen und Bremsen",
-        "titulo": "Die Details<br/><strong>des RUF Umbaus.</strong>",
+        "titulo": "Die Details<br/><strong>des RUF-Umbaus.</strong>",
         "fotos": [
           {
             "src": "/img/ruf/extras/detalles-01.jpg",
             "mini": "/img/ruf/extras/mini/detalles-01.jpg",
-            "alt": "RUF Logo am Heckflügel",
+            "alt": "RUF-Logo am Heckflügel",
             "ancho": 933,
             "alto": 1400,
-            "caption": "RUF Logo am Heckflügel"
+            "caption": "RUF-Logo am Heckflügel"
           },
           {
             "src": "/img/ruf/extras/detalles-02.jpg",
             "mini": "/img/ruf/extras/mini/detalles-02.jpg",
-            "alt": "RUF Emblem",
+            "alt": "RUF-Emblem",
             "ancho": 933,
             "alto": 1400,
-            "caption": "RUF Emblem"
+            "caption": "RUF-Emblem"
           },
           {
             "src": "/img/ruf/extras/detalles-03.jpg",
             "mini": "/img/ruf/extras/mini/detalles-03.jpg",
-            "alt": "RUF Heckflügel · Kohlefaser",
+            "alt": "RUF-Heckflügel · Kohlefaser",
             "ancho": 933,
             "alto": 1400,
-            "caption": "RUF Heckflügel · Kohlefaser"
+            "caption": "RUF-Heckflügel · Kohlefaser"
           },
           {
             "src": "/img/ruf/extras/detalles-04.jpg",
@@ -471,10 +471,10 @@
           {
             "src": "/img/ruf/extras/detalles-10.jpg",
             "mini": "/img/ruf/extras/mini/detalles-10.jpg",
-            "alt": "RUF 19\" Felge · Gelber Bremssattel",
+            "alt": "RUF-Felge 19\" · Gelber Bremssattel",
             "ancho": 1400,
             "alto": 788,
-            "caption": "RUF 19\" Felge · Gelber Bremssattel"
+            "caption": "RUF-Felge 19\" · Gelber Bremssattel"
           },
           {
             "src": "/img/ruf/extras/detalles-11.jpg",
@@ -487,64 +487,64 @@
           {
             "src": "/img/ruf/extras/detalles-12.jpg",
             "mini": "/img/ruf/extras/mini/detalles-12.jpg",
-            "alt": "RUF Bremssattel",
+            "alt": "RUF-Bremssattel",
             "ancho": 933,
             "alto": 1400,
-            "caption": "RUF Bremssattel"
+            "caption": "RUF-Bremssattel"
           },
           {
             "src": "/img/ruf/extras/detalles-13.jpg",
             "mini": "/img/ruf/extras/mini/detalles-13.jpg",
-            "alt": "Gelber RUF Bremssattel",
+            "alt": "Gelber RUF-Bremssattel",
             "ancho": 933,
             "alto": 1400,
-            "caption": "Gelber RUF Bremssattel"
+            "caption": "Gelber RUF-Bremssattel"
           }
         ]
       },
       {
         "id": "maletero",
-        "etiqueta": "Vorderer Kofferraum",
-        "titulo": "Grüner Stoff<br/><strong>und RUF Carbonplatte.</strong>",
+        "etiqueta": "Kofferraum vorn",
+        "titulo": "Grüner Stoff<br/><strong>und RUF-Carbonplakette.</strong>",
         "fotos": [
           {
             "src": "/img/ruf/extras/maletero-01.jpg",
             "mini": "/img/ruf/extras/mini/maletero-01.jpg",
-            "alt": "Vorderer Kofferraum · Irish Green",
+            "alt": "Kofferraum vorn · Irish Green",
             "ancho": 1400,
             "alto": 787,
-            "caption": "Vorderer Kofferraum · Irish Green"
+            "caption": "Kofferraum vorn · Irish Green"
           },
           {
             "src": "/img/ruf/extras/maletero-02.jpg",
             "mini": "/img/ruf/extras/mini/maletero-02.jpg",
-            "alt": "Vorderer Kofferraum · Grüner Stoff",
+            "alt": "Kofferraum vorn · Grüner Stoff",
             "ancho": 1400,
             "alto": 788,
-            "caption": "Vorderer Kofferraum · Grüner Stoff"
+            "caption": "Kofferraum vorn · Grüner Stoff"
           },
           {
             "src": "/img/ruf/extras/maletero-03.jpg",
             "mini": "/img/ruf/extras/mini/maletero-03.jpg",
-            "alt": "Kofferraum und RUF Platte",
+            "alt": "Kofferraum und RUF-Plakette",
             "ancho": 1400,
             "alto": 788,
-            "caption": "Kofferraum und RUF Platte"
+            "caption": "Kofferraum und RUF-Plakette"
           },
           {
             "src": "/img/ruf/extras/maletero-04.jpg",
             "mini": "/img/ruf/extras/mini/maletero-04.jpg",
-            "alt": "RUF Platte · Kohlefaser",
+            "alt": "RUF-Plakette · Kohlefaser",
             "ancho": 933,
             "alto": 1400,
-            "caption": "RUF Platte · Kohlefaser"
+            "caption": "RUF-Plakette · Kohlefaser"
           }
         ]
       },
       {
         "id": "motor",
         "etiqueta": "Motor",
-        "titulo": "3.8 Boxer<br/><strong>mit RUF Kompressor.</strong>",
+        "titulo": "3.8-Boxer<br/><strong>mit RUF-Kompressor.</strong>",
         "fotos": [
           {
             "src": "/img/ruf/extras/motor-01.jpg",
@@ -557,42 +557,42 @@
           {
             "src": "/img/ruf/extras/motor-02.jpg",
             "mini": "/img/ruf/extras/mini/motor-02.jpg",
-            "alt": "Ansaugtrakt und Kompressor Abdeckung",
+            "alt": "Ansaugtrakt und Kompressorabdeckung",
             "ancho": 933,
             "alto": 1400,
-            "caption": "Ansaugtrakt und Kompressor Abdeckung"
+            "caption": "Ansaugtrakt und Kompressorabdeckung"
           },
           {
             "src": "/img/ruf/extras/motor-03.jpg",
             "mini": "/img/ruf/extras/mini/motor-03.jpg",
-            "alt": "RUF Logo auf der Motorabdeckung",
+            "alt": "RUF-Logo auf der Motorabdeckung",
             "ancho": 933,
             "alto": 1400,
-            "caption": "RUF Logo auf der Motorabdeckung"
+            "caption": "RUF-Logo auf der Motorabdeckung"
           },
           {
             "src": "/img/ruf/extras/motor-04.jpg",
             "mini": "/img/ruf/extras/mini/motor-04.jpg",
-            "alt": "3,8 Plakette · Motorraum",
+            "alt": "3,8-Plakette · Motorraum",
             "ancho": 933,
             "alto": 1400,
-            "caption": "3,8 Plakette · Motorraum"
+            "caption": "3,8-Plakette · Motorraum"
           },
           {
             "src": "/img/ruf/extras/motor-05.jpg",
             "mini": "/img/ruf/extras/mini/motor-05.jpg",
-            "alt": "RUF Automobile Typenschild",
+            "alt": "Typenschild RUF Automobile",
             "ancho": 1400,
             "alto": 787,
-            "caption": "RUF Automobile Typenschild"
+            "caption": "Typenschild RUF Automobile"
           },
           {
             "src": "/img/ruf/extras/motor-06.jpg",
             "mini": "/img/ruf/extras/mini/motor-06.jpg",
-            "alt": "RUF Etikett im Motorraum",
+            "alt": "RUF-Etikett im Motorraum",
             "ancho": 933,
             "alto": 1400,
-            "caption": "RUF Etikett im Motorraum"
+            "caption": "RUF-Etikett im Motorraum"
           }
         ]
       },
@@ -644,10 +644,10 @@
           {
             "src": "/img/ruf/extras/interior-06.jpg",
             "mini": "/img/ruf/extras/mini/interior-06.jpg",
-            "alt": "Rückenlehne · Geprägtes Porsche Wappen",
+            "alt": "Rückenlehne · Geprägtes Porsche-Wappen",
             "ancho": 933,
             "alto": 1400,
-            "caption": "Rückenlehne · Geprägtes Porsche Wappen"
+            "caption": "Rückenlehne · Geprägtes Porsche-Wappen"
           },
           {
             "src": "/img/ruf/extras/interior-07.jpg",
@@ -692,18 +692,18 @@
           {
             "src": "/img/ruf/extras/interior-12.jpg",
             "mini": "/img/ruf/extras/mini/interior-12.jpg",
-            "alt": "RUF Einstiegsleiste",
+            "alt": "RUF-Einstiegsleiste",
             "ancho": 933,
             "alto": 1400,
-            "caption": "RUF Einstiegsleiste"
+            "caption": "RUF-Einstiegsleiste"
           },
           {
             "src": "/img/ruf/extras/interior-13.jpg",
             "mini": "/img/ruf/extras/mini/interior-13.jpg",
-            "alt": "Porsche Fußmatte",
+            "alt": "Porsche-Fußmatte",
             "ancho": 933,
             "alto": 1400,
-            "caption": "Porsche Fußmatte"
+            "caption": "Porsche-Fußmatte"
           },
           {
             "src": "/img/ruf/extras/interior-14.jpg",
@@ -763,10 +763,10 @@
           {
             "src": "/img/ruf/extras/cabina-01.jpg",
             "mini": "/img/ruf/extras/mini/cabina-01.jpg",
-            "alt": "RUF Lenkrad",
+            "alt": "RUF-Lenkrad",
             "ancho": 933,
             "alto": 1400,
-            "caption": "RUF Lenkrad"
+            "caption": "RUF-Lenkrad"
           },
           {
             "src": "/img/ruf/extras/cabina-02.jpg",
@@ -795,10 +795,10 @@
           {
             "src": "/img/ruf/extras/cabina-05.jpg",
             "mini": "/img/ruf/extras/mini/cabina-05.jpg",
-            "alt": "RUF Drehzahlmesser",
+            "alt": "RUF-Drehzahlmesser",
             "ancho": 933,
             "alto": 1400,
-            "caption": "RUF Drehzahlmesser"
+            "caption": "RUF-Drehzahlmesser"
           },
           {
             "src": "/img/ruf/extras/cabina-06.jpg",
@@ -811,10 +811,10 @@
           {
             "src": "/img/ruf/extras/cabina-07.jpg",
             "mini": "/img/ruf/extras/mini/cabina-07.jpg",
-            "alt": "RUF Instrumente · Grünes Zifferblatt",
+            "alt": "RUF-Instrumente · Grünes Zifferblatt",
             "ancho": 933,
             "alto": 1400,
-            "caption": "RUF Instrumente · Grünes Zifferblatt"
+            "caption": "RUF-Instrumente · Grünes Zifferblatt"
           },
           {
             "src": "/img/ruf/extras/cabina-08.jpg",
@@ -843,10 +843,10 @@
           {
             "src": "/img/ruf/extras/cabina-11.jpg",
             "mini": "/img/ruf/extras/mini/cabina-11.jpg",
-            "alt": "Sport Chrono Stoppuhr",
+            "alt": "Sport-Chrono-Stoppuhr",
             "ancho": 933,
             "alto": 1400,
-            "caption": "Sport Chrono Stoppuhr"
+            "caption": "Sport-Chrono-Stoppuhr"
           },
           {
             "src": "/img/ruf/extras/cabina-12.jpg",
@@ -859,42 +859,42 @@
           {
             "src": "/img/ruf/extras/cabina-13.jpg",
             "mini": "/img/ruf/extras/mini/cabina-13.jpg",
-            "alt": "RUF Lenkrad · Gelochtes Leder",
+            "alt": "RUF-Lenkrad · Gelochtes Leder",
             "ancho": 933,
             "alto": 1400,
-            "caption": "RUF Lenkrad · Gelochtes Leder"
+            "caption": "RUF-Lenkrad · Gelochtes Leder"
           },
           {
             "src": "/img/ruf/extras/cabina-14.jpg",
             "mini": "/img/ruf/extras/mini/cabina-14.jpg",
-            "alt": "Speiche des RUF Lenkrads",
+            "alt": "Speiche des RUF-Lenkrads",
             "ancho": 1400,
             "alto": 788,
-            "caption": "Speiche des RUF Lenkrads"
+            "caption": "Speiche des RUF-Lenkrads"
           },
           {
             "src": "/img/ruf/extras/cabina-15.jpg",
             "mini": "/img/ruf/extras/mini/cabina-15.jpg",
-            "alt": "RUF Lenkrad und Kombiinstrument",
+            "alt": "RUF-Lenkrad und Kombiinstrument",
             "ancho": 1400,
             "alto": 788,
-            "caption": "RUF Lenkrad und Kombiinstrument"
+            "caption": "RUF-Lenkrad und Kombiinstrument"
           },
           {
             "src": "/img/ruf/extras/cabina-16.jpg",
             "mini": "/img/ruf/extras/mini/cabina-16.jpg",
-            "alt": "Aluminiumpedale und RUF Lenkrad",
+            "alt": "Aluminiumpedale und RUF-Lenkrad",
             "ancho": 1400,
             "alto": 788,
-            "caption": "Aluminiumpedale und RUF Lenkrad"
+            "caption": "Aluminiumpedale und RUF-Lenkrad"
           },
           {
             "src": "/img/ruf/extras/cabina-17.jpg",
             "mini": "/img/ruf/extras/mini/cabina-17.jpg",
-            "alt": "RUF Lenkrad und Fahrersitz",
+            "alt": "RUF-Lenkrad und Fahrersitz",
             "ancho": 933,
             "alto": 1400,
-            "caption": "RUF Lenkrad und Fahrersitz"
+            "caption": "RUF-Lenkrad und Fahrersitz"
           }
         ]
       }
@@ -902,44 +902,44 @@
   },
   "procedencia": {
     "etiqueta": "Dokumentation und Herkunft",
-    "titulo": "Verlauf<br/><strong>vollständig<br/>dokumentiert.</strong>",
+    "titulo": "Historie<br/><strong>lückenlos<br/>dokumentiert.</strong>",
     "hitos": [
       {
-        "anio": "2007 · Alemania",
+        "anio": "2007 · Deutschland",
         "titulo": "Originalauslieferung im Porsche Zentrum Essen",
-        "cuerpo": "Dieser 911 Carrera 4S, Generation 997, wird von <strong>Porsche Zentrum Essen</strong> in der Farbe <strong>Meteor Grey ausgeliefert Metallic (LM7W)</strong> auf <strong>klassischer dunkelbrauner Lederausstattung</strong>. Land der ersten Lieferung: Deutschland.",
-        "badge": "Originale Lieferdokumente"
+        "cuerpo": "Dieser 911 Carrera 4S der Generation 997 wurde über das <strong>Porsche Zentrum Essen</strong> in <strong>Meteor Grey Metallic (LM7W)</strong> mit Lederausstattung in <strong>Classic Dark Brown</strong> ausgeliefert. Erstauslieferungsland: Deutschland.",
+        "badge": "Originale Auslieferungsunterlagen"
       },
       {
-        "anio": "2011 · Pfaffenhausen, Alemania",
-        "titulo": "Konvertierung RUF Kompressor R",
-        "cuerpo": "Mit nur <strong>12.234 km</strong> wird das Fahrzeug für einen umfassenden Kompressor R-Umbau an <strong>RUF Automobile in Pfaffenhausen</strong> geschickt. Die Transformation umfasst Kompressor, Ladeluftkühler, Reifen, Bremsen, Fahrwerk, Auspuff und Karosserie RUF. Das Auto behält seine <strong>ursprüngliche Fahrgestellnummer Porsche</strong>.",
-        "badge": "Rechnung RUF · 55.113,42 €"
+        "anio": "2011 · Pfaffenhausen, Deutschland",
+        "titulo": "RUF-Umbau Kompressor R",
+        "cuerpo": "Mit erst <strong>12.234 km</strong> kam das Fahrzeug zu <strong>RUF Automobile nach Pfaffenhausen</strong>, für einen kompletten Kompressor-R-Umbau. Er umfasste Kompressor, Ladeluftkühler, Felgen, Bremsen, Fahrwerk, Auspuff und RUF-Karosseriekit. Das Auto trägt weiterhin seine <strong>originale Porsche-FIN</strong>.",
+        "badge": "RUF-Rechnung · 55.113,42 €"
       },
       {
-        "anio": "2024 · España",
-        "titulo": "Umfassende Renovierung bei Valentin Motors",
-        "cuerpo": "Valentin Motors führt eine ästhetische und mechanische Renovierung im Wert von mehr als <strong>30.000 €</strong> durch: vollständige Demontage, Neulackierung <strong>Glas-Out in Irish Green</strong>, tiefgreifende Renovierung des Innenraums, umfassende technische Inspektion und kompletter Service. Karosserie vollständig überprüft bei Valentin Motors.",
-        "badge": "Dokumentation Valentin Motors · 30.000 €"
+        "anio": "2024 · Spanien",
+        "titulo": "Komplette Erneuerung bei Valentin Motors",
+        "cuerpo": "Valentin Motors führte eine optische und technische Erneuerung für mehr als <strong>30.000 €</strong> durch: komplette Zerlegung, Neulackierung in <strong>Irish Green</strong> mit ausgebauten Scheiben, gründliche Aufbereitung des Innenraums, große technische Inspektion und kompletter Service. Karosserie vollständig von Valentin Motors geprüft.",
+        "badge": "Unterlagen Valentin Motors · 30.000 €"
       },
       {
-        "anio": "Hoy · Disponible",
+        "anio": "Heute · Verfügbar",
         "titulo": "Ein fahrbereites Sammlerstück",
-        "cuerpo": "<strong>52.492 km</strong> Gesamtsumme. TÜV gültig bis Januar 2027. Keine Unfälle. Passende Zahlen. Wartung komplett mit Stempeln von <strong>Porsche und RUF</strong> Spezialisten. 3 Besitzer. Standort: Spanien.",
+        "cuerpo": "<strong>52.492 km</strong> Gesamtlaufleistung. Spanische Hauptuntersuchung (ITV) gültig bis Januar 2027. Unfallfrei. Matching Numbers. Lückenloses Serviceheft mit Stempeln von <strong>Porsche- und RUF</strong>-Spezialisten. 3 Besitzer. Standort: Spanien.",
         "badge": "200.000 €"
       }
     ]
   },
   "specs": {
     "etiqueta": "Technisches Datenblatt",
-    "titulo": "Spezifikationen<br/><strong>vollständig.</strong>",
+    "titulo": "Vollständige<br/><strong>Daten.</strong>",
     "grupos": [
       {
         "titulo": "Motor",
         "filas": [
           {
             "clave": "Typ",
-            "valor": "Bóxer 6 cilindros"
+            "valor": "6-Zylinder-Boxer"
           },
           {
             "clave": "Hubraum",
@@ -951,19 +951,19 @@
           },
           {
             "clave": "Ladeluftkühler",
-            "valor": "Sí"
+            "valor": "Ja"
           },
           {
             "clave": "Leistung",
-            "valor": "435 CV / 320 kW"
+            "valor": "435 PS / 320 kW"
           },
           {
             "clave": "Drehmoment",
             "valor": "470 Nm"
           },
           {
-            "clave": "Treibstoff",
-            "valor": "Gasolina"
+            "clave": "Kraftstoff",
+            "valor": "Benzin"
           }
         ]
       },
@@ -972,43 +972,43 @@
         "filas": [
           {
             "clave": "Getriebe",
-            "valor": "Manual 6 vel."
+            "valor": "6-Gang-Schaltgetriebe"
           },
           {
-            "clave": "Traktion",
-            "valor": "AWD total"
+            "clave": "Antrieb",
+            "valor": "Allradantrieb"
           },
           {
-            "clave": "Adresse",
-            "valor": "Izquierda"
+            "clave": "Lenkung",
+            "valor": "Links"
           },
           {
             "clave": "Fahrwerk",
-            "valor": "Bilstein RUF"
+            "valor": "Bilstein-RUF"
           },
           {
             "clave": "Bremsen",
-            "valor": "Sistema RUF"
+            "valor": "RUF-Bremsanlage"
           },
           {
-            "clave": "Reifen",
+            "clave": "Felgen",
             "valor": "RUF 19\""
           },
           {
             "clave": "Servolenkung",
-            "valor": "Sí"
+            "valor": "Ja"
           }
         ]
       },
       {
-        "titulo": "Karosserie und Allgemein",
+        "titulo": "Karosserie und allgemeine Daten",
         "filas": [
           {
             "clave": "Karosserie",
             "valor": "Coupé"
           },
           {
-            "clave": "Jahr",
+            "clave": "Baujahr",
             "valor": "09 / 2007"
           },
           {
@@ -1021,15 +1021,15 @@
           },
           {
             "clave": "Innenraum",
-            "valor": "Cuero marrón"
+            "valor": "Leder, braun"
           },
           {
             "clave": "Sitze",
             "valor": "2+2"
           },
           {
-            "clave": "TÜV",
-            "valor": "Enero 2027"
+            "clave": "Hauptuntersuchung (ITV)",
+            "valor": "Januar 2027"
           }
         ]
       },
@@ -1037,57 +1037,57 @@
         "titulo": "Herkunft",
         "filas": [
           {
-            "clave": "Passende Zahlen",
-            "valor": "Sí"
+            "clave": "Matching Numbers",
+            "valor": "Ja"
           },
           {
-            "clave": "Originale Fahrgestellnummer",
+            "clave": "Original-FIN",
             "valor": "Porsche"
           },
           {
-            "clave": "Keine Unfälle",
-            "valor": "Sí"
+            "clave": "Unfallfrei",
+            "valor": "Ja"
           },
           {
-            "clave": "Lieferland",
-            "valor": "Alemania"
+            "clave": "Auslieferungsland",
+            "valor": "Deutschland"
           },
           {
-            "clave": "Eigentümer",
+            "clave": "Besitzer",
             "valor": "3"
           },
           {
             "clave": "Standort",
-            "valor": "España"
+            "valor": "Spanien"
           },
           {
             "clave": "Fahrbereit",
-            "valor": "Sí"
+            "valor": "Ja"
           }
         ]
       },
       {
-        "titulo": "Ausrüstung",
+        "titulo": "Ausstattung",
         "filas": [
           {
             "clave": "ABS",
-            "valor": "Sí"
+            "valor": "Ja"
           },
           {
             "clave": "Airbag",
-            "valor": "Sí"
+            "valor": "Ja"
           },
           {
             "clave": "Klimaanlage",
-            "valor": "Sí"
+            "valor": "Ja"
           },
           {
             "clave": "Navigation",
-            "valor": "Sí"
+            "valor": "Ja"
           },
           {
             "clave": "Schiebedach",
-            "valor": "Sí"
+            "valor": "Ja"
           }
         ]
       },
@@ -1095,7 +1095,7 @@
         "titulo": "Dokumentierte Investitionen",
         "filas": [
           {
-            "clave": "Konvertierung RUF 2011",
+            "clave": "RUF-Umbau 2011",
             "valor": "55.113,42 €"
           },
           {
@@ -1103,7 +1103,7 @@
             "valor": "> 30.000 €"
           },
           {
-            "clave": "Insgesamt investiert",
+            "clave": "Investitionen gesamt",
             "valor": "> 85.000 €"
           },
           {
@@ -1115,44 +1115,44 @@
     ]
   },
   "opinion": {
-    "etiqueta": "Jordis Meinung",
-    "titulo": "Die Vision<br/><strong>des Experten.</strong>",
+    "etiqueta": "Jordis Einschätzung",
+    "titulo": "Der Blick<br/><strong>des Experten.</strong>",
     "foto": "/img/ruf/jordi.jpg",
     "fotoAncho": 800,
     "fotoAlto": 999,
     "nombre": "Jordi Edo",
-    "rol": "Spezialist Porsche · Valentin Motors",
-    "bio": "Mehr als 25 Jahre Erfahrung mit Sammler-Porsche. Er hat Hunderte von Sonderfahrzeugkauf- und -verkaufsvorgängen überwacht, wobei sein besonderer Schwerpunkt auf der Vorbereitung lag.",
-    "intro": "„Wir waren viele Jahre auf der Suche nach einem RUF Kompressor R in einem ähnlichen Zustand wie dieser. Als wir ihn sahen, fiel die Entscheidung sofort.“",
+    "rol": "Porsche-Spezialist · Valentin Motors",
+    "bio": "Mehr als 25 Jahre Erfahrung mit Sammler-Porsche. Er hat Hunderte von Käufen und Verkäufen besonderer Fahrzeuge begleitet, mit Schwerpunkt auf umgebauten Autos.",
+    "intro": "„Wir haben viele Jahre nach einem RUF Kompressor R in einem vergleichbaren Zustand gesucht. Als wir diesen sahen, war die Entscheidung sofort klar.“",
     "parrafos": [
-      "Das erste, was an diesem Auto auffällt, ist nicht der Lack, obwohl das <strong>Irish Green</strong> auf einem polierten Betonboden fast unfair schön ist. Was fesselnd ist, ist die Kohärenz des Ganzen. Jedes Element spricht die gleiche Sprache: der Umbau RUF, die Erneuerung von 2024 bei Valentin Motors, der kurze Hebel, das grüne Kästchen mit den roten Nadeln. Nichts ist fehl am Platz.",
-      "Das <strong>RUF Kompressor</strong>-System verändert den Charakter des 997 grundlegend, ohne ihn zu verfälschen. Es gibt keine Verzögerung des Turbo. Der Ladedruck baut sich sauber und gleichmäßig auf, und der 3,8-Liter-Boxer bietet eine Linearität, die nur wenige Fahrzeuge dieser Leistung erreichen. Mit <strong>6-Gang-Schaltgetriebe</strong> und <strong>Allradantrieb</strong> entsteht ein Gran Turismo, der sich unter allen Bedingungen uneingeschränkt fahren lässt.",
-      "Die Aufzeichnung ist einwandfrei. Drei Besitzer, originale VIN Porsche, Rechnung RUF von 2011, vollständige Dokumentation der Restaurierung von 2024. Für einen ernsthaften Sammler ist das genauso wichtig wie das Auto selbst."
+      "Das Erste, was an diesem Auto auffällt, ist nicht der Lack, auch wenn das <strong>Irish Green</strong> auf dem polierten Betonboden besonders schön wirkt. Entscheidend ist die Stimmigkeit des Ganzen. Jedes Element spricht dieselbe Sprache: der RUF-Umbau, die Erneuerung 2024 bei Valentin Motors, der kurze Schalthebel und die grünen Instrumente mit den roten Zeigern. Nichts ist fehl am Platz.",
+      "Das <strong>RUF-Kompressor</strong>-System verändert die Persönlichkeit des 997 deutlich, ohne seinen Charakter zu verraten. Ein Turboloch gibt es nicht. Der Ladedruck kommt sauber und ohne Ruck, und der 3,8-Liter-Boxer antwortet mit linearer Kraftentfaltung. Mit <strong>6-Gang-Schaltgetriebe</strong> und <strong>Allradantrieb</strong> entsteht ein Gran Turismo, der sich unter ganz unterschiedlichen Bedingungen fahren lässt.",
+      "Die Historie ist umfassend dokumentiert: drei Besitzer, originale Porsche-FIN, RUF-Rechnung von 2011 und vollständige Unterlagen der Restaurierung von 2024. Für einen Sammler sind diese Informationen so wichtig wie das Auto selbst."
     ],
     "prosTitulo": "Das Beste",
     "pros": [
-      "Echte, dokumentierte und zertifizierte RUF-Konvertierung",
-      "Lineare Leistung, ohne turbo",
-      "Manuelles Getriebe in einem Allradantrieb RUF: außergewöhnliche Kombination",
-      "Irish Green ist heute praktisch einzigartig auf dem Markt",
-      "Drei dokumentierte Investitionen, die den Preis rechtfertigen",
-      "Originale Fahrgestellnummer Porsche erhalten"
+      "Echter RUF-Umbau, dokumentiert und belegt",
+      "Lineare Leistungsentfaltung ohne Turboloch",
+      "Schaltgetriebe in einem RUF mit Allradantrieb: eine seltene Kombination",
+      "Irish Green ist auf dem heutigen Markt selten",
+      "Drei dokumentierte Investitionen",
+      "Originale Porsche-FIN erhalten"
     ],
     "contrasTitulo": "Zu bedenken",
     "contras": [
-      "Der Preis ordnet diesen RUF dem Bereich eines Sammlers und nicht eines alltäglichen Benutzers zu",
-      "Ein extremeres Profil bevorzugt möglicherweise die CTR oder RGT derselben Ära"
+      "Der Preis macht diesen RUF zu einem Sammlerauto, nicht zu einem Alltagsauto",
+      "Wer es extremer mag, greift vielleicht zum CTR oder RGT derselben Zeit"
     ]
   },
   "cierre": {
     "imagen": "/img/ruf/exterior3.jpg",
-    "cita": "Es ist nicht nur ein vorbereiteter Porsche.<br/> Es ist <em>ein dokumentiertes Kapitel des RUF</em>-Erbes, präsentiert in einer zeitlosen Farbkombination und bereit für die anspruchsvollste Sammlung.",
+    "cita": "Nicht einfach ein getunter Porsche.<br/>Sondern <em>ein dokumentiertes Kapitel des RUF-Erbes</em>, in einer zeitlosen Farbkombination, für eine Sammlung, die auf dokumentierte Fahrzeuge setzt.",
     "precio": "200.000 €",
     "precioTachado": false,
     "precioLabel": "Porsche 997 RUF Kompressor R · Irish Green",
     "aviso": "",
     "nota": "",
-    "ctaTexto": "Weitere Informationen",
+    "ctaTexto": "Mehr erfahren",
     "ctaHref": "https://www.valentinmotors.es/contacto"
   },
   "catalogo": {
@@ -1161,7 +1161,7 @@
     "marca": "Porsche · RUF",
     "nombre": "997 RUF Kompressor R",
     "detalle": "2007 · 52.492 km · Irish Green",
-    "descripcion": "Dokumentierte integrale RUF-Konvertierung. Originalrechnung Pfaffenhausen 2011. Neu lackiertes Glas in Irish Green 2024. Fahrgestellnummer Porsche erhalten.",
+    "descripcion": "Dokumentierter kompletter RUF-Umbau. Originalrechnung aus Pfaffenhausen von 2011. 2024 komplett in Irish Green neu lackiert. Porsche-FIN erhalten.",
     "precio": "200.000 €",
     "precioPorConsultar": false,
     "imagen": "/img/ruf/exterior1.jpg",

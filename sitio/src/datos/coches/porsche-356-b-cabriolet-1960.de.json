@@ -4,7 +4,7 @@
   "realce": "realce--356",
   "meta": {
     "titulo": "Porsche 356 B Cabriolet 1960 · Valentín Motors",
-    "descripcion": "Porsche 356 B 1600 S Cabriolet 1960. Restaurierung mit KAAN-Karosserie (Österreich). Silber, innen schwarz, 4-Zylinder-Boxer, 1.582 cm³, 75 hp. Valentín Motors.",
+    "descripcion": "Porsche 356 B 1600 S Cabriolet von 1960, komplett restauriert, Karosserie von KAAN (Österreich). Silber, Innenraum schwarz, 4-Zylinder-Boxer, 1.582 cm³ und 75 hp.",
     "ogImagen": "/img/356/exterior1.jpg"
   },
   "hero": {
@@ -19,12 +19,12 @@
   },
   "intro": {
     "etiqueta": "Fahrzeughistorie",
-    "titulo": "Ein <br/><strong>grundlegender Porsche,<br/>vollständig restauriert.</strong>",
+    "titulo": "Ein Porsche<br/><strong>der ersten Stunde,<br/>komplett restauriert.</strong>",
     "parrafos": [
-      "Der <strong>Porsche 356 B</strong> war die Weiterentwicklung der A-Serie mit mehreren Änderungen, die der Markt mit großem Erfolg aufnahm. Dieses Gerät entspricht dem <strong>Chassis 153.320</strong>, hergestellt im <strong>1960</strong> und für den deutschen Markt bestimmt. Es ist mit einem <strong>Boxer mit 4 Zylindern und 1.582 cm³</strong> ausgestattet, der <strong>75 hp</strong> leistet.",
-      "Die Karosserie wurde von den Österreichern aus <strong>KAAN</strong> gefertigt, einer Referenz in der Restaurierung des klassischen Porsche, mit voller Treue zum Originalcharakter des Modells. Der Innenraum in <strong>Schwarz</strong> wurde komplett restauriert."
+      "Der <strong>Porsche 356 B</strong> war die Weiterentwicklung der A-Serie, mit mehreren Änderungen, die der Markt mit großem Erfolg aufnahm. Dieses Exemplar trägt die <strong>Fahrgestellnummer 153.320</strong>, wurde <strong>1960</strong> gebaut und war für den deutschen Markt bestimmt. Es hat einen <strong>4-Zylinder-Boxer mit 1.582 cm³</strong> und <strong>75 hp</strong>.",
+      "Die Karosseriearbeiten stammen von <strong>KAAN</strong> aus Österreich, einer Referenz in der Restaurierung klassischer Porsche, ganz im Sinne des Originals. Der Innenraum in <strong>Schwarz</strong> wurde komplett restauriert."
     ],
-    "cita": "Es ist nicht nur ein restaurierter Klassiker. Es ist eine originalgetreue Interpretation des 356 B Cabriolet, mit der von KAAN handgefertigten Karosserie und dem technischen Geist der Gründungsphase von Porsche.",
+    "cita": "Nicht einfach ein restaurierter Klassiker. Eine originalgetreue Interpretation des 356 B Cabriolet, mit der handwerklichen Karosserie von KAAN und dem technischen Geist der Anfangsjahre von Porsche.",
     "datos": [
       {
         "clave": "Modell",
@@ -37,28 +37,28 @@
         "acento": false
       },
       {
-        "clave": "Fahrgestell",
+        "clave": "Fahrgestellnummer",
         "valor": "153.320",
         "acento": false
       },
       {
         "clave": "Motor",
-        "valor": "Bóxer 4 cil. · 1.582 cm³",
+        "valor": "4-Zyl.-Boxer · 1.582 cm³",
         "acento": false
       },
       {
         "clave": "Leistung",
-        "valor": "75 hp · 5.000 rpm",
+        "valor": "75 hp · 5.000/min",
         "acento": false
       },
       {
-        "clave": "Übertragung",
-        "valor": "Manual 4 velocidades",
+        "clave": "Getriebe",
+        "valor": "4-Gang-Schaltgetriebe",
         "acento": false
       },
       {
         "clave": "Farbe",
-        "valor": "Plata · Interior negro",
+        "valor": "Silber · Innenraum schwarz",
         "acento": false
       },
       {
@@ -70,48 +70,48 @@
   },
   "galeria": {
     "etiqueta": "Galerie",
-    "titulo": "Silber.<br/><strong>Karosserie KAAN<br/>auf Chassis 153.320.</strong>",
+    "titulo": "Silber.<br/><strong>Karosserie von KAAN,<br/>Fahrgestell 153.320.</strong>",
     "fotos": [
       {
         "src": "/img/356/exterior1.jpg",
-        "alt": "Vorne außen",
+        "alt": "Front",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Vorderansicht · Silber · Karosserie KAAN"
+        "caption": "Frontansicht · Silber · Karosserie von KAAN"
       },
       {
         "src": "/img/356/exterior2.jpg",
-        "alt": "Profil cabriolet",
+        "alt": "Profil des Cabriolets",
         "ancho": 1120,
         "alto": 1400,
-        "caption": "Profil cabriolet · Klassische Linien des 356"
+        "caption": "Profil des Cabriolets · Die klassischen Linien des 356"
       },
       {
         "src": "/img/356/exterior3.jpg",
-        "alt": "Direkte Frontansicht",
+        "alt": "Front von vorn",
         "ancho": 1400,
         "alto": 788,
-        "caption": "Vorne · Restauriertes Chrom"
+        "caption": "Front · Restaurierte Chromteile"
       },
       {
         "src": "/img/356/interior1.jpg",
-        "alt": "Restaurierte Hütte",
+        "alt": "Restaurierter Innenraum",
         "ancho": 1120,
         "alto": 1400,
-        "caption": "Schwarze Kabine · Restaurierung"
+        "caption": "Schwarzer Innenraum · Komplett restauriert"
       },
       {
         "src": "/img/356/exterior4.jpg",
         "alt": "Seitenansicht",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Seitenansicht · Originale cabriolet-Proportionen"
+        "caption": "Seitenansicht · Originale Proportionen des Cabriolets"
       }
     ]
   },
   "ingenieria": {
     "etiqueta": "Motor und Mechanik",
-    "titulo": "Zeitraum <br/><strong>Boxer Mechanik.</strong><br/>Die Essenz.",
+    "titulo": "Boxer-Technik<br/><strong>ihrer Zeit.</strong><br/>Das Wesentliche.",
     "stats": [
       {
         "valor": 75,
@@ -137,93 +137,93 @@
       {
         "valor": "4",
         "animado": false,
-        "unidad": "vel",
+        "unidad": "Gänge",
         "etiqueta": "Schaltgetriebe",
         "destacada": false
       }
     ],
     "parrafos": [
-      "Der <strong>Boxer mit 4 Zylindern</strong> mit 1.582 cm³ und Vergaser repräsentiert die ursprüngliche Mechanik von Porsche: effizient, direkt und ohne Filter. Bei 5.000 rpm leistet er seine <strong>75 hp</strong> mit einem natürlichen Ansprechverhalten, das den Charakter der ersten Sportwagen der Marke prägt.",
-      "Der Motor wird mit der Nummer identifiziert <strong>800.350</strong> Es entspricht dem Zeitraum des Fahrzeugs, obwohl es sich nicht um das Werksoriginal handelt. Die <strong>4-Gang-Schaltgetriebe</strong> Es verbindet den Fahrer sofort und ohne Zwischenhändler mit den Mechanikern.",
-      "Fütterung: <strong>Vergasung</strong>. Herkunftsmarkt: <strong>Deutschland</strong>."
+      "Der <strong>4-Zylinder-Boxer</strong> mit 1.582 cm³ und Vergasern steht für die Technik der Anfänge von Porsche: effizient, direkt und ungefiltert. Bei 5.000/min leistet er seine <strong>75 hp</strong>, mit einem natürlichen Ansprechverhalten, das den Charakter der ersten Sportwagen der Marke prägt.",
+      "Der Motor mit der Nummer <strong>800.350</strong> stammt aus der Zeit des Fahrzeugs, ist aber nicht der Originalmotor ab Werk. Das <strong>4-Gang-Schaltgetriebe</strong> verbindet den Fahrer unmittelbar mit der Mechanik.",
+      "Gemischaufbereitung: <strong>Vergaser</strong>. Ursprungsmarkt: <strong>Deutschland</strong>."
     ],
     "tags": [
-      "Boxer 4 Zyl.",
+      "4-Zyl.-Boxer",
       "Vergaser",
       "Schaltgetriebe",
-      "Oldtimer-Motor",
-      "Klassisch"
+      "Motor der Epoche",
+      "Klassiker"
     ]
   },
   "kit": {
-    "etiqueta": "Restaurierung abgeschlossen · Karosserie KAAN",
-    "titulo": "Restaurierung<br/><strong>durchgeführt in Österreich.</strong>",
+    "etiqueta": "Komplettrestaurierung · Karosserie von KAAN",
+    "titulo": "Komplettrestaurierung<br/><strong>in Österreich.</strong>",
     "ancla": "restauracion",
-    "precio": "190.000 € · Garantía 12 meses",
+    "precio": "190.000 € · 12 Monate Garantie",
     "categorias": [
       {
         "titulo": "Karosserie",
         "items": [
-          "Hergestellt von KAAN (Österreich)",
-          "Karosserie cabriolet",
-          "Treue zum Original 356 B"
+          "Ausgeführt von KAAN (Österreich)",
+          "Cabriolet-Karosserie",
+          "Originalgetreu zum 356 B"
         ]
       },
       {
-        "titulo": "Außen",
+        "titulo": "Exterieur",
         "items": [
-          "Silberne Farbe",
-          "Restauriertes klassisches Chrom",
-          "Originalproportionen erhalten"
+          "Farbe Silber",
+          "Restaurierte klassische Chromteile",
+          "Originale Proportionen erhalten"
         ]
       },
       {
         "titulo": "Innenraum",
         "items": [
-          "Komplett restaurierte schwarze Innenausstattung",
-          "Haubenabdeckung",
-          "Persenning"
+          "Schwarzer Innenraum, komplett restauriert",
+          "Verdeckabdeckung",
+          "Tonneau Cover"
         ]
       },
       {
         "titulo": "Mechanik",
         "items": [
-          "Motor Boxer 1.582 cm³ · Nummer 800.350",
-          "Dokumentierter Vintage-Motor",
-          "Schaltgetriebe 4 Gänge"
+          "Boxermotor 1.582 cm³ · Nr. 800.350",
+          "Dokumentierter Motor der Epoche",
+          "4-Gang-Schaltgetriebe"
         ]
       }
     ]
   },
   "exterior": {
-    "etiqueta": "Außen",
+    "etiqueta": "Exterieur",
     "titulo": "Silber.<br/><strong>Cabriolet-Klassiker<br/>komplett restauriert.</strong>",
-    "texto": "Die Karosserie in <strong>Silber</strong> stellt dieses Gerät in eine nüchterne und zeitlose Interpretation des 356. Die klaren Formen, das <strong>klassische Chrom</strong> und die leichten Proportionen des cabriolet machen es leicht zu verstehen, warum das Modell schnell zu einer der bekanntesten Silhouetten in der Geschichte von Porsche wurde. Die von <strong>KAAN</strong> gefertigte Karosserie unterstreicht den handwerklichen Wert des Ganzen.",
+    "texto": "Die Karosserie in <strong>Silber</strong> zeigt den 356 von seiner schlichten, zeitlosen Seite. Die klaren Formen, die <strong>klassischen Chromteile</strong> und die leichten Proportionen des Cabriolets erklären, warum das Modell schnell zu einer der bekanntesten Silhouetten in der Geschichte von Porsche wurde. Die Karosseriearbeiten von <strong>KAAN</strong> unterstreichen den handwerklichen Wert des Ganzen.",
     "fotos": [
       {
         "src": "/img/356/close-up1.jpg",
         "alt": "Detail vorne",
         "ancho": 1120,
         "alto": 1400,
-        "caption": "Frontdetails · Chrom- und Motorhaubenlinie"
+        "caption": "Detail vorn · Chrom und Linie der Fronthaube"
       },
       {
         "src": "/img/356/close-up2.jpg",
-        "alt": "Seitendetail",
+        "alt": "Detail seitlich",
         "ancho": 1120,
         "alto": 1400,
-        "caption": "Seitendetail · Karosserie in Silber"
+        "caption": "Detail seitlich · Karosserie in Silber"
       },
       {
         "src": "/img/356/close-up3.jpg",
-        "alt": "cabriolet ansehen",
+        "alt": "Ansicht des Cabriolets",
         "ancho": 1400,
         "alto": 788,
-        "caption": "cabriolet ansehen · Originalproportionen"
+        "caption": "Ansicht des Cabriolets · Originale Proportionen"
       },
       {
         "src": "/img/356/close-up4.jpg",
-        "alt": "Hinteres Profil",
+        "alt": "Heckprofil",
         "ancho": 1400,
         "alto": 788,
         "caption": "Heckprofil · Unverwechselbare Silhouette"
@@ -232,82 +232,82 @@
   },
   "interior": {
     "etiqueta": "Innenraum",
-    "titulo": "Schwarze Innenausstattung.<br/><strong>Komplett restauriert<br/>.</strong>",
+    "titulo": "Schwarzer Innenraum.<br/><strong>Komplett<br/>restauriert.</strong>",
     "fotos": [
       {
         "src": "/img/356/interior1.jpg",
-        "alt": "Komplette Kabine",
+        "alt": "Kompletter Innenraum",
         "ancho": 1120,
         "alto": 1400,
-        "caption": "Kabine · Restaurierte schwarze Innenausstattung"
+        "caption": "Innenraum · Restauriert in Schwarz"
       },
       {
         "src": "/img/356/interior2.jpg",
         "alt": "Sitze und Polsterung",
         "ancho": 1120,
         "alto": 1400,
-        "caption": "Sitze · Polsterung klassisches Schwarz"
+        "caption": "Sitze · Klassische schwarze Polsterung"
       },
       {
         "src": "/img/356/interior3.jpg",
-        "alt": "Dashboard und Instrumentierung",
+        "alt": "Armaturenbrett und Instrumente",
         "ancho": 1120,
         "alto": 1400,
-        "caption": "Dashboard · Periodeninstrumentierung"
+        "caption": "Armaturenbrett · Instrumente der Epoche"
       }
     ],
-    "editorial": "Der schwarze Innenraum behält die klassische und funktionale Optik des 356 bei. Die vollständige Restaurierung gibt der Kabine ihren ursprünglichen Charakter zurück: einfach, direkt und zutiefst mechanisch. Mit der im Lieferumfang enthaltenen Motorhaube und Laderaumabdeckung ist das Gerät unter allen Bedingungen fahrbereit."
+    "editorial": "Der schwarze Innenraum bewahrt die klassische, funktionale Linie des 356. Die Komplettrestaurierung gibt dem Innenraum seinen ursprünglichen Charakter zurück: einfach, direkt und durch und durch mechanisch. Mit Verdeckabdeckung und Tonneau Cover ist das Auto bereit für jedes Wetter."
   },
   "procedencia": {
     "etiqueta": "Dokumentation und Herkunft",
     "titulo": "Herkunft<br/><strong>dokumentiert.<br/>Deutschland, 1960.</strong>",
     "hitos": [
       {
-        "anio": "1960 · Alemania",
-        "titulo": "Herstellung und erste Erstzulassung",
-        "cuerpo": "Gerät hergestellt im Jahr <strong>1960</strong> entsprechend Fahrgestell <strong>153.320</strong>. Für den deutschen Markt vorgesehen und im selben Jahr erstmals in Deutschland zugelassen.",
+        "anio": "1960 · Deutschland",
+        "titulo": "Bau und Erstzulassung",
+        "cuerpo": "Gebaut <strong>1960</strong>, Fahrgestellnummer <strong>153.320</strong>. Für den deutschen Markt bestimmt und im selben Jahr in Deutschland erstmals zugelassen.",
         "badge": "Fahrgestell 153.320 · Deutscher Markt"
       },
       {
-        "anio": "Restauración · Austria",
-        "titulo": "Restaurierung komplett mit Karosserie KAAN",
-        "cuerpo": "Restaurierung des Fahrzeugs. Die Karosserie wurde von den Österreichern aus <strong>KAAN</strong> gefertigt, einer Referenz in der Restaurierung des klassischen Porsche. Der schwarze Innenraum wurde komplett restauriert. Motornummer <strong>800.350</strong>, entsprechend der Zeit, jedoch nicht dem Werksoriginal.",
-        "badge": "KAAN-Karosserie · komplette Restaurierung"
+        "anio": "Restaurierung · Österreich",
+        "titulo": "Komplettrestaurierung mit Karosserie von KAAN",
+        "cuerpo": "Komplette Restaurierung des Fahrzeugs. Die Karosseriearbeiten stammen von <strong>KAAN</strong> aus Österreich, einer Referenz in der Restaurierung klassischer Porsche. Der schwarze Innenraum wurde komplett restauriert. Motornummer <strong>800.350</strong>, aus der Zeit, aber nicht der Originalmotor ab Werk.",
+        "badge": "Karosserie von KAAN · Komplettrestaurierung"
       },
       {
-        "anio": "Hoy · Madrid",
+        "anio": "Heute · Madrid",
         "titulo": "Erhältlich bei Valentin Motors",
-        "cuerpo": "<strong>100 km</strong> seit der Restaurierung. Standort: Madrid. Garantie auf Mechanik von <strong>Motor und Getriebe, 12 Monate</strong>. Bewertet und präsentiert von Valentin Motors.",
+        "cuerpo": "<strong>100 km</strong> seit der Restaurierung. Standort: Madrid. Garantie von <strong>12 Monaten auf Motor und Getriebe</strong>. Geprüft und angeboten von Valentin Motors.",
         "badge": "190.000 €"
       }
     ]
   },
   "specs": {
     "etiqueta": "Technisches Datenblatt",
-    "titulo": "Spezifikationen<br/><strong>vollständig.</strong>",
+    "titulo": "Vollständige<br/><strong>Daten.</strong>",
     "grupos": [
       {
         "titulo": "Motor",
         "filas": [
           {
             "clave": "Typ",
-            "valor": "Bóxer 4 cilindros"
+            "valor": "4-Zylinder-Boxer"
           },
           {
             "clave": "Hubraum",
             "valor": "1.582 cm³"
           },
           {
-            "clave": "Essen",
-            "valor": "Carburación"
+            "clave": "Gemischaufbereitung",
+            "valor": "Vergaser"
           },
           {
             "clave": "Leistung",
-            "valor": "75 hp · 5.000 rpm"
+            "valor": "75 hp · 5.000/min"
           },
           {
             "clave": "Drehmoment",
-            "valor": "117 Nm · 3.700 rpm"
+            "valor": "117 Nm · 3.700/min"
           },
           {
             "clave": "Motornr.",
@@ -320,44 +320,44 @@
         "filas": [
           {
             "clave": "Getriebe",
-            "valor": "Manual 4 velocidades"
+            "valor": "4-Gang-Schaltgetriebe"
           },
           {
-            "clave": "Traktion",
-            "valor": "Trasera"
+            "clave": "Antrieb",
+            "valor": "Heckantrieb"
           },
           {
             "clave": "Fahrgestell",
             "valor": "153.320"
           },
           {
-            "clave": "Geben Sie Karosserie ein",
+            "clave": "Karosserieform",
             "valor": "Cabriolet"
           }
         ]
       },
       {
-        "titulo": "Karosserie und Allgemein",
+        "titulo": "Karosserie und allgemeine Daten",
         "filas": [
           {
-            "clave": "Jahr",
+            "clave": "Baujahr",
             "valor": "1960"
           },
           {
             "clave": "Kilometer",
-            "valor": "100 km desde restauración"
+            "valor": "100 km seit der Restaurierung"
           },
           {
             "clave": "Außenfarbe",
-            "valor": "Plata"
+            "valor": "Silber"
           },
           {
             "clave": "Innenraum",
-            "valor": "Negro restaurado"
+            "valor": "Schwarz, restauriert"
           },
           {
             "clave": "Karosserie von",
-            "valor": "KAAN (Austria)"
+            "valor": "KAAN (Österreich)"
           }
         ]
       },
@@ -366,23 +366,23 @@
         "filas": [
           {
             "clave": "Restaurierung",
-            "valor": "Completa"
+            "valor": "Komplett"
           },
           {
-            "clave": "Karosserie KAAN",
+            "clave": "Karosserie von KAAN",
             "valor": "Sí"
           },
           {
-            "clave": "Haubenabdeckung",
-            "valor": "Incluido"
+            "clave": "Verdeckabdeckung",
+            "valor": "Inklusive"
           },
           {
-            "clave": "Persenning",
-            "valor": "Incluido"
+            "clave": "Tonneau Cover",
+            "valor": "Inklusive"
           },
           {
             "clave": "Innenraum",
-            "valor": "Restaurado completamente"
+            "valor": "Komplett restauriert"
           }
         ]
       },
@@ -390,16 +390,16 @@
         "titulo": "Herkunft",
         "filas": [
           {
-            "clave": "Erstes Abitur",
-            "valor": "Alemania, 1960"
+            "clave": "Erstzulassung",
+            "valor": "Deutschland, 1960"
           },
           {
             "clave": "Markt",
-            "valor": "Alemán"
+            "valor": "Deutsch"
           },
           {
             "clave": "Servicebuch",
-            "valor": "No dispone"
+            "valor": "Nicht vorhanden"
           },
           {
             "clave": "Standort",
@@ -416,11 +416,11 @@
           },
           {
             "clave": "Garantie",
-            "valor": "12 meses"
+            "valor": "12 Monate"
           },
           {
-            "clave": "Garantie deckt ab",
-            "valor": "Motor y caja de cambios"
+            "clave": "Garantie umfasst",
+            "valor": "Motor und Getriebe"
           },
           {
             "clave": "Fahrbereit",
@@ -431,43 +431,43 @@
     ]
   },
   "opinion": {
-    "etiqueta": "Jordis Meinung",
-    "titulo": "Die Vision<br/><strong>des Experten.</strong>",
+    "etiqueta": "Jordis Einschätzung",
+    "titulo": "Der Blick<br/><strong>des Experten.</strong>",
     "foto": "/img/ruf/jordi.jpg",
     "fotoAncho": 800,
     "fotoAlto": 999,
     "nombre": "Jordi Edo",
-    "rol": "Spezialist Porsche · Valentin Motors",
-    "bio": "Mehr als 25 Jahre Erfahrung mit Sammler-Porsche. Er hat Hunderte von Sonderfahrzeugkäufen und -verkäufen betreut, mit besonderem Schwerpunkt auf den Gründungsklassikern der Marke.",
-    "intro": "„Der Porsche 356 sollte in keiner Sammlung eines Fans der Marke fehlen. Punkt.“",
+    "rol": "Porsche-Spezialist · Valentin Motors",
+    "bio": "Mehr als 25 Jahre Erfahrung mit Sammler-Porsche. Er hat Hunderte von Käufen und Verkäufen besonderer Fahrzeuge begleitet, mit Schwerpunkt auf den Klassikern aus den Anfangsjahren der Marke.",
+    "intro": "„Der Porsche 356 gehört in jede Sammlung eines Porsche-Liebhabers. Punkt.“",
     "parrafos": [
-      "Der <strong>356</strong> repräsentiert den Ursprung von allem. Das erste Mal, dass Porsche ein eigenes Serienauto mit eigener Identität herstellte und es aus Gründen, die eng mit der Technik seiner Zeit verbunden waren, in ein Hochpreissegment einordnete. Sein Erfolg war unmittelbar und weltweit, und sein Einfluss auf die Sportwagenkultur ist noch immer spürbar.",
-      "Der große kommerzielle Erfolg des Modells, insbesondere in den USA durch seinen Importeur <strong>Max Hoffmann</strong>, veranlasste Porsche, eine besser zugängliche Version für den amerikanischen Markt zu entwickeln. So entstand der <strong>356 Speedster</strong>, der später dank der Geschichte des legendären Schauspielers <strong>James Dean</strong> auch zur Ikone der Marke wurde.",
-      "In Europa stellte die Handelsabteilung der Marke fest, dass die cabriolet-Versionen meist mit geöffnetem Verdeck im Umlauf waren. Diese Informationen führten dazu, dass sie die <strong>Hardtop-Version</strong> herstellten, die vom berühmten Karosseriebauer <strong>Karmann</strong> entworfen wurde. Ein cabriolet mit der Ästhetik eines Hardtops: reine Porsche-Logik.",
-      "Dieses Gerät mit vollständiger Karosserie <strong>KAAN</strong> und Restaurierung bietet den 356 in seiner ehrlichsten Form: bereit zum Genießen, mit der Garantie, dass jedes Element sorgfältig überprüft und restauriert wurde."
+      "Der <strong>356</strong> ist der Ursprung von allem: Zum ersten Mal baute Porsche ein Serienauto mit eigener Identität und positionierte es aus Gründen, die eng mit der Technik seiner Zeit verbunden waren, im oberen Preissegment. Sein Erfolg war unmittelbar und weltweit, und sein Einfluss auf die Sportwagenkultur ist noch heute spürbar.",
+      "Der große kommerzielle Erfolg des Modells, vor allem in den USA über den Importeur <strong>Max Hoffmann</strong>, brachte Porsche dazu, eine günstigere Version für den amerikanischen Markt zu entwickeln. So entstand der <strong>356 Speedster</strong>, der später durch seine Verbindung zum Schauspieler <strong>James Dean</strong> ebenfalls zur Ikone der Marke wurde.",
+      "In Europa stellte der Vertrieb der Marke fest, dass die Cabriolets meist mit geschlossenem Verdeck gefahren wurden. Daraus entstand die <strong>Hardtop</strong>-Version, entworfen vom Karosseriebauer <strong>Karmann</strong>: ein Cabriolet mit der Optik eines Hardtops.",
+      "Dieses Exemplar, mit Karosseriearbeiten von <strong>KAAN</strong> und kompletter Restaurierung, zeigt den 356 in seiner ehrlichsten Form: bereit zum Fahren, mit der Gewissheit, dass jedes Teil mit Sachverstand geprüft und instand gesetzt wurde."
     ],
     "prosTitulo": "Das Beste",
     "pros": [
-      "Restaurierung komplett mit Karosserie KAAN aus Österreich",
-      "Reines Cabriolet: die begehrteste Variante des 356",
-      "Europäische Konfiguration, ursprünglicher deutscher Markt",
-      "Zeitgenössische Boxer-Mechanik, Vergaser und Schaltgetriebe",
-      "Garantie von 12 Monaten inklusive"
+      "Komplettrestaurierung mit Karosserie von KAAN aus Österreich",
+      "Cabriolet-Karosserie: eine wichtige Variante des 356",
+      "Europäische Ausführung, ursprünglich für den deutschen Markt",
+      "Boxer-Technik der Epoche, Vergaser und Schaltgetriebe",
+      "12 Monate Garantie auf die Mechanik inklusive"
     ],
     "contrasTitulo": "Zu bedenken",
     "contras": [
-      "Motornummer 800.350: Oldtimer, aber nicht das Werksoriginal, genau dokumentiert"
+      "Motornummer 800.350: aus der Zeit, aber nicht der Originalmotor ab Werk; genau dokumentiert."
     ]
   },
   "cierre": {
     "imagen": "/img/356/exterior5.jpg",
-    "cita": "Ein Porsche 356 B Cabriolet komplett restauriert, mit <em>Karosserie KAAN</em>, europäische Konfiguration und ein klassisches Erscheinungsbild, das ihn zu einem unverzichtbaren Bestandteil jeder Porsche-Sammlung macht.",
+    "cita": "Ein komplett restaurierter Porsche 356 B Cabriolet, mit <em>Karosserie von KAAN</em>, europäischer Ausführung und einer klassischen Präsenz, die ihn zu einem Kernstück jeder Porsche-Sammlung macht.",
     "precio": "190.000 €",
     "precioTachado": false,
     "precioLabel": "Porsche 356 B Cabriolet · Silber · 1960",
     "aviso": "",
     "nota": "",
-    "ctaTexto": "Weitere Informationen",
+    "ctaTexto": "Mehr erfahren",
     "ctaHref": "https://www.valentinmotors.es/contacto"
   },
   "catalogo": {
@@ -476,7 +476,7 @@
     "marca": "Porsche · KAAN",
     "nombre": "356 B Cabriolet",
     "detalle": "1960 · 100 km · Silber",
-    "descripcion": "Restaurierung durch KAAN (Österreich). Boxer 4 Zyl. 1.582 cm³, 75 hp. Fahrgestell 153.320. Restauriertes schwarzes Interieur. Garantie 12 Monate.",
+    "descripcion": "Komplettrestaurierung durch KAAN (Österreich). 4-Zyl.-Boxer 1.582 cm³, 75 hp. Fahrgestell 153.320. Schwarzer Innenraum restauriert. 12 Monate Garantie.",
     "precio": "190.000 €",
     "precioPorConsultar": false,
     "imagen": "/img/356/exterior1.jpg",

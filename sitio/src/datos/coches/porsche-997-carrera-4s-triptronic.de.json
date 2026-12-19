@@ -3,15 +3,15 @@
   "archivoOriginal": "997tiptronic.html",
   "realce": "realce--997tiptronic",
   "meta": {
-    "titulo": "Porsche 997.1 Carrera 4S Tiptronic | Valentín Motors",
-    "descripcion": "Porsche 911 Carrera 4S 997.1 Tiptronic, 04/2007, Schwarz Z4. Wartung bei Valentín Motors, Bore Scoring negativ, 12 Monate Garantie. Preis: 54.000 €.",
+    "titulo": "Porsche 997.1 Carrera 4S Tiptronic · Valentín Motors",
+    "descripcion": "Porsche 911 Carrera 4S 997.1 Tiptronic von 04/2007, Schwarz Z4, mit Historie bei Valentín Motors, Bore Scoring negativ und 12 Monaten Garantie. 54.000 €.",
     "ogImagen": "/img/997tiptronic/exterior1.jpg"
   },
   "hero": {
     "eyebrow": "Porsche · 997.1 · 2007",
     "subtitulo": "Porsche 997.1",
     "titulo": "Carrera 4S",
-    "claim": "Tiptronic. Schwarz Z4. Bekannt, gepflegt und überprüft.",
+    "claim": "Tiptronic. Schwarz Z4. Bekannt, gepflegt und geprüft.",
     "imagen": "/img/997tiptronic/hero.jpg",
     "precio": "",
     "precioLabel": "",
@@ -19,12 +19,12 @@
   },
   "intro": {
     "etiqueta": "Fahrzeughistorie",
-    "titulo": "Das Vorhandensein des 4S,<br/><strong>mit der Leichtigkeit<br/>der Tiptronic.</strong>",
+    "titulo": "Die Präsenz des 4S,<br/><strong>mit der Leichtigkeit<br/>der Tiptronic.</strong>",
     "parrafos": [
-      "Dies <strong>Porsche 911 Carrera 4S Coupé</strong> der 997.1-Generation vereint das breite, muskulöse Image des 4S mit der Benutzerfreundlichkeit des Getriebes <strong>Tiptronic</strong>. Hergestellt in <strong>April 2007</strong>, präsentiert eine nüchterne und kohärente Konfiguration: Karosserie in <strong>schwarz Z4</strong>, Reifen <strong>Carrera S von 19 Zoll</strong>, Fahrwerk <strong>PASM</strong> und Multimediasystem <strong>PCM 2</strong>.",
-      "Dabei handelt es sich um ein von <strong>Valentin Motors</strong> bekanntes Gerät mit einer langen Wartung und einem <strong>negativen Bore Scoring-Check</strong>, einem besonders relevanten Check bei Fahrzeugen dieser Generation."
+      "Dieser <strong>Porsche 911 Carrera 4S Coupé</strong> der Generation 997.1 verbindet die breite, muskulöse Erscheinung des 4S mit dem einfachen Fahren der <strong>Tiptronic</strong>. Gebaut im <strong>April 2007</strong>, zeigt er eine schlichte, stimmige Konfiguration: Karosserie in <strong>Schwarz Z4</strong>, <strong>Carrera-S-Felgen in 19 Zoll</strong>, <strong>PASM</strong>-Fahrwerk und <strong>PCM 2</strong>.",
+      "Das Auto ist <strong>Valentin Motors</strong> seit langem bekannt, mit einer langen Wartungshistorie, und hat einen <strong>negativen Check auf Bore Scoring</strong>, eine Prüfung, die bei Fahrzeugen dieser Generation besonders wichtig ist."
     ],
-    "cita": "Dabei handelt es sich nicht um eine schlechtere Version als das Handbuch: Es handelt sich um einen 4S, der sich an diejenigen richtet, die das Vorhandensein der Karosserie, die Sicherheit des Allradantrieb und komfortables und flüssiges Fahren im Alltag suchen.",
+    "cita": "Keine schlechtere Version als der Handschalter: ein 4S für alle, die die breite Karosserie, die Sicherheit des Allradantriebs und ein bequemes, flüssiges Fahren im Alltag suchen.",
     "datos": [
       {
         "clave": "Modell",
@@ -48,7 +48,7 @@
       },
       {
         "clave": "Motor",
-        "valor": "Bóxer 6 cil. · 3,8 L",
+        "valor": "6-Zyl.-Boxer · 3,8 L",
         "acento": false
       },
       {
@@ -57,13 +57,13 @@
         "acento": false
       },
       {
-        "clave": "Übertragung",
+        "clave": "Getriebe",
         "valor": "Tiptronic",
         "acento": false
       },
       {
         "clave": "Farbe",
-        "valor": "Negro Z4",
+        "valor": "Schwarz Z4",
         "acento": false
       },
       {
@@ -73,7 +73,7 @@
       },
       {
         "clave": "Bore Scoring",
-        "valor": "Chequeo negativo",
+        "valor": "Check negativ",
         "acento": false
       },
       {
@@ -85,48 +85,48 @@
   },
   "galeria": {
     "etiqueta": "Galerie",
-    "titulo": "Schwarz Z4.<br/><strong>Karosserie breit<br/>Carrera 4S.</strong>",
+    "titulo": "Schwarz Z4.<br/><strong>Breite Karosserie<br/>des Carrera 4S.</strong>",
     "fotos": [
       {
         "src": "/img/997tiptronic/exterior1.jpg",
-        "alt": "Vorne außen",
+        "alt": "Front",
         "ancho": 1400,
         "alto": 788,
-        "caption": "Vorderansicht · Schwarz Z4 · Carrera 4S"
+        "caption": "Frontansicht · Schwarz Z4 · Carrera 4S"
       },
       {
         "src": "/img/997tiptronic/exterior2.jpg",
         "alt": "Seitenprofil",
         "ancho": 1400,
         "alto": 788,
-        "caption": "Seitenprofil · Breite Finnen des 4S"
+        "caption": "Seitenprofil · Die breiten Kotflügel des 4S"
       },
       {
         "src": "/img/997tiptronic/exterior3.jpg",
-        "alt": "Rückansicht",
+        "alt": "Heck",
         "ancho": 1400,
         "alto": 788,
-        "caption": "Hinten vier Auspuffauslässe"
+        "caption": "Heck · Vier Auspuffendrohre"
       },
       {
         "src": "/img/997tiptronic/interior1.jpg",
-        "alt": "Kabine",
+        "alt": "Innenraum",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Kabine · Schwarzes Leder und Tiptronic-Wähler"
+        "caption": "Innenraum · Schwarzes Leder und Tiptronic-Wählhebel"
       },
       {
         "src": "/img/997tiptronic/close-up1.jpg",
-        "alt": "Außendetails",
+        "alt": "Detail außen",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Detail · Rad Carrera S von 19\""
+        "caption": "Detail · Carrera-S-Felge in 19\""
       }
     ]
   },
   "ingenieria": {
     "etiqueta": "Motor und Getriebe",
-    "titulo": "Tiptronic.<br/><strong>Die Leichtigkeit<br/>von Gran Turismo.</strong>",
+    "titulo": "Tiptronic.<br/><strong>Die Leichtigkeit<br/>des Gran Turismo.</strong>",
     "stats": [
       {
         "valor": 355,
@@ -158,8 +158,8 @@
       }
     ],
     "parrafos": [
-      "Der atmosphärische Boxer <strong>3,8 Liter</strong> (Motorcode <strong>9701</strong>) Lieferung <strong>355 hp</strong> mit der linearen Antwortcharakteristik der 997.1-Generation. Die Übertragung <strong>Tiptronic</strong> verstärkt den vielseitigen Charakter des Carrera 4S: Es ermöglicht entspanntes und progressives Fahren, insbesondere in der Stadt, auf langen Strecken und im Alltag, behält aber die Möglichkeit, manuell in die Gangwahl einzugreifen.",
-      "Der <strong>Allradantrieb</strong> sorgt für mehr Mobilität und Souveränität, ohne den Heckcharakter des 911 zu zerstören. Mit dem <strong>PASM</strong>-System können Sie das Ansprechverhalten der Fahrwerk anpassen und eine komfortable Nutzung auf der Straße mit einem strafferen Verhalten kombinieren, wenn sportliches Fahren gewünscht ist. Das Getriebe ist Teil der mechanischen Baugruppe, die von der Garantie von 12 auf Motor und Getriebe abgedeckt wird."
+      "Der <strong>3,8-Liter</strong>-Saugboxer (Motorcode <strong>9701</strong>) leistet <strong>355 hp</strong>, mit dem linearen Ansprechverhalten der Generation 997.1. Die <strong>Tiptronic</strong> unterstreicht die Vielseitigkeit des Carrera 4S: Sie erlaubt entspanntes, gleichmäßiges Fahren, besonders in der Stadt, auf langen Strecken und im Alltag, und lässt trotzdem zu, die Gänge von Hand zu wählen.",
+      "Der <strong>Allradantrieb</strong> bringt Traktion und Souveränität, ohne den Heckmotor-Charakter des 911 zu verwischen. Mit dem <strong>PASM</strong> lässt sich das Fahrwerk anpassen, komfortabel auf der Landstraße und straffer, wenn sportlich gefahren werden soll. Das Getriebe gehört zu der Mechanik, die die 12-monatige Garantie auf Motor und Getriebe abdeckt."
     ],
     "tags": [
       "Tiptronic",
@@ -170,67 +170,67 @@
     ]
   },
   "kit": {
-    "etiqueta": "Vertrauensblock",
-    "titulo": "Bore Scoring.<br/><strong>Negative Prüfung.</strong>",
+    "etiqueta": "Vertrauen",
+    "titulo": "Bore Scoring.<br/><strong>Check negativ.</strong>",
     "ancla": "restauracion",
-    "precio": "Conocido por Valentin Motors",
+    "precio": "Valentin Motors bekannt",
     "categorias": [
       {
         "titulo": "Bore Scoring",
         "items": [
-          "Spezifische Prüfung durchgeführt",
+          "Gezielte Prüfung durchgeführt",
           "Negatives Ergebnis",
-          "Es wurden keine Anzeichen für das Problem festgestellt"
+          "Keine Anzeichen des Problems gefunden"
         ]
       },
       {
-        "titulo": "Geschichte",
+        "titulo": "Historie",
         "items": [
-          "Fahrzeug bekannt als Valentin Motors",
-          "Lange Wartung",
-          "Kontinuierliche Überwachung des Spezialisten"
+          "Valentin Motors bekanntes Fahrzeug",
+          "Lange Wartungshistorie",
+          "Durchgehend vom Spezialisten betreut"
         ]
       },
       {
         "titulo": "Garantie",
         "items": [
-          "12 Monate Garantie",
-          "Motor- und Getriebe",
+          "12 Monate Garantie auf die Mechanik",
+          "Gilt für Motor und Getriebe",
           "Vorbehaltlich vertraglicher Bedingungen"
         ]
       },
       {
-        "titulo": "Einstellungen",
+        "titulo": "Konfiguration",
         "items": [
-          "Carrera S Felgen ab 19\"",
-          "Ohne elektrisches Dach",
+          "Carrera-S-Felgen 19\"",
+          "Ohne Schiebedach",
           "PCM 2 und PASM"
         ]
       }
     ]
   },
   "exterior": {
-    "etiqueta": "Außen",
-    "titulo": "Schwarz Z4.<br/><strong>Carrera 4S mit <br/>Felgen Carrera S.</strong>",
-    "texto": "Der Karosserie in <strong>schwarzem Z4</strong> mit den ausgestellten Flossen des <strong>Carrera 4S</strong> verleiht dieser Einheit eine besondere Präsenz. Für den 997 typische ovale Scheinwerfer, <strong>Carrera S-Räder von 19</strong>, ein Dach ohne elektrische Öffnung und vier Auspuffrohre runden ein nüchternes, technisches und zeitloses Bild ab.",
+    "etiqueta": "Exterieur",
+    "titulo": "Schwarz Z4.<br/><strong>Carrera 4S mit<br/>Carrera-S-Felgen.</strong>",
+    "texto": "Die Karosserie in <strong>Schwarz Z4</strong> mit den verbreiterten Kotflügeln des <strong>Carrera 4S</strong> gibt diesem Auto eine besondere Präsenz. Die ovalen Scheinwerfer des 997, <strong>Carrera-S-Felgen in 19 Zoll</strong>, ein Dach ohne Schiebedach und vier Auspuffendrohre ergeben ein schlichtes, technisches und zeitloses Bild.",
     "fotos": [
       {
         "src": "/img/997tiptronic/close-up1.jpg",
-        "alt": "Außendetails",
+        "alt": "Detail außen",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Rad Carrera S von 19\""
+        "caption": "Carrera-S-Felge in 19\""
       },
       {
         "src": "/img/997tiptronic/close-up2.jpg",
-        "alt": "Rückendetail",
+        "alt": "Detail hinten",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Hinten Carrera 4S und vier Auspuffanlagen"
+        "caption": "Heck · Carrera 4S und vier Endrohre"
       },
       {
         "src": "/img/997tiptronic/close-up3.jpg",
-        "alt": "Leuchtturm-Detail",
+        "alt": "Detail Scheinwerfer",
         "ancho": 1400,
         "alto": 1050,
         "caption": "Detail · Ovaler Scheinwerfer 997"
@@ -239,63 +239,63 @@
   },
   "interior": {
     "etiqueta": "Innenraum",
-    "titulo": "Schwarzes Leder.<br/><strong>Wahlschalter Tiptronic<br/>und silberne Ringe.</strong>",
+    "titulo": "Schwarzes Leder.<br/><strong>Tiptronic-Wählhebel<br/>und silberne Ringe.</strong>",
     "fotos": [
       {
         "src": "/img/997tiptronic/interior1.jpg",
-        "alt": "Komplette Kabine",
+        "alt": "Kompletter Innenraum",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Kabine · Schwarzes Leder und Tiptronic-Wähler"
+        "caption": "Innenraum · Schwarzes Leder und Tiptronic-Wählhebel"
       },
       {
         "src": "/img/997tiptronic/interior2.jpg",
-        "alt": "Instrumententafel und Konsole",
+        "alt": "Instrumente und Mittelkonsole",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Silberreifen · PCM 2"
+        "caption": "Silberne Instrumentenringe · PCM 2"
       }
     ],
-    "editorial": "Ein Innenraum, der der Originalkonfiguration des 997.1 treu bleibt: schwarze Ledersitze, Lenkrad mit Metallspeichen, silberne Armaturenbrettringe, PCM-System 2 und Tiptronic-Wähler auf der Mittelkonsole."
+    "editorial": "Ein Innenraum, der der Originalkonfiguration des 997.1 treu bleibt: Sitze in schwarzem Leder, Lenkrad mit Metallspeichen, silberne Ringe um die Instrumente, PCM 2 und Tiptronic-Wählhebel auf der Mittelkonsole."
   },
   "procedencia": {
     "etiqueta": "Dokumentation und Herkunft",
-    "titulo": "Ein Fahrzeug<br/><strong>, das<br/>dem Spezialisten bekannt ist.</strong>",
+    "titulo": "Ein Fahrzeug,<br/><strong>das der Spezialist<br/>kennt.</strong>",
     "hitos": [
       {
         "anio": "04/2007",
-        "titulo": "Herstellung",
-        "cuerpo": "Einheit hergestellt im <strong>April 2007</strong>, Generation <strong>997.1</strong>, in der Konfiguration Carrera 4S: Karosserie, Allradantrieb und Tiptronic-Getriebe. Motorcode <strong>9701</strong>.",
+        "titulo": "Bau",
+        "cuerpo": "Gebaut im <strong>April 2007</strong>, Generation <strong>997.1</strong>, als Carrera 4S: breite Karosserie, Allradantrieb und Tiptronic. Motorcode <strong>9701</strong>.",
         "badge": "997.1 Carrera 4S Tiptronic"
       },
       {
-        "anio": "Historial conocido",
-        "titulo": "Lange Geschichte der Wartung bei Valentin Motors",
-        "cuerpo": "Das Gerät ist <strong>von Valentin Motors</strong> bekannt und verfügt über eine lange Wartung, die Kontext zu seiner Entwicklung liefert und es ermöglicht, das Auto mit einem besseren Wissen über seinen Zustand zu präsentieren.",
+        "anio": "Bekannte Historie",
+        "titulo": "Lange Wartungshistorie bei Valentin Motors",
+        "cuerpo": "Das Auto ist <strong>Valentin Motors bekannt</strong>, mit einer langen Wartungshistorie, die zeigt, wie es sich entwickelt hat, und es erlaubt, das Auto mit genauer Kenntnis seines Zustands anzubieten.",
         "badge": "Bekanntes Fahrzeug"
       },
       {
-        "anio": "Hoy",
+        "anio": "Heute",
         "titulo": "Erhältlich bei Valentin Motors",
-        "cuerpo": "<strong>122.000 km</strong>. Überprüfung von <strong>Bore Scoring negativ</strong> und <strong>12 Monate Garantie</strong> auf Motor und Getriebe, gemäß den geltenden Vertragsbedingungen.",
+        "cuerpo": "<strong>122.000 km</strong>. <strong>Check auf Bore Scoring negativ</strong> und <strong>12 Monate Garantie</strong> auf Motor und Getriebe, nach den geltenden Vertragsbedingungen.",
         "badge": "54.000 €"
       }
     ]
   },
   "specs": {
     "etiqueta": "Technisches Datenblatt",
-    "titulo": "Spezifikationen<br/><strong>vollständig.</strong>",
+    "titulo": "Vollständige<br/><strong>Daten.</strong>",
     "grupos": [
       {
         "titulo": "Motor",
         "filas": [
           {
             "clave": "Typ",
-            "valor": "Bóxer atmosférico 6 cil."
+            "valor": "6-Zylinder-Saugboxer"
           },
           {
             "clave": "Hubraum",
-            "valor": "3,8 litros"
+            "valor": "3,8 Liter"
           },
           {
             "clave": "Leistung",
@@ -307,7 +307,7 @@
           },
           {
             "clave": "Bore Scoring",
-            "valor": "Chequeo negativo"
+            "valor": "Check negativ"
           }
         ]
       },
@@ -319,25 +319,25 @@
             "valor": "Tiptronic"
           },
           {
-            "clave": "Traktion",
-            "valor": "Integral"
+            "clave": "Antrieb",
+            "valor": "Allrad"
           },
           {
             "clave": "Fahrwerk",
             "valor": "PASM"
           },
           {
-            "clave": "Reifen",
+            "clave": "Felgen",
             "valor": "Carrera S 19\""
           },
           {
-            "clave": "elektrisches Dach",
-            "valor": "No equipado"
+            "clave": "Schiebedach",
+            "valor": "Nicht vorhanden"
           }
         ]
       },
       {
-        "titulo": "Karosserie und Allgemein",
+        "titulo": "Karosserie und allgemeine Daten",
         "filas": [
           {
             "clave": "Generation",
@@ -353,10 +353,10 @@
           },
           {
             "clave": "Außenfarbe",
-            "valor": "Negro Z4"
+            "valor": "Schwarz Z4"
           },
           {
-            "clave": "Multimedial",
+            "clave": "Multimedia",
             "valor": "PCM 2"
           }
         ]
@@ -366,15 +366,15 @@
         "filas": [
           {
             "clave": "023",
-            "valor": "Aros de relojes en plata"
+            "valor": "Instrumentenringe in Silber"
           },
           {
             "clave": "249",
-            "valor": "Transmisión Tiptronic"
+            "valor": "Tiptronic-Getriebe"
           },
           {
             "clave": "403",
-            "valor": "Llantas Carrera S 19\""
+            "valor": "Carrera-S-Felgen 19\""
           },
           {
             "clave": "475",
@@ -382,7 +382,7 @@
           },
           {
             "clave": "652",
-            "valor": "Sin techo eléctrico"
+            "valor": "Ohne Schiebedach"
           },
           {
             "clave": "670",
@@ -391,15 +391,15 @@
         ]
       },
       {
-        "titulo": "Geschichte",
+        "titulo": "Historie",
         "filas": [
           {
-            "clave": "Verfolgung",
-            "valor": "Conocido por Valentin Motors"
+            "clave": "Betreuung",
+            "valor": "Valentin Motors bekannt"
           },
           {
             "clave": "Wartung",
-            "valor": "Largo historial"
+            "valor": "Lange Historie"
           }
         ]
       },
@@ -412,54 +412,54 @@
           },
           {
             "clave": "Garantie",
-            "valor": "12 meses"
+            "valor": "12 Monate"
           },
           {
-            "clave": "Garantie deckt ab",
-            "valor": "Motor y caja de cambios"
+            "clave": "Garantie umfasst",
+            "valor": "Motor und Getriebe"
           }
         ]
       }
     ]
   },
   "opinion": {
-    "etiqueta": "Jordis Meinung",
-    "titulo": "Die Vision<br/><strong>des Experten.</strong>",
+    "etiqueta": "Jordis Einschätzung",
+    "titulo": "Der Blick<br/><strong>des Experten.</strong>",
     "foto": "/img/ruf/jordi.jpg",
     "fotoAncho": 800,
     "fotoAlto": 999,
     "nombre": "Jordi Edo",
-    "rol": "Spezialist Porsche · Valentin Motors",
-    "bio": "Mehr als 25 Jahre Erfahrung mit Sammler-Porsche. Er hat Hunderte von Verkaufs- und Einkaufsvorgängen von Spezialfahrzeugen betreut, mit besonderem Schwerpunkt auf 911 analoger Generationen.",
-    "intro": "„Ein Porsche 997, bereit zum Genießen, mit Geschichte, Inspektion und Garantie.“",
+    "rol": "Porsche-Spezialist · Valentin Motors",
+    "bio": "Mehr als 25 Jahre Erfahrung mit Sammler-Porsche. Er hat Hunderte von Käufen und Verkäufen besonderer Fahrzeuge begleitet, mit Schwerpunkt auf den 911 der analogen Generationen.",
+    "intro": "„Ein Porsche 997, bereit zum Fahren, mit Historie, Prüfung und Garantie im Rücken.“",
     "parrafos": [
-      "Die Carrera 4S ergänzt die klassische Silhouette des 911 eins Karosserie breiteres Heck und eine besonders erkennbare Präsenz. Die Kommunikation dieses Geräts sollte nicht mit der manuellen Version verglichen werden, als ob das eine dem anderen überlegen wäre: der Wert davon 4S Es zeichnet sich durch seine Benutzerfreundlichkeit, seinen Bekanntheitsgrad und seine ausgewogene Konfiguration aus.",
-      "Das <strong>Tiptronic</strong>-Getriebe sorgt für komfortables und flüssiges Fahren, insbesondere in der Stadt, auf langen Fahrten und im Alltagsgebrauch, ohne auf die Möglichkeit zu verzichten, die Übersetzungsverhältnisse manuell zu steuern. Zusammen mit dem <strong>PASM</strong>-System entsteht ein 911, der benutzbar, stabil und mit ausgeprägterem Gran Turismo-Charakter ist als der einer rein analogen Konfiguration.",
-      "Dieses Gerät kommt nicht nur für eine Vorverkaufsinspektion zu Valentin Motors: Es handelt sich um ein dem Fachmann bekanntes Fahrzeug mit einer langen Wartung, einer negativen Bore Scoring-Prüfung und einer Garantie 12 auf Motor und Getriebe."
+      "Der Carrera 4S ergänzt die klassische Silhouette des 911 um ein breiteres Heck und eine besonders markante Präsenz. Man sollte dieses Auto nicht mit der Handschalter-Version vergleichen, als wäre die eine besser als die andere: Der Wert dieses 4S liegt im einfachen Fahren, im bekannten Zustand und in der ausgewogenen Konfiguration.",
+      "Die <strong>Tiptronic</strong> sorgt für bequemes, flüssiges Fahren, besonders in der Stadt, auf langen Strecken und im Alltag, ohne darauf zu verzichten, die Gänge von Hand zu wählen. Zusammen mit dem <strong>PASM</strong> entsteht ein 911, der alltagstauglich und stabil ist und einen ausgeprägteren Gran-Turismo-Charakter hat als eine rein analoge Konfiguration.",
+      "Dieses Auto kommt nicht nur für eine Inspektion vor dem Verkauf zu Valentin Motors: Der Spezialist kennt es, mit einer langen Wartungshistorie, einem negativen Check auf Bore Scoring und 12 Monaten Garantie auf Motor und Getriebe."
     ],
     "prosTitulo": "Das Beste",
     "pros": [
-      "Boxer atmosphärisch 3,8 Liter und 355 hp, ohne turbo oder Kompressor",
-      "Karosserie mit breitem Carrera 4S und Allradantrieb",
-      "Tiptronic-Getriebe: komfortables und flüssiges Fahren",
-      "Fahrzeug bekannt durch Valentin Motors, lange Geschichte der Wartung",
-      "Negative Bore Scoring-Prüfung",
+      "3,8-Liter-Saugboxer mit 355 hp, ohne Turbo oder Kompressor",
+      "Breite Karosserie des Carrera 4S und Allradantrieb",
+      "Tiptronic: bequemes, flüssiges Fahren",
+      "Valentin Motors bekanntes Fahrzeug, lange Wartungshistorie",
+      "Check auf Bore Scoring negativ",
       "12 Monate Garantie auf Motor und Getriebe"
     ],
     "contrasTitulo": "Zu bedenken",
     "contras": [
-      "122.000 km: über dem Generationsdurchschnitt, kompensiert durch die bekannte Historie"
+      "122.000 km: über dem Durchschnitt der Generation, ausgeglichen durch die bekannte Historie"
     ]
   },
   "cierre": {
     "imagen": "/img/997tiptronic/exterior2.jpg",
-    "cita": "Ein Porsche 997.1 Carrera 4S mit <em>Tiptronic</em> Getriebe, bekannte Geschichte Valentin Motors, negativer Bore Scoring-Check und 12 Monate Garantie auf die Mechanik.",
+    "cita": "Ein Porsche 997.1 Carrera 4S mit <em>Tiptronic</em>, einer Historie, die Valentin Motors kennt, negativem Check auf Bore Scoring und 12 Monaten Garantie auf die Mechanik.",
     "precio": "54.000 €",
     "precioTachado": true,
     "precioLabel": "Porsche 997.1 Carrera 4S Tiptronic · Schwarz Z4 · 2007",
     "aviso": "Fahrzeug verkauft",
     "nota": "Dieses Fahrzeug ist nicht mehr verfügbar. Schreiben Sie uns, wenn Sie ein vergleichbares Fahrzeug suchen.",
-    "ctaTexto": "Weitere Informationen",
+    "ctaTexto": "Mehr erfahren",
     "ctaHref": "https://www.valentinmotors.es/contacto"
   },
   "catalogo": {
@@ -467,8 +467,8 @@
     "estadoTexto": "Verkauft",
     "marca": "Porsche · 4S",
     "nombre": "997.1 Carrera 4S Tiptronic",
-    "detalle": "2007 · 122.000 km · Schwarzer Z4",
-    "descripcion": "Boxer atmosphärisch 3,8 L · 355 hp · Tiptronic · Felgen Carrera S 19\". Bekannt für Valentin Motors, lange Geschichte der Wartung und negative Bore Scoring überprüfen.",
+    "detalle": "2007 · 122.000 km · Schwarz Z4",
+    "descripcion": "3,8-Liter-Saugboxer · 355 hp · Tiptronic · Carrera-S-Felgen 19\". Valentin Motors bekannt, lange Wartungshistorie und Check auf Bore Scoring negativ.",
     "precio": "",
     "precioPorConsultar": false,
     "imagen": "/img/997tiptronic/exterior1.jpg",

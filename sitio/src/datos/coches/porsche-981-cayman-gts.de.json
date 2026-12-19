@@ -3,8 +3,8 @@
   "archivoOriginal": "cayman.html",
   "realce": "realce--cayman",
   "meta": {
-    "titulo": "Porsche 981 Cayman GTS kaufen · Valentín Motors",
-    "descripcion": "Porsche 981 Cayman GTS 2015 in P3-Gelb. 3,4-Liter-Saugmotor, 340 PS, PDK, Leder/Alcantara schwarz. Lückenloses Scheckheft. Bei Valentín Motors.",
+    "titulo": "Porsche 981 Cayman GTS · Valentín Motors",
+    "descripcion": "Porsche 981 Cayman GTS von 2015 in P3-Gelb: 3,4-Liter-Saugboxer mit 340 PS, PDK, Innenraum in Leder und Alcantara, lückenloses Serviceheft.",
     "ogImagen": "/img/cayman/exterior1.jpg"
   },
   "hero": {
@@ -21,10 +21,10 @@
     "etiqueta": "Fahrzeughistorie",
     "titulo": "Mittelmotor,<br/><strong>Saugmotor<br/>und GTS-DNA.</strong>",
     "parrafos": [
-      "Der <strong>Porsche Cayman 981 GTS</strong> gehört zu den ausgewogensten Sportwagen der modernen Porsche Baureihen. Mittelmotor, 3,4-Liter-Sechszylinder-Boxer, durchweg saugender Charakter und <strong>340 PS</strong> an die Hinterachse, über das <strong>PDK</strong> Getriebe.",
+      "Der <strong>Porsche Cayman 981 GTS</strong> gehört zu den ausgewogensten Sportwagen der modernen Porsche-Palette. Mittelmotor, 3,4-Liter-Sechszylinder-Boxer, reiner Saugmotor und <strong>340 PS</strong>, die über das <strong>PDK</strong> an die Hinterachse gehen.",
       "Dieses Fahrzeug in <strong>P3-Gelb</strong>, Interieur in Leder und Alcantara schwarz, stammt aus dem spanischen Markt und hat <strong>51.157 km</strong> gelaufen. Das Scheckheft ist original und lückenlos, mit vier dokumentierten Arbeiten im Porsche Zentrum und bei Valentin Motors."
     ],
-    "cita": "Ein Sportwagen zum Fahren: präzise, klangstark, ausgewogen. Alltagstauglich, ohne den Charakter aufzugeben, der die GTS Modelle von Porsche ausmacht.",
+    "cita": "Ein Sportwagen zum Fahren: präzise, klangstark, ausgewogen. Vielseitig, ohne den Charakter aufzugeben, der die GTS-Modelle von Porsche ausmacht.",
     "datos": [
       {
         "clave": "Modell",
@@ -43,12 +43,12 @@
       },
       {
         "clave": "Motor",
-        "valor": "Bóxer 6 cil. · 3.400 cm³",
+        "valor": "6-Zyl.-Boxer · 3.400 cm³",
         "acento": false
       },
       {
         "clave": "Leistung",
-        "valor": "340 CV",
+        "valor": "340 PS",
         "acento": false
       },
       {
@@ -58,7 +58,7 @@
       },
       {
         "clave": "Farbe",
-        "valor": "Amarillo P3 · Interior negro",
+        "valor": "P3-Gelb · Innenraum schwarz",
         "acento": false
       },
       {
@@ -91,7 +91,7 @@
         "alt": "Heck, Dreiviertelansicht",
         "ancho": 1400,
         "alto": 788,
-        "caption": "Heck · Doppelte Mittelauspuffanlage · Cayman GTS"
+        "caption": "Heck · Doppelrohr-Mittelauspuff · Cayman GTS"
       },
       {
         "src": "/img/cayman/exterior4.jpg",
@@ -102,10 +102,10 @@
       },
       {
         "src": "/img/cayman/interior1.jpg",
-        "alt": "GTS Interieur",
+        "alt": "GTS-Innenraum",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Interieur · Leder / Alcantara schwarz · GTS Sitze"
+        "caption": "Innenraum · Leder und Alcantara in Schwarz · GTS-Sitze"
       }
     ]
   },
@@ -116,7 +116,7 @@
       {
         "valor": 340,
         "animado": true,
-        "unidad": "CV",
+        "unidad": "PS",
         "etiqueta": "Leistung",
         "destacada": true
       },
@@ -144,7 +144,7 @@
     ],
     "parrafos": [
       "Der <strong>3,4-Liter-Sechszylinder-Boxer</strong> des Cayman GTS braucht keine Aufladung für Emotion. Sein Charakter ist durchweg saugend: direktes Ansprechen ab mittleren Drehzahlen, mit mehr Nachdruck und mehr Klang, je weiter er ausgedreht wird. Am besten oberhalb von <strong>4.000 U/min</strong>.",
-      "Das <strong>PDK</strong> Getriebe führt die 340 PS mit millimetergenauer Präzision, mit schnellen Schaltvorgängen im Sport-Modus und ruhigem Lauf im Alltag. Der Antrieb erfolgt über die <strong>Hinterachse</strong> und stärkt die Verbindung zwischen Fahrer und Fahrwerk."
+      "Das <strong>PDK</strong> verwaltet die 340 PS mit größter Präzision, mit schnellen Gangwechseln im Sport-Modus und ruhigem Fahren im Alltag. Angetrieben wird die <strong>Hinterachse</strong>, was die Verbindung zwischen Fahrer und Fahrwerk stärkt."
     ],
     "tags": [
       "Sechszylinder-Boxer",
@@ -158,84 +158,84 @@
   "exterior": {
     "etiqueta": "Exterieur",
     "titulo": "P3-Gelb.<br/><strong>Flach, breit<br/>und präzise.</strong>",
-    "texto": "<strong>P3-Gelb</strong> macht diesen Cayman zu einer direkten optischen Ansage. Die GTS Ausstattung ergänzt die Wagenfarbe um abgedunkelte Scheinwerfer, schwarze Mehrspeichenräder, rote Bremssättel und einen schwarzen Heckdiffusor. Das ergibt ein Bild aus maximalem Kontrast und sportlicher Präsenz. Karosserie geprüft, unfallfrei.",
+    "texto": "Das <strong>P3-Gelb</strong> bestimmt die Erscheinung dieses Cayman. Die GTS-Ausstattung kombiniert die Wagenfarbe mit abgedunkelten Scheinwerfern, schwarzen Mehrspeichenfelgen, roten Bremssätteln und einem schwarzen Heckdiffusor, ein Bild mit starkem Kontrast und sportlichem Charakter. Karosserie geprüft, unfallfrei.",
     "fotos": [
       {
         "src": "/img/cayman/close-up1.jpg",
-        "alt": "GTS Detail",
+        "alt": "GTS-Detail",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "GTS Detail · Seitlicher Schriftzug"
+        "caption": "GTS-Detail · Seitlicher Schriftzug"
       },
       {
         "src": "/img/cayman/close-up2.jpg",
-        "alt": "Rad und Bremssattel",
+        "alt": "Felge und Bremssattel",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Schwarzes Rad · Roter Bremssattel"
+        "caption": "Schwarze Felge · Roter Bremssattel"
       },
       {
         "src": "/img/cayman/exterior3.jpg",
         "alt": "Heck",
         "ancho": 1400,
         "alto": 788,
-        "caption": "Heck · Doppelte Mittelauspuffanlage · Schwarzer Diffusor"
+        "caption": "Heck · Doppelrohr-Mittelauspuff · Schwarzer Diffusor"
       },
       {
         "src": "/img/cayman/exterior4.jpg",
-        "alt": "GTS Front",
+        "alt": "GTS-Front",
         "ancho": 1400,
         "alto": 788,
-        "caption": "GTS Front · Schwarze Lufteinlässe · Abgedunkelte Scheinwerfer"
+        "caption": "GTS-Front · Schwarze Lufteinlässe · Abgedunkelte Scheinwerfer"
       }
     ]
   },
   "interior": {
     "etiqueta": "Interieur",
-    "titulo": "Leder und Alcantara.<br/><strong>GTS Cockpit.</strong>",
+    "titulo": "Leder und Alcantara.<br/><strong>GTS-Cockpit.</strong>",
     "fotos": [
       {
         "src": "/img/cayman/interior1.jpg",
-        "alt": "GTS Cockpit",
+        "alt": "GTS-Cockpit",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Cockpit · Leder / Alcantara schwarz · GTS Sitze"
+        "caption": "Cockpit · Leder und Alcantara in Schwarz · GTS-Sitze"
       },
       {
         "src": "/img/cayman/interior2.jpg",
         "alt": "Mittelkonsole und Lenkrad",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "PDK Konsole · Lenkrad mit Schaltwippen · Sport Chrono"
+        "caption": "PDK-Konsole · Lenkrad mit Schaltwippen · Sport Chrono"
       },
       {
         "src": "/img/cayman/interior3.jpg",
         "alt": "Instrumente",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Instrumententräger · Cayman GTS Grafik"
+        "caption": "Kombiinstrument · Cayman-GTS-Grafik"
       }
     ],
-    "editorial": "Der GTS Innenraum verbindet Leder und Alcantara in Schwarz mit Kontrastnähten. Die Sportsitze mit GTS Schriftzug, das Lenkrad mit PDK Schaltwippen und das Sport Chrono ergeben ein kompaktes, technisches, auf den Fahrer ausgerichtetes Cockpit."
+    "editorial": "Der Innenraum des GTS verbindet Leder und Alcantara in Schwarz mit Kontrastnähten. Die Sportsitze mit GTS-Schriftzug, das Lenkrad mit PDK-Schaltwippen und das Sport Chrono ergeben einen kompakten, technischen, ganz auf den Fahrer ausgerichteten Arbeitsplatz."
   },
   "procedencia": {
-    "etiqueta": "Scheckheft",
+    "etiqueta": "Serviceheft",
     "titulo": "Historie<br/><strong>dokumentiert<br/>im Porsche Zentrum.</strong>",
     "hitos": [
       {
-        "anio": "18/06/2015 · Barcelona",
+        "anio": "18.06.2015 · Barcelona",
         "titulo": "Erstzulassung",
-        "cuerpo": "Zugelassen in Spanien am <strong>18. Juni 2015</strong>. Spanischer Markt. Werksseitige GTS Konfiguration in P3-Gelb, Interieur in Leder und Alcantara schwarz.",
-        "badge": "Spanischer Markt · GTS Konfiguration"
+        "cuerpo": "Erstzulassung in Spanien am <strong>18. Juni 2015</strong>. Spanischer Markt. GTS-Ausstattung ab Werk in P3-Gelb, Innenraum in Leder und Alcantara schwarz.",
+        "badge": "Spanischer Markt · GTS-Ausstattung"
       },
       {
-        "anio": "13.329 km y 23.249 km · Centro Porsche",
+        "anio": "13.329 km und 23.249 km · Porsche Zentrum",
         "titulo": "Erste Wartungen im Porsche Zentrum",
         "cuerpo": "Das Fahrzeug absolviert die ersten beiden Inspektionen im <strong>Porsche Zentrum</strong>, das Serviceheft ist bei beiden Arbeiten korrekt gestempelt.",
         "badge": "Offizielles Porsche Zentrum"
       },
       {
-        "anio": "39.901 km · Centro Porsche",
+        "anio": "39.901 km · Porsche Zentrum",
         "titulo": "Dritte Inspektion im Porsche Zentrum",
         "cuerpo": "Dritte dokumentierte Arbeit im <strong>Porsche Zentrum</strong>. Lückenlose Historie mit offiziellem Stempel.",
         "badge": "Offizielles Porsche Zentrum"
@@ -257,7 +257,7 @@
         "filas": [
           {
             "clave": "Typ",
-            "valor": "Bóxer 6 cilindros"
+            "valor": "6-Zylinder-Boxer"
           },
           {
             "clave": "Hubraum",
@@ -265,19 +265,19 @@
           },
           {
             "clave": "Gemischaufbereitung",
-            "valor": "Inyección directa"
+            "valor": "Direkteinspritzung"
           },
           {
             "clave": "Aufladung",
-            "valor": "Atmosférico"
+            "valor": "Saugmotor"
           },
           {
             "clave": "Leistung",
-            "valor": "340 CV"
+            "valor": "340 PS"
           },
           {
             "clave": "Einbaulage",
-            "valor": "Central"
+            "valor": "Mitte"
           }
         ]
       },
@@ -290,15 +290,15 @@
           },
           {
             "clave": "Antrieb",
-            "valor": "Trasera"
+            "valor": "Hinterrad"
           },
           {
             "clave": "Fahrwerk",
-            "valor": "PASM activa"
+            "valor": "Aktives PASM"
           },
           {
             "clave": "Sport Chrono",
-            "valor": "Incluido"
+            "valor": "Inklusive"
           }
         ]
       },
@@ -324,7 +324,7 @@
         "filas": [
           {
             "clave": "Karosserie",
-            "valor": "Coupé biplaza"
+            "valor": "Zweisitziges Coupé"
           },
           {
             "clave": "Baujahr",
@@ -332,7 +332,7 @@
           },
           {
             "clave": "Erstzulassung",
-            "valor": "18/06/2015"
+            "valor": "18.06.2015"
           },
           {
             "clave": "Kilometerstand",
@@ -340,11 +340,11 @@
           },
           {
             "clave": "Außenfarbe",
-            "valor": "Amarillo P3"
+            "valor": "P3-Gelb"
           },
           {
             "clave": "Interieur",
-            "valor": "Piel / Alcántara negro"
+            "valor": "Leder und Alcantara, schwarz"
           }
         ]
       },
@@ -353,19 +353,19 @@
         "filas": [
           {
             "clave": "Markt",
-            "valor": "Español"
+            "valor": "Spanisch"
           },
           {
             "clave": "Unfallfrei",
             "valor": "Sí"
           },
           {
-            "clave": "Scheckheft",
-            "valor": "Original y completo"
+            "clave": "Serviceheft",
+            "valor": "Original und lückenlos"
           },
           {
             "clave": "Besitzer",
-            "valor": "Por confirmar"
+            "valor": "Noch zu bestätigen"
           },
           {
             "clave": "Standort",
@@ -382,11 +382,11 @@
           },
           {
             "clave": "Garantie",
-            "valor": "12 meses"
+            "valor": "12 Monate"
           },
           {
-            "clave": "Garantie deckt",
-            "valor": "Motor y caja de cambios"
+            "clave": "Garantie umfasst",
+            "valor": "Motor und Getriebe"
           },
           {
             "clave": "Übergabebereit",
@@ -398,43 +398,43 @@
   },
   "opinion": {
     "etiqueta": "Jordis Einschätzung",
-    "titulo": "Der Blick<br/><strong>des Fachmanns.</strong>",
+    "titulo": "Der Blick<br/><strong>des Experten.</strong>",
     "foto": "/img/ruf/jordi.jpg",
     "fotoAncho": 800,
     "fotoAlto": 999,
     "nombre": "Jordi Edo",
-    "rol": "Porsche Spezialist · Valentin Motors",
-    "bio": "Mehr als 25 Jahre Erfahrung mit Porsche Sammlerfahrzeugen und hochwertigen Sportwagen. Hunderte begleitete Verkäufe, mit besonderem Augenmerk auf GTS Modelle und Sondereditionen.",
+    "rol": "Porsche-Spezialist · Valentin Motors",
+    "bio": "Mehr als 25 Jahre Erfahrung mit Sammler-Porsche und hochwertigen Sportwagen. Er hat Hunderte von Verkäufen begleitet, mit besonderem Augenmerk auf GTS-Modelle und Sondereditionen.",
     "intro": "„Auf der Straße wirkt der 981 Cayman GTS wie ein sehr präziser Sportwagen, der sich dennoch leicht schnell bewegen lässt.“",
     "parrafos": [
       "Das Fahrwerk ist sehr ausgewogen: Der Wagen geht dorthin, wohin man lenkt, und bleibt auch bei zügigem Tempo ruhig. Die Reaktionen sind <strong>progressiv</strong>, nie ruppig. Das schafft ein Vertrauen, das zum Weitermachen einlädt. Dieses Auto definiert sich nicht über Tempo, sondern über die Qualität seiner Rückmeldung.",
       "Der <strong>Saugmotor</strong> hat einen Charakter, den kein Turbo nachbildet: lineares Ansprechen, entschlossener Drehzahlaufbau und ein Klang, der die Beschleunigung deutlich begleitet. Man muss ihn drehen lassen. Oberhalb von <strong>4.000 U/min</strong> verwandelt sich der Wagen.",
-      "Dieses Fahrzeug hat zudem die ideale Historie: vier dokumentierte Wartungen, drei im offiziellen Porsche Zentrum und die letzte bei Valentin Motors. Man weiß genau, was wann gemacht wurde. Für Käuferinnen und Käufer, die wissen, was sie suchen, ist das viel wert."
+      "Dieses Auto hat zudem eine gut dokumentierte Historie: vier Wartungen, drei im offiziellen Porsche Zentrum und die letzte bei Valentin Motors. Man weiß, welche Arbeiten wann gemacht wurden, und das ist wichtig, um das Fahrzeug zu bewerten."
     ],
     "prosTitulo": "Das Beste",
     "pros": [
       "Saugmotor mit echtem Charakter und echtem Klang",
-      "GTS Fahrwerk: der Sweet Spot des 981",
+      "GTS-Fahrwerk: der beste Punkt des 981",
       "Lückenloses Scheckheft mit Stempeln des Porsche Zentrums",
-      "P3-Gelb mit vollständiger GTS Ausstattung",
+      "P3-Gelb mit vollständiger GTS-Ausstattung",
       "Spanischer Markt, unfallfrei",
       "Alltagstauglich, ohne den sportlichen Charakter aufzugeben"
     ],
     "contrasTitulo": "Zu bedenken",
     "contras": [
-      "PDK, kein Schaltgetriebe, für alle, die den Hebel bevorzugen",
+      "PDK statt Schaltgetriebe, für alle, die lieber selbst schalten",
       "Das Gelb fällt auf, nichts für alle, die Zurückhaltung suchen"
     ]
   },
   "cierre": {
     "imagen": "/img/cayman/exterior2.jpg",
-    "cita": "Ein Porsche 981 Cayman GTS mit Mittelmotor als Saugmotor, <em>340 PS</em>, im Porsche Zentrum dokumentierter Historie und vollständiger GTS Ausstattung in P3-Gelb.",
+    "cita": "Ein Porsche 981 Cayman GTS mit Saug-Mittelmotor, <em>340 PS</em>, im Porsche Zentrum dokumentierter Historie und vollständiger GTS-Ausstattung in P3-Gelb.",
     "precio": "74.900 €",
     "precioTachado": true,
     "precioLabel": "Porsche 981 Cayman GTS · P3-Gelb · 2015",
     "aviso": "Fahrzeug verkauft",
     "nota": "Dieses Fahrzeug ist nicht mehr verfügbar. Schreiben Sie uns, wenn Sie ein vergleichbares Fahrzeug suchen.",
-    "ctaTexto": "Weitere Informationen",
+    "ctaTexto": "Mehr erfahren",
     "ctaHref": "https://www.valentinmotors.es/contacto"
   },
   "catalogo": {
@@ -443,7 +443,7 @@
     "marca": "Porsche",
     "nombre": "981 Cayman GTS",
     "detalle": "2015 · 51.157 km · P3-Gelb · Interieur schwarz",
-    "descripcion": "Porsche 981 Cayman GTS 2015 in P3-Gelb. 3,4-Liter-Saugmotor, 340 PS, PDK, Interieur Leder/Alcantara schwarz. Lückenloses Scheckheft. Verfügbar bei Valentin Motors.",
+    "descripcion": "Porsche 981 Cayman GTS von 2015 in P3-Gelb. 3,4-Liter-Saugboxer, 340 PS, PDK und Innenraum in Leder und Alcantara schwarz. Lückenloses Serviceheft. Bei Valentin Motors.",
     "precio": "",
     "precioPorConsultar": false,
     "imagen": "/img/cayman/exterior1.jpg",

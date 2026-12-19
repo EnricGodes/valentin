@@ -4,14 +4,14 @@
   "realce": "realce--991scabrio",
   "meta": {
     "titulo": "Porsche 991 Carrera S Cabrio · Valentín Motors",
-    "descripcion": "Porsche 911 Carrera S Cabrio 991.1, 2014, 7-Gang-Schalter, 122.000 km, Agate Grey, volles Serviceheft, 12 Monate Garantie. Preis: 89.900 €.",
+    "descripcion": "Porsche 911 Carrera S Cabrio 991.1 von 2014, 7-Gang-Schaltgetriebe, 122.000 km, Agate Grey, lückenloses Serviceheft und 12 Monate Garantie. 89.900 €.",
     "ogImagen": "/img/991scabrio/exterior1.jpg"
   },
   "hero": {
     "eyebrow": "Porsche · 991.1 · Carrera S Cabrio",
     "subtitulo": "Porsche 991",
     "titulo": "Carrera S Cabrio",
-    "claim": "7-Gang-Schaltgetriebe. Offener Himmel und Zeichen S.",
+    "claim": "7-Gang-Schaltgetriebe. Offenes Dach und S-Charakter.",
     "imagen": "/img/991scabrio/hero.jpg",
     "precio": "",
     "precioLabel": "",
@@ -19,12 +19,12 @@
   },
   "intro": {
     "etiqueta": "Fahrzeughistorie",
-    "titulo": "Sieben Geschwindigkeiten.<br/><strong>Freier Himmel.</strong>",
+    "titulo": "Sieben Gänge.<br/><strong>Offener Himmel.</strong>",
     "parrafos": [
-      "Dieses <strong>Porsche 911 Carrera S Cabrio</strong> der 991.1 Generation vereint die offene Silhouette des 911 mit einer besonderen Konfiguration Fahrorientiert: <strong>Siebengang-Schaltgetriebe</strong>, <strong>selbstsperrendes Differenzial bei 40 %</strong>, Fahrwerk <strong>PASM</strong> und Räder <strong>Carrera Classic II von 20 Zoll</strong>.",
-      "Es wurde am <strong>27 Juni 2013</strong> als Modell <strong>2014</strong> hergestellt und ist in der Farbe <strong>Agate Grey M7S</strong> erhältlich, kombiniert mit schwarzer Innenausstattung, sportlich Sitze Plus, Heizung in den Vordersitzen und BOSE-Soundpaket."
+      "Dieser <strong>Porsche 911 Carrera S Cabrio</strong> der Generation 991.1 verbindet die offene Silhouette des 911 mit einer Konfiguration, die ganz aufs Fahren ausgelegt ist: <strong>7-Gang-Schaltgetriebe</strong>, <strong>Sperrdifferenzial mit 40 %</strong>, adaptives <strong>PASM</strong>-Fahrwerk und <strong>Carrera-Classic-II-Felgen in 20 Zoll</strong>.",
+      "Gebaut am <strong>27. Juni 2013</strong> als Modelljahr <strong>2014</strong>, in <strong>Agate Grey M7S</strong>, kombiniert mit schwarzem Innenraum, Sportsitzen Plus, Sitzheizung vorn und BOSE-Soundpaket."
     ],
-    "cita": "Ein Carrera S Schaltgetriebe mit vollständiger Historie und einem besonders ausgewogenen Dynamik-Setup.",
+    "cita": "Ein Carrera S Cabrio mit Schaltgetriebe, lückenloser Historie und einer besonders ausgewogenen dynamischen Konfiguration.",
     "datos": [
       {
         "clave": "Modell",
@@ -38,17 +38,17 @@
       },
       {
         "clave": "Produktion",
-        "valor": "27.06.2013 · Modelo 2014",
+        "valor": "27.06.2013 · Modelljahr 2014",
         "acento": false
       },
       {
         "clave": "Motor",
-        "valor": "Bóxer 3,8 L · 400 CV",
+        "valor": "Boxer 3,8 L · 400 PS",
         "acento": false
       },
       {
-        "clave": "Übertragung",
-        "valor": "Manual de 7 velocidades",
+        "clave": "Getriebe",
+        "valor": "7-Gang-Schaltgetriebe",
         "acento": false
       },
       {
@@ -62,18 +62,18 @@
         "acento": false
       },
       {
-        "clave": "Reifen",
+        "clave": "Felgen",
         "valor": "Carrera Classic II 20\"",
         "acento": false
       },
       {
-        "clave": "Geschichte",
-        "valor": "Libro de servicio completo",
+        "clave": "Historie",
+        "valor": "Lückenloses Serviceheft",
         "acento": false
       },
       {
         "clave": "Garantie",
-        "valor": "12 meses",
+        "valor": "12 Monate",
         "acento": false
       },
       {
@@ -85,39 +85,39 @@
   },
   "galeria": {
     "etiqueta": "Galerie",
-    "titulo": "Agate Grey.<br/><strong>Handbuch und Charakter<br/>Carrera S.</strong>",
+    "titulo": "Agate Grey.<br/><strong>Schaltgetriebe und<br/>Carrera-S-Charakter.</strong>",
     "fotos": [
       {
         "src": "/img/991scabrio/exterior1.jpg",
-        "alt": "Vorne 3/4",
+        "alt": "Front 3/4",
         "ancho": 1400,
         "alto": 788,
-        "caption": "Vorne 3/4 · Agate Grey · Offenes Dach"
+        "caption": "Front 3/4 · Agate Grey · Offenes Dach"
       },
       {
         "src": "/img/991scabrio/exterior2.jpg",
-        "alt": "Vollständiges Profil",
+        "alt": "Komplettes Profil",
         "ancho": 1400,
         "alto": 788,
-        "caption": "Vollständiges Profil · Räder Carrera Classic II"
+        "caption": "Komplettes Profil · Carrera-Classic-II-Felgen"
       },
       {
         "src": "/img/991scabrio/exterior3.jpg",
-        "alt": "Hinten 3/4",
+        "alt": "Heck 3/4",
         "ancho": 1400,
         "alto": 788,
-        "caption": "Hinten 3/4 · Zentrales Auspuffrohr"
+        "caption": "Heck 3/4 · Mittiges Auspuffendrohr"
       },
       {
         "src": "/img/991scabrio/interior1.jpg",
-        "alt": "Fahrposition",
+        "alt": "Fahrerplatz",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Fahrposition · Schaltgetriebe"
+        "caption": "Fahrerplatz · Schaltgetriebe"
       },
       {
         "src": "/img/991scabrio/interior3.jpg",
-        "alt": "Blick hinter die Sitze",
+        "alt": "Blick von hinter den Sitzen",
         "ancho": 1400,
         "alto": 1050,
         "caption": "Offenes Cabrio · Blick von den Rücksitzen"
@@ -125,21 +125,21 @@
     ]
   },
   "ingenieria": {
-    "etiqueta": "Manuelles Schalten und dynamische Steuerung",
-    "titulo": "Teilnahme<br/><strong>des Fahrers.</strong><br/>Keine Filter.",
+    "etiqueta": "Schaltgetriebe und Fahrdynamik",
+    "titulo": "Der Fahrer<br/><strong>ist gefordert.</strong><br/>Ungefiltert.",
     "stats": [
       {
         "valor": "7",
         "animado": false,
-        "unidad": "vel",
-        "etiqueta": "manuelle Schaltung",
+        "unidad": "Gänge",
+        "etiqueta": "Schaltgetriebe",
         "destacada": true
       },
       {
         "valor": "PASM",
         "animado": false,
         "unidad": "",
-        "etiqueta": "Fahrwerk",
+        "etiqueta": "Adaptives Fahrwerk",
         "destacada": false
       },
       {
@@ -158,142 +158,142 @@
       }
     ],
     "parrafos": [
-      "Die <strong>Boxermotor atmosphärisch 3,8 Liter</strong> entwickelt sich <strong>400 CV</strong> und wird durch a verwaltet <strong>Siebengang-Schaltgetriebe</strong>, Optionscode 487, eines der Elemente, die diese Einheit definieren. Es ermöglicht die direkte Steuerung der Motorleistung und macht jeden Übersetzungswechsel zu einem aktiven Teil des Fahrens, was besonders gut zum offenen Charakter des Carrera S Cabrio passt.",
-      "Das System <strong>PASM</strong> (Code 475) ermöglicht es Ihnen, das Ansprechverhalten der Fahrwerk anzupassen und so eine komfortable Nutzung mit einem festeren Sitz zu kombinieren, wenn sportliches Fahren gewünscht ist. Die <strong>selbstsperrendes Differenzial bei 40 %</strong> (Code 220) trägt zur Verwaltung der Traktion der Hinterachse bei.",
-      "Das Ergebnis ist eine ausgewogene Abstimmung zwischen sportlichem Fahren, Straßennutzung und Alltagsspaß, unterstützt durch die <strong>Carrera Classic II-Räder in 20 Zoll</strong> und ihre roten Bremssättel."
+      "Der <strong>3,8-Liter-Saugboxer</strong> leistet <strong>400 PS</strong> und arbeitet mit einem <strong>7-Gang-Schaltgetriebe</strong> (Optionscode 487), einem der Merkmale, die dieses Auto ausmachen. Es erlaubt, die Leistung des Motors direkt zu dosieren, und macht jeden Gangwechsel zu einem aktiven Teil des Fahrens, was besonders gut zum offenen Charakter des Carrera S Cabrio passt.",
+      "Mit dem <strong>PASM</strong> (Code 475) lässt sich das Fahrwerk anpassen, komfortabel im Alltag und straffer, wenn sportlich gefahren werden soll. Das <strong>Sperrdifferenzial mit 40 %</strong> (Code 220) hilft, die Traktion an der Hinterachse zu verwalten.",
+      "Das Ergebnis ist eine ausgewogene Konfiguration zwischen sportlichem Fahren, Landstraße und Alltag, getragen von den <strong>Carrera-Classic-II-Felgen in 20 Zoll</strong> und den roten Bremssätteln."
     ],
     "tags": [
-      "Manuelle 7 Geschwindigkeit.",
+      "7-Gang-Schaltgetriebe",
       "PASM",
-      "Differenz 40%",
+      "Sperrdifferenzial 40 %",
       "Carrera Classic II",
       "991.1"
     ]
   },
   "kit": {
     "etiqueta": "Dokumentierte Werksoptionen",
-    "titulo": "Eine Konfiguration<br/><strong>für das Fahren konzipiert.</strong>",
+    "titulo": "Eine Konfiguration,<br/><strong>gemacht zum Fahren.</strong>",
     "ancla": "restauracion",
-    "precio": "89.900 € · Libro de servicio completo",
+    "precio": "89.900 € · Lückenloses Serviceheft",
     "categorias": [
       {
-        "titulo": "Übertragung und Traktion",
+        "titulo": "Getriebe und Antrieb",
         "items": [
           "7-Gang-Schaltgetriebe (487)",
-          "Differenzialsperre bei 40 % (220)"
+          "Sperrdifferenzial mit 40 % (220)"
         ]
       },
       {
         "titulo": "Fahrwerk und Bremsen",
         "items": [
-          "Elektrische Regelung PASM (475)",
-          "Bremssättel rot"
+          "PASM, elektrisch verstellbar (475)",
+          "Rote Bremssättel"
         ]
       },
       {
         "titulo": "Komfort",
         "items": [
-          "Plus Sportsitze (319 / 320)",
+          "Sportsitze Plus (319 / 320)",
           "Sitzheizung vorn (342)",
-          "BOSE Soundpaket (680)"
+          "BOSE-Soundpaket (680)"
         ]
       },
       {
-        "titulo": "Beleuchtung und Reifen",
+        "titulo": "Licht und Felgen",
         "items": [
           "Xenonlicht (601)",
           "Scheinwerferwaschanlage (288)",
-          "Räder Carrera Classic II 20\" (427)"
+          "Carrera-Classic-II-Felgen 20\" (427)"
         ]
       }
     ]
   },
   "exterior": {
-    "etiqueta": "Außen",
-    "titulo": "Agate Grey.<br/><strong>Nüchternheit<br/>mit technischem Akzent.</strong>",
-    "texto": "Die Farbe <strong>Agate Grey</strong> verleiht den Oberflächen des 991.1 Tiefe und lässt den Übergang zwischen Motorhaube, vorderen Kotflügeln, Türen und hinteren Radläufen deutlich erkennen. Die <strong>Carrera Classic II-Räder von 20 Zoll</strong> sorgen durch ihre dunklen Speichen und bearbeiteten Oberflächen für einen technischen Kontrast, während die <strong>roten Bremssättel</strong> einen sichtbaren Akzent setzen, ohne die Gesamtnüchternheit der Konfiguration zu beeinträchtigen. Bei geöffnetem Verdeck wird die Linie des Wagens horizontaler.",
+    "etiqueta": "Exterieur",
+    "titulo": "Agate Grey.<br/><strong>Zurückhaltung<br/>mit technischem Akzent.</strong>",
+    "texto": "Das <strong>Agate Grey</strong> gibt den Flächen des 991.1 Tiefe und lässt den Übergang zwischen Fronthaube, vorderen Kotflügeln, Türen und hinteren Radhäusern klar erkennen. Die <strong>Carrera-Classic-II-Felgen in 20 Zoll</strong> setzen mit ihren dunklen Speichen und bearbeiteten Flächen einen technischen Kontrast, und die <strong>roten Bremssättel</strong> einen sichtbaren Akzent, ohne die Zurückhaltung der Konfiguration zu stören. Mit offenem Verdeck wird die Linie des Autos waagerechter.",
     "fotos": [
       {
         "src": "/img/991scabrio/close-up1.jpg",
         "alt": "Scheinwerfer, Stoßstange und Vorderrad",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Xenon- und Scheinwerferwaschanlage · Carrera Classic II-Felge · Roter Bremssattel"
+        "caption": "Xenon und Scheinwerferreinigung · Carrera-Classic-II-Felge · Roter Bremssattel"
       },
       {
         "src": "/img/991scabrio/close-up2.jpg",
-        "alt": "Rückendetail",
+        "alt": "Detail hinten",
         "ancho": 1400,
         "alto": 788,
-        "caption": "Schmaler Pilot · Schriftzug Porsche · Zentrales Auspuffrohr"
+        "caption": "Schmale Rückleuchte · Porsche-Schriftzug · Mittiges Auspuffendrohr"
       },
       {
         "src": "/img/991scabrio/close-up3.jpg",
-        "alt": "Lenkrad und Instrumententafel",
+        "alt": "Lenkrad und Instrumente",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Sportlenkrad · Carrera S Rahmen mit fünf Kugeln"
+        "caption": "Sportlenkrad · Carrera-S-Kombiinstrument mit fünf Rundinstrumenten"
       }
     ]
   },
   "interior": {
     "etiqueta": "Innenraum",
-    "titulo": "Schwarzes Interieur.<br/><strong>Gebaut<br/>um den Wandel herum.</strong>",
+    "titulo": "Schwarzer Innenraum.<br/><strong>Gebaut<br/>um den Schalthebel.</strong>",
     "fotos": [
       {
         "src": "/img/991scabrio/interior2.jpg",
-        "alt": "Gesamtansicht der Kabine",
+        "alt": "Gesamtansicht des Innenraums",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Kabine · Schwarzes Leder und Konsole 991.1"
+        "caption": "Innenraum · Schwarzes Leder und Konsole des 991.1"
       },
       {
         "src": "/img/991scabrio/interior1.jpg",
-        "alt": "Fahrposition",
+        "alt": "Fahrerplatz",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Fahrposition · Handhebel aus Metall"
+        "caption": "Fahrerplatz · Schalthebel aus Metall"
       },
       {
         "src": "/img/991scabrio/interior3.jpg",
-        "alt": "Blick hinter die Sitze",
+        "alt": "Blick von hinter den Sitzen",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Offene Cabrio-Konfiguration · Vollständiges Cockpit"
+        "caption": "Offenes Cabrio · Kompletter Fahrerplatz"
       }
     ],
-    "editorial": "Der Innenraum behält die Rundum-Architektur des 991.1 bei, mit einer erhöhten Mittelkonsole, die die Bedienelemente rund um den Fahrer gruppiert. Plus-Sportsitze kombinieren Seitenhalt mit einer straßentauglichen Konfiguration, während die Frontheizung den Komfort bei offener Fahrt an kühlen Tagen verbessert. Der Siebengang-Schalthebel nimmt einen Spitzenplatz ein: Es ist das Element, das den Charakter dieser Einheit am besten zusammenfasst."
+    "editorial": "Der Innenraum bewahrt die umschließende Architektur des 991.1, mit einer hohen Mittelkonsole, die die Bedienelemente um den Fahrer gruppiert. Die Sportsitze Plus verbinden Seitenhalt mit Alltagstauglichkeit, und die Sitzheizung vorn macht das offene Fahren an kühlen Tagen angenehmer. Der Schalthebel mit sieben Gängen steht im Mittelpunkt: Er fasst den Charakter dieses Autos am besten zusammen."
   },
   "procedencia": {
     "etiqueta": "Historie, Dokumentation und Garantie",
-    "titulo": "122.000 km.<br/><strong>Serviceheft<br/>vollständig.</strong>",
+    "titulo": "122.000 km.<br/><strong>Lückenloses<br/>Serviceheft.</strong>",
     "hitos": [
       {
-        "anio": "27.06.2013 · Producción",
-        "titulo": "Hergestellt als Modell 2014",
-        "cuerpo": "Das Gerät wurde am <strong>27 Juni 2013</strong> hergestellt und als Modell <strong>2014</strong> mit der Fahrgestellnummer vermarktet <strong>WP0ZZZ99ZES145561</strong> und Konfiguration Carrera S Convertible der 991.1-Generation.",
+        "anio": "27.06.2013 · Bau",
+        "titulo": "Gebaut als Modelljahr 2014",
+        "cuerpo": "Gebaut am <strong>27. Juni 2013</strong> und als Modelljahr <strong>2014</strong> verkauft, mit der Fahrgestellnummer <strong>WP0ZZZ99ZES145561</strong> und der Konfiguration Carrera S Cabrio der Generation 991.1.",
         "badge": "991320 · A103 · G9100"
       },
       {
-        "anio": "Historial · Mantenimiento",
-        "titulo": "Vollständiges Serviceheft",
-        "cuerpo": "Das Gerät verfügt über ein <strong>vollständiges Serviceheft</strong>, ein wesentliches Element zur Kontextualisierung seiner Reise und der im Laufe der Zeit durchgeführten Wartung. Kilometerstand: <strong>122.000 km</strong>.",
+        "anio": "Historie · Wartung",
+        "titulo": "Lückenloses Serviceheft",
+        "cuerpo": "Das Auto hat ein <strong>lückenloses Serviceheft</strong>, unverzichtbar, um seine Laufleistung und die Wartungsarbeiten im Lauf der Zeit einzuordnen. Aktueller Kilometerstand: <strong>122.000 km</strong>.",
         "badge": "122.000 km"
       },
       {
-        "anio": "Garantía · 12 meses",
+        "anio": "Garantie · 12 Monate",
         "titulo": "12 Monate Garantie",
-        "cuerpo": "Das Gerät wird mit <strong>12 Monaten Garantie</strong> gemäß den geltenden Vertragsbedingungen angeboten. Der Versicherungsschutz unterliegt den im Garantie enthaltenen Bestimmungen, Beschränkungen, Ausschlüssen und Bedingungen.",
+        "cuerpo": "Das Auto wird mit <strong>12 Monaten Garantie</strong> angeboten, nach den geltenden Vertragsbedingungen. Der Umfang richtet sich nach den Bedingungen, Grenzen und Ausschlüssen des Garantievertrags.",
         "badge": "89.900 €"
       }
     ]
   },
   "specs": {
     "etiqueta": "Technisches Datenblatt",
-    "titulo": "Spezifikationen<br/><strong>vollständig.</strong>",
+    "titulo": "Vollständige<br/><strong>Daten.</strong>",
     "grupos": [
       {
-        "titulo": "Identifikation",
+        "titulo": "Identifizierung",
         "filas": [
           {
             "clave": "Modell",
@@ -316,7 +316,7 @@
             "valor": "WP0ZZZ99ZES145561"
           },
           {
-            "clave": "Typ/Referenz",
+            "clave": "Typ / Referenz",
             "valor": "991320"
           }
         ]
@@ -326,18 +326,18 @@
         "filas": [
           {
             "clave": "Motor",
-            "valor": "Bóxer atmosférico 3,8 L"
+            "valor": "Saugboxer 3,8 L"
           },
           {
             "clave": "Leistung",
-            "valor": "400 CV"
+            "valor": "400 PS"
           },
           {
-            "clave": "Übertragung",
-            "valor": "Manual"
+            "clave": "Getriebe",
+            "valor": "Schaltgetriebe"
           },
           {
-            "clave": "Anzahl der Geschwindigkeiten",
+            "clave": "Gänge",
             "valor": "7"
           },
           {
@@ -345,7 +345,7 @@
             "valor": "A103"
           },
           {
-            "clave": "Übertragungscode",
+            "clave": "Getriebecode",
             "valor": "G9100"
           },
           {
@@ -354,12 +354,12 @@
           },
           {
             "clave": "Differenzial",
-            "valor": "Bloqueo al 40 %"
+            "valor": "Sperre 40 %"
           }
         ]
       },
       {
-        "titulo": "Karosserie und Allgemein",
+        "titulo": "Karosserie und allgemeine Daten",
         "filas": [
           {
             "clave": "Kilometerstand",
@@ -375,53 +375,53 @@
           },
           {
             "clave": "Innenraum",
-            "valor": "Negro"
+            "valor": "Schwarz"
           },
           {
             "clave": "Sitze",
-            "valor": "Deportivos Plus, 4 vías"
+            "valor": "Sportsitze Plus, 4-Wege"
           },
           {
-            "clave": "Reifen",
+            "clave": "Felgen",
             "valor": "Carrera Classic II 20\""
           }
         ]
       },
       {
-        "titulo": "Ausrüstung",
+        "titulo": "Ausstattung",
         "filas": [
           {
-            "clave": "Heizung",
-            "valor": "Asientos delanteros"
+            "clave": "Sitzheizung",
+            "valor": "Vordersitze"
           },
           {
-            "clave": "Beleuchtung",
-            "valor": "Xenón con lavafaros"
+            "clave": "Licht",
+            "valor": "Xenon mit Scheinwerferreinigung"
           },
           {
-            "clave": "Ton",
-            "valor": "Paquete BOSE"
+            "clave": "Sound",
+            "valor": "BOSE-Paket"
           },
           {
             "clave": "Sitzkombination",
             "valor": "GDC"
           },
           {
-            "clave": "Mat-Code",
+            "clave": "Code Fußmatten",
             "valor": "A75"
           }
         ]
       },
       {
-        "titulo": "Geschichte",
+        "titulo": "Historie",
         "filas": [
           {
-            "clave": "Geschichte",
-            "valor": "Libro de servicio completo"
+            "clave": "Historie",
+            "valor": "Lückenloses Serviceheft"
           },
           {
             "clave": "Garantie",
-            "valor": "12 meses"
+            "valor": "12 Monate"
           }
         ]
       },
@@ -434,7 +434,7 @@
           },
           {
             "clave": "Garantie",
-            "valor": "12 meses"
+            "valor": "12 Monate"
           },
           {
             "clave": "Fahrbereit",
@@ -445,42 +445,42 @@
     ]
   },
   "opinion": {
-    "etiqueta": "Jordis Meinung",
-    "titulo": "Die Vision<br/><strong>des Experten.</strong>",
+    "etiqueta": "Jordis Einschätzung",
+    "titulo": "Der Blick<br/><strong>des Experten.</strong>",
     "foto": "/img/ruf/jordi.jpg",
     "fotoAncho": 800,
     "fotoAlto": 999,
     "nombre": "Jordi Edo",
-    "rol": "Spezialist Porsche · Valentin Motors",
-    "bio": "Mehr als 25 Jahre Erfahrung mit Sammler-Porsche. Er hat Hunderte von Sonderfahrzeugkauf- und -verkaufsvorgängen betreut, mit besonderem Schwerpunkt auf dynamischen Konfigurationen der 911-Reihe.",
-    "intro": "„Das 991.1 Carrera S Cabrio mit Schaltgetriebe ist die Konfiguration, die dem Fahrer eine zentrale Rolle zurückgibt, ohne auf den freien Himmel zu verzichten.“",
+    "rol": "Porsche-Spezialist · Valentin Motors",
+    "bio": "Mehr als 25 Jahre Erfahrung mit Sammler-Porsche. Er hat Hunderte von Käufen und Verkäufen besonderer Fahrzeuge begleitet, mit Schwerpunkt auf fahraktiven Konfigurationen des 911.",
+    "intro": "„Der 991.1 Carrera S Cabrio mit Schaltgetriebe ist die Konfiguration, die dem Fahrer die Hauptrolle zurückgibt, ohne auf den offenen Himmel zu verzichten.“",
     "parrafos": [
-      "Der Porsche <strong>991</strong> Es stellte eine wichtige Weiterentwicklung in Bezug auf Raffinesse, Stabilität und Alltagsgebrauch dar, doch dieses Gerät behält dank seiner Funktion eine besonders mechanische Komponente bei <strong>Boxermotor atmosphärisch 3,8 Liter und 400 CV</strong>, verwaltet von a <strong>Siebengang-Schaltgetriebe</strong>. Die Änderung erfordert eine stärkere Beteiligung des Fahrers und stellt eine direktere Beziehung zwischen Motordrehzahl, Geschwindigkeit und Fahrzeugreaktion her.",
-      "In einem Karosserie <strong>Cabrio</strong> wird diese Interaktion mit einem offenen, sinnlichen Erlebnis kombiniert. Mit dem <strong>PASM</strong>-System kann das Ansprechverhalten der Fahrwerk variiert werden, während das <strong>selbstsperrende Differenzial</strong> zur Verwaltung der Traktion der Hinterachse beiträgt.",
+      "Der Porsche <strong>991</strong> war ein großer Schritt bei Verfeinerung, Stabilität und Alltagstauglichkeit, doch dieses Auto bewahrt eine besonders mechanische Seite, dank seines <strong>3,8-Liter-Saugboxers mit 400 PS</strong> und des <strong>7-Gang-Schaltgetriebes</strong>. Das Schalten fordert den Fahrer stärker und schafft eine direktere Verbindung zwischen Drehzahl, Geschwindigkeit und Reaktion des Autos.",
+      "Im <strong>Cabrio</strong> verbindet sich das mit einem offenen, sinnlichen Fahrerlebnis. Mit dem <strong>PASM</strong> lässt sich das Fahrwerk verstellen, und das <strong>Sperrdifferenzial</strong> hilft, die Traktion an der Hinterachse zu verwalten.",
       "Die Farbe <strong>Agate Grey</strong>, die Felgen <strong>Carrera Classic II</strong> und die roten Bremssättel runden eine schlichte Außenkonfiguration mit klar definierten technischen Akzenten ab. Im Innenraum sorgen die beheizten Plus-Sportsitze und das BOSE-Paket für eine alltagstaugliche Ausstattung passend zum sportlichen Charakter des Fahrzeugs.",
-      "Der Hauptwert dieses Geräts liegt in der Kombination von <strong>Carrera S, Cabriolet und Schaltgetriebe</strong>, abgesichert durch ein <strong>vollständiges Serviceheft</strong> und 12 Monate Garantie."
+      "Der wichtigste Wert dieses Autos liegt in der Kombination aus <strong>Carrera S, Cabrio und Schaltgetriebe</strong>, gestützt durch ein <strong>lückenloses Serviceheft</strong> und 12 Monate Garantie."
     ],
     "prosTitulo": "Das Beste",
     "pros": [
-      "Boxer Saugmotor mit 3,8 Litern und 400 CV",
-      "Siebengang-Schaltgetriebe, ungewöhnlich auf dem Markt",
-      "Selbstsperrdifferenzial bei 40 % und Fahrwerk PASM",
-      "Karosserie Cabrio mit funktionsfähigem und gut erhaltenem Verdeck",
-      "Vollständiges Servicebuch und 12 Monate Garantie",
-      "Konfiguration dokumentiert durch originale Porsche-Codes"
+      "3,8-Liter-Saugboxer mit 400 PS",
+      "7-Gang-Schaltgetriebe, selten auf dem Markt",
+      "Sperrdifferenzial mit 40 % und PASM-Fahrwerk",
+      "Cabrio mit funktionierendem, gut erhaltenem Verdeck",
+      "Lückenloses Serviceheft und 12 Monate Garantie",
+      "Konfiguration durch originale Porsche-Codes belegt"
     ],
     "contrasTitulo": "Zu bedenken",
     "contras": []
   },
   "cierre": {
     "imagen": "/img/991scabrio/exterior3.jpg",
-    "cita": "Ein Porsche 991 Carrera S Cabrio mit einer stimmigen, offenen und vor allem <em>partizipativen</em> Konfiguration: Siebengang-Schaltgetriebe, Agate Grey und vollständiges Serviceheft.",
+    "cita": "Ein Porsche 991 Carrera S Cabrio mit einer stimmigen, offenen und besonders <em>fahraktiven</em> Konfiguration: 7-Gang-Schaltgetriebe, Agate Grey und lückenloses Serviceheft.",
     "precio": "89.900 €",
     "precioTachado": true,
     "precioLabel": "Porsche 991 Carrera S Cabrio · Agate Grey · 2014",
     "aviso": "Fahrzeug verkauft",
     "nota": "Dieses Fahrzeug ist nicht mehr verfügbar. Schreiben Sie uns, wenn Sie ein vergleichbares Fahrzeug suchen.",
-    "ctaTexto": "Weitere Informationen",
+    "ctaTexto": "Mehr erfahren",
     "ctaHref": "https://www.valentinmotors.es/contacto"
   },
   "catalogo": {
@@ -489,7 +489,7 @@
     "marca": "Porsche · 991.1",
     "nombre": "Carrera S Cabrio",
     "detalle": "2014 · Agate Grey · 122.000 km",
-    "descripcion": "7 Schaltgetriebe · PASM · Selbstsperrdifferenzial bei 40 % · Carrera Classic II-Räder. Vollständiges Servicebuch und 12 Monate Garantie.",
+    "descripcion": "7-Gang-Schaltgetriebe · PASM · Sperrdifferenzial mit 40 % · Carrera-Classic-II-Felgen. Lückenloses Serviceheft und 12 Monate Garantie.",
     "precio": "",
     "precioPorConsultar": false,
     "imagen": "/img/991scabrio/exterior1.jpg",

@@ -3,8 +3,8 @@
   "archivoOriginal": "997.html",
   "realce": "realce--997",
   "meta": {
-    "titulo": "Porsche 997.1 Carrera 4S Schalter | Valentín Motors",
-    "descripcion": "Porsche 911 Carrera 4S 997.1, 2008, 3.8/355 hp, Sechsgang-Schalter, 93.000 km. Historie bei Valentín Motors seit 2022, Bore Scoring negativ. 64.000 €.",
+    "titulo": "Porsche 997.1 Carrera 4S Schaltgetriebe · Valentín Motors",
+    "descripcion": "Porsche 911 Carrera 4S 997.1 von 2008: 3.8-Motor mit 355 hp, 6-Gang-Schaltgetriebe, 93.000 km, Bore Scoring negativ und eigene Historie. 64.000 €.",
     "ogImagen": "/img/997/exterior1.jpg"
   },
   "hero": {
@@ -21,10 +21,10 @@
     "etiqueta": "Fahrzeughistorie",
     "titulo": "Die Balance<br/><strong>zwischen dem klassischen 911<br/>und dem modernen Porsche.</strong>",
     "parrafos": [
-      "Der <strong>Porsche 911 Carrera 4S</strong> der 997.1-Generation stellt einen der attraktivsten Punkte in der jüngeren Geschichte dar 911. Es behält ein direktes und mechanisches Fahrgefühl bei, verfügt aber über das Niveau an Leistung, Stabilität und Alltagstauglichkeit, das von einem modernen Porsche erwartet wird.",
-      "Sein Boxer-Saugmotor mit <strong>3,8 Litern und 355 hp</strong> ist mit einem <strong>Sechsgang-Schaltgetriebe</strong> verbunden, eine Kombination, die besonders von Enthusiasten in einem Markt geschätzt wird, der zunehmend von Automatikgetrieben und überfütterten Motoren dominiert wird."
+      "Der <strong>Porsche 911 Carrera 4S</strong> der Generation 997.1 ist einer der reizvollsten Punkte in der jüngeren Geschichte des 911. Er bewahrt ein direktes, mechanisches Fahrgefühl und bietet zugleich die Leistung, Stabilität und Alltagstauglichkeit, die man von einem modernen Porsche erwartet.",
+      "Sein <strong>3,8-Liter</strong>-Saugboxer mit <strong>355 hp</strong> arbeitet mit einem <strong>6-Gang-Schaltgetriebe</strong> zusammen, eine Kombination, die Liebhaber besonders schätzen, in einem Markt, den Automatikgetriebe und aufgeladene Motoren immer stärker bestimmen."
     ],
-    "cita": "Dieses Gerät fügt die Präsenz des Carrera 4S mit Karosserie und Allradantrieb zu einer langen Geschichte bei Valentin Motors hinzu 2022, sehr gut gepflegt und mit negativem Bore Scoring-Check.",
+    "cita": "Dieses Auto verbindet die Präsenz des Carrera 4S, mit breiter Karosserie und Allradantrieb, mit einer langen Historie bei Valentin Motors seit 2022. Es ist sehr gut gepflegt und hat einen negativen Check auf Bore Scoring.",
     "datos": [
       {
         "clave": "Modell",
@@ -38,12 +38,12 @@
       },
       {
         "clave": "Produktionsdatum",
-        "valor": "06/03/2008",
+        "valor": "06.03.2008",
         "acento": false
       },
       {
         "clave": "Motor",
-        "valor": "Bóxer 6 cil. · 3,8 L",
+        "valor": "6-Zyl.-Boxer · 3,8 L",
         "acento": false
       },
       {
@@ -52,13 +52,13 @@
         "acento": false
       },
       {
-        "clave": "Übertragung",
-        "valor": "Manual 6 velocidades",
+        "clave": "Getriebe",
+        "valor": "6-Gang-Schaltgetriebe",
         "acento": false
       },
       {
         "clave": "Farbe",
-        "valor": "Negro · Interior piel negra",
+        "valor": "Schwarz · Innenraum schwarzes Leder",
         "acento": false
       },
       {
@@ -75,39 +75,39 @@
   },
   "galeria": {
     "etiqueta": "Galerie",
-    "titulo": "Schwarz.<br/><strong>Karosserie breit<br/>Carrera 4S.</strong>",
+    "titulo": "Schwarz.<br/><strong>Breite Karosserie<br/>des Carrera 4S.</strong>",
     "fotos": [
       {
         "src": "/img/997/exterior1.jpg",
-        "alt": "Vorne außen",
+        "alt": "Front",
         "ancho": 1400,
         "alto": 788,
-        "caption": "Vorderansicht · Schwarz · Carrera 4S"
+        "caption": "Frontansicht · Schwarz · Carrera 4S"
       },
       {
         "src": "/img/997/exterior2.jpg",
         "alt": "Seitenprofil",
         "ancho": 1400,
         "alto": 788,
-        "caption": "Seitenprofil · Breite Finnen des 4S"
+        "caption": "Seitenprofil · Die breiten Kotflügel des 4S"
       },
       {
         "src": "/img/997/exterior3.jpg",
-        "alt": "Rückansicht",
+        "alt": "Heck",
         "ancho": 1400,
         "alto": 788,
-        "caption": "Hinten vier Auspuffauslässe"
+        "caption": "Heck · Vier Auspuffendrohre"
       },
       {
         "src": "/img/997/interior1.jpg",
-        "alt": "Kabine",
+        "alt": "Innenraum",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Kabine · Schwarzes Leder und Schaltgetriebe"
+        "caption": "Innenraum · Schwarzes Leder und Schaltgetriebe"
       },
       {
         "src": "/img/997/close-up1.jpg",
-        "alt": "Felgen- und Bremssatteldetails",
+        "alt": "Detail Felge und Bremssattel",
         "ancho": 1400,
         "alto": 1050,
         "caption": "Detail · Schwarze Felge und roter Bremssattel"
@@ -116,7 +116,7 @@
   },
   "ingenieria": {
     "etiqueta": "Motor und Mechanik",
-    "titulo": "Boxer atmosphärisch.<br/><strong>Schaltgetriebe.</strong><br/>Allradantrieb.",
+    "titulo": "Saugboxer.<br/><strong>Schaltgetriebe.</strong><br/>Allradantrieb.",
     "stats": [
       {
         "valor": 355,
@@ -135,7 +135,7 @@
       {
         "valor": "6",
         "animado": false,
-        "unidad": "vel",
+        "unidad": "Gänge",
         "etiqueta": "Schaltgetriebe",
         "destacada": false
       },
@@ -148,79 +148,79 @@
       }
     ],
     "parrafos": [
-      "Der Boxer atmosphärische <strong>3,8 Liter</strong> reagiert linear, gewinnt mit steigender Drehzahl an Intensität und behält eine direkte Beziehung zwischen Gaspedal, Sound und Schub bei. Es leistet <strong>355 hp</strong> ohne beteiligten turbo oder Kompressor.",
-      "Das <strong>Sechsgang-Schaltgetriebe</strong> ermöglicht eine präzise Ausnutzung des Motors und macht jeden Gangwechsel zum Erlebnis. Der <strong>Allradantrieb</strong> sorgt für mehr Mobilität und Souveränität, insbesondere am Kurvenausgang, ohne den Heckcharakter des 911 zu beeinträchtigen. Das <strong>PASM</strong> vereint sportliches Ansprechverhalten mit vernünftiger Straßentauglichkeit."
+      "Der <strong>3,8-Liter</strong>-Saugboxer reagiert linear, legt mit steigender Drehzahl an Intensität zu und hält eine direkte Verbindung zwischen Gaspedal, Klang und Schub. Er leistet <strong>355 hp</strong>, ohne Turbo oder Kompressor.",
+      "Mit dem <strong>6-Gang-Schaltgetriebe</strong> lässt sich der Motor präzise ausnutzen, und jeder Gangwechsel wird Teil des Erlebnisses. Der <strong>Allradantrieb</strong> bringt Traktion und Souveränität, besonders beim Herausbeschleunigen aus der Kurve, ohne den Heckmotor-Charakter des 911 zu verwischen. Das <strong>PASM</strong> verbindet sportliches Ansprechen mit vernünftigem Komfort auf der Landstraße."
     ],
     "tags": [
-      "Boxer 3.8 atmosphärisch",
-      "Manuelle 6 Geschwindigkeit.",
+      "3.8-Saugboxer",
+      "6-Gang-Schaltgetriebe",
       "Allradantrieb",
       "PASM",
       "XLF-Sportauspuff"
     ]
   },
   "kit": {
-    "etiqueta": "Vertrauensblock",
-    "titulo": "Bore Scoring.<br/><strong>Negative Prüfung.</strong>",
+    "etiqueta": "Vertrauen",
+    "titulo": "Bore Scoring.<br/><strong>Check negativ.</strong>",
     "ancla": "restauracion",
-    "precio": "Seguimiento en Valentin Motors desde 2022",
+    "precio": "Betreut von Valentin Motors seit 2022",
     "categorias": [
       {
         "titulo": "Bore Scoring",
         "items": [
-          "Spezifische Prüfung durchgeführt",
+          "Gezielte Prüfung durchgeführt",
           "Negatives Ergebnis",
-          "Es wurden keine Anzeichen für das Problem festgestellt"
+          "Keine Anzeichen des Problems gefunden"
         ]
       },
       {
         "titulo": "Mechanischer Zustand",
         "items": [
           "Sehr gut gepflegt",
-          "Keine ausstehenden Arbeiten",
+          "Keine anstehenden Arbeiten",
           "93.000 km"
         ]
       },
       {
-        "titulo": "Geschichte",
+        "titulo": "Historie",
         "items": [
-          "Tracking bei Valentin Motors ab 2022",
-          "Bekannte und dokumentierte Einheit",
-          "Kontinuität über eine spezifische Inspektion hinaus"
+          "Betreut von Valentin Motors seit 2022",
+          "Bekanntes und dokumentiertes Fahrzeug",
+          "Mehr als eine einmalige Inspektion"
         ]
       },
       {
-        "titulo": "Reifen",
+        "titulo": "Felgen",
         "items": [
-          "Aktuelle Konfiguration: Multiradius schwarz",
-          "Polierter Außenring",
-          "Erhältlich mit Silber-Finish"
+          "Schwarze Mehrspeichenfelgen",
+          "Polierte Außenkante",
+          "Auf Wunsch in Silber erhältlich"
         ]
       }
     ]
   },
   "exterior": {
-    "etiqueta": "Außen",
-    "titulo": "Schwarz.<br/><strong>Carrera 4S mit <br/>Bremssättel.</strong>",
-    "texto": "Die Karosserie in <strong>Schwarz</strong> mit den ausgestellten Flossen des <strong>Carrera 4S</strong> verleiht diesem Gerät eine besondere Präsenz. Für den 997 typische ovale Scheinwerfer, schwarze Mehrspeichenräder mit poliertem Außenring, Bremssättel und vier Auspuffendrohre runden ein nüchternes, technisches und zeitloses Bild ab.",
+    "etiqueta": "Exterieur",
+    "titulo": "Schwarz.<br/><strong>Carrera 4S mit<br/>roten Bremssätteln.</strong>",
+    "texto": "Die Karosserie in <strong>Schwarz</strong> mit den verbreiterten Kotflügeln des <strong>Carrera 4S</strong> gibt diesem Auto eine besondere Präsenz. Die ovalen Scheinwerfer des 997, schwarze Mehrspeichenfelgen mit polierter Außenkante, rote Bremssättel und vier Auspuffendrohre ergeben ein schlichtes, technisches und zeitloses Bild.",
     "fotos": [
       {
         "src": "/img/997/close-up1.jpg",
-        "alt": "Felgen- und Bremssatteldetails",
+        "alt": "Detail Felge und Bremssattel",
         "ancho": 1400,
         "alto": 1050,
         "caption": "Schwarze Felge · Roter Bremssattel"
       },
       {
         "src": "/img/997/close-up2.jpg",
-        "alt": "Rückendetail",
+        "alt": "Detail hinten",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Hinten Carrera 4S und vier Auspuffanlagen"
+        "caption": "Heck · Carrera 4S und vier Endrohre"
       },
       {
         "src": "/img/997/close-up3.jpg",
-        "alt": "Leuchtturm-Detail",
+        "alt": "Detail Scheinwerfer",
         "ancho": 1400,
         "alto": 1050,
         "caption": "Detail · Ovaler Scheinwerfer 997"
@@ -233,10 +233,10 @@
     "fotos": [
       {
         "src": "/img/997/interior1.jpg",
-        "alt": "Komplette Kabine",
+        "alt": "Kompletter Innenraum",
         "ancho": 1400,
         "alto": 1050,
-        "caption": "Kabine · Schwarzes Leder und Mittelkonsole"
+        "caption": "Innenraum · Schwarzes Leder und Mittelkonsole"
       },
       {
         "src": "/img/997/interior2.jpg",
@@ -247,64 +247,64 @@
       },
       {
         "src": "/img/997/interior3.jpg",
-        "alt": "Schaltgetriebe und Instrumentierung",
+        "alt": "Schaltgetriebe und Instrumente",
         "ancho": 1400,
         "alto": 1050,
         "caption": "Schaltgetriebe · Weiße Zifferblätter · Sport Chrono"
       }
     ],
-    "editorial": "Ein analoger, kompakter und fahrerorientierter Innenraum. Sportsitze aus schwarzem Leder, Dreispeichenlenkrad, weiße Zifferblätter, Sport Chrono-Uhr auf dem Armaturenbrett und ein Schaltgetriebe mit Metallknauf, die den Charakter dieses Geräts zusammenfassen."
+    "editorial": "Ein analoger, kompakter, ganz auf den Fahrer ausgerichteter Innenraum. Sportsitze in schwarzem Leder, Dreispeichenlenkrad, weiße Zifferblätter, die Sport-Chrono-Uhr auf dem Armaturenbrett und ein Schalthebel mit Metallknauf, der den Charakter dieses Autos zusammenfasst."
   },
   "procedencia": {
     "etiqueta": "Dokumentation und Herkunft",
-    "titulo": "Geschichte<br/><strong>bekannt seit<br/>2022.</strong>",
+    "titulo": "Historie<br/><strong>bekannt seit<br/>2022.</strong>",
     "hitos": [
       {
-        "anio": "06/03/2008",
-        "titulo": "Herstellung",
-        "cuerpo": "Einheit hergestellt am <strong>6 März 2008</strong>, Generation <strong>997.1</strong>, in der Carrera-Konfiguration 4S: Karosserie, Allradantrieb und Sechsgang-Schaltgetriebe.",
+        "anio": "06.03.2008",
+        "titulo": "Bau",
+        "cuerpo": "Gebaut am <strong>6. März 2008</strong>, Generation <strong>997.1</strong>, als Carrera 4S: breite Karosserie, Allradantrieb und 6-Gang-Schaltgetriebe.",
         "badge": "997.1 Carrera 4S"
       },
       {
-        "anio": "Desde 2022",
-        "titulo": "Tracking bei Valentin Motors",
-        "cuerpo": "Das Gerät hat eine <strong>lange Geschichte bei Valentin Motors seit 2022</strong>, die es uns ermöglicht, seine Entwicklung, Wartung und den aktuellen Status über eine spezifische Inspektion hinaus zu kennen.",
-        "badge": "Tracking seit 2022"
+        "anio": "Seit 2022",
+        "titulo": "Betreut von Valentin Motors",
+        "cuerpo": "Das Auto hat eine <strong>lange Historie bei Valentin Motors seit 2022</strong>: Wir kennen seine Entwicklung, seine Wartung und seinen heutigen Zustand, nicht nur aus einer einmaligen Inspektion.",
+        "badge": "Betreut seit 2022"
       },
       {
-        "anio": "Hoy",
+        "anio": "Heute",
         "titulo": "Erhältlich bei Valentin Motors",
-        "cuerpo": "<strong>93.000 km</strong>, sehr gut gewartet und ohne ausstehende Arbeiten. Negative <strong>Bore Scoring Prüfung</strong>.",
+        "cuerpo": "Das Auto hat <strong>93.000 km</strong>, ist sehr gut gepflegt und hat keine anstehenden Arbeiten. Der Check auf <strong>Bore Scoring</strong> war negativ.",
         "badge": "64.000 €"
       }
     ]
   },
   "specs": {
     "etiqueta": "Technisches Datenblatt",
-    "titulo": "Spezifikationen<br/><strong>vollständig.</strong>",
+    "titulo": "Vollständige<br/><strong>Daten.</strong>",
     "grupos": [
       {
         "titulo": "Motor",
         "filas": [
           {
             "clave": "Typ",
-            "valor": "Bóxer atmosférico 6 cil."
+            "valor": "6-Zylinder-Saugboxer"
           },
           {
             "clave": "Hubraum",
-            "valor": "3,8 litros"
+            "valor": "3,8 Liter"
           },
           {
             "clave": "Leistung",
             "valor": "355 hp"
           },
           {
-            "clave": "Flucht",
-            "valor": "Sistema deportivo XLF"
+            "clave": "Auspuff",
+            "valor": "Sportauspuff XLF"
           },
           {
             "clave": "Bore Scoring",
-            "valor": "Chequeo negativo"
+            "valor": "Check negativ"
           }
         ]
       },
@@ -313,11 +313,11 @@
         "filas": [
           {
             "clave": "Getriebe",
-            "valor": "Manual 6 velocidades"
+            "valor": "6-Gang-Schaltgetriebe"
           },
           {
-            "clave": "Traktion",
-            "valor": "Integral"
+            "clave": "Antrieb",
+            "valor": "Allrad"
           },
           {
             "clave": "Fahrwerk",
@@ -328,13 +328,13 @@
             "valor": "PSM"
           },
           {
-            "clave": "Reifen",
+            "clave": "Felgen",
             "valor": "19\" Sport"
           }
         ]
       },
       {
-        "titulo": "Karosserie und Allgemein",
+        "titulo": "Karosserie und allgemeine Daten",
         "filas": [
           {
             "clave": "Generation",
@@ -342,7 +342,7 @@
           },
           {
             "clave": "Produktionsdatum",
-            "valor": "06/03/2008"
+            "valor": "06.03.2008"
           },
           {
             "clave": "Kilometer",
@@ -350,16 +350,16 @@
           },
           {
             "clave": "Außenfarbe",
-            "valor": "Negro"
+            "valor": "Schwarz"
           },
           {
             "clave": "Innenraum",
-            "valor": "Piel negra"
+            "valor": "Schwarzes Leder"
           }
         ]
       },
       {
-        "titulo": "Ausgewählte Ausrüstung",
+        "titulo": "Wichtige Ausstattung",
         "filas": [
           {
             "clave": "454",
@@ -367,11 +367,11 @@
           },
           {
             "clave": "601",
-            "valor": "Faros de xenón"
+            "valor": "Xenon-Scheinwerfer"
           },
           {
             "clave": "375 / 376",
-            "valor": "Asientos Sport"
+            "valor": "Sportsitze"
           },
           {
             "clave": "475 / 476",
@@ -379,24 +379,24 @@
           },
           {
             "clave": "XRR",
-            "valor": "Llantas Sport 19\""
+            "valor": "Sportfelgen 19\""
           }
         ]
       },
       {
-        "titulo": "Geschichte",
+        "titulo": "Historie",
         "filas": [
           {
-            "clave": "Verfolgung",
-            "valor": "Valentin Motors desde 2022"
+            "clave": "Betreuung",
+            "valor": "Valentin Motors seit 2022"
           },
           {
             "clave": "Mechanischer Zustand",
-            "valor": "Muy bien mantenido"
+            "valor": "Sehr gut gepflegt"
           },
           {
-            "clave": "Ausstehende Jobs",
-            "valor": "Ninguno"
+            "clave": "Anstehende Arbeiten",
+            "valor": "Keine"
           }
         ]
       },
@@ -408,8 +408,8 @@
             "valor": "64.000 €"
           },
           {
-            "clave": "Reifenoption",
-            "valor": "Acabado silver disponible"
+            "clave": "Felgenoption",
+            "valor": "In Silber erhältlich"
           },
           {
             "clave": "Fahrbereit",
@@ -420,43 +420,43 @@
     ]
   },
   "opinion": {
-    "etiqueta": "Jordis Meinung",
-    "titulo": "Die Vision<br/><strong>des Experten.</strong>",
+    "etiqueta": "Jordis Einschätzung",
+    "titulo": "Der Blick<br/><strong>des Experten.</strong>",
     "foto": "/img/ruf/jordi.jpg",
     "fotoAncho": 800,
     "fotoAlto": 999,
     "nombre": "Jordi Edo",
-    "rol": "Spezialist Porsche · Valentin Motors",
-    "bio": "Mehr als 25 Jahre Erfahrung mit Sammler-Porsche. Er hat Hunderte von Verkaufs- und Einkaufsvorgängen von Spezialfahrzeugen betreut, mit besonderem Schwerpunkt auf 911 analoger Generationen.",
-    "intro": "„Es ist ein Gerät für alle, die einen 911 fahren und nicht nur besitzen möchten.“",
+    "rol": "Porsche-Spezialist · Valentin Motors",
+    "bio": "Mehr als 25 Jahre Erfahrung mit Sammler-Porsche. Er hat Hunderte von Käufen und Verkäufen besonderer Fahrzeuge begleitet, mit Schwerpunkt auf den 911 der analogen Generationen.",
+    "intro": "„Ein Auto für alle, die einen 911 fahren wollen, nicht nur besitzen.“",
     "parrafos": [
-      "Der <strong>997 Carrera 4S mit Schaltgetriebe</strong> ist einer dieser Porsche, deren Attraktivität im Laufe der Zeit zugenommen hat. Er behält die Größe, Sichtbarkeit und das mechanische Gefühl bei, die viele Enthusiasten mit einem wirklich brauchbaren 911 assoziieren, bietet aber genug Leistung und Stabilität, um ihn auf jeder Art von Straße zu genießen.",
-      "Manuelles Schalten ist ein wesentlicher Teil seiner Persönlichkeit. Es zwingt Sie dazu, mit dem Motor zu arbeiten, ermöglicht Ihnen die genaue Wahl der Geschwindigkeit und stärkt die Verbindung zwischen Fahrer und Auto. Gerade diese Konfiguration gewinnt bei Enthusiasten immer mehr an Bedeutung, während der Markt zunehmend von Automatikgetrieben und Kompressormotoren dominiert wird.",
-      "Die Karosserie des 4S verleiht ihm eine besondere Präsenz, während der Allradantrieb für Sicherheit sorgt, ohne ihn in ein fernes Auto zu verwandeln. Es ist ein Gerät zum Fahren, Behalten und Genießen, mit dem Mehrwert einer bekannten Geschichte bei Valentin Motors seit 2022 und einer negativen Bore Scoring-Prüfung."
+      "Der <strong>997 Carrera 4S mit Schaltgetriebe</strong> ist einer jener Porsche, deren Reiz mit der Zeit gewachsen ist. Er bewahrt die Größe, die Übersicht und das mechanische Gefühl, die viele Liebhaber mit einem wirklich nutzbaren 911 verbinden, und bietet genug Leistung und Stabilität, um ihn auf jeder Art von Straße zu genießen.",
+      "Das Schaltgetriebe ist ein wesentlicher Teil seiner Persönlichkeit. Es zwingt dazu, mit dem Motor zu arbeiten, lässt einen die genaue Drehzahl wählen und stärkt die Verbindung zwischen Fahrer und Auto. Genau diese Konfiguration gewinnt bei Liebhabern an Boden, in einem Markt, den Automatikgetriebe und aufgeladene Motoren immer stärker bestimmen.",
+      "Die breite Karosserie des 4S gibt ihm eine besondere Präsenz, und der Allradantrieb bringt Sicherheit, ohne ihn zu einem distanzierten Auto zu machen. Ein Auto zum Fahren, Bewahren und Genießen, mit dem Mehrwert einer bekannten Historie bei Valentin Motors seit 2022 und einem negativen Check auf Bore Scoring."
     ],
     "prosTitulo": "Das Beste",
     "pros": [
-      "Sechsgang-Schaltgetriebe: zunehmend gefragte Konfiguration",
-      "Saugmotor 3,8 Liter, 355 hp, ohne turbo oder Kompressor",
-      "Karosserie mit breitem Carrera 4S und Allradantrieb",
-      "Bekannte Geschichte bei Valentin Motors seit 2022",
-      "Negative Bore Scoring-Prüfung",
-      "Sehr gut gepflegt, keine ausstehenden Arbeiten"
+      "6-Gang-Schaltgetriebe: eine immer gefragtere Konfiguration",
+      "3,8-Liter-Saugmotor, 355 hp, ohne Turbo oder Kompressor",
+      "Breite Karosserie des Carrera 4S und Allradantrieb",
+      "Bekannte Historie bei Valentin Motors seit 2022",
+      "Check auf Bore Scoring negativ",
+      "Sehr gut gepflegt, keine anstehenden Arbeiten"
     ],
     "contrasTitulo": "Zu bedenken",
     "contras": [
-      "Aktuelle schwarze Felgen; Silber-Finish-Option auf Anfrage erhältlich"
+      "Derzeit schwarze Felgen; auf Wunsch in Silber erhältlich"
     ]
   },
   "cierre": {
     "imagen": "/img/997/exterior2.jpg",
-    "cita": "Ein Porsche 997.1 Carrera 4S mit <em>Sechsgang-Schaltgetriebe</em>, Saugmotor 3,8 Liter und eine bekannte Geschichte bei Valentin Motors seit 2022.",
+    "cita": "Ein Porsche 997.1 Carrera 4S mit <em>6-Gang-Schaltgetriebe</em>, 3,8-Liter-Saugmotor und einer bekannten Historie bei Valentin Motors seit 2022.",
     "precio": "64.000 €",
     "precioTachado": true,
     "precioLabel": "Porsche 997.1 Carrera 4S · Schwarz · 2008",
     "aviso": "Fahrzeug verkauft",
     "nota": "Dieses Fahrzeug ist nicht mehr verfügbar. Schreiben Sie uns, wenn Sie ein vergleichbares Fahrzeug suchen.",
-    "ctaTexto": "Weitere Informationen",
+    "ctaTexto": "Mehr erfahren",
     "ctaHref": "https://www.valentinmotors.es/contacto"
   },
   "catalogo": {
@@ -465,7 +465,7 @@
     "marca": "Porsche · 4S",
     "nombre": "997.1 Carrera 4S",
     "detalle": "2008 · 93.000 km · Schwarz",
-    "descripcion": "Boxer atmosphärischer 3,8 L · 355 hp · 6 Schaltgetriebe · Allradantrieb. Geschichte bei Valentin Motors seit 2022. Negative Bore Scoring-Prüfung.",
+    "descripcion": "3,8-Liter-Saugboxer · 355 hp · 6-Gang-Schaltgetriebe · Allradantrieb. Historie bei Valentin Motors seit 2022. Check auf Bore Scoring negativ.",
     "precio": "",
     "precioPorConsultar": false,
     "imagen": "/img/997/exterior1.jpg",
