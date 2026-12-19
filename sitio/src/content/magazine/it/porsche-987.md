@@ -1,14 +1,14 @@
 ---
 title: "Guida Porsche 987: versioni, guasti e acquisto"
-metaTitulo: "Porsche 987: guida all'acquisto, bore scoring e IMS"
-metaDescripcion: "Guida a Porsche Boxster e Cayman 987 dal 2004 al 2012: IMS, bore scoring, motori MA1, PDK, raffreddamento e controlli prima dell'acquisto."
+metaTitulo: "Porsche 987: guida all'acquisto, Bore Scoring e IMS"
+metaDescripcion: "Guida a Porsche Boxster e Cayman 987 dal 2004 al 2012: IMS, Bore Scoring, motori MA1, PDK, raffreddamento e controlli prima dell'acquisto."
 slugSquarespace: "porsche-987"
 slugFinal: "porsche-987"
 slugOriginal: "porsche-987"
 date: 2026-09-05T09:45:00.000Z
 lang: it
 categories: ["iconos"]
-excerpt: "Come distinguere 987.1 e 987.2 e cosa controllare nell'IMS, bore scoring, raffreddamento, PDK, capote, sospensioni e utilizzo del circuito."
+excerpt: "Distinguere 987.1 e 987.2, e cosa controllare su IMS, Bore Scoring, raffreddamento, PDK, capote, sospensioni e uso in pista."
 author: "Enric Godes"
 ctas: []
 ---
@@ -16,128 +16,128 @@ ctas: []
 
 *Porsche 987, profilo di riferimento della generazione.*
 
-La generazione 987 comprende la Boxster e la prima Cayman, con un deciso aggiornamento meccanico. I 987.1 utilizzano motori M96/M97 e cambi manuali o Tiptronic; il 987.2 incorpora motori MA1, iniezione diretta nel 3.4 e PDK. Condividere la carrozzeria non significa condividere lo stesso rischio di IMS o lo stesso piano di diagnosi.
+La generazione 987 riunisce il Boxster e il primo Cayman, con un'evoluzione meccanica decisiva. I 987.1 usano motori M96/M97 e cambi manuali o Tiptronic; i 987.2 ricevono i motori MA1, l'iniezione diretta sui 3.4 e il PDK. Condividere una carrozzeria non significa condividere lo stesso rischio IMS né lo stesso piano di diagnosi.
 
-Il motore centrale offre equilibrio e due bauli, ma rende difficoltosi alcuni controlli e concentra radiatori anteriori, prese laterali e drenaggi in carrozzerie aperte. Un pre-acquisto completo richiede accesso dall'alto e dal basso, diagnosi, test dell'olio e boroscopia quando il motore o i sintomi lo richiedono.
+Il motore centrale offre equilibrio e due bagagliai, ma complica alcune ispezioni e concentra radiatori all'anteriore, prese d'aria laterali e, sulle versioni aperte, scarichi. Un'ispezione completa prima dell'acquisto richiede accesso dall'alto e dal basso, diagnosi, controllo dell'olio ed endoscopia quando motore o sintomi lo giustificano.
 
-Una 987 ben tenuta può essere una discreta auto sportiva per tutti i giorni. Un'auto economica con olio usato, radiatori intasati, capote bagnato e sospensioni originali accumula diverse fatture separate. L'obiettivo è quantificarli prima di decidere, senza ridurre l'intero acquisto ad un unico acronimo.
+Un 987 ben mantenuto può essere una sportiva ragionevole per tutti i giorni. Un esemplare economico che consuma olio, con radiatori sporchi, capote umida e sospensioni originali accumula diverse fatture indipendenti. L'obiettivo è quantificarle prima di decidere, senza ridurre tutto l'acquisto a una sola sigla.
 
-## Scheda della Porsche 987
+## La Porsche 987 in breve
 
 :::ficha
 - **Anni** · 2004-2012
-- **Carrozzerie** · Boxster decappottabile e coupé Cayman
-- **Motore** · Boxer centrale a sei cilindri, 2,7-3,4 l
+- **Carrozzerie** · Boxster cabriolet e Cayman coupé
+- **Motore** · Sei cilindri boxer centrale, 2,7-3,4 l
 - **Potenza** · 240-330 CV secondo la versione europea
-- **Cambio** · Manuale, Tiptronic su 987.1 o PDK su 987.2
-- **Produzione** · Non pubblicata in modo uniforme per Boxster e Cayman
+- **Cambio** · Manuale, Tiptronic sul 987.1 o PDK sul 987.2
+- **Produzione** · Non pubblicata in modo omogeneo per Boxster e Cayman
 :::
 
-## Quale versione della Porsche 987 scegliere?
+## Quale Porsche 987 scegliere?
 
 ### Boxster 987.1
 
-2,7 litri, 240 e successivi 245 CV; Boxster S 3,2 con 280 CV e successivamente 3,4 con 295 CV. L'M96/M97 richiede l'identificazione dell'IMS e la valutazione dei cilindri in base alla versione e ai sintomi.
+2,7 litri, 240 e poi 245 CV; il Boxster S riceve un 3,2 da 280 CV e poi un 3,4 da 295 CV. Gli M96/M97 impongono di identificare l'IMS e valutare i cilindri secondo versione e sintomi.
 
 ### Cayman 987.1
 
-Cayman 2,7 da 245 CV e Cayman S 3,4 da 295 CV, successivamente 303 CV nella versione Sport. Il 3.4 merita un'attenzione specifica per i consumi e l'bore scoring.
+Cayman 2,7 da 245 CV e Cayman S 3,4 da 295 CV, poi 303 CV nella versione Sport. Il 3.4 merita un'attenzione particolare a consumo e Bore Scoring.
 
 ### Boxster 987.2
 
-Dal 2009, 2,9 litri da 255 CV e S 3,4 a iniezione diretta da 310 CV. Motori MA1 senza il precedente IMS sigillato e modifica PDK opzionale.
+Dal 2009, 2,9 litri da 255 CV e S 3,4 a iniezione diretta da 310 CV. Motori MA1 senza l'IMS sigillato precedente e cambio PDK opzionale.
 
 ### Cayman 987.2
 
-2,9 litri da 265 CV e S 3,4 da 320 CV. L'aggiornamento riduce alcuni rischi, ma aggiunge l'iniezione diretta e non elimina raffreddamento, PDK, sospensioni o mantenimento dell'età.
+2,9 litri da 265 CV e S 3,4 da 320 CV. L'evoluzione riduce alcuni rischi, ma aggiunge l'iniezione diretta e non elimina raffreddamento, PDK, sospensioni e manutenzione legata all'età.
 
 ### Boxster Spyder
 
-Versione leggera da 320 CV, capote manuale e telaio specifico. Verificare che mantenga la copertura, il meccanismo, i sedili, le ruote e le attrezzature e che la riduzione di peso non nasconda parti mancanti.
+Versione leggera da 320 CV, capote manuale e telaio specifico. Verificate che conservi copricapote, meccanismo, sedili, cerchi e dotazioni, e che la riduzione di peso non nasconda pezzi persi.
 
 ### Cayman R
 
-Evoluzione di 330 CV e peso ridotto. Da rivedere l'autenticità, il differenziale, le sospensioni, i freni, i sedili e l'utilizzo in pista con gli optional e il foglio diagnosi.
+Evoluzione da 330 CV, con peso ridotto. Autenticità, differenziale, sospensioni, freni, sedili e uso in pista vanno controllati con la scheda optional e la diagnosi.
 
 ![Porsche Boxster della generazione 987](/img/magazine/guia-porsche-987-01.jpg)
 
 *Porsche Boxster della generazione 987. Foto: Calreyn88, [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2009_Porsche_Cayman_S_1.jpg).*
 
-## Che cosa controllare prima di comprare una Porsche 987?
+## Cosa controllare prima di comprare una Porsche 987?
 
-Identificare 987.1 o 987.2 tramite VIN e codice motore. Non detrarre l'IMS in base alla data di registrazione. Un motore sostituito può modificare la configurazione; Richieda fattura, numero e ambito dell'eventuale intervento e controlla cosa è installato.
+Identificate un 987.1 o un 987.2 tramite VIN e codice motore. Non deducete l'IMS dalla data di immatricolazione. Un motore sostituito può cambiare la configurazione; chiedete fattura, numero e portata di ogni intervento e verificate cosa è davvero montato.
 
-In M96/M97 ispeziona filtro e olio, consumi, fumo e fuliggine. Cilindri boroscopia quando la versione, l'storico di manutenzione o i sintomi lo indicano, soprattutto in 3.4. Interpreta segni insieme a compressione, perdite e rumore caldo.
+Sugli M96/M97 ispezionate filtro e olio, consumo, fumo e fuliggine. Fate un'endoscopia dei cilindri quando versione, storico o sintomi lo indicano, soprattutto sul 3.4. Interpretate i segni insieme a compressione, tenuta e rumore a caldo.
 
-Lettura ore, range di fuorigiri in manuale, mancate accensioni, pressioni, temperature e adattamenti. Confrontare con chilometraggio e usura. Nel PDK testa la manovra, l'uscita e i cambi caldo/freddo; In Tiptronic cerca ammortizzatori e servizio fluido.
+Leggete ore, fasce di fuorigiri su un manuale, mancate accensioni, pressione, temperature e adattamenti. Confrontateli con chilometraggio e usura. Su un PDK provate manovre, partenze e cambiate a freddo e a caldo; su un Tiptronic cercate colpi e la manutenzione del fluido.
 
 ![Porsche Boxster della generazione 987](/img/magazine/guia-porsche-987-02.jpg)
 
 *Porsche Boxster della generazione 987. Foto: Calreyn88, [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2009_Porsche_Boxster_S.jpg).*
 
-Controllare radiatori e condensatori dietro il paraurti, la pompa, la vaschetta di espansione, il tappo e i tubi. Testare la pressione per eventuali residui o odori. Verificare che entrambe le ventole funzionino e che il sistema sia stato adeguatamente spurgato dopo la riparazione.
+Controllate radiatori e condensatori dietro il paraurti, pompa, vaso, tappo e tubi. Fate una prova di pressione in caso di residui o odore. Verificate che entrambe le ventole funzionino e che il circuito sia stato spurgato correttamente dopo le riparazioni.
 
-Nella Boxster testa più volte la capote, i tenditori, i cavi, i microinterruttori e gli drenaggi. Sollevare i tappeti e cercare l'umidità sotto i sedili. A Cayman controlla il portellone, le guarnizioni e il rumore. In entrambi gli ingressi laterali devono essere liberi e completi.
+Su un Boxster azionate la capote più volte e controllate tenditori, cavi, interruttori e scarichi. Sollevate i tappetini e cercate umidità sotto i sedili. Su un Cayman controllate portellone, guarnizioni e rumori. Su entrambi le prese d'aria laterali devono essere libere e complete.
 
-Testare bracci, ammortizzatori, supporti motore, freni e pneumatici. L'usura interna e la deriva non sono sempre allineate. Nello Spyder o nel Cayman R misura la parte inferiore della carrozzeria, la vernice, i dischi e parti specifiche per rilevare circuiti, colpi o conversioni.
+Provate bracci, ammortizzatori, supporti motore, freni e pneumatici. Un'usura interna e una deriva non sono sempre una questione di assetto. Su uno Spyder o un Cayman R misurate sottoscocca, vernice, dischi e componenti specifici per individuare pista, urti o trasformazioni.
 
 ## Guasti noti della Porsche 987
 
-### IMS sulla 987.1
+### IMS sul 987.1
 
-Il tipo di cuscinetto e l'eventuale intervento dipendono dal motore e dall'anno effettivo. Particelle, perdite o deviazioni dal distribuzione giustificano l'arresto e la misurazione. Una fattura IMS non dimostra l'assenza di bore scoring, bassa pressione o altra usura del motore.
+Il tipo di cuscinetto e l'intervento possibile dipendono dal motore e dall'anno reali. Particelle, una perdita o una distribuzione sfasata giustificano di fermarsi e misurare. Una fattura dell'IMS non dimostra l'assenza di Bore Scoring, pressione bassa o altre usure del motore.
 
-### Bore scoring nei M96/M97
+### Bore Scoring sui M96/M97
 
-I consumi in aumento, il fumo di una panchina, la fuliggine irregolare e le zecche calde destano sospetti. La boroscopia dovrebbe visualizzare pareti adeguate e documentare cilindro per cilindro. Continuare a utilizzare il punteggio avanzato aumenta l'autorizzazione, la combustione dell'olio e la portata della ricostruzione.
+Un consumo crescente, fumo da un lato, fuliggine diseguale e un ticchettio a caldo rafforzano il sospetto. L'endoscopia deve inquadrare le pareti giuste e documentare ogni cilindro. Continuare a guidare con una rigatura avanzata aumenta gioco, olio bruciato e portata della revisione.
 
 ### AOS, RMS e depressione
 
-Fumi intensi dopo il minimo, fischi o depressione eccessiva portano al separatore; una caduta tra motore e cambio può avere diverse origini. Individuare prima di smontare. Se ignorato, l'olio aspirato contamina l'aspirazione, le candele e i catalizzatori.
+Fumo abbondante dopo un minimo, un sibilo o una depressione eccessiva fanno pensare al separatore; una goccia tra motore e cambio può avere più fonti. Localizzate prima di smontare. Se trascurato, l'olio aspirato contamina aspirazione, candele e catalizzatori.
 
 ### Pompa dell'acqua e radiatori
 
-Temperature instabili, ventilatori frequenti o perdite richiedono il controllo complessivo della pompa, del termostato, dei radiatori e dei condensatori. I detriti intrappolati corrodono le superfici. Una girante danneggiata può ridurre il flusso e lasciare frammenti nel circuito.
+Una temperatura instabile, ventole frequenti o una perdita impongono di controllare pompa, termostato, radiatori e condensatori come un insieme. I detriti intrappolati corrodono le superfici. Una girante deteriorata può ridurre la portata e lasciare frammenti nel circuito.
 
 ### PDK, Tiptronic e frizione
 
-Tremori, colpi durante la selezione, corsa lenta o slittamento hanno cause diverse. Leggere adattamenti, temperature ed errori e testare i supporti del motore e il volano. Un servizio petrolifero è una manutenzione, non una cura automatica per l'usura meccanica.
+Strappi, un colpo all'innesto, una cambiata lenta o uno slittamento hanno cause diverse. Leggete adattamenti, temperatura ed errori e provate supporti e volano. Un cambio dell'olio è manutenzione, non un rimedio automatico all'usura meccanica.
 
-### Capote e infiltrazioni d'acqua
+### Capote e acqua
 
-Gli drenaggi intasati, la schiuma del vassoio degradata o i cavi disallineati lasciano acqua e movimenti asimmetrici. Forzare il ciclo interrompe le trasmissioni. L'umidità sotto i sedili può danneggiare moduli e connettori prima che si manifesti un odore evidente.
+Scarichi otturati, spugna del vano degradata o cavi starati fanno entrare acqua e provocano movimenti asimmetrici. Forzare il ciclo rompe i comandi. L'umidità sotto i sedili può danneggiare moduli e connettori prima che compaia un odore netto.
 
-Queste sono le aree dell'officina che intervengono quando la diagnosi lo conferma: [riparazione dell'IMS](/it/officina-porsche/riparazione-ims), [bore scoring](/it/officina-porsche/bore-scoring), [motori](/it/officina-porsche/motori) e [cambi](/it/officina-porsche/cambi).
+Ecco i servizi dell'officina che intervengono quando la diagnosi lo conferma: [riparazione dell'IMS](/it/officina-porsche/riparazione-ims), [Bore Scoring](/it/officina-porsche/bore-scoring), [motori](/it/officina-porsche/motori) e [cambi](/it/officina-porsche/cambi).
 
-## Come si mantiene una Porsche 987?
+## Come mantenere una Porsche 987?
 
-Eseguire l'olio e il filtro annuali durante l'uso stagionale o per viaggi brevi e aprire il filtro se si sospetta. Consumo record. Su M96/M97, una sostituzione frequente fornisce informazioni, ma non ripara IMS o cilindri danneggiati.
+Fate olio e filtro ogni anno in caso di uso stagionale o tragitti brevi, e aprite il filtro in caso di dubbio. Annotate il consumo. Sugli M96/M97 cambi d'olio frequenti danno informazioni, ma non riparano un IMS o cilindri danneggiati.
 
-Il tagliando completo comprende candele, filtri, cinghia motore, bobine, raffreddamento e sottoscocca. In MA1, monitorare l'iniezione diretta solo per i sintomi. Pulire radiatori e drenaggi senza danneggiare le alette e controllare tra radiatore e condensatore.
+Il tagliando maggiore comprende candele, filtri, cinghia, bobine, raffreddamento e sottoscocca. Sugli MA1 guardate all'iniezione diretta solo in presenza di sintomi. Pulite radiatori e scarichi senza rovinare le alette e controllate lo spazio tra radiatore e condensatore.
 
-Manutenzione Tiptronic, PDK, cambio manuale e differenziale in base al tempo e all'utilizzo. Rinnovare il liquido dei freni e controllare pinze, dischi, bracci e ammortizzatori. Una geometria arriva dopo aver eliminato gli ingombri e montato pneumatici equivalenti.
+Mantenete Tiptronic, PDK, cambio manuale e differenziale in base a tempo e uso. Rinnovate il liquido dei freni e controllate pinze, dischi, bracci e ammortizzatori. L'assetto viene dopo l'eliminazione dei giochi e il montaggio di pneumatici equivalenti.
 
-Nella Boxster pulire gli drenaggi e testare la capote; utilizzare un manutentore compatibile durante gli arresti. Dopo il circuito riduce gli intervalli, ispeziona freni, pneumatici, olio e sottoscocca e documenta il lavoro per l'ispezione successiva.
+Su un Boxster pulite gli scarichi e provate la capote; usate un mantenitore compatibile durante i fermi. Dopo una giornata in pista riducete gli intervalli, ispezionate freni, pneumatici, olio e sottoscocca e documentate il lavoro per il tagliando successivo.
 
-Dopo l'acquisto senza cronologia, stabilisci una linea di base con analisi visiva del filtro, raffreddamento pressurizzato, stato della bobina, ore, PDK o frizione, bracci e data del pneumatico. Suddividere i lavori in base alla sicurezza, al rischio meccanico e al comfort evita di spendere prima in scarichi o pneumatici.
+Dopo un acquisto senza storico stabilite una base: controllo visivo del filtro, raffreddamento sotto pressione, stato delle bobine, ore, PDK o frizione, bracci e data dei pneumatici. Ordinare i lavori per sicurezza, rischio meccanico e comfort evita di spendere prima in scarico o cerchi.
 
-Conservare le fatture indicanti codice motore e referenze. In 987.1 e 987.2 una descrizione generica può mescolare parti incompatibili. Anche la registrazione del software PDK e le eventuali modifiche facilitano la successiva diagnosi e la futura vendita.
+Conservate le fatture che indicano codice motore e codici ricambio. Sui 987.1 e 987.2 una descrizione generica può mescolare pezzi incompatibili. Annotare anche il software del PDK e qualsiasi modifica facilita la diagnosi successiva e la rivendita.
 
-Controllare periodicamente supporti e scarico, perché un motore in movimento altera l'allineamento delle code, del selettore e delle vibrazioni. Risolvere prima il supporto evita di attribuire ogni rumore al PDK, al Tiptronic o al blocco stesso e riduce lo stress su tubi e giunti.
+Controllate regolarmente supporti e scarico, perché un motore che si muove disturba l'allineamento dei terminali, il selettore e le vibrazioni. Sistemare prima il supporto evita di attribuire ogni rumore al PDK, al Tiptronic o al motore stesso, e riduce le sollecitazioni su tubi e raccordi.
 
-Le [tariffe di manutenzione di Cayman e Boxster](/it/manutenzione-porsche-cayman-boxster) orientano l'ampiezza di ogni tagliando. Il preventivo finale dipende da quello che emerge sulla vettura.
+Le nostre [tariffe di manutenzione di Cayman e Boxster](/it/manutenzione-porsche-cayman-boxster) danno un'idea della portata di ogni tagliando. Il preventivo finale dipende da ciò che rivela l'auto.
 
-## Quello che abbiamo fatto in Valentín Motors
+## Che cosa abbiamo fatto in Valentín Motors
 
-Gli articoli di Valentín Motors su IMS, bore scoring e ripristino dei freni spiegano i processi che contano durante la revisione di un 987.1, senza dare per scontato che tutti i motori siano difettosi.
+Gli articoli di Valentín Motors su IMS, Bore Scoring e restauro dei freni spiegano i processi che contano per controllare un 987.1, senza presumere che tutti i motori siano danneggiati.
 
-La diagnosi separa una misura preventiva, una riparazione periferica e una ricostruzione. Questa differenza deve essere chiara prima di negoziare l'acquisto.
+La diagnosi distingue una misura preventiva, una riparazione periferica e una revisione. Questa differenza deve essere chiara prima di trattare l'acquisto.
 
-## A chi conviene una Porsche 987?
+## A chi è adatta una Porsche 987?
 
-È adatto a chi desidera il bilanciamento del motore centrale e sceglierà la fase in base alle priorità. Un 987.1 può offrire un buon rapporto qualità-prezzo con un'ispezione rigorosa; un 987.2 evita l'IMS sigillato e aggiunge PDK; Spyder e Cayman R interesseranno se accetterai meno comfort e più costi.
+È adatta a chi vuole l'equilibrio del motore centrale e sceglierà la fase secondo le proprie priorità. Un 987.1 può offrire un buon rapporto valore-prezzo con un'ispezione rigorosa; un 987.2 evita l'IMS sigillato e aggiunge il PDK; lo Spyder e il Cayman R si giustificano se accettate meno comfort e più costi.
 
-Non è adatto a chi ritiene che un IMS sostituito risolva tutto o lasci la capote esposto alle intemperie senza pulire gli drenaggi. Un 986 è più semplice ed economico; una 981 offre interni e telaio successivi; una 997 aggiunge sedili posteriori e carattere di motore posteriore.
+Non è adatta a chi crede che un IMS sostituito risolva tutto, o lascia la capote all'aperto senza pulire gli scarichi. Un 986 è più semplice ed economico; un 981 offre interni e telaio più recenti; una 997 aggiunge posti posteriori e il carattere del motore posteriore.
 
 ## Lavori correlati
 

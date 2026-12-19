@@ -16,126 +16,126 @@ ctas: []
 
 *Porsche 968, profilo di riferimento della generazione.*
 
-La Porsche 968 è l'evoluzione finale della famiglia transaxle a quattro cilindri. Il suo motore da tre litri eroga 240 CV e combina un sistema di distribuzione a cinghia con un sistema Variocam azionato da una catena tra gli alberi. Offre anche un cambio manuale a sei marce o carrozzerie Tiptronic e Coupé, Cabriolet e Club Sport. Quella concentrazione di soluzioni specifiche richiede un'ispezione diversa rispetto a un 944 di base.
+La Porsche 968 è l'evoluzione finale della famiglia transaxle a quattro cilindri. Il suo motore da tre litri eroga 240 CV e abbina una distribuzione a cinghia a un sistema Variocam a catena tra gli alberi a camme. Offre anche un cambio manuale a sei marce o Tiptronic e carrozzerie Coupé, Cabriolet e Club Sport. Questa concentrazione di soluzioni specifiche richiede un'ispezione diversa da quella di una 944 base.
 
-La breve produzione e il valore crescente hanno favorito conversioni estetiche a Club Sport e riparazioni con parti di altre varianti. Prima di pagare un premio è necessario controllare i codici delle opzioni, i sedili, i finestrini, l'isolamento, i pneumatici, le sospensioni e il colore. Un'unità alleggerita successivamente può essere buona da guidare, ma non ha la stessa identità.
+La produzione breve e il valore crescente hanno favorito trasformazioni estetiche in Club Sport e riparazioni con componenti di altre versioni. Prima di pagare un sovrapprezzo verificate codici optional, sedili, alzacristalli, insonorizzazione, cerchi, sospensioni e colore. Un'auto alleggerita in seguito può essere piacevole da guidare, ma non ha la stessa identità.
 
-In officina, distribuzione e Variocam vanno controllati prima di una lunga prova se mancano fatture attendibili. Seguono olio, raffreddamento, volano bimassa, frizione, tubo di torsione e transaxle. Una 968 sana deve erogare coppia in modo regolare; vibrazioni, battiti nella parte alta del motore o ronzii posteriori richiedono una diagnosi, non una spiegazione basata sul chilometraggio.
+In officina distribuzione e Variocam vengono prima di una lunga prova se non ci sono fatture affidabili. Poi si valutano olio, raffreddamento, volano bimassa, frizione, albero di trasmissione e transaxle. Una 968 sana deve erogare la coppia in modo pulito; vibrazioni, un battito nella parte alta del motore o un ronzio al posteriore richiedono una diagnosi, non una spiegazione legata al chilometraggio.
 
-## Scheda della Porsche 968
+## La Porsche 968 in breve
 
 :::ficha
 - **Anni** · 1991-1995
 - **Carrozzerie** · Coupé e Cabriolet
-- **Motore** · Quattro cilindri anteriori, 3,0 l, 16 valvole e Variocam
+- **Motore** · Quattro cilindri anteriore, 3,0 l, 16 valvole e Variocam
 - **Potenza** · 240-305 CV nelle versioni di serie
-- **Cambio** · Manuale a 6 marce o Tiptronic a 4 marce
-- **Produzione** · 12.776 unità
+- **Cambio** · Manuale a 6 marce o Tiptronic a 4
+- **Produzione** · 12.776 esemplari
 :::
 
-## Quale versione della Porsche 968 scegliere?
+## Quale Porsche 968 scegliere?
 
 ### 968 Coupé
 
-La versione principale, 240 CV, hatchback e configurazione 2+2. Manuale e Tiptronic offrono caratteri diversi; il distribuzione, la Variocam e la cronologia della trasmissione contano più del cambio scelto.
+La versione principale, 240 CV, portellone e configurazione 2+2. Manuale e Tiptronic offrono caratteri diversi; lo storico di distribuzione, Variocam e trasmissione conta più del cambio scelto.
 
 ### 968 Cabriolet
 
-Stesso motore da 240 CV con carrozzeria aperta. Controllare capote, motori, microinterruttori, drenaggi, rinforzi, regolazione delle porte e umidità nei moduli o nei tappeti.
+Lo stesso motore da 240 CV con una carrozzeria aperta. Controllate capote, motorini, interruttori, scarichi, rinforzi, allineamento delle porte e umidità nei moduli o nella moquette.
 
 ### 968 Club Sport
 
-240 CV e alleggerimento grazie ai sedili, meno coibentazioni e dotazioni semplificate a seconda del mercato. Gli optional potrebbero ripristinare il comfort, quindi l'autenticità è verificata dai codici, non dall'assenza di sedili posteriori.
+240 CV e un alleggerimento grazie a sedili, meno insonorizzazione e dotazioni semplificate secondo il mercato. Alcuni optional potevano restituire comfort; l'autenticità si verifica quindi dai codici, non dall'assenza dei posti posteriori.
 
 ### 968 Sport
 
-Versione offerta in alcuni mercati con elementi Club Sport e maggiori equipaggiamenti. Non deve essere confuso con un nome informale applicato a una Coupé modificata.
+Versione offerta in alcuni mercati, con elementi della Club Sport e più dotazioni. Da non confondere con un nome informale dato a una Coupé modificata.
 
 ### 968 Turbo S
 
-Produzione bassissima, motore sovralimentato da 305 CV e componentistica specifica. Qualsiasi unità richiede un esame esperto di identità, carrozzeria, motore, trasmissione e origine.
+Produzione molto limitata, motore sovralimentato da 305 CV e componenti specifici. Ogni esemplare richiede una perizia di identità, carrozzeria, motore, trasmissione e provenienza.
 
 ### 968 Turbo RS
 
-Variante da competizione prodotta in numero minimo. La sua valutazione corrisponde a quella degli specialisti in auto da corsa e documentazione storica, non a un pre-acquisto stradale convenzionale.
+Versione da corsa costruita in numero minimo. La sua valutazione spetta a specialisti di auto da competizione e di documentazione storica, non a una normale ispezione prima dell'acquisto di un'auto stradale.
 
 ![Porsche 968 Coupé](/img/magazine/guia-porsche-968-01.jpg)
 
 *Porsche 968 Coupé. Foto: Matti Blume, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_968_Sportcoupe,_TC_24,_Essen_(TCE43435).jpg).*
 
-## Che cosa controllare prima di comprare una Porsche 968?
+## Cosa controllare prima di comprare una Porsche 968?
 
-Richieda le fatture per cinghia di distribuzione, cinghia dei contralberi, rulli, tenditori e pompa dell'acqua, con data e chilometraggio. Se mancano, preveda un intervento immediato ed eviti una prova prolungata: una rottura può causare il contatto con le valvole.
+Esigete le fatture di cinghia di distribuzione, cinghia di equilibratura, rulli, tenditori e pompa dell'acqua, con data e chilometraggio. Se mancano, considerate l'intervento immediato ed evitate una lunga prova, perché una rottura può provocare un contatto delle valvole.
 
-Aprire il coperchio superiore necessario per ispezionare la catena Variocam, i pattini, il tenditore e i denti dell'asse. Lo spessore del pattino e la condizione dei denti contano anche in assenza di rumore. Schegge di plastica o segni irregolari aumentano l'urgenza.
+Smontate il coperchio superiore necessario per ispezionare catena Variocam, pattini, tenditore e dentature degli alberi. Lo spessore del pattino e lo stato delle dentature contano anche in assenza di rumore. Frammenti di plastica o segni irregolari rendono l'intervento più urgente.
 
-Avviamento a freddo, controlla pressione, fumo, perdite e vibrazioni. Controllare l'olio nel liquido di raffreddamento, nell'alloggiamento del radiatore, nelle guarnizioni e nella parte anteriore. Un albero di bilanciamento mal impostato o una cinghia non corretta possono far sembrare ruvido un motore sano.
+Avviate a freddo e controllate pressione, fumo, perdite e vibrazioni. Cercate olio nel liquido di raffreddamento, controllate la scatola del radiatore dell'olio, i paraolio e la parte anteriore del motore. Un albero di equilibratura fuori fase o una cinghia sbagliata possono far sembrare ruvido un motore sano.
 
 ![Porsche 968 Coupé](/img/magazine/guia-porsche-968-02.jpg)
 
 *Porsche 968 Coupé. Foto: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_968_(11994).jpg).*
 
-Provi frizione, volano bimassa e cambio manuale a sei marce a freddo e a caldo. Ascolti tubo di torsione e transaxle a carico costante e in rilascio. Sulla Tiptronic verifichi selezione delle marce, cambiate, perdite e manutenzione documentata, senza considerare il fluido eterno.
+Provate frizione, volano bimassa e cambio manuale a sei marce a freddo e a caldo. Ascoltate albero di trasmissione e transaxle a carico costante e in rilascio. Su una Tiptronic controllate selezione, cambiate, perdite e manutenzione documentata, senza considerare il fluido permanente.
 
-Ispezionare le soglie laterali, i punti di sollevamento, la batteria, i pavimenti, i gradini, il portellone posteriore e la guarnizione del finestrino. Controllare l'allineamento dei fari, dei tetti in tela e dei parafanghi per eventuali ammaccature. Nella Cabriolet aggiunge rinforzi, capote, drenaggio e funzionamento dei microinterruttori.
+Ispezionate sottoporta, punti di sollevamento, zona della batteria, pianali, passaruota, portellone e guarnizione del lunotto. Controllate l'allineamento di fari, cofano e parafanghi per individuare urti. Su una Cabriolet aggiungete rinforzi, capote, scarichi e funzionamento degli interruttori.
 
-Per Club Sport, confronta il VIN e i codici delle opzioni con sedili, pneumatici, sospensioni, finestrini, airbag, isolamento e colore. Una ricreazione può guidare bene, ma il prezzo e l'assicurazione devono riflettere l'identità effettiva e le modifiche dichiarate.
+Per una Club Sport incrociate VIN e codici optional con sedili, cerchi, sospensioni, alzacristalli, airbag, insonorizzazione e colore. Una ricreazione può guidare bene, ma prezzo e assicurazione devono riflettere la sua identità reale e le modifiche dichiarate.
 
 ## Guasti noti della Porsche 968
 
 ### Cinghie, rulli e pompa dell'acqua
 
-Fischi, colpi, smarrimento o cronologia scaduta richiedono un controllo prima della guida. L'assemblaggio richiede tensionamento e fasatura precisi, compresi gli alberi di bilanciamento. Una pompa bloccata o un rullo grippato possono distruggere la cinghia appena installata.
+Un sibilo, uno sbattimento, una perdita o uno storico scaduto obbligano a controllare prima di guidare. Il montaggio richiede tensione e messa in fase precise, alberi di equilibratura compresi. Una pompa bloccata o un rullo grippato possono distruggere una cinghia appena montata.
 
 ### Pattini e catena Variocam
 
-Rumori nella parte alta del motore, plastica nell'olio o pattini assottigliati possono anticipare danni alla catena e ai denti degli alberi. Se la catena salta, può verificarsi un contatto interno alla testata. Sostituire soltanto il pattino senza controllare tenditore, catena e pignoni può lasciare irrisolta la causa.
+Un rumore nella parte alta del motore, plastica nell'olio o un pattino assottigliato annunciano danni a catena e dentature degli alberi. Se salta, la testata può subire un contatto interno. Sostituire solo il pattino senza misurare tenditore, catena e pignoni può lasciare la causa al suo posto.
 
-### Scambiatore dell'olio e guarnizioni
+### Radiatore dell'olio e guarnizioni
 
-Emulsione, olio nel serbatoio o perdita esterna richiedono test per distinguere l'involucro, la testata e altre fonti. Dopo la riparazione, entrambi i circuiti devono essere puliti e confermata la stabilità. I fluidi miscelati danneggiano i tubi flessibili, i cuscinetti e la capacità di raffreddamento.
+Un'emulsione, olio nel vaso o una perdita esterna impongono una prova per distinguere scatola, testata e altre fonti. Dopo la riparazione bisogna lavare entrambi i circuiti e confermare la stabilità. Fluidi mescolati rovinano tubi, bronzine e capacità di raffreddamento.
 
 ### Volano bimassa e frizione
 
-Rumori allo spegnimento, vibrazioni, pedale irregolare o scivolamento sotto coppia indicano componenti diversi. L'accesso è laborioso; Durante lo smontaggio, si consiglia di misurare il volano, il disco, la spingidisco, il cuscinetto, la forcella e le guarnizioni per evitare di ripetere la manodopera.
+Colpi allo spegnimento, vibrazioni, un pedale irregolare o uno slittamento sotto coppia indicano componenti diversi. L'accesso è lungo; durante lo smontaggio conviene misurare volano, disco, spingidisco, reggispinta, forcella e paraolio per non pagare due volte la manodopera.
 
 ### Transaxle e cuscinetto del pignone
 
-Il ronzio che varia in base al carico, al gioco o alle particelle nell'olio richiede il posizionamento del differenziale, del pignone, del tubo di torsione o dei cuscinetti. Continuare a guidare può danneggiare gli ingranaggi riutilizzabili. Il rumore dei pneumatici dovrebbe essere escluso mediante test e sollevamento.
+Un ronzio che cambia con il carico, gioco o particelle nell'olio impongono di localizzare differenziale, pignone, albero di trasmissione o cuscinetti. Continuare a guidare può danneggiare ingranaggi riutilizzabili. Il rumore dei pneumatici va escluso con una prova su strada e sul ponte.
 
 ### Portellone, fari e impianto elettrico
 
-Luna distaccata, umidità, fari che non completano il ciclo o quadro intermittente sono solitamente legati a drenaggi, masse e meccanismi di invecchiamento. Sigillare il portellone senza regolare il telaio e gli drenaggi sposta l'acqua e non elimina la coppia o il rumore.
+Un lunotto staccato, umidità, fari che non completano il ciclo o strumenti intermittenti dipendono spesso da scarichi, masse e meccanismi invecchiati. Sigillare il portellone senza sistemare telaio e scarichi sposta l'acqua e non elimina né la torsione né il rumore.
 
-Queste sono le aree dell'officina che intervengono quando la diagnosi lo conferma: [motori](/it/officina-porsche/motori) e [cambi](/it/officina-porsche/cambi).
+Ecco i servizi dell'officina che intervengono quando la diagnosi lo conferma: [motori](/it/officina-porsche/motori) e [cambi](/it/officina-porsche/cambi).
 
-## Come si mantiene una Porsche 968?
+## Come mantenere una Porsche 968?
 
-Gestione cinghie per tempo e chilometraggio con successivo controllo della tensione. Ispezionare Variocam ad ogni intervento rilevante e registrare lo spessore dei pattini, della catena e dei denti. Una fattura dettagliata protegge il motore e il valore dell'auto.
+Gestite le cinghie in base a tempo e chilometraggio, con un controllo successivo della tensione. Ispezionate il Variocam a ogni intervento importante e annotate spessore dei pattini, catena e dentature. Una fattura dettagliata protegge il motore e il valore dell'auto.
 
-Olio e filtro annuali, liquido di raffreddamento corretto e liquido dei freni temporizzati creano una base. Controllare il radiatore, i tubi del carburante, la pompa, le ventole e il termostato. Mantenere la parte anteriore pulita per preservare il margine termico.
+Olio e filtro ogni anno, liquido di raffreddamento corretto e liquido dei freni in base al tempo costituiscono una base. Controllate radiatore dell'olio, tubi della benzina, pompa, ventole e termostato. Tenete pulito il frontale per preservare il margine termico.
 
-Cambiare lubrificante e differenziale manuale o Tiptronic in base al piano e all'utilizzo, controllando particelle e perdite. Controllare frizione, volano, tubo di torsione e guarnizioni. Dopo le sospensioni o gli pneumatici, allineare solo con bracci e altezze verificate.
+Cambiate il lubrificante del cambio manuale o Tiptronic e del differenziale secondo piano e uso, tenendo d'occhio particelle e perdite. Controllate frizione, volano, albero di trasmissione e paraolio. Dopo un intervento su sospensioni o pneumatici fate l'assetto solo con bracci e altezze verificati.
 
-Pulisca drenaggi tetto, portellone e Cabriolet, testa batterie e masse e utilizza l'auto con tour completi. Prima di ripristinare le finiture sistemare l'impianto di distribuzione acqua, carburante e motore; Queste sono le aree che trasformano un'unità immagazzinata in una riparazione importante.
+Pulite gli scarichi del tetto, del portellone e della Cabriolet, provate batteria e masse e usate l'auto per percorsi veri. Prima di restaurare le finiture sistemate acqua, carburante e distribuzione: sono gli ambiti che trasformano un'auto ferma in una grossa riparazione.
 
-Su un esemplare appena acquistato senza storico, crei una scheda di riferimento con pressione dell'olio, compressione o prova di tenuta quando opportune, tensione delle cinghie, stato del Variocam, temperatura, residui nei fluidi e rumori del transaxle. Ripetere questi controlli permette di rilevare variazioni prima che il guasto diventi evidente.
+Su un'auto appena acquistata senza storico stabilite una scheda di riferimento: pressione dell'olio, compressione o tenuta se necessario, tensione delle cinghie, stato del Variocam, temperatura, residui nei fluidi e rumore del transaxle. Ripetere queste osservazioni permette di cogliere un cambiamento prima che compaia un guasto vero.
 
-Dopo aver sollevato la vettura, verificare che i quattro punti di appoggio mantengano la loro forma e protezione. I danni da sollevamento aprono la vernice e iniziano la corrosione dove non può essere vista dall'alto. Correggere e sigillare prima di restituire i rivestimenti.
+Dopo aver sollevato l'auto verificate che i quattro punti di appoggio conservino forma e protezione. I danni da sollevamento aprono la vernice e avviano una corrosione invisibile dall'alto. Correggete e proteggete prima di rimontare i rivestimenti.
 
-Le [tariffe di manutenzione delle transaxle](/it/manutenzione-porsche-transaxle) orientano l'ampiezza di ogni tagliando. Il preventivo finale dipende da quello che emerge sulla vettura.
+Le nostre [tariffe di manutenzione delle transaxle](/it/manutenzione-porsche-transaxle) danno un'idea della portata di ogni tagliando. Il preventivo finale dipende da ciò che rivela l'auto.
 
-## Quello che abbiamo fatto in Valentín Motors
+## Che cosa abbiamo fatto in Valentín Motors
 
-Valentín Motors ha documentato la ricostruzione di un motore 968 e altri lavori su unità di questa famiglia, mostrando misurazioni, lavorazione e assemblaggio invece di limitarsi al risultato esterno.
+Valentín Motors ha documentato la revisione di un motore di 968 e altri lavori su auto di questa famiglia, mostrando misure, lavorazioni e montaggio invece del solo risultato esterno.
 
-Questo processo è particolarmente rilevante per Variocam e cilindri: la portata viene decisa dopo lo smontaggio e la misurazione, non tramite un elenco di parti chiuso.
+Questo processo è particolarmente importante per Variocam e cilindri: la portata dei lavori si decide dopo smontaggio e misura, non in base a un elenco chiuso di ricambi.
 
-## A chi conviene una Porsche 968?
+## A chi è adatta una Porsche 968?
 
-È adatta a chi desidera la transaxle a quattro cilindri più evoluta, con coppia, praticità e produzione limitata. La Coupé manuale offre l'esperienza più diretta; la Tiptronic facilita un uso rilassato. La Club Sport è interessante se l'autenticità e il comfort ridotto rispondono davvero alle Sue esigenze.
+È adatta a chi vuole la transaxle a quattro cilindri più riuscita, con coppia, praticità e produzione limitata. La Coupé manuale offre l'esperienza più diretta; la Tiptronic facilita un uso rilassato; la Club Sport ha senso se l'autenticità e un comfort minore vi stanno davvero bene.
 
-Non è adatto a chi vuole risparmiare rimandando cinghie o Variocam, né a chi paga un premio Club Sport senza vedere i codici. Un 944 S2 è simile nell'architettura e ha un prezzo diverso; una 928 aggiunge V8 e complessità; una 986 offre un motore centrale e sensazioni di guida più moderni.
+Non è adatta a chi vuole risparmiare rimandando cinghie o Variocam, né a chi paga un sovrapprezzo Club Sport senza vedere i codici. Una 944 S2 le si avvicina per architettura e costa diversamente; una 928 aggiunge un V8 e complessità; un 986 offre motore centrale e un tatto più moderno.
 
 ## Lavori correlati
 

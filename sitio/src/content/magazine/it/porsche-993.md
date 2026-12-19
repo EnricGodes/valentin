@@ -8,7 +8,7 @@ slugOriginal: "porsche-993"
 date: 2026-09-05T09:56:00.000Z
 lang: it
 categories: ["iconos"]
-excerpt: "Cosa controllare sull'ultima 911 raffreddata ad aria: carrozzeria, motore, Varioram, doppia accensione, telaio multi-link e storia vera."
+excerpt: "Cosa controllare sull'ultima 911 raffreddata ad aria: carrozzeria, motore, Varioram, doppia accensione, asse posteriore multilink e storico reale."
 author: "Enric Godes"
 ctas: []
 ---
@@ -16,122 +16,122 @@ ctas: []
 
 *Porsche 993, profilo di riferimento della generazione.*
 
-La Porsche 993 è l'ultima 911 di produzione raffreddata ad aria e la prima con un asse posteriore multi-link che ne ha chiaramente cambiato il comportamento. Mantiene dimensioni compatte, ma carrozzeria, aria condizionata, elettronica e sospensioni sono più complessi rispetto a una 964. Questo mix spiega perché un'unità con vernice brillante può richiedere un investimento significativo in pneumatici, coperture e passaruota.
+La Porsche 993 è l'ultima 911 di serie raffreddata ad aria e la prima con un asse posteriore multilink, che ne ha cambiato nettamente il comportamento. Mantiene dimensioni compatte, ma carrozzeria, climatizzatore, elettronica e sospensioni sono più complessi di quelli di una 964. Questo mix spiega perché un'auto con la vernice lucida possa richiedere un investimento importante sotto le guarnizioni, le coperture e i passaruota.
 
-L'acquisto è deciso non tanto dalla reputazione di robustezza quanto dall'esecuzione della manutenzione. Perdite, guide valvole, doppia accensione, volano bimassa, evaporatore e silent block invecchiano in modi diversi. Sulle auto di alto valore, anche gli optional, il colore, i numeri e le riparazioni strutturali devono essere autenticati prima di discutere se il chilometraggio è basso.
+L'acquisto si decide meno sulla sua fama di robustezza che sulla qualità della manutenzione. Perdite, guide valvola, doppia accensione, volano bimassa, evaporatore e silentblock invecchiano in modi diversi. Sulle auto di grande valore bisogna anche autenticare optional, colore, numeri e riparazioni strutturali prima di discutere di un chilometraggio basso.
 
-L'ispezione pre-acquisto deve iniziare a freddo, proseguire sull'ascensore e terminare con la diagnosi e la prova su strada. Un 993 può tollerare piccole tracce d'uso; Non è consigliabile normalizzare il fumo persistente, la ruggine nella struttura, lo sterzo allentato o l'aria condizionata cancellata perché la sua riparazione è laboriosa.
+L'ispezione prima dell'acquisto deve iniziare a freddo, proseguire sul ponte e finire con una diagnosi e una prova su strada. Una 993 può sopportare piccoli segni d'uso; non bisogna banalizzare un fumo persistente, ruggine strutturale, gioco nello sterzo o un climatizzatore fuori uso perché la riparazione è laboriosa.
 
-## Scheda della Porsche 993
+## La Porsche 993 in breve
 
 :::ficha
 - **Anni** · 1994-1998
 - **Carrozzerie** · Coupé, Cabriolet e Targa
-- **Motore** · Boxer a sei cilindri raffreddato ad aria, 3,6-3,8 l
+- **Motore** · Sei cilindri boxer raffreddato ad aria, 3,6-3,8 l
 - **Potenza** · 272-450 CV secondo la versione europea
-- **Cambio** · Manuale a 6 marce o Tiptronic S a 4 marce
-- **Produzione** · 68.881 unità
+- **Cambio** · Manuale a 6 marce o Tiptronic S a 4
+- **Produzione** · 68.881 esemplari
 :::
 
-## Quale versione della Porsche 993 scegliere?
+## Quale Porsche 993 scegliere?
 
 ### Carrera
 
-3,6 litri, 272 CV all'inizio e 285 CV con Varioram dal 1995/1996 a seconda del mercato e dell'anno del modello. Propulsione posteriore, cambio manuale o Tiptronic e carrozzeria stretta.
+3,6 litri, 272 CV all'inizio e 285 CV con il Varioram dal 1995/1996 secondo mercato e anno modello. Trazione posteriore, cambio manuale o Tiptronic e scocca stretta.
 
 ### Carrera 4
 
-Trazione integrale più leggera e semplice della 964 Carrera 4, con la stessa potenza atmosferica. Controllare soffietto, trasmissione anteriore, pneumatici equivalenti e assenza di tensioni o rumorosità.
+Una trazione integrale più leggera e semplice di quella della 964 Carrera 4, con la stessa potenza aspirata. Controllate cuffia, trasmissione anteriore, pneumatici equivalenti e assenza di forzature o rumori.
 
 ### Carrera S e 4S
 
-Carrozzeria ampia dall'aspetto turbo. La 4S incorpora la trazione integrale e un equipaggiamento vicino al Turbo; la Carrera S mantiene la propulsione. Il premio richiede la verifica che non si tratti di una conversione estetica.
+La scocca larga in stile Turbo. La 4S ha la trazione integrale e dotazioni vicine alla Turbo; la Carrera S mantiene la trazione posteriore. Il sovrapprezzo impone di verificare che non sia una trasformazione estetica.
 
 ### Targa
 
-Utilizza un tetto scorrevole in vetro dedicato, non il classico pannello rimovibile. Il suo funzionamento, le guide, la tenda, la tenuta e la disponibilità dei componenti meritano un test completo.
+Usa un tetto in vetro scorrevole specifico, non il classico pannello asportabile. Funzionamento, guide, tendina, tenuta e disponibilità dei ricambi meritano una prova completa.
 
 ### Turbo
 
-Dal 1995 biturbo, trazione integrale e 408 CV; la Turbo S raggiungeva i 450 CV. Controlli turbo, perdite, trasmissione, freni, condotti e autenticità di qualsiasi preparazione.
+Dal 1995, biturbo, trazione integrale e 408 CV; la Turbo S arriva a 450 CV. Controllate turbo, perdite, trasmissione, freni, tubazioni e l'autenticità di ogni elaborazione.
 
 ### Carrera RS e GT2
 
-La RS 3.8 eroga 300 CV; la GT2 parte da 430 CV e si evolve fino a 450 CV. Sono auto rare dove storia sportiva, carrozzeria, parti luminose e numeri richiedono competenze specialistiche.
+La RS 3.8 eroga 300 CV; la GT2 parte da 430 CV per arrivare a 450. Sono auto rare, il cui storico in gara, carrozzeria, componenti alleggeriti e numeri richiedono una perizia specializzata.
 
 ![Porsche 911 della generazione 993](/img/magazine/guia-porsche-993-01.jpg)
 
 *Porsche 911 della generazione 993. Foto: Charles from Port Chester, New York, [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_S_(993,_1998)_(54873234736).jpg).*
 
-## Che cosa controllare prima di comprare una Porsche 993?
+## Cosa controllare prima di comprare una Porsche 993?
 
-Controlli il VIN, le targhette delle opzioni, il colore di origine e i numeri di motore e cambio quando il valore dipende dall'autenticità. Cerchi fatture di lavoro, letture del chilometraggio e foto precedenti. Un libro sigillato e senza dettagli non prova quali guarnizioni, guide, frizione o sospensioni siano state rinnovate.
+Verificate VIN, etichette degli optional, colore originale e numeri di motore e cambio quando il valore dipende dall'autenticità. Cercate fatture, letture del chilometraggio e vecchie foto. Un libretto timbrato senza dettagli non dimostra quali guarnizioni, guide, frizione o componenti delle sospensioni siano stati rinnovati.
 
-Avviamento completamente a freddo e si vedono fumo, punterie, minimo e pressione. A caldo, provare la decelerazione a gas chiuso e l'accelerazione, misurare perdite e compressione se ci sono dubbi e verificare i consumi documentati. Il fumo dopo una lunga rilascio può portare alle guide delle valvole, ma l'olio esterno, le guarnizioni e l'usura interna devono essere separati.
+Avviate completamente a freddo e osservate fumo, punterie, minimo e pressione. A caldo provate rilascio e accelerazione, misurate tenuta e compressione in caso di dubbio e controllate il consumo documentato. Un fumo dopo un lungo rilascio può far pensare alle guide valvola, ma bisogna distinguere olio esterno, guarnizioni e usura interna.
 
-Ispezionare i coperchi del distribuzione, i coperchi dei bilancieri, i ritorni e il collegamento motore-cambio. Controllare il doppio distributore, la cinghia e la ventilazione. Il controllo della scintilla nelle dodici candele e dello stato dei cavi impedisce di accettare un motore che funziona parzialmente come di consueto.
+Ispezionate i coperchi della distribuzione, i coperchi delle punterie, i ritorni e la giunzione motore-cambio. Controllate il doppio spinterogeno, la sua cinghia e la ventilazione. Verificare la scintilla sulle dodici candele e lo stato dei cavi evita di accettare come normale un motore che funziona solo in parte.
 
 ![Porsche 911 della generazione 993](/img/magazine/guia-porsche-993-02.jpg)
 
 *Porsche 911 della generazione 993. Foto: OSX, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1997_Porsche_911_Carrera_(993)_convertible_(2011-11-18)_02.jpg).*
 
-Sollevare con cautela la gomma del parabrezza e del lunotto, controllare telai, scossaline, basi parafanghi, gradini posteriori, supporti paraurti, pavimenti e punti di sollevamento. Sulle porte verificare l'ancoraggio del limitatore: si riapre una fessura del montante mal riparata.
+Sollevate con cura le guarnizioni di parabrezza e lunotto e controllate cornici, gocciolatoi, basi dei parafanghi, passaruota posteriori, supporti dei paraurti, pianali e punti di sollevamento. Sulle porte verificate il fissaggio del tirante: una crepa del montante riparata male si riapre.
 
-Testare l'aria condizionata per un tempo sufficiente. L'evaporatore può perdere senza lasciare una pozzanghera evidente e la sua sostituzione richiede molte ore. Controllare anche ventole, riscaldamento, spoiler, finestrini, serratura, tetto e consumo parassita della batteria.
+Fate funzionare il climatizzatore abbastanza a lungo. L'evaporatore può perdere senza lasciare macchie visibili, e sostituirlo richiede molte ore. Verificate anche ventole, riscaldamento, alettone, alzacristalli, chiusura centralizzata, tetto e assorbimento parassita della batteria.
 
-Su strada cerca stabilità in frenata, sterzo centrato e appoggi progressivi. Colpi secchi o derive indicano bracci, giunti sferici, ammortizzatori o geometria; I vecchi pneumatici possono mascherare o amplificare il problema. Tiptronic richiede un funzionamento regolare con il motore freddo e caldo.
+Su strada cercate stabilità in frenata, sterzo centrato e trasferimenti di carico progressivi. Colpi secchi o una deriva indicano bracci, snodi, ammortizzatori o assetto; pneumatici vecchi possono nascondere o amplificare il problema. Su una Tiptronic pretendete un funzionamento dolce sia a freddo sia a caldo.
 
 ## Guasti noti della Porsche 993
 
 ### Perdite d'olio
 
-Odori nel riscaldamento, fumo durante la fermata o gocce sugli scambiatori richiedono la localizzazione della perdita. Coperchi e guarnizioni possono essere riparati senza aprire il motore, mentre altre perdite sono compatibili con l'usura interna. La pulizia, l'eventuale tracciamento e il controllo successivo evitano preventivi basati su sporco vecchio.
+Un odore nel riscaldamento, fumo da fermo o gocce sugli scambiatori impongono di localizzare la perdita. Coperchi e paraolio si possono riparare senza aprire il motore, mentre altre perdite accompagnano un'usura interna. Pulire, usare un tracciante se serve e ricontrollare evita preventivi basati su vecchio sporco.
 
-### Guide valvole e consumo d'olio
+### Guide valvola e consumo
 
-Fumo bluastro in decelerazione con gas chiuso o in ripresa accelerazione, aumento dei consumi e depositi sulle candele giustificano le misurazioni. Lasciare che l'usura progredisca aumenta i consumi, sporca le camere e i catalizzatori e può richiedere un'ispezione più approfondita della testata.
+Un fumo azzurrognolo in rilascio o alla riaccelerazione, un consumo crescente e depositi sulle candele giustificano delle misure. Lasciar progredire l'usura aumenta il consumo, sporca camere e catalizzatori e può finire per imporre un intervento più ampio sulle teste.
 
 ### Doppio spinterogeno e accensione
 
-Una cinghia o un cavo interno del motore difettosi possono mettere fuori servizio parte della doppia accensione. Il motore funziona ancora, ma la combustione e la temperatura peggiorano. Una ventilazione adeguata e un'ispezione periodica sono più economiche della riparazione dei danni da detonazione.
+Una cinghia interna o un cavo difettoso possono mettere fuori uso una parte della doppia accensione. Il motore gira ancora, ma combustione e temperatura peggiorano. Una buona ventilazione e un'ispezione regolare costano meno che riparare i danni da detonazione.
 
-### Ruggine su cornici e supporti
+### Ruggine di cornici e supporti
 
-Bolle vicino ai finestrini, umidità, sigillante recente o supporti del paraurti indeboliti richiedono uno smontaggio parziale prima della valutazione. La riverniciatura trattiene la corrosione e può nascondere una riparazione strutturale. La fattura dipende dall'estensione effettiva, non dalla dimensione visibile.
+Bolle vicino ai vetri, umidità, stucco recente o supporti dei paraurti indeboliti impongono uno smontaggio parziale prima di qualsiasi stima. Verniciare sopra imprigiona la corrosione e può nascondere una riparazione strutturale. Il conto dipende dall'estensione reale, non da quella visibile.
 
 ### Sospensioni multilink e sterzo
 
-Silent block temprati, giunti sferici e ammortizzatori usurati riducono la precisione che contraddistingue la 993. Se l'auto si deforma, urta o usura i pneumatici in modo non uniforme, correggere le distanze prima dell'allineamento. La miscelazione di componenti nuovi e usati produce un risultato incoerente.
+Silentblock induriti, snodi e ammortizzatori usurati fanno perdere la precisione che distingue la 993. Se l'auto segue i solchi, batte o consuma i pneumatici in modo irregolare, eliminate i giochi prima di fare l'assetto. Mescolare pezzi nuovi e stanchi dà un risultato incoerente.
 
-### Evaporatore e climatizzazione
+### Evaporatore e climatizzatore
 
-Il rifornimento di gas ogni stagione non ripara una perdita. Caduta di pressione, odore, ventole irregolari o mancanza di calore devono essere diagnosticati dal circuito. Posticipare l'evaporatore solitamente non provoca la rottura del motore, ma influisce sull'utilizzo, sullo sbrinamento e sul valore e dovrebbe essere compreso nel prezzo di acquisto.
+Ricaricare il gas ogni stagione non ripara una perdita. Una pressione che cala, un odore, ventole irregolari o poco calore vanno diagnosticati circuito per circuito. Rimandare l'evaporatore di solito non danneggia il motore, ma incide su uso, disappannamento e valore, e va considerato nel prezzo d'acquisto.
 
-Queste sono le aree dell'officina che intervengono quando la diagnosi lo conferma: [motori](/it/officina-porsche/motori) e [verniciatura e carrozzeria](/it/officina-porsche/verniciatura-carrozzeria).
+Ecco i servizi dell'officina che intervengono quando la diagnosi lo conferma: [motori](/it/officina-porsche/motori) e [verniciatura e carrozzeria](/it/officina-porsche/verniciatura-carrozzeria).
 
-## Come si mantiene una Porsche 993?
+## Come mantenere una Porsche 993?
 
-Programmare l'olio e il filtro almeno una volta all'anno per un uso occasionale e registrare pressione, perdite e consumi. Un controllo visivo ripetuto permette di sapere se la sudorazione rimane stabile. Controllare l'età delle tubazioni del carburante e dell'olio, delle cinghie e degli elementi di accensione.
+Prevedete olio e filtro almeno una volta l'anno in caso di uso occasionale e annotate pressione, perdite e consumo. Un controllo visivo ripetuto dice se un trasudamento resta stabile. Controllate tubi della benzina e dell'olio, cinghie e componenti dell'accensione in base all'età.
 
-Il servizio di manutenzione completo comprende candele, filtri, regolazione valvole ove applicabile, doppio distributore e analisi perdite. Varioram deve funzionare senza perdite o guasti. Non attribuire la mancanza di potenza all'età fino a quando non si controlla l'accensione, l'aspirazione e la compressione.
+Il tagliando maggiore deve includere candele, filtri, registrazione delle valvole dove serve, doppio spinterogeno e analisi delle perdite. Il Varioram deve funzionare senza perdite né difetti. Non attribuite all'età una mancanza di potenza prima di aver verificato accensione, aspirazione e compressione.
 
-Rinnovare il liquido dei freni per tempo e controllare pinze, dischi, tubi e freno a mano. I cambi e i differenziali necessitano di un corretto lubrificante e di un controllo delle perdite; nella Carrera 4 aggiunge la trasmissione anteriore. In Tiptronic documenta il servizio, la temperatura e lo stato del fluido.
+Rinnovate il liquido dei freni in base al tempo e controllate pinze, dischi, flessibili e freno a mano. Cambi e differenziali richiedono il lubrificante corretto e un controllo delle perdite; su una Carrera 4 aggiungete la trasmissione anteriore. Su una Tiptronic documentate manutenzione, temperatura e stato del fluido.
 
-La sospensione è mantenuta nel suo insieme: bracci, ammortizzatori, supporti, snodi sferici, altezze e geometria. Dopo ogni intervento, montare pneumatici di età e specifiche coerenti. Un mantenitore di carica aiuta, ma non sostituisce i tour completi e regolari.
+Le sospensioni si mantengono come un insieme: bracci, ammortizzatori, supporti, snodi, altezze e assetto. Dopo ogni intervento montate pneumatici di età e specifica coerenti. Un mantenitore di carica aiuta, ma non sostituisce percorsi completi e regolari.
 
-Le [tariffe di manutenzione della 911](/it/manutenzione-porsche-911) orientano l'ampiezza di ogni tagliando. Il preventivo finale dipende da quello che emerge sulla vettura.
+Le nostre [tariffe di manutenzione della 911](/it/manutenzione-porsche-911) danno un'idea della portata di ogni tagliando. Il preventivo finale dipende da ciò che rivela l'auto.
 
-## Quello che abbiamo fatto in Valentín Motors
+## Che cosa abbiamo fatto in Valentín Motors
 
-I lavori su motore e carrozzeria pubblicati da Valentín Motors sulle generazioni raffreddate ad aria insegnano lo stesso metodo applicabile alla 993: smontare solo dopo la diagnosi, misurare prima di ordinare i pezzi e documentare ogni fase.
+I lavori su motori e carrozzeria pubblicati da Valentín Motors sulle generazioni raffreddate ad aria mostrano lo stesso metodo che vale per la 993: smontare solo dopo la diagnosi, misurare prima di ordinare i ricambi e documentare ogni fase.
 
-Quando uno specifico modello di articolo non esiste, evitiamo di presentare un altro progetto come se lo esistesse. L'ispezione della 993 si basa sulla sua architettura e sulle condizioni della vettura specifica.
+Quando non esiste un articolo specifico del modello, non presentiamo un altro progetto come se lo fosse. L'ispezione di una 993 si basa sulla sua architettura e sullo stato dell'auto specifica.
 
-## A chi conviene una Porsche 993?
+## A chi è adatta una Porsche 993?
 
-È adatto a coloro che desiderano l'ultima 911 raffreddata ad aria con un telaio più stabile ed un'ergonomia ragionevole per i viaggi. Sono utilizzabili Carrera e Carrera 4; S, 4S e Turbo aggiungono valore, larghezza, materiali di consumo e necessità di autenticazione. Le condizioni e la tracciabilità giustificano il premio più di un basso chilometraggio.
+È adatta a chi vuole l'ultima 911 raffreddata ad aria, con un telaio più stabile e un'ergonomia ragionevole per viaggiare. Carrera e Carrera 4 sono utilizzabili; la S, la 4S e la Turbo aggiungono valore, larghezza, materiali di consumo e bisogno di autenticazione. Stato e tracciabilità giustificano il sovrapprezzo più di un contachilometri basso.
 
-Non è adatto a chi evita il lavoro corporeo nascosto o intende mantenerlo senza uno specialista. Una 964 offre un'esperienza precedente e uno sterzo più classico; una 996 costa meno e ha un'aria condizionata migliore, ma passa al bagnato e apri un'altra lista di revisione.
+Non è adatta a chi vuole evitare lavori di carrozzeria nascosti o pretende di mantenerla senza uno specialista. Una 964 offre un'esperienza più antica e uno sterzo più classico; una 996 costa meno e climatizza meglio, ma passa al raffreddamento ad acqua e apre un altro elenco di controlli.
 
 ## Lavori correlati
 

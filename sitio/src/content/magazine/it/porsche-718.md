@@ -1,14 +1,14 @@
 ---
 title: "Guida Porsche 718: versioni, guasti e acquisto"
 metaTitulo: "Porsche 718: guida all'acquisto, guasti e manutenzione"
-metaDescripcion: "Guida alla Porsche 718 tipo 982 dal 2016: Boxster, Cayman, GTS 4.0 e GT4, PDK, raffreddamento, PADM e controlli prima dell'acquisto."
+metaDescripcion: "Guida al Porsche 718 tipo 982 dal 2016: Boxster, Cayman, GTS 4.0 e GT4, PDK, raffreddamento, PADM e controlli prima dell'acquisto."
 slugSquarespace: "porsche-718"
 slugFinal: "porsche-718"
 slugOriginal: "porsche-718"
 date: 2026-09-05T09:46:00.000Z
 lang: it
 categories: ["iconos"]
-excerpt: "Cosa controllare quando si acquista una Porsche 718 usata: quattro cilindri turbo vs. 4.0, PDK, raffreddamento, supporti, tettucci, freni ed elettronica."
+excerpt: "Cosa controllare prima di comprare un Porsche 718 usato: quattro cilindri turbo o 4.0, PDK, raffreddamento, supporti, capote, freni ed elettronica."
 author: "Enric Godes"
 ctas: []
 ---
@@ -16,126 +16,126 @@ ctas: []
 
 *Porsche 718, profilo di riferimento della generazione.*
 
-La Porsche 718 tipo 982 riunisce dal 2016 la Boxster e la Cayman sotto lo stesso nome. La gamma iniziale utilizza motori boxer turbo a quattro cilindri, mentre la GTS 4.0, Spyder, GT4 e GT4 RS recuperano sei cilindri aspirati. Scegliere in base al suono o alla potenza non è sufficiente: cambia il raffreddamento, l'erogazione della coppia, l'utilizzo tipico e il costo di freni e pneumatici.
+Il Porsche 718 di tipo 982 riunisce dal 2016 Boxster e Cayman sotto un unico nome. La gamma iniziale usa quattro cilindri boxer turbo, mentre GTS 4.0, Spyder, GT4 e GT4 RS tornano al sei cilindri aspirato. Scegliere in base al suono o alla potenza non basta: cambiano raffreddamento, erogazione della coppia, uso quotidiano e costo di freni e pneumatici.
 
-Trattandosi di un'auto recente, la revisione dovrà integrare storico digitale, campagne, diagnosi e garanzia con lo stato fisico. Pochi chilometri non escludono usura dei circuiti, ammaccature nella parte inferiore della carrozzeria, batteria degradata o drenaggi intasati. Opzioni come PASM, PADM, PTV, PCCB, nose lift o sedili integrali aggiungono valore solo quando sono presenti, documentati e operativi.
+Trattandosi di un'auto recente, l'ispezione deve incrociare storico digitale, campagne, diagnosi e garanzia con lo stato fisico. Un chilometraggio basso non esclude uso in pista, urti al sottoscocca, una batteria degradata o scarichi otturati. Optional come PASM, PADM, PTV, PCCB, nose lift o sedili a guscio aggiungono valore solo se presenti, documentati e funzionanti.
 
-La guida evita di trattare ogni post del forum come una ripartizione generale. In un 718 lavori per versione, codice e condizioni di guasto. Il preacquisto dovrebbe conservare gli errori memorizzati, testare tutti i sistemi e confrontare l'usura con le ore e il chilometraggio prima di consigliare l'acquisto o lo sconto.
+Questa guida evita di trattare ogni avviso letto su un forum come un guasto generale. Su un 718 si lavora per versione, codice e condizioni in cui compare il difetto. L'ispezione prima dell'acquisto deve conservare gli errori memorizzati, provare tutti i sistemi e confrontare l'usura con ore e chilometraggio prima di consigliare un acquisto o uno sconto.
 
-## Scheda della Porsche 718
+## La Porsche 718 in breve
 
 :::ficha
-- **Anni** · 2016-presente
-- **Carrozzerie** · Boxster decappottabile e coupé Cayman
-- **Motore** · Boxer centrale, quattro cilindri 2,0/2,5 turbo o sei cilindri 4,0
+- **Anni** · Dal 2016 a oggi
+- **Carrozzerie** · Boxster cabriolet e Cayman coupé
+- **Motore** · Boxer centrale, quattro cilindri turbo 2,0/2,5 o sei cilindri 4,0
 - **Potenza** · 300-500 CV secondo la versione europea
-- **Cambio** · Manuale a 6 marce o PDK a 7 marce
-- **Produzione** · In corso o completato a seconda della variante e del mercato
+- **Cambio** · Manuale a 6 marce o PDK a 7
+- **Produzione** · In corso o terminata secondo versione e mercato
 :::
 
-## Quale versione della Porsche 718 scegliere?
+## Quale Porsche 718 scegliere?
 
 ### 718 Boxster e Cayman
 
-Motore 2,0 turbo da 300 CV al lancio. Sono l'ingresso della gamma e offrono molta coppia; controllare la tenuta dell'aspirazione, degli attuatori, del raffreddamento e del PDK o manutenzione manuale.
+Motore 2,0 turbo da 300 CV al lancio. L'ingresso in gamma, con molta coppia; controllate tenuta dell'aspirazione, attuatori, raffreddamento e manutenzione del PDK o del cambio manuale.
 
 ### 718 S
 
-Motore 2,5 turbo e 350 CV, con turbocompressore a geometria variabile. Il maggior carico termico rende importante conoscere utilizzo, olio, raffreddamento ed eventuale riprogrammazione.
+Motore 2,5 turbo e 350 CV, con turbocompressore a geometria variabile. Il carico termico più alto rende importante conoscere uso, olio, raffreddamento ed eventuali rimappature.
 
 ### 718 GTS 2.5
 
-Versione turbo a quattro cilindri da 365 CV. L'equipaggiamento GTS varia a seconda delle opzioni; confermare PASM, Sport Chrono, scarico, PTV, sedili e freni utilizzando il foglio di fabbrica.
+Versione turbo a quattro cilindri da 365 CV. Le dotazioni GTS variano secondo gli optional; confermate PASM, Sport Chrono, scarico, PTV, sedili e freni tramite la scheda di fabbrica.
 
 ### 718 GTS 4.0
 
-Sei cilindri atmosferico 4,0 e 400 CV al lancio, manuale o PDK. Richiede il controllo dei filtri antiparticolato in base ai registri di mercato, scarico, accensione, raffreddamento e utilizzo.
+Sei cilindri aspirato da 4,0 litri e 400 CV al lancio, manuale o PDK. Bisogna controllare i filtri antiparticolato secondo il mercato, lo scarico, l'accensione, il raffreddamento e i dati d'uso.
 
 ### 718 Spyder e Cayman GT4
 
-Motore 4,0 da 420 CV nella prima fase, telaio GT e freni maggiorati. Il tetto manuale in tessuto, la parte inferiore della carrozzeria, la geometria, la ruote con dado centrale e il circuito della Spyder meritano un'ispezione specifica.
+Motore 4,0 da 420 CV nella prima fase, telaio GT e freni più grandi. La capote manuale dello Spyder, il sottoscocca, l'assetto, i dadi centrali e la pista meritano un'ispezione specifica.
 
 ### Cayman GT4 RS e Spyder RS
 
-Motore 4,0 ad alti regimi, 500 CV, PDK e aerodinamica specifica. Verifichi campagne, aspirazioni, freni, carbonio, sottoscocca, orari e tracciabilità del circuito o del trasporto.
+Motore 4,0 ad alto regime, 500 CV, PDK e aerodinamica specifica. Controllate campagne, prese d'aria, freni, carbonio, sottoscocca, ore e tracciabilità della pista o del trasporto.
 
 ![Porsche 718 Cayman](/img/magazine/guia-porsche-718-01.jpg)
 
 *Porsche 718 Cayman. Foto: Dinkun Chen, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PORSCHE_718_CAYMAN_China_(2).jpg).*
 
-## Che cosa controllare prima di comprare una Porsche 718?
+## Cosa controllare prima di comprare una Porsche 718?
 
-Scarica l'attrezzatura di fabbrica da VIN e verifica campagne, garanzie e lavoro. Confermi PASM, PADM, PTV, PCCB, sollevatore, sedili, scarico e climatizzatore. Un'auto pubblicizzata come GTS o GT deve conservare parti specifiche e non solo adesivi.
+Scaricate le dotazioni di fabbrica tramite VIN e verificate campagne, garanzie e lavori eseguiti. Confermate PASM, PADM, PTV, PCCB, sollevamento, sedili, scarico e climatizzatore. Un'auto presentata come GTS o GT deve conservare i suoi componenti specifici, non solo gli adesivi.
 
-Effettua la diagnosi prima di eliminare i guasti: ore, chilometraggio, mancate accensioni, pressione e sovralimentazione del carburante, temperature, PDK, supporti e sistemi del telaio. Nel manuale, rivedere gli intervalli di fuorigiri e collegarli alla frizione e all'uso.
+Fate la diagnosi prima di cancellare gli errori: ore, chilometraggio, mancate accensioni, pressione della benzina e di sovralimentazione, temperature, PDK, supporti e sistemi del telaio. Su un manuale controllate le fasce di fuorigiri e collegatele a frizione e uso.
 
-Sui motori 2.0 e 2.5, testare la pressione del turbo, gli attuatori e la tenuta dell'aspirazione. Fischio, spinta irregolare o codice della miscela necessitano di test e dati del fumo, non di una sostituzione automatica del turbo. Documentare eventuali centraline elettroniche o scarichi modificati.
+Sui motori 2.0 e 2.5 provate pressione del turbo, attuatori e tenuta dell'aspirazione. Un sibilo, una spinta irregolare o un codice di miscela richiedono una prova con il fumo e dei dati, non una sostituzione automatica del turbo. Documentate qualsiasi centralina o scarico modificato.
 
 ![Porsche 718 Cayman](/img/magazine/guia-porsche-718-02.jpg)
 
 *Porsche 718 Cayman. Foto: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024_Porsche_718_Cayman_GT4.jpg).*
 
-Ispezionare radiatori, condensatori, pompe, valvole e detriti nelle prese laterali e anteriori. Provi di pressione se c'è odore o residuo. Un'auto a motore centrale è sensibile alla correzione dello spurgo; l'aria o la perdita possono generare temperature irregolari.
+Ispezionate radiatori, condensatori, pompe, valvole e detriti nelle prese d'aria laterali e anteriori. Fate una prova di pressione in caso di odore o residui. Un'auto a motore centrale è sensibile a uno spurgo corretto; aria o una perdita possono provocare una temperatura irregolare.
 
-Provi il PDK con il motore freddo e caldo, in manovra e con carico moderato. Controllare la frizione e la selezione sulle versioni con cambio manuale. Cercare l'avviso PADM, la perdita PASM e l'usura del braccio o del pneumatico. Un allineamento non compensa un componente con gioco.
+Provate il PDK a freddo e a caldo, in manovra e a carico moderato. Su un manuale controllate frizione e selezione. Cercate un avviso PADM, una perdita del PASM e l'usura di bracci o pneumatici. Un assetto non compensa un componente con gioco.
 
-Su Boxster e Spyder controllare la capote, i tenditori, i microinterruttori, le guarnizioni e gli drenaggi; sollevare i tappeti per verificare l'umidità. In GT ispeziona splitter, diffusore, dischi in carbonio, PCCB o ferro, ruote con dado centrale e punti di supporto per danni al marciapiede o al montante.
+Su un Boxster o uno Spyder controllate capote, tenditori, interruttori, tenuta e scarichi; sollevate i tappetini per cercare umidità. Su una GT ispezionate spoiler anteriore, diffusore, carbonio, dischi PCCB o in ghisa, dadi centrali e punti di appoggio alla ricerca di danni da marciapiede o da ponte.
 
 ## Guasti noti della Porsche 718
 
-### Attuatori e perdite della sovralimentazione
+### Attuatori e perdite di sovralimentazione
 
-Perdita di coppia, fischio o pressione richiesta diversa dalla pressione effettiva possono provenire dal tubo, dalla valvola, dal sensore, dall'attuatore o dal turbo. Il test del depressione, del fumo e della corsa evita di modificare l'intero assieme. Guidare con miscela o pressione sbagliata aumenta la temperatura e danneggia i catalizzatori.
+Un calo di coppia, un sibilo o una pressione richiesta diversa da quella reale possono venire da un tubo, una valvola, un sensore, un attuatore o dal turbo. Provare depressione, fumo e corsa evita di sostituire l'insieme. Guidare con miscela o pressione sbagliate alza la temperatura e maltratta i catalizzatori.
 
 ### Pompa e valvole di raffreddamento
 
-Odore, residui, ventole frequenti o temperatura instabile richiedono il test della pressione e l'attivazione della diagnostica. Una pompa ausiliaria e una pompa principale non producono sempre lo stesso modello. Uno spurgo inadeguato dopo la riparazione può creare un nuovo sintomo.
+Un odore, residui, ventole frequenti o una temperatura instabile impongono una prova di pressione e un'attivazione tramite diagnosi. Una pompa ausiliaria e una pompa principale non producono sempre lo stesso schema. Uno spurgo scorretto dopo la riparazione può creare un nuovo sintomo.
 
 ### Supporti PADM e PASM
 
-L'avviso di supporto dinamico, rimbalzo o durezza incoerente deve separare supporto, cablaggio, sensore, ammortizzatore e unità. L'auto può circolare, ma perde la sua funzione prevista e altera i supporti. Diagnosticare prima di sostituire i componenti in coppia senza prove.
+Un avviso del supporto dinamico, rimbalzi o una rigidità incoerente obbligano a distinguere supporto, cablaggio, sensore, ammortizzatore e centralina. L'auto può viaggiare, ma perde la funzione prevista e cambiano gli appoggi. Fate la diagnosi prima di sostituire componenti a coppie senza prove.
 
 ### PDK, frizione e volano
 
-Lo scuotimento durante la partenza, i colpi durante la selezione o il rumore durante lo spegnimento possono provenire dalle frizioni, dal volano, dal supporto, dall'adattamento o dall'impianto idraulico. Leggere i valori e testare la temperatura consente di prendere una decisione. L'attesa della modalità di emergenza aumenta la probabilità di danni secondari.
+Strappi in partenza, un colpo all'innesto o un rumore allo spegnimento possono venire da frizioni, volano, un supporto, l'adattamento o l'idraulica. Leggere i valori e provare in temperatura permette di circoscrivere la causa. Aspettare la modalità di emergenza aumenta il rischio di danni secondari.
 
-### Drenaggi e capote
+### Scarichi e capote
 
-L'acqua dopo i sedili, gli odori o i sensori intermittenti indicano il controllo degli drenaggi e dei vassoi prima della sigillatura. Forzare una capote fuori regolazione rompe le trasmissioni o i tenditori. L'umidità può raggiungere quadri elettrici e connettori, moltiplicando i guasti elettrici.
+Acqua dietro i sedili, un odore o sensori intermittenti impongono di controllare scarichi e vani prima di sigillare qualsiasi cosa. Forzare una capote starata rompe comandi o tenditori. L'umidità può raggiungere centraline e connettori e moltiplicare i guasti elettrici.
 
-### Freni e sottoscocca sulle GT
+### Freni e sottoscocca delle GT
 
-Crepe, impatti del PCCB, parti raschiate o usura irregolare rivelano l'utilizzo e la geometria. Non tutti i danni richiedono la sostituzione, ma dovrebbero essere misurati con il metodo del produttore. Nel circuito, la temperatura e le coppie di chiusura contano tanto quanto lo spessore.
+Crepe, impatti sui PCCB, spoiler anteriore strisciato o usura diseguale rivelano uso e assetto. Non tutti i danni richiedono una sostituzione, ma vanno misurati con il metodo del costruttore. In pista, temperatura e coppie dei dadi centrali contano quanto lo spessore.
 
-Queste sono le aree dell'officina che intervengono quando la diagnosi lo conferma: [cambi](/it/officina-porsche/cambi).
+Ecco i servizi dell'officina che intervengono quando la diagnosi lo conferma: [cambi](/it/officina-porsche/cambi).
 
-## Come si mantiene una Porsche 718?
+## Come mantenere una Porsche 718?
 
-Seguire il piano VIN e aggiungere la revisione annuale in caso di viaggi brevi, periodi di sosta o circuiti. Olio e filtri, raffreddamento, freni, pneumatici, sottoscocca e diagnostica creano tendenza. Nel turbo, lasciare che l'olio raggiunga la temperatura prima di richiedere coppia.
+Seguite il piano del VIN e aggiungete un'ispezione annuale in caso di tragitti brevi, fermi o pista. Olio e filtro, raffreddamento, freni, pneumatici, sottoscocca e diagnosi disegnano una tendenza. Su un motore turbo lasciate salire l'olio in temperatura prima di chiedere coppia.
 
-Il servizio di manutenzione completo comprende candele, filtri, cinghia motore e controlli di iniezione e aspirazione. In 4.0, monitora scarichi e filtri in base al mercato. Una perdita di prestazioni viene misurata prima di attribuirla a bucket o software.
+Il tagliando maggiore comprende candele, filtri, cinghia e controlli di iniezione e aspirazione. Sul 4.0 tenete d'occhio scarico e filtri secondo il mercato. Un calo di prestazioni va misurato prima di attribuirlo a depositi o al software.
 
-Manutenzione PDK, cambio manuale, differenziale e PTV in base al tempo e all'utilizzo. Rinnovare il liquido dei freni e controllare il PCCB con la tecnica adeguata. Dopo sospensioni o pneumatici, allineare e calibrare i sistemi che lo richiedono.
+Mantenete PDK, cambio manuale, differenziale e PTV in base a tempo e uso. Rinnovate il liquido dei freni e controllate i PCCB con la tecnica adatta. Dopo un intervento su sospensioni o pneumatici fate l'assetto e calibrate i sistemi che lo richiedono.
 
-Pulisca radiatori e drenaggi, testa le batterie e applica campagne documentate. A Spyder impara il ciclo corretto della capote; in GT registra chiusure, frenate e utilizzo. Dai priorità a una linea di base tecnica prima di aggiungere potenza.
+Pulite radiatori e scarichi, provate la batteria e applicate le campagne documentate. Su uno Spyder imparate il ciclo corretto della capote; su una GT annotate dadi centrali, freni e uso. Date priorità a una base tecnica prima di aggiungere potenza.
 
-Se l'auto è stata riprogrammata, mantiene la versione del software, il carburante previsto, la pressione richiesta e le parti assemblate. Una modifica reversibile e documentata può essere mantenuta o riportata all'origine; una calibrazione sconosciuta impedisce l'interpretazione sicura della temperatura, della miscela e dell'usura.
+Se l'auto è stata rimappata, conservate versione del software, carburante previsto, pressione richiesta e componenti montati. Una modifica reversibile e documentata può essere mantenuta o riportata all'origine; una mappatura sconosciuta impedisce di interpretare temperatura, miscela e usura in sicurezza.
 
-Dopo ogni ingresso d'acqua, asciugare e controllare i connettori anche se la cabina sembra recuperata. La corrosione elettrica appare più tardi. Documentare il territorio, pulire gli drenaggi e verificare i consumi a riposo evita una catena di guasti intermittenti.
+Dopo qualsiasi ingresso d'acqua asciugate e controllate i connettori anche se l'abitacolo sembra a posto. La corrosione elettrica compare più tardi. Documentare la zona, pulire gli scarichi e verificare l'assorbimento a riposo evita una catena di guasti intermittenti.
 
-Le [tariffe di manutenzione di Cayman e Boxster](/it/manutenzione-porsche-cayman-boxster) orientano l'ampiezza di ogni tagliando. Il preventivo finale dipende da quello che emerge sulla vettura.
+Le nostre [tariffe di manutenzione di Cayman e Boxster](/it/manutenzione-porsche-cayman-boxster) danno un'idea della portata di ogni tagliando. Il preventivo finale dipende da ciò che rivela l'auto.
 
-## Quello che abbiamo fatto in Valentín Motors
+## Che cosa abbiamo fatto in Valentín Motors
 
-Il controllo degli elementi essenziali e il lavoro sui freni pubblicato da Valentín Motors mostrano l'approccio applicabile ad un 718: diagnosi, misurazione e decisione in base all'usura, non sostituzione automatica.
+Il controllo degli elementi essenziali e i lavori sui freni pubblicati da Valentín Motors mostrano l'approccio adatto a un 718: diagnosi, misura e decisione in base all'usura, non sostituzioni automatiche.
 
-Quando non viene pubblicato alcun progetto specifico, la guida non presenta i casi 987 o 981 come se fossero del tipo 982.
+Quando non è stato pubblicato alcun progetto specifico, questa guida non presenta casi di 987 o 981 come se riguardassero il tipo 982.
 
-## A chi conviene una Porsche 718?
+## A chi è adatta una Porsche 718?
 
-E' adatta a chi desidera un'auto sportiva a motore centrale da poter usare quotidianamente e sceglierà la motorizzazione in base all'utilizzo. Il 2.0 offre funzionalità sufficienti; S e GTS turbo forniscono coppia; 4.0 e GT danno priorità al suono, alla velocità e al telaio con materiali di consumo più grandi.
+È adatta a chi vuole una sportiva a motore centrale utilizzabile ogni giorno e sceglierà il motore in base all'uso. Il 2.0 offre prestazioni sufficienti; S e GTS turbo portano coppia; il 4.0 e le GT privilegiano suono, regime e telaio, con materiali di consumo più costosi.
 
-Non è adatta a chi ha bisogno dei sedili posteriori o intende mantenere una GT come una Cayman base. Una 981 offre sei cilindri aspirati in tutta la gamma; un 987 riduce l'elettronica; una 991 aggiunge 2+2 e comportamento del motore posteriore.
+Non è adatta a chi ha bisogno di posti posteriori o pretende di mantenere una GT come un Cayman base. Un 981 offre sei cilindri aspirati su tutta la gamma; un 987 riduce l'elettronica; una 991 aggiunge il 2+2 e il comportamento di un motore posteriore.
 
 ## Lavori correlati
 

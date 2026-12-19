@@ -8,7 +8,7 @@ slugOriginal: "porsche-911g"
 date: 2021-12-08T17:45:02.820000Z
 lang: it
 categories: ["iconos"]
-excerpt: "Non tutte le Porsche 911 G vengono ispezionate allo stesso modo: punti critici della 2.7, Carrera 3.0, SC e Carrera 3.2 prima di decidere sull'acquisto."
+excerpt: "Non tutte le 911 G si ispezionano allo stesso modo: i punti critici di 2.7, Carrera 3.0, SC e Carrera 3.2 prima di decidere un acquisto."
 author: "Enric Godes"
 squarespaceId: "61b0ef1f9efbef0c169f7766"
 originalUrl: "https://www.valentinmotors.es/magazine/porsche-911g"
@@ -18,122 +18,122 @@ ctas: []
 
 *Porsche 911 G, profilo di riferimento della generazione.*
 
-La serie G mantenne per sedici anni la silhouette della 911 con paraurti a soffietto, ma sotto quell'aspetto convivono motori 2.7, Carrera 3.0, SC 3.0 e Carrera 3.2, oltre a cambi, iniezioni e finiture diverse. Il nome commerciale non basta per acquistare ricambi o per anticipare guasti; Per prima cosa deve impostare l'anno del modello, il mercato e la configurazione.
+Per sedici anni la serie G ha mantenuto la silhouette della 911 con paraurti a soffietto, ma sotto quell'aspetto convivono motori 2.7, Carrera 3.0, SC 3.0 e Carrera 3.2, oltre a cambi, iniezioni e allestimenti diversi. Il nome commerciale non basta né per comprare ricambi né per prevedere i guasti; prima bisogna fissare anno modello, mercato e configurazione.
 
-In officina, i problemi più costosi provengono solitamente da tre aree: corrosione o incidenti riparati decenni fa, motore aperto senza documentazione e manutenzione differita su carburante, accensione e cambio. Un’auto restaurata non è automaticamente migliore. È importante che siano state rispettate dimensioni, protezioni interne, coppie e tolleranze e che vi sia evidenza del processo.
+In officina i problemi più costosi vengono di solito da tre ambiti: corrosione o incidenti riparati decenni fa, motore aperto senza documentazione e manutenzione rimandata di alimentazione, accensione e cambio. Un'auto restaurata non è automaticamente migliore. Conta che misure, protezioni interne, coppie di serraggio e tolleranze siano state rispettate, e che esistano prove del processo.
 
-Da questa guida è esclusa la 930 Turbo, che dispone di una propria scheda. Il suo obiettivo è aiutarti a distinguere le particolarità di ciascun motore aspirato e preparare un'utile ispezione pre-acquisto: avviamento a freddo, sollevamento, misurazioni del motore, prova del cambio e lettura completa della carrozzeria.
+Questa guida esclude la 930 Turbo, che ha una guida propria. Il suo scopo è aiutarvi a distinguere le particolarità di ogni versione aspirata e a preparare un'ispezione prima dell'acquisto utile: avviamento a freddo, ponte sollevatore, misure del motore, prova del cambio e lettura completa della carrozzeria.
 
-## Scheda della Porsche 911 G
+## La Porsche 911 G in breve
 
 :::ficha
 - **Anni** · 1974-1989
 - **Carrozzerie** · Coupé, Targa, Cabriolet e Speedster
-- **Motore** · Boxer a sei cilindri raffreddato ad aria, 2,7-3,2 l
+- **Motore** · Sei cilindri boxer raffreddato ad aria, 2,7-3,2 l
 - **Potenza** · 150-231 CV nelle principali versioni europee
-- **Cambio** · 915 manuale a 5 marce; G50 dal 1987
-- **Produzione** · Circa 198.000 unità
+- **Cambio** · Manuale 915 a 5 marce; G50 dal 1987
+- **Produzione** · Circa 198.000 esemplari
 :::
 
-## Quale versione della Porsche 911 G scegliere?
+## Quale Porsche 911 G scegliere?
 
 ### 911 2.7
 
-Dal 1974 al 1977, con potenze diverse per mercato e versione. Il basamento, la temperatura, i prigionieri e le emissioni in magnesio rendono particolarmente importante conoscere le specifiche e le ricostruzioni precedenti.
+Dal 1974 al 1977, con potenze variabili secondo mercato e versione. Il carter in magnesio, la temperatura, i prigionieri e i dispositivi antinquinamento rendono particolarmente importante conoscere la specifica e le eventuali revisioni precedenti.
 
 ### Carrera 2.7
 
-La versione europea mantiene 210 CV e l'iniezione meccanica simile alla RS. La sua rarità richiede la verifica dell'identità, del motore, dell'impianto di aspirazione, della carrozzeria e dei componenti dell'epoca.
+La versione europea mantiene 210 CV e l'iniezione meccanica ereditata dalla RS. La sua rarità impone di verificare identità, motore, aspirazione, carrozzeria e componenti d'epoca.
 
 ### Carrera 3.0
 
-Dal 1976 al 1977, 200 CV, basamento in alluminio e iniezione CIS. È una transizione rara tra Carrera 2.7 e SC; Non deve essere confuso con un SC modificato.
+Dal 1976 al 1977, 200 CV, carter in alluminio e iniezione CIS. Una transizione rara tra la Carrera 2.7 e la SC; da non confondere con una SC modificata.
 
 ### 911 SC
 
-Dal 1978 al 1983, motore 3.0 e iniezione CIS, con potenza europea che evolve da 180 a 204 CV. Robusto se regolato correttamente, ma sensibile alle prese d'aria, ai prigionieri e alla manutenzione del sistema.
+Dal 1978 al 1983, motore 3.0 a iniezione CIS, con potenza europea passata da 180 a 204 CV. Robusta quando è ben regolata, ma sensibile alle infiltrazioni d'aria, ai prigionieri e alla manutenzione dell'impianto.
 
 ### Carrera 3.2
 
-Dal 1984 al 1989, iniezione Motronic e fino a 231 CV in Europa. Utilizza un cambio 915 all'inizio e G50 dal 1987; monitorare le guide delle valvole, le linee del carburante, il DME e le condizioni del cambio.
+Dal 1984 al 1989, iniezione Motronic e fino a 231 CV in Europa. Cambio 915 all'inizio, G50 dal 1987; tenete d'occhio guide valvola, tubi della benzina, DME e stato del cambio.
 
-### Speedster e edizioni speciali
+### Speedster e serie speciali
 
-Speedster, Club Sport, 3.2 WTL e le serie commemorative hanno elementi e produzioni specifici. Il premio è giustificato solo dopo aver autenticato le opzioni ed escluso una successiva ricreazione.
+Lo Speedster, la Club Sport, la 3.2 Turbo-look (WTL) e le serie anniversario hanno componenti e numeri di produzione specifici. Il sovrapprezzo si giustifica solo dopo aver autenticato gli optional ed escluso una ricreazione successiva.
 
 ![Porsche 911 Carrera della serie G](/img/magazine/guia-porsche-911g-01.jpg)
 
 *Porsche 911 Carrera della serie G. Foto: Charles from Port Chester, New York, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_Cabriolet_(1985)_(52561680635).jpg).*
 
-## Che cosa controllare prima di comprare una Porsche 911 G?
+## Cosa controllare prima di comprare una Porsche 911 G?
 
-Confronti VIN, numero di motore e cambio, targa, mercato e opzioni con la configurazione annunciata. In un periodo così lungo sono stati scambiati motori, interni, pinne e cambi. Differenziare un miglioramento reversibile da un'unità che ha perso identità senza documentazione.
+Confrontate VIN, numeri di motore e cambio, targhetta della vernice, mercato e optional con la configurazione dichiarata. In un periodo così lungo motori, interni, parafanghi e cambi sono stati scambiati. Distinguete un miglioramento reversibile da un'auto che ha perso la sua identità senza documentazione.
 
-Controllare la batteria e il pannello anteriore, il supporto delle sospensioni, i gradini, le basi dei montanti, le minigonne laterali, i tubi del riscaldamento, i pavimenti, il telaio dei finestrini, il vassoio posteriore e i supporti della barra di torsione. Cercare la corrosione su entrambi i lati e segni di saldatura o sigillante recente.
+Ispezionate la zona della batteria e il frontale, gli attacchi delle sospensioni, i passaruota, i piedi dei montanti, i sottoporta, i tubi del riscaldamento, i pianali, le cornici dei vetri, il ripiano posteriore e gli attacchi delle barre di torsione. Cercate la corrosione da entrambi i lati e tracce di saldature o stucco recenti.
 
-Avviamento a freddo senza prima pulire il motore. Fare attenzione a fumo, rumore, pressione e perdite. Misurare la compressione e le perdite, esaminare le candele e confermare che il basamento, le testate, i cilindri e i prigionieri corrispondano alle fatture se il motore è stato ricostruito.
+Avviate a freddo, senza che il motore sia stato pulito prima. Osservate fumo, rumori, pressione e perdite. Misurate compressione e tenuta, esaminate le candele e, se il motore è stato revisionato, verificate che carter, teste, cilindri e prigionieri corrispondano alle fatture.
 
 ![Porsche 911 Carrera della serie G](/img/magazine/guia-porsche-911g-02.jpg)
 
 *Porsche 911 Carrera della serie G. Foto: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1985_Porsche_911_Carrera_3.2_(95273).jpg).*
 
-Nel CIS controlla la pressione del sistema e del controllo, la tenuta dell'aspirazione, l'iniettore del motorino di avviamento e l'accumulatore. Un SC che si avvia solo a freddo o a caldo non è sintonizzato. In Carrera 3.2 controllare il relè DME, i sensori, il flussometro e le linee del carburante.
+Sulla CIS controllate pressione di sistema e pressione di comando, tenuta dell'aspirazione, iniettore di avviamento a freddo e accumulatore. Una SC che parte bene solo a freddo o solo a caldo non è regolata bene. Su una Carrera 3.2 controllate relè DME, sensori, debimetro e tubi della benzina.
 
-Testare il cambio completamente caldo. Su una 915, lo schema e lo sforzo sono particolari, ma graffiare o espellere un ingranaggio non è normale. Nel G50 controllare la frizione idraulica e il volano. Boccole e regolazione esterna separate da sincronizzatori interni usurati.
+Provate il cambio ben caldo. Il 915 ha una griglia e uno sforzo particolari, ma un grattamento o una marcia che salta non sono normali. Sul G50 controllate la frizione idraulica e il volano. Distinguete boccole e regolazione esterna da sincronizzatori interni consumati.
 
-Controllare freni, pneumatici, ammortizzatori, giunti sferici e boccole prima di giudicare le prestazioni. Nella Targa e nella Cabriolet controllare la tenuta delle portiere, i rinforzi, la capote, gli drenaggi e le perdite. Un corpo floscio o storto non viene corretto con un allineamento.
+Verificate freni, pneumatici, ammortizzatori, snodi e silentblock prima di giudicare il comportamento. Su una Targa o una Cabriolet controllate l'allineamento delle porte, i rinforzi, la capote, gli scarichi e le infiltrazioni. Una scocca che flette o è svergolata non si corregge con un assetto.
 
 ## Guasti noti della Porsche 911 G
 
-### Corrosione nascosta e vecchi danni da urto
+### Corrosione nascosta e vecchi urti
 
-Le bolle vicino ai cristalli o ai sottoporta sono spesso la parte visibile di una zona più estesa. Rimuovere guarnizioni o protezioni in punti selezionati e misurare le diagonali consente di formulare un preventivo attendibile. Coprire la ruggine riduce il valore e può indebolire gli ancoraggi delle sospensioni.
+Le bolle su una cornice o su un sottoporta sono di solito solo la parte visibile di una zona più grande. Smontare guarnizioni o protezioni in punti scelti e misurare le diagonali permette un preventivo onesto. Nascondere la ruggine riduce il valore e può indebolire gli attacchi delle sospensioni.
 
-### 2.7: temperatura, basamento e prigionieri
+### 2.7: temperatura, carter e prigionieri
 
-Perdita di compressione, perdite e prigionieri rovinati richiedono il controllo della planarità e delle filettature del basamento in magnesio. Nelle auto dotate di sistema termico in alcuni mercati, la cronologia della temperatura è fondamentale. Una ricostruzione corretta include lavorazioni meccaniche e miglioramenti giustificati, non solo giunti.
+Calo di compressione, perdite e prigionieri strappati obbligano a controllare planarità e filetti del carter in magnesio. Sulle auto con i sistemi termici di certi mercati lo storico delle temperature è essenziale. Una revisione corretta comprende lavorazioni e migliorie giustificate, non solo guarnizioni.
 
-### CIS e danni all'airbox da ritorni di fiamma
+### CIS e airbox che esplode
 
-Avviamenti difficoltosi, miscela non uniforme o ritorni di fiamma possono danneggiare la camera di aspirazione dell'aria. Una valvola di sicurezza riduce le conseguenze, ma non corregge le pressioni, l'accensione o le prese d'aria. Innanzitutto diagnosticare la causa del contraccolpo.
+Avviamento difficile, miscela irregolare o ritorni di fiamma possono finire per danneggiare l'airbox. Una valvola di sfogo limita le conseguenze, ma non corregge pressioni, accensione o infiltrazioni d'aria. Diagnosticate prima la causa del ritorno di fiamma.
 
 ### Prigionieri e tendicatena
 
-Clic, perdite alla base del cilindro o rumore della catena all'avvio meritano un'ispezione immediata. I tenditori aggiornati rappresentano un miglioramento noto, ma la loro presenza non dimostra la condizione di catene, rampe o prigionieri. Ignorare il rumore può disturbare il distribuzione e causare contatti interni.
+Ticchettii, una perdita alla base del cilindro o un rumore di catena all'avviamento meritano un'ispezione immediata. I tendicatena aggiornati sono un miglioramento noto, ma la loro presenza non dice nulla dello stato di catene, pattini o prigionieri. Ignorare un rumore può sfasare la distribuzione e causare un contatto interno.
 
-### Carrera 3.2: guide valvole e alimentazione
+### Carrera 3.2: guide valvola e carburante
 
-Il consumo di olio e il fumo durante la rilascio possono indicare delle linee guida; L'odore o l'umidità nelle linee superiori richiedono l'immobilizzazione. Il motore può continuare a funzionare con una linea invecchiata, ma una perdita su un blocco caldo rende la manutenzione preventiva un problema di sicurezza.
+Consumo d'olio e fumo in rilascio possono indicare le guide; un odore o dell'umidità sui tubi superiori impongono di fermare l'auto. Il motore può continuare a girare con un tubo invecchiato, ma una perdita su un motore caldo trasforma la manutenzione preventiva in una questione di sicurezza.
 
 ### Cambio 915 o G50
 
-Il raschiamento in seconda marcia, la selezione vaga, il rumore o la frizione pesante richiedono una distinzione tra collegamento, boccole, cavo o impianto idraulico, frizione e sincronizzatori. Forzare la leva accelera l'usura. La riparazione anticipata di solito preserva più componenti riutilizzabili.
+Un grattamento in seconda, una selezione vaga, un rumore o una frizione dura obbligano a distinguere tiranteria, boccole, cavo o idraulica, frizione e sincronizzatori. Forzare la leva accelera l'usura. Riparare presto permette di solito di conservare più pezzi riutilizzabili.
 
-Queste sono le aree dell'officina che intervengono quando la diagnosi lo conferma: [verniciatura e carrozzeria](/it/officina-porsche/verniciatura-carrozzeria), [motori](/it/officina-porsche/motori) e [cambi](/it/officina-porsche/cambi).
+Ecco i servizi dell'officina che intervengono quando la diagnosi lo conferma: [verniciatura e carrozzeria](/it/officina-porsche/verniciatura-carrozzeria), [motori](/it/officina-porsche/motori) e [cambi](/it/officina-porsche/cambi).
 
-## Come si mantiene una Porsche 911 G?
+## Come mantenere una Porsche 911 G?
 
-Controllare l'olio e il filtro almeno una volta all'anno, controllare gli schermi o i tappi a seconda della versione e registrare la pressione e il consumo. Controllare eventuali perdite sugli scambiatori e sui tubi verso il radiatore. Riscaldarsi guidando a basso carico, non al minimo prolungato.
+Cambiate olio e filtro almeno una volta l'anno, controllate retine o tappi secondo la versione e annotate pressione e consumo. Tenete d'occhio le perdite sugli scambiatori e sui tubi verso il radiatore dell'olio. Portate il motore in temperatura guidando con dolcezza, non con un lungo minimo.
 
-Il servizio di manutenzione completo comprende valvole, candele, accensione, cinghie, filtri e test del sistema di alimentazione. Nella CIS misura le pressioni; in Motronic controlla sensori e miscela. Controllare l'età delle tubazioni del carburante è importante quanto il chilometraggio.
+Il tagliando maggiore comprende valvole, candele, accensione, cinghie, filtri e una prova dell'impianto di alimentazione. Sulla CIS misurate le pressioni; sulla Motronic controllate sensori e miscela. Controllare i tubi della benzina in base all'età conta quanto il chilometraggio.
 
-Rinnovare il liquido dei freni, ispezionare pinze, tubi flessibili, dischi, cuscinetti e freno a mano. Lubrifica e regola pedali, comandi e chiusure. Il cambio e il differenziale hanno olio specifico e devono essere controllati per eventuali perdite e particelle.
+Rinnovate il liquido dei freni e ispezionate pinze, flessibili, dischi, cuscinetti e freno a mano. Ingrassate e regolate pedaliera, comandi e serrature. Cambio e differenziale vogliono un olio specifico e vanno controllati per perdite e particelle.
 
-Mantenere la sospensione nel suo insieme e allinearla dopo aver corretto le distanze e le altezze. Proteggere cavità e drenaggi, soprattutto dopo una riparazione. Se l'auto viene utilizzata poco si prende cura della batteria e del carburante ed effettua giri completi con prove di regolarità per le classiche.
+Trattate le sospensioni come un insieme e fate l'assetto dopo aver corretto giochi e altezze. Proteggete scatolati e scarichi, soprattutto dopo una riparazione. Se l'auto viaggia poco, curate batteria e carburante e fate regolarmente percorsi veri.
 
-Le [tariffe di manutenzione della 911](/it/manutenzione-porsche-911) orientano l'ampiezza di ogni tagliando. Il preventivo finale dipende da quello che emerge sulla vettura.
+Le nostre [tariffe di manutenzione della 911](/it/manutenzione-porsche-911) danno un'idea della portata di ogni tagliando. Il preventivo finale dipende da ciò che rivela l'auto.
 
-## Quello che abbiamo fatto in Valentín Motors
+## Che cosa abbiamo fatto in Valentín Motors
 
-La rivista comprende revisioni dei motori 2.2, 2.7 e 3.2, restauro del sistema CIS, verniciatura di una 911 G e progetti completi sulla Targa di questa generazione.
+Il Magazine presenta revisioni di motori 2.2, 2.7 e 3.2, il restauro dell'impianto CIS, la verniciatura di una 911 G e progetti completi su Targa di questa generazione.
 
-La documentazione consente di confrontare come cambia la diagnosi tra un primo motore, un SC con CIS e una Carrera 3.2, senza trasformare la soluzione in una ricetta universale.
+La documentazione permette di confrontare come cambia la diagnosi tra un motore antico, una SC con iniezione CIS e una Carrera 3.2, senza trasformare una soluzione in una ricetta universale.
 
-## A chi conviene una Porsche 911 G?
+## A chi è adatta una Porsche 911 G?
 
-È adatto a chi desidera una 911 raffreddata ad aria con pezzi di ricambio e specialisti a disposizione, ed è disposto a scegliere la generazione interna rispetto al colore. La SC è una base equilibrata; 3.2 facilita la diagnosi; i precedenti 2.7 e Carrera richiedono più ricerche e possono offrire più carattere storico.
+È adatta a chi vuole una 911 raffreddata ad aria, con ricambi e specialisti disponibili, e accetta di scegliere la sottogenerazione prima del colore. La SC è una base equilibrata; la 3.2 facilita la diagnosi; le prime 2.7 e Carrera richiedono più ricerche e possono offrire più carattere storico.
 
-Non è adatta a chi si aspetta una guida moderna, un climatizzatore efficiente senza messa a punto o l'assenza di ruggine dovuta al fatto di vivere in un clima secco. Un 964 aggiunge ABS e servosterzo; una 911 F è più leggera e più vecchia; una 996 offre l'uso quotidiano a un prezzo inferiore, con diversi rischi meccanici.
+Non è adatta a chi si aspetta una guida moderna, un climatizzatore efficace senza messa a punto o l'assenza di ruggine perché l'auto ha vissuto in un clima secco. Una 964 aggiunge ABS e servosterzo; una 911 serie F è più leggera e più antica; una 996 offre un uso quotidiano a meno, con altri rischi meccanici.
 
 ## Lavori correlati
 

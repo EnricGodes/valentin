@@ -16,122 +16,122 @@ ctas: []
 
 *Porsche 356, profilo di riferimento della generazione.*
 
-La Porsche 356 sembra meccanicamente semplice, ma acquistarne una richiede più disciplina che acquistare un classico moderno. La sua carrozzeria monoscocca poggia su longheroni, pianali, traverse e punti di sospensione che potrebbero aver subito corrosione e restauri vari. Un motore che parte bene non compensa una struttura riparata senza geometria.
+La Porsche 356 sembra semplice dal punto di vista meccanico, ma comprarne una richiede più rigore che comprare una classica moderna. La sua scocca portante poggia su longheroni, pianali, traverse e punti di attacco delle sospensioni che possono aver sofferto la corrosione e più di un restauro. Un motore che parte bene non compensa una struttura riparata senza rispettarne la geometria.
 
-Il nome copre Pre-A, A, B e C, nonché coupé, Cabriolet, Speedster, Roadster e le rare versioni Carrera a quattro camme. Durante la produzione cambiarono freni, cambi, motori, parabrezza e centinaia di dettagli. L'autenticità dovrebbe essere giudicata in base a un telaio e a una data specifici, non a un'immagine generica di una 356.
+Il nome comprende le Pre-A, A, B e C, oltre a coupé, Cabriolet, Speedster, Roadster e le rare Carrera a quattro alberi a camme. Freni, cambi, motori, parabrezza e centinaia di dettagli sono cambiati nel corso della produzione. L'autenticità si giudica rispetto a un telaio e a una data precisi, non rispetto a un'immagine generica di 356.
 
-Dal negozio, l'acquisto migliore è un'unità che ti permetta di vedere cosa è stato fatto: fotografie del metallo nudo, misurazioni, fatture, numeri e parti rimosse. Un restauro vecchio ma onesto può essere preferibile alla verniciatura fresca su saldature sconosciute. La guida ordina l'ispezione, ma un'unità di valore ha bisogno di un passaggio e di uno specialista.
+Dal punto di vista dell'officina, l'acquisto migliore è un'auto che permette di vedere cosa è stato fatto: foto della lamiera a nudo, misure, fatture, numeri e pezzi smontati. Un restauro vecchio ma onesto può essere preferibile a una verniciatura recente su saldature sconosciute. Questa guida mette in ordine l'ispezione, ma un'auto di valore richiede un ponte sollevatore e uno specialista.
 
-## Scheda della Porsche 356
+## La Porsche 356 in breve
 
 :::ficha
 - **Anni** · 1948-1965
-- **Carrozzerie** · Coupé, Cabriolet, Speedster, Convertibile D e Roadster
-- **Motore** · Boxer a quattro cilindri raffreddato ad aria, 1,1-2,0 l
-- **Potenza** · 40-130 CV a seconda della versione stradale
-- **Cambio** · Manuale a 4 velocità
-- **Produzione** · Circa 76.000 unità
+- **Carrozzerie** · Coupé, Cabriolet, Speedster, Convertible D e Roadster
+- **Motore** · Quattro cilindri boxer raffreddato ad aria, 1,1-2,0 l
+- **Potenza** · 40-130 CV secondo la versione stradale
+- **Cambio** · Manuale a 4 marce
+- **Produzione** · Circa 76.000 esemplari
 :::
 
-## Quale versione della Porsche 356 scegliere?
+## Quale Porsche 356 scegliere?
 
 ### 356 e Pre-A
 
-Dal 1948 al 1955, con parabrezza sdoppiato o curvo a seconda degli allestimenti e motori di piccola cilindrata. La scarsità e le variazioni artigianali rendono essenziale confermare numeri e dettagli con la documentazione di esperti.
+Dal 1948 al 1955, con parabrezza in due parti o curvo a seconda dell'epoca e motori di piccola cilindrata. La loro rarità e le varianti artigianali rendono indispensabile verificare numeri e dettagli con una documentazione esperta.
 
 ### 356 A
 
-Dal 1955 al 1959 già con carrozzeria T1 e T2, motori 1300 e 1600 e varie potenze. Include Speedster e Convertible D, altamente riprodotti e trasformati.
+Dal 1955 al 1959, ormai con le carrozzerie T1 e T2, motori 1300 e 1600 e diversi livelli di potenza. Comprende lo Speedster e la Convertible D, molto spesso replicati e trasformati.
 
 ### 356 B
 
-Dal 1959 al 1963, carrozzerie T5 e T6 con modifiche visibili a paraurti, cofani e finestrini. Offre Normal, Super e Super 90, oltre a Roadster e Carrera.
+Dal 1959 al 1963, carrozzerie T5 e T6 con cambiamenti visibili a paraurti, cofani e vetri. Esiste in versione Normal, Super e Super 90, oltre che Roadster e Carrera.
 
 ### 356 C
 
-Dal 1963 al 1965, incorporò freni a disco su tutte e quattro le ruote e motori 1600 C da 75 CV o SC da 95 CV. Di solito è il più semplice da integrare nel traffico attuale.
+Dal 1963 al 1965, con freni a disco sulle quattro ruote e motori 1600 C da 75 CV o SC da 95 CV. È di solito la più facile da inserire nel traffico di oggi.
 
 ### Speedster e Roadster
 
-Corpi aperti leggeri con un ottimo rapporto qualità-prezzo. Controlli telaio, rinforzi, parabrezza, sedili, capote e documentazione per escludere una conversione o una replica coupé.
+Carrozzerie aperte e leggere, con un forte sovrapprezzo. Verificate telaio, rinforzi, parabrezza, sedili, capote e documentazione per escludere una coupé trasformata o una replica.
 
 ### Carrera
 
-Motori Fuhrmann a quattro alberi, da 1,5 a 2,0 litri e potenze ben superiori. La sua complessità, i pezzi e il valore richiedono uno specialista specifico; Non dovrebbe essere preventivata come canna da 1600.
+Motori Fuhrmann a quattro alberi a camme, da 1,5 a 2,0 litri, molto più potenti. Complessità, ricambi e valore richiedono uno specialista dedicato; non mettetele mai a budget come un 1600 ad aste e bilancieri.
 
 ![Porsche 356 classica](/img/magazine/guia-porsche-356-01.jpg)
 
 *Porsche 356 classica. Foto: Berthold Werner, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_356_BW_2017-07-16_12-53-19.jpg).*
 
-## Che cosa controllare prima di comprare una Porsche 356?
+## Cosa controllare prima di comprare una Porsche 356?
 
-Verifichi l'autenticità dei numeri di telaio, targhetta, motore e cambio, confrontandoli con i certificati e i registri disponibili. Distingua tra matching numbers, motore corretto per l'epoca e motore semplicemente funzionante. Su Speedster, Carrera e prime serie, una differenza documentale modifica sensibilmente il valore.
+Autenticate telaio, targhetta, numeri di motore e cambio, e confrontateli con i certificati e i registri disponibili. Distinguete tra numeri corrispondenti, motore d'epoca corretto e motore che si limita a funzionare. Su uno Speedster, una Carrera o una serie antica, una discrepanza documentale cambia molto il valore.
 
-Ispezionare con sollevatore e misuratore: vano batteria, parte anteriore, longheroni, pavimenti, traverse, soglie, basi dei pilastri, gradini, supporto dell'asse anteriore e ancoraggi posteriori. Cerchi giri, perline, lamiera nuova senza primer interno e drenaggi chiusi.
+Ispezionate sul ponte con uno spessimetro: vano batteria, frontale, longheroni, pianali, traverse, sottoporta, piedi dei montanti, passaruota, supporto dell'avantreno e attacchi posteriori. Cercate sovrapposizioni di lamiera, cordoni di saldatura, lamiera nuova senza fondo all'interno e scarichi otturati.
 
-Misurare le diagonali e osservare le distanze tra le porte con l'auto sostenuta e sollevata. Un'anta che cambia regolazione durante il sollevamento rivela la flessione. Controllare la campanatura delle ruote, la posizione dell'asse e la simmetria; un bel corpo può essere fuori geometria a causa di corrosione o incidente.
+Misurate le diagonali e osservate le luci delle porte con l'auto a terra e sollevata. Una porta che cambia allineamento quando l'auto è sul ponte rivela una flessione. Controllate campanatura, posizione degli assi e simmetria; una bella carrozzeria può essere fuori geometria per ruggine o incidente.
 
 ![Porsche 356 classica](/img/magazine/guia-porsche-356-02.jpg)
 
 *Porsche 356 classica. Foto: Alexander Migl, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_356-2_Coupe_in_the_Porsche-Museum_(2009)_1X7A0322.jpg).*
 
-Avviamento a freddo, controlla pressione, fumo e rumore e misura compressione, perdite e gioco assiale. Esaminare le perdite nella puleggia, nei tubi, nei coperchi e nel giunto del basamento. Controllare i carburatori, i collegamenti, i riscaldatori e l'anticipo dell'accensione senza compensare l'usura con una miscela eccessiva.
+Avviate a freddo, verificate pressione dell'olio, fumo e rumori, e misurate compressione, tenuta e gioco assiale dell'albero motore. Cercate perdite alla puleggia, ai tubi, ai coperchi e al piano di unione del basamento. Controllate carburatori, tiranteria, scambiatori di calore e anticipo, senza mascherare l'usura con una miscela troppo grassa.
 
-Provi tutte e quattro le marce e le riduzioni. I graffi possono derivare da sincronizzatori, frizione o regolazione, ma non dovrebbero essere accettati come normali. Controllare i tubi dell'assale, i supporti e le perdite. Si prega di confermare che il rapporto e l'involucro corrispondano alla versione se l'originalità è importante.
+Provate le quattro marce e le scalate. Un grattamento può venire dai sincronizzatori, dalla frizione o dalla regolazione, ma non va accettato come normale. Verificate trombe del ponte, supporti e perdite. Se l'originalità conta, confermate che rapporti e carter corrispondano alla versione.
 
-Sui freni a tamburo, cerca strappi, ovalizzazione e serraggio; in C, perdite e morsetti. Controllare il sistema a 6 volt, la ricarica, l'avviamento, le luci e la messa a terra. Pneumatici di dimensioni corrette e ammortizzatori sani sono più importanti dell'installazione di componenti moderni senza consistenza.
+Sui freni a tamburo cercate tiraggi, ovalizzazioni e regolazione; sulla C, perdite e pinze. Controllate l'impianto a 6 volt, la ricarica, l'avviamento, le luci e le masse. Pneumatici delle misure giuste e ammortizzatori sani contano più di componenti moderni montati senza coerenza.
 
 ## Guasti noti della Porsche 356
 
 ### Corrosione strutturale
 
-La ruggine sui pavimenti raramente finisce nella zona visibile. Se colpisce i longheroni, il supporto anteriore o le basi dei pilastri, la rigidità e la geometria cambiano. Prima della stima, rimuovere il sigillante nei punti rappresentativi e misurare. La sostituzione dei pannelli senza base o riferimenti può lasciare l'auto lucida che non procede dritta.
+La ruggine dei pianali raramente si ferma alla zona visibile. Se tocca longheroni, supporto anteriore o piedi dei montanti, rigidità e geometria cambiano. Prima di fare un preventivo, togliete il sigillante in punti rappresentativi e misurate. Sostituire pannelli senza dima né riferimenti può dare un'auto lucida che non va dritta.
 
 ### Gioco assiale e usura del motore
 
-Puleggia slittante, bassa pressione, fumo ed eccessiva ventilazione del basamento richiedono la misurazione prima della regolazione. Continuare potrebbe danneggiare il basamento, l'albero motore e i cuscinetti. Una corretta ricostruzione comprende dimensioni, bilanciamento e valutazione delle teste dei cilindri, non solo dei segmenti e delle guarnizioni.
+Una puleggia che si sposta, pressione bassa a caldo, fumo e troppi vapori dallo sfiato obbligano a misurare prima di regolare. Continuare può danneggiare basamento, albero motore e supporti di banco. Una revisione corretta comprende misure, equilibratura e valutazione delle teste, non solo fasce e guarnizioni.
 
-### Testate, valvole e prigionieri
+### Teste, valvole e prigionieri
 
-Perdita di compressione, soffiaggio, modifica delle impostazioni o candele non uniformi possono indicare sede, guida, crepa o fissazione. Una regolazione frequente non correggerà una valvola cedente. Una diagnosi precoce impedisce che una parte allentata danneggi il pistone e la camera.
+Perdita di compressione, trafilamenti, giochi che cambiano o candele diverse tra loro possono indicare una sede, una guida, una crepa o un fissaggio. Registrare spesso non corregge una valvola che affonda. Una diagnosi precoce evita che un pezzo allentato danneggi pistone e camera.
 
 ### Carburazione e accensione
 
-Avviamenti difficoltosi, ritorni di fiamma, candele nere o temperature elevate possono derivare dalla distribuzione, dai galleggianti, dai getti, dalle prese d'aria o dall'anticipo. La regolazione dei carburatori su un'accensione o un motore usurato produce risultati temporanei e consumi elevati.
+Avviamento difficile, ritorni di fiamma, candele nere o temperatura alta possono venire da sincronizzazione, galleggianti, getti, infiltrazioni d'aria o anticipo. Regolare i carburatori su un'accensione o un motore usurati dà risultati passeggeri e consumi alti.
 
-### Cambio e leveraggi
+### Cambio e tiranteria
 
-Strisci in seconda marcia, leva imprecisa o rumore in decelerazione con acceleratore chiuso devono separare boccole, frizione, supporti e sincronizzatori. Forzare un cambio freddo accelera l'usura. L'olio giusto e un collegamento stretto aiutano, ma non ricostruiscono le superfici usurate.
+Un grattamento in seconda, una leva imprecisa o una marcia che salta in rilascio obbligano a distinguere boccole, frizione, supporti e sincronizzatori. Forzare un cambio freddo accelera l'usura. L'olio giusto e una tiranteria regolata aiutano, ma non ricostruiscono superfici consumate.
 
-### Freni e circuito a 6 volt
+### Freni e impianto a 6 volt
 
-Un tamburo mal centrato o un cilindro bagnato provocano deviazioni; la scarsa massa riduce la luce e la velocità iniziale. Entrambi i sistemi richiedono metodo e componenti corretti. La conversione a 12 volt o dischi può essere pratica, ma deve essere documentata e valutata rispetto all'originalità.
+Un tamburo non centrato o un cilindretto umido fanno tirare l'auto; una massa difettosa riduce la luce e la velocità del motorino d'avviamento. Entrambi i sistemi richiedono metodo e componenti corretti. Passare a 12 volt o ai dischi può essere pratico, ma va documentato e valutato rispetto all'originalità.
 
-Queste sono le aree dell'officina che intervengono quando la diagnosi lo conferma: [verniciatura e carrozzeria](/it/officina-porsche/verniciatura-carrozzeria), [motori](/it/officina-porsche/motori) e [cambi](/it/officina-porsche/cambi).
+Ecco i servizi dell'officina che intervengono quando la diagnosi lo conferma: [verniciatura e carrozzeria](/it/officina-porsche/verniciatura-carrozzeria), [motori](/it/officina-porsche/motori) e [cambi](/it/officina-porsche/cambi).
 
-## Come si mantiene una Porsche 356?
+## Come mantenere una Porsche 356?
 
-In una 356 conta la frequenza: olio, lubrificazione dei punti previsti, valvole, accensione, carburatori e perdite devono essere controllati a brevi intervalli e anche per tempo. Registrare l'impostazione di ciascuna valvola; una tendenza vale più di un foglio che dice solo ispezione fatta.
+Su una 356 conta la frequenza: olio, punti di ingrassaggio previsti, valvole, accensione, carburatori e perdite vanno controllati a intervalli brevi, e anche in base al tempo trascorso. Annotate il gioco di ogni valvola; una tendenza vale più di una scheda che dice solo «tagliando fatto». Verificate anche che i componenti montati corrispondano all'anno e al tipo di motore documentato.
 
-Pulire le reti, controllare la cinghia ventilatore e i suoi spessori, i condotti dell'aria e la tenuta dei vani. Un motore raffreddato ad aria dipende dalla presenza e dal montaggio di piastre, gomma perimetrale e termostato. Le parti cromate o la vernice non compensano l'aria calda di ricircolo.
+Pulite le griglie, controllate la cinghia della ventola e i suoi spessori, i convogliatori d'aria e la tenuta del vano motore. Un motore raffreddato ad aria dipende dalla presenza e dal corretto montaggio delle lamiere, della guarnizione perimetrale e del termostato. Cromature o vernice non compensano l'aria calda che ricircola.
 
-Rinnovare puntualmente il liquido dei freni, regolare i tamburi quando opportuno e controllare cuscinetti, perni, ammortizzatori e sterzo. Lubrifica cerniere, chiusure e cavi. In un sistema a 6 volt, mantenere le batterie, le masse e le sezioni dei cavi nelle condizioni di funzionamento originali.
+Rinnovate il liquido dei freni in base al tempo, registrate i tamburi quando serve e controllate cuscinetti, fuselli, ammortizzatori e sterzo. Ingrassate cerniere, serrature e cavi. Sull'impianto a 6 volt mantenete batterie, masse e sezioni dei cavi nel loro stato di funzionamento originale.
 
-Utilizzi l'auto regolarmente e la porti in temperatura senza sollecitarla a freddo. Prima di lunghi periodi di fermo protegga carburante e batteria ed eviti l'umidità. Un'ispezione annuale di cavità e drenaggi permette di trattare la corrosione prima che sia necessario aprire la carrozzeria.
+Usate l'auto con regolarità e lasciatela andare in temperatura prima di sollecitarla. Prima di un lungo fermo proteggete carburante e batteria ed evitate l'umidità. Un'ispezione annuale degli scatolati e degli scarichi permette di trattare la corrosione prima di dover aprire la carrozzeria.
 
-Le [tariffe di manutenzione della 911](/it/manutenzione-porsche-911) orientano l'ampiezza di ogni tagliando. Il preventivo finale dipende da quello che emerge sulla vettura.
+Le nostre [tariffe di manutenzione della 911](/it/manutenzione-porsche-911) danno un'idea della portata di ogni tagliando. Il preventivo finale dipende da ciò che rivela l'auto.
 
-## Quello che abbiamo fatto in Valentín Motors
+## Che cosa abbiamo fatto in Valentín Motors
 
-I processi di restauro pubblicati da Valentín Motors mostrano i criteri applicabili alla 356: documentare lo smontaggio, eliminare la corrosione invece di coprirla e controllare le dimensioni prima della chiusura e della verniciatura.
+I restauri pubblicati da Valentín Motors mostrano il metodo che si applica alla 356: documentare lo smontaggio, eliminare la corrosione invece di nasconderla e verificare le quote prima di chiudere e verniciare.
 
-Per una particolare unità, la portata dovrebbe essere decisa dopo aver ispezionato metallo, numeri e meccanica. Non spostiamo automaticamente il budget da un altro classico a un 356.
+Per un'auto specifica, la portata dei lavori va decisa dopo aver ispezionato lamiera, numeri e meccanica. Non trasferiamo mai il budget di un'altra classica a una 356.
 
-## A chi conviene una Porsche 356?
+## A chi è adatta una Porsche 356?
 
-È adatta a chi ama la guida leggera e coinvolgente a velocità moderate, accetta manutenzioni frequenti e apprezza la documentazione e la qualità del restauro rispetto alla potenza. Un 356 C di solito lo rende più facile da usare; una A, Speedster o Carrera aggiungono rarità e ricerca più impegnativa.
+È adatta a chi ama una guida leggera e vivace a velocità moderate, accetta una manutenzione frequente e mette documentazione e qualità del restauro prima della potenza. Una 356 C è di solito più facile da usare; una A, uno Speedster o una Carrera aggiungono rarità e richiedono una ricerca più approfondita.
 
-Non è adatto a chi ha bisogno di protezione, aria condizionata e frenata in un'auto moderna o vuole lasciarla incustodita per mesi. Una 911 F offre più funzionalità pur mantenendo il linguaggio classico; una 912 può dare sensazioni simili con un'altra valutazione; una replica deve essere acquistata e assicurata per quello che è.
+Non è adatta a chi ha bisogno della protezione, del climatizzatore e della frenata di un'auto moderna, o vuole lasciarla mesi senza attenzioni. Una 911 serie F offre più prestazioni in un linguaggio classico; una 912 può dare sensazioni simili con un altro valore; una replica va comprata e assicurata per quello che è.
 
 ## Lavori correlati
 

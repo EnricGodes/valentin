@@ -8,7 +8,7 @@ slugOriginal: "porsche-930"
 date: 2026-09-05T09:55:00.000Z
 lang: it
 categories: ["iconos"]
-excerpt: "Cosa cercare in una Porsche 930 prima di acquistarla: identità, carrozzeria, carburante, turbo, motore, cambio a quattro velocità e l'esclusiva G50 del 1989."
+excerpt: "Cosa guardare su una Porsche 930 prima di comprarla: identità, carrozzeria, alimentazione, turbo, motore, cambio a quattro marce e il G50 del solo 1989."
 author: "Enric Godes"
 ctas: []
 ---
@@ -16,122 +16,122 @@ ctas: []
 
 *Porsche 930 Turbo, profilo di riferimento della generazione.*
 
-La Porsche 930 trasformò la 911 Turbo in un modello di serie e conservò per anni una meccanica molto particolare: forte ritardo di risposta, motore raffreddato ad aria, iniezione CIS e, fino al 1988, cambio a quattro marce. Non è una Carrera con le pinne larghe. Il carico termico, i condotti del carburante, il turbocompressore e l'erogazione della coppia ti costringono a controllare e guidare diversamente.
+La Porsche 930 ha fatto della 911 Turbo un modello di serie e ha conservato per anni una meccanica molto particolare: un forte turbo lag, un motore raffreddato ad aria, l'iniezione CIS e, fino al 1988, un cambio a quattro marce. Non è una Carrera con i parafanghi allargati. Carico termico, tubi della benzina, turbocompressore ed erogazione della coppia impongono di controllarla e guidarla in un altro modo.
 
-Il suo valore attuale ha favorito ottimi restauri e anche ricostruzioni fatte apparire corrette in fotografia. L'acquisto richiede l'autenticazione di telaio, motore, cambio, colore, equipaggiamento e paese, la misurazione della carrozzeria e la documentazione di eventuali modifiche alle specifiche. Una 911 G esteticamente trasformata non acquisisce quindi l'identità di una 930.
+Il suo valore attuale ha favorito restauri eccellenti, ma anche ricostruzioni fatte per sembrare corrette in fotografia. L'acquisto richiede di autenticare telaio, motore, cambio, colore, dotazioni e paese, di misurare la scocca e di documentare ogni cambio di specifica. Una 911 serie G trasformata nell'aspetto non acquisisce per questo l'identità di una 930.
 
-Dall'officina la priorità è la sicurezza prima della potenza: tenuta carburante e olio, accensione, miscela, pressione di comando, freni, pneumatici e struttura. Solo allora ha senso valutare la pressione di sovralimentazione o i miglioramenti. Una regolazione CIS inadeguata può far sì che l'auto si avvii e continui a funzionare pericolosamente sotto carico.
+Dal punto di vista dell'officina, la sicurezza viene prima della potenza: tenuta di benzina e olio, accensione, miscela, pressione di comando, freni, pneumatici e struttura. Solo dopo ha senso valutare la pressione del turbo o eventuali migliorie. Una CIS regolata troppo magra può lasciar partire l'auto e tuttavia farla lavorare in modo pericoloso sotto carico.
 
-## Scheda della Porsche 930 Turbo
+## La Porsche 930 Turbo in breve
 
 :::ficha
 - **Anni** · 1975-1989
-- **Carrozzerie** · Coupé; Targa, Cabriolet e Slantnose negli anni successivi
-- **Motore** · Turbo flat-six raffreddato ad aria, 3,0 e 3,3 l
-- **Potenza** · 260-330 CV nelle versioni di produzione europea
-- **Cambio** · manuale a 4 velocità; G50 a 5 marce del 1989
-- **Produzione** · Circa 21.500 unità
+- **Carrozzerie** · Coupé; Targa, Cabriolet e Slantnose negli ultimi anni
+- **Motore** · Sei cilindri boxer turbo raffreddato ad aria, 3,0 e 3,3 l
+- **Potenza** · 260-330 CV nelle versioni europee di serie
+- **Cambio** · Manuale a 4 marce; G50 a 5 marce nel 1989
+- **Produzione** · Circa 21.500 esemplari
 :::
 
-## Quale versione della Porsche 930 Turbo scegliere?
+## Quale Porsche 930 Turbo scegliere?
 
 ### Turbo 3.0
 
-Dal 1975 al 1977 con 260 CV in Europa, spoiler posteriore e freni iniziali specifici. La sua bassa produzione rende essenziale la genuinità e il rispetto delle componenti d'epoca.
+Dal 1975 al 1977, 260 CV in Europa, alettone posteriore e freni specifici delle origini. La produzione ridotta rende indispensabili l'autenticità e il rispetto dei componenti d'epoca.
 
 ### Turbo 3.3
 
-Dal 1978, 300 CV, intercooler e spoiler ridisegnato. Si evolve in più di un decennio, quindi freni, aria condizionata, ruote e dettagli devono essere confrontati con l'anno esatto.
+Dal 1978, 300 CV, intercooler e alettone ridisegnato. Si è evoluta per oltre un decennio: freni, climatizzatore, cerchi e dettagli vanno confrontati con l'anno esatto.
 
-### Turbo 3.3 con catalizzatore
+### Turbo 3.3 catalizzata
 
-Alcuni mercati hanno ricevuto poteri e sistemi antinquinamento diversi. Importazione, rapporto di compressione, scarico e CIS devono essere identificati prima di confrontare le cifre o ordinare parti.
+Alcuni mercati hanno ricevuto potenze e sistemi antinquinamento diversi. Importazione, rapporto di compressione, scarico e CIS vanno identificati prima di confrontare i dati o ordinare ricambi.
 
 ### Targa e Cabriolet
 
-I corpi aperti sono arrivati nella fase finale. Controllare rinforzi, tenuta porte, capote, drenaggi e corrosione; il cattivo comportamento strutturale non viene risolto con i nuovi ammortizzatori.
+Le carrozzerie aperte sono arrivate a fine carriera. Controllate rinforzi, allineamento delle porte, capote, scarichi e corrosione; un cattivo comportamento strutturale non si risolve con ammortizzatori nuovi.
 
 ### Slantnose
 
-Le varianti Flachbau di fabbrica sono rare e ampiamente copiate. Fari, alette, prese d'aria, codici opzione e documentazione originale dovrebbero essere verificati da qualcuno che abbia familiarità con queste serie.
+Le versioni Flachbau di fabbrica sono rare e molto copiate. Fari, parafanghi, prese d'aria, codici optional e documentazione originale vanno verificati da chi conosce queste serie.
 
-### Modello 1989 con G50
+### Anno modello 1989 con G50
 
-L'anno scorso, cambio a cinque marce e frizione idraulica. Il premio di mercato richiede la conferma che il set sia originale; la guida cambia, ma non elimina le revisioni di motore e carrozzeria.
+L'ultimo anno, con cambio a cinque marce e frizione idraulica. Il sovrapprezzo di mercato impone di confermare che l'insieme sia originale; la guida cambia, ma i controlli di motore e carrozzeria restano necessari.
 
 ![Porsche 911 Turbo della generazione 930](/img/magazine/guia-porsche-930-01.jpg)
 
 *Porsche 911 Turbo della generazione 930. Foto: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_911_Turbo_930.jpg).*
 
-## Che cosa controllare prima di comprare una Porsche 930 Turbo?
+## Cosa controllare prima di comprare una Porsche 930 Turbo?
 
-A cominciare dall'identità. Contrasto VIN, numero motore, cambio, targa vernice, optional e documentazione di importazione. Controllare che spoiler, alette, freni, interni e ruote corrispondano all'anno. Fotografi i timbri e cerca segni di reincisione o di sostituzione non documentata.
+Partite dall'identità. Confrontate VIN, numeri di motore e cambio, targhetta della vernice, optional e documenti di importazione. Verificate che alettoni, parafanghi, freni, interni e cerchi corrispondano all'anno. Fotografate le punzonature e cercate segni di ripunzonatura o di sostituzioni non documentate.
 
-Misuri spessore e geometria, ispeziona il pannello anteriore, l'alloggiamento della batteria, le torrette, i gradini, le soglie laterali, la base del montante, il vassoio posteriore e i punti di sollevamento. Un vecchio colpo potrebbe aver spostato gli ancoraggi anche se gli spazi esterni appaiono uniformi.
+Misurate spessori e geometria e ispezionate frontale, vano batteria, duomi, passaruota, sottoporta, piedi dei montanti, ripiano posteriore e punti di sollevamento. Un vecchio urto può aver spostato degli attacchi anche se le luci esterne sembrano regolari.
 
-Esaminare le linee del carburante dal serbatoio al motore, all'accumulatore, alla pompa, ai collegamenti CIS e agli iniettori. Odore, umidità o tubi non datati impediscono un test impegnativo. In uno spazio caldo e sovralimentato, una piccola perdita ha conseguenze sproporzionate.
+Esaminate i tubi della benzina dal serbatoio al motore, l'accumulatore, la pompa, i raccordi della CIS e gli iniettori. Un odore, dell'umidità o tubi senza data escludono una prova impegnativa. In un vano caldo e sovralimentato, una piccola perdita ha conseguenze sproporzionate.
 
 ![Porsche 911 Turbo della generazione 930](/img/magazine/guia-porsche-930-02.jpg)
 
 *Porsche 911 Turbo della generazione 930. Foto: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1988_Porsche_911_930_Turbo.jpg).*
 
-Inizi a freddo e ripeti a caldo. Misurare il carburante e controllare le pressioni, la miscela sotto carico, la compressione e le perdite. Osservare il fumo prima e dopo la rilascio, la pressione dell'olio e il ritorno del turbo. Non regolare la miscela per nascondere un problema di pressione, depressione o accensione.
+Avviate a freddo e poi a caldo. Misurate pressioni della benzina e di comando, miscela sotto carico, compressione e tenuta. Osservate il fumo prima e dopo una fase di rilascio, la pressione dell'olio e il ritorno dell'olio dal turbo. Non regolate mai la miscela per nascondere un problema di pressione, depressione o accensione.
 
-Controllare il gioco, le perdite, la risposta e la pressione del turbo, nonché l'intercooler, la valvola di scarico, lo scarico e le modifiche. Un’auto che eroga una potenza di picco elevata non è necessariamente sana; Può funzionare male, esplodere o superare la pressione prevista.
+Controllate gioco del turbo, perdite, risposta e pressione, oltre a intercooler, wastegate, scarico e modifiche. Un'auto che eroga molta potenza massima non è per forza sana; può lavorare troppo magra, battere in testa o superare la pressione prevista.
 
-Provare cambio e frizione già caldi. In quattro marce utilizzare i sincronizzatori senza forzare; in G50, pedale, cilindri e selezione. Controlli i freni, i tubi flessibili, i cuscinetti, gli ammortizzatori e l'età dei pneumatici prima di esplorare le funzionalità.
+Provate cambio e frizione a caldo. Sul quattro marce valutate i sincronizzatori senza forzare; sul G50, pedale, cilindri e selezione. Controllate freni, flessibili, cuscinetti, ammortizzatori ed età dei pneumatici prima di esplorare le prestazioni.
 
 ## Guasti noti della Porsche 930 Turbo
 
 ### Perdite e invecchiamento dell'impianto di alimentazione
 
-Odore, avviamento difficile, umidità nei raccordi o tubi flessibili rotti richiedono l'immobilizzazione e il test della pressione. La conseguenza non è solo la perdita di prestazioni: il carburante può raggiungere l'accensione, lo scarico o il turbo. Sostituisca le linee con materiale e percorso corretti, non con una soluzione improvvisata.
+Un odore, un avviamento difficile, umidità ai raccordi o tubi screpolati impongono di fermare l'auto e provare la pressione. La conseguenza non è solo una perdita di prestazioni: la benzina può raggiungere l'accensione, lo scarico o il turbo. Sostituite i tubi con il materiale e il percorso corretti, non con una soluzione improvvisata.
 
-### CIS fuori regolazione o con pressione errata
+### CIS starata o con pressione sbagliata
 
-Avviamenti a caldo prolungati, minimo fluttuante, scatti e mancanza di carburante sotto carico possono essere causati dall'accumulatore, dal regolatore, dalle prese d'aria, dalle pompe o dagli iniettori. Girare la vite della miscela senza misurare può nascondere il sintomo al minimo e peggiorare la sicurezza a pieno carico.
+Avviamenti a caldo lunghi, minimo instabile, strappi e mancanza di benzina sotto carico possono venire da accumulatore, regolatore, infiltrazioni d'aria, pompe o iniettori. Girare la vite della miscela senza misurare può nascondere il sintomo al minimo e peggiorare la sicurezza a pieno carico.
 
-### Turbo, paraoli e ritorno dell'olio
+### Turbo, guarnizioni e ritorno dell'olio
 
-Fumo blu persistente, olio nell'aspirazione o nello scarico e una risposta anomala richiedono il controllo del turbo, del ritorno, della pressione del basamento e delle condizioni del motore. Cambiare il turbocompressore senza correggere il drenaggio o la causa della sovrappressione può causare il ripetersi del guasto.
+Fumo blu persistente, olio nell'aspirazione o nello scarico e una risposta anomala obbligano a controllare turbo, ritorno dell'olio, pressione del basamento e stato del motore. Cambiare il turbocompressore senza correggere il ritorno o la causa della sovrapressione può far tornare il guasto.
 
-### Prigionieri, testate e perdite d'olio
+### Prigionieri, teste e perdite d'olio
 
-Battiti, perdite alla base del cilindro, perdita di compressione o prigionieri rotti richiedono una valutazione completa. Continuare ad aumentare la pressione del turbo accelera il danno. Se è aperto, prima di definire il campo di applicazione è necessario misurare il basamento, i cilindri, le testate, il distribuzione e la lubrificazione.
+Un battito, una perdita alla base del cilindro, un calo di compressione o prigionieri rotti richiedono una valutazione completa. Continuare ad alzare la pressione del turbo accelera i danni. Se il motore viene aperto, bisogna misurare carter, cilindri, teste, distribuzione e lubrificazione prima di definire la portata del lavoro.
 
 ### Sincronizzatori e frizione
 
-I graffi durante la scalata delle marce, una marcia che non rimane innestata o una frizione che slitta sotto la spinta non fanno parte del carattere della 930. Forzare le modifiche danneggia denti e selettori. Una diagnosi precoce separa la ricostruzione della regolazione, della frizione, del collegamento e del cambio.
+Un grattamento in scalata, una marcia che non resta inserita o una frizione che slitta sotto la spinta del turbo non fanno parte del carattere della 930. Forzare le cambiate danneggia dentature e forcelle. Una diagnosi precoce distingue regolazione, frizione, tiranteria e revisione del cambio.
 
-### Corrosione e riparazioni dopo un incidente
+### Corrosione e riparazioni dopo incidenti
 
-La larghezza delle alette ed il valore del modello rendono frequenti riparazioni e trasformazioni. Saldature, sigillanti, simmetrie puntuali e spessori raccontano la storia. Una nuova vernice senza documentazione dovrebbe indurre a maggiori ispezioni, non a maggiore fiducia.
+La larghezza dei parafanghi e il valore del modello rendono frequenti riparazioni e trasformazioni. Saldature, stucco, simmetria dei punti e spessori raccontano la storia. Una vernice nuova senza documentazione deve richiedere più ispezione, non più fiducia.
 
-Queste sono le aree dell'officina che intervengono quando la diagnosi lo conferma: [motori](/it/officina-porsche/motori), [cambi](/it/officina-porsche/cambi) e [verniciatura e carrozzeria](/it/officina-porsche/verniciatura-carrozzeria).
+Ecco i servizi dell'officina che intervengono quando la diagnosi lo conferma: [motori](/it/officina-porsche/motori), [cambi](/it/officina-porsche/cambi) e [verniciatura e carrozzeria](/it/officina-porsche/verniciatura-carrozzeria).
 
-## Come si mantiene una Porsche 930 Turbo?
+## Come mantenere una Porsche 930 Turbo?
 
-Controllare olio e filtro almeno ogni anno e controllare consumi, pressione e temperatura in condizioni comparabili. Ispezionare gli schermi o i tappi, se applicabili, i condotti del radiatore, il ritorno del turbo e le perdite di scarico. Lasciare che la temperatura si stabilizzi prima di caricare e lasciare che la temperatura scenda dopo un uso intenso.
+Cambiate olio e filtro almeno una volta l'anno e tenete d'occhio consumo, pressione e temperatura in condizioni confrontabili. Ispezionate retine o tappi dove presenti, i tubi verso il radiatore dell'olio, il ritorno del turbo e le perdite sullo scarico. Lasciate stabilizzare le temperature prima di sollecitare il motore, e scendere dopo un uso intenso.
 
-Il servizio di manutenzione completo dovrebbe coprire fasatura delle valvole, candele, accensione, filtri, pressioni CIS, iniettori, cinghie, turbo e scarico. I moderni carburanti e i lunghi periodi di fermo giustificano un monitoraggio più frequente di serbatoi, pompe e accumulatori.
+Il tagliando maggiore deve coprire gioco valvole, candele, accensione, filtri, pressioni CIS, iniettori, cinghie, turbo e scarico. Il carburante moderno e i lunghi fermi giustificano controlli più frequenti di serbatoio, pompe e accumulatore.
 
-Rinnovare periodicamente il liquido dei freni e controllare pinze, dischi, tubi flessibili e cuscinetti. La potenza non compensa pneumatici vecchi o ammortizzatori esausti. Regolare la geometria e le altezze dopo aver eliminato i giochi, rispettando le specifiche e l'uso.
+Rinnovate il liquido dei freni in base al tempo e controllate pinze, dischi, flessibili e cuscinetti. La potenza non compensa né pneumatici vecchi né ammortizzatori stanchi. Regolate assetto e altezze dopo aver eliminato i giochi, rispettando specifica e uso.
 
-Cambio, differenziale e frizione necessitano di ispezione per verificare eventuali perdite e corretto lubrificante. Nel 1989 aggiunse una frizione idraulica. Se è presente la preparazione dell'alimentazione, ridurre gli intervalli e documentare miscela, pressione, temperatura e componenti; una modifica non documentata complica sia la diagnosi che la rivendita.
+Cambio, differenziale e frizione richiedono un controllo delle perdite e il lubrificante corretto. Nel 1989 aggiungete l'idraulica della frizione. Se il motore è elaborato, riducete gli intervalli e documentate miscela, pressione, temperatura e componenti; una modifica non documentata complica tanto la diagnosi quanto la rivendita.
 
-Le [tariffe di manutenzione del Turbo](/it/manutenzione-porsche-turbo) orientano l'ampiezza di ogni tagliando. Il preventivo finale dipende da quello che emerge sulla vettura.
+Le nostre [tariffe di manutenzione della Turbo](/it/manutenzione-porsche-turbo) danno un'idea della portata di ogni tagliando. Il preventivo finale dipende da ciò che rivela l'auto.
 
-## Quello che abbiamo fatto in Valentín Motors
+## Che cosa abbiamo fatto in Valentín Motors
 
-Valentín Motors ha pubblicato restauri di motori 930 Turbo 3.0 e 3.3, un restauro completo di 930 e il recupero di un'unità colpita da un incendio.
+Valentín Motors ha pubblicato restauri di motori di 930 Turbo 3.0 e 3.3, un restauro completo di 930 e il recupero di un'auto colpita da un incendio.
 
-Questi casi illustrano due priorità di questa guida: controllare carburante e calore prima di cercare le prestazioni e misurare la carrozzeria fino a trovare il limite reale del danno.
+Questi casi illustrano due priorità di questa guida: controllare carburante e calore prima di cercare prestazioni, e misurare la scocca fino a trovare il limite reale dei danni.
 
-## A chi conviene una Porsche 930 Turbo?
+## A chi è adatta una Porsche 930 Turbo?
 
-È adatto a un pilota che comprende l'erogazione di un classico turbo, riscalderà la meccanica, manterrà freni e pneumatici al massimo livello e accetterà un controllo tecnico prima di perseguire l'originalità estetica. Il 3.3 offre più disponibilità; un 3.0 o Flachbau richiede competenze più rigorose.
+È adatta a un guidatore che capisce l'erogazione di un turbo classico, porterà in temperatura la meccanica, terrà freni e pneumatici al massimo livello e accetta un'ispezione tecnica prima di cercare l'originalità estetica. La 3.3 è più facile da trovare; una 3.0 o una Flachbau richiede una perizia più severa.
 
-Non è adatta come prima classica se si cercano reazioni progressive, costi prevedibili o uso urbano frequente. Una 911 G aspirata è più lineare; una 964 Turbo aggiunge aiuti e cinque marce, pur rimanendo specializzata; una 996 Turbo offre molta più facilità d'uso con un'architettura diversa.
+Non è una prima classica per chi cerca reazioni progressive, costi prevedibili o un uso frequente in città. Una 911 G aspirata è più lineare; una 964 Turbo aggiunge aiuti e cinque marce, pur restando un'auto da specialisti; una 996 Turbo è molto più facile da vivere, con un'architettura diversa.
 
 ## Lavori correlati
 

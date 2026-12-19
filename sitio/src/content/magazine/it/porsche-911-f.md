@@ -16,126 +16,126 @@ ctas: []
 
 *Porsche 911 F, profilo di riferimento della generazione.*
 
-La Porsche 911 F raggruppa le 911 a passo corto e lungo prodotte prima dei paraurti a soffietto, dalla prima 2.0 alla 2.4 e alla Carrera RS 2.7. In meno di un decennio cambiano passo, cilindrata, iniezione, cambio, fari, portiere e numerosi dettagli. Una guida all'acquisto dovrebbe innanzitutto classificare l'auto nel suo anno e nel suo mercato.
+La Porsche 911 F riunisce le 911 a passo corto e lungo costruite prima dei paraurti a soffietto, dalle prime 2.0 alle 2.4 e alla Carrera RS 2.7. In meno di un decennio sono cambiati passo, cilindrata, iniezione, cambio, luci, porte e innumerevoli dettagli. Una guida all'acquisto deve prima collocare l'auto nel suo anno e nel suo mercato.
 
-Il corpo determina l'operazione. La parte anteriore, il vano batteria, i supporti delle sospensioni, le minigonne laterali, le basi dei montanti, i pavimenti e gli ancoraggi posteriori potrebbero essere stati riparati più volte. La bella vernice e gli spazi liberi non dimostrano il suono del metallo o della geometria. Le fotografie di un restauro valgono più di un elenco di pannelli presumibilmente sostituiti.
+È la scocca a decidere l'affare. Frontale, vano batteria, attacchi delle sospensioni, sottoporta, piedi dei montanti, pianali e attacchi posteriori possono essere stati riparati più volte. Una bella vernice e buone luci non dimostrano né una lamiera sana né una geometria corretta. Le foto di un restauro valgono più di un elenco di pannelli che si dicono sostituiti.
 
-In officina anche l'originalità è separata dall'operatività. Carburatori, MFI, accensione e motori scambiati possono rendere bella un'auto senza essere adatta al suo telaio. Entrambe le cose sono valide se il prezzo e la documentazione lo dicono. Il problema sorge quando una ricreazione viene offerta come versione autentica.
+In officina separiamo anche originalità e funzionamento. Carburatori, MFI, accensione e motori sostituiti possono rendere un'auto piacevole senza che sia corretta per il suo telaio. Entrambe le cose vanno bene se prezzo e documentazione lo dicono. Il problema nasce quando una ricreazione viene venduta come versione autentica.
 
-## Scheda della Porsche 911 F
+## La Porsche 911 F in breve
 
 :::ficha
 - **Anni** · 1964-1973
 - **Carrozzerie** · Coupé e Targa
-- **Motore** · Boxer a sei cilindri raffreddato ad aria, 2,0-2,7 l
-- **Potenza** · 110-210 CV nelle versioni stradali
-- **Cambio** · 901/911 manuale a 5 marce; 915 dal 1972
-- **Produzione** · Circa 112.000 unità
+- **Motore** · Sei cilindri boxer raffreddato ad aria, 2,0-2,7 l
+- **Potenza** · 110-210 CV nelle principali versioni stradali
+- **Cambio** · Manuale 901/911 a 5 marce; 915 dal 1972
+- **Produzione** · Circa 112.000 esemplari
 :::
 
-## Quale versione della Porsche 911 F scegliere?
+## Quale Porsche 911 F scegliere?
 
 ### 911 2.0
 
-Prime vetture dal 1964, con versioni base, T, L e S a seconda dell'anno e del mercato. Breve battaglia fino al 1968; matricole, Weber/Solex, strumenti e carrozzeria necessitano di riferimento annuale.
+Le prime auto dal 1964, nelle versioni base, T, L e S secondo l'anno e il mercato. Passo corto fino al 1968; numeri, carburatori Weber/Solex, strumenti e carrozzeria richiedono un riferimento anno per anno.
 
 ### 911 T
 
-Versione Access da 110 a 130 CV secondo 2.0, 2.2 o 2.4. I carburatori o l'MFI dipendono dal mercato e dall'anno; la sua potenza inferiore non riduce il requisito di autenticità e ruggine.
+La versione d'accesso, da 110 a 130 CV in 2.0, 2.2 o 2.4. Carburatori o MFI secondo il mercato e l'anno; una potenza minore non riduce l'esigenza di autenticità né l'attenzione alla ruggine.
 
 ### 911 E
 
-Versione intermedia con iniezione meccanica e tra 140 e 165 CV. Una MFI ben calibrata offre una risposta pulita; una pompa manomessa può nascondere usure o configurazioni errate.
+La versione intermedia, a iniezione meccanica, tra 140 e 165 CV. Una MFI ben regolata offre una risposta pulita; una pompa manomessa può nascondere usura o una configurazione sbagliata.
 
 ### 911 S
 
-La versione sportiva evolve da 160 a 190 CV, con motore, freni e equipaggiamenti specifici. Controllare basamento, testate, pompa MFI, strumenti e parti S prima di una conversione.
+La versione sportiva passa da 160 a 190 CV, con motore, freni e dotazioni specifici. Controllate carter, teste, pompa MFI, strumenti e componenti S per escludere una trasformazione.
 
 ### Targa
 
-Disponibile con lunotto morbido nelle prime unità e poi con vetro fisso. Vanno controllati arco, pannello, guarnizioni, chiusure, drenaggi e rigidità; le prime parti sono difficili da sostituire.
+Disponibile con lunotto morbido sui primi esemplari, poi con lunotto fisso in vetro. Roll-bar, pannello del tetto, guarnizioni, chiusure, scarichi e rigidità vanno controllati; i pezzi delle prime serie sono difficili da sostituire.
 
 ### Carrera RS 2.7
 
-Omologazione del 1973 con 210 CV e carrozzeria leggera o Touring. Il numero di ricostruzioni richiede un'ispezione completa del telaio, della lamiera, del motore, dell'MFI, delle alette, degli interni e della documentazione.
+L'omologazione del 1973, 210 CV, in versione Leggera o Touring. Il numero di ricreazioni impone una perizia completa di telaio, lamiere, motore, MFI, parafanghi, interni e documentazione.
 
 ![Porsche 911 classica della serie F](/img/magazine/guia-porsche-911-f-01.jpg)
 
 *Porsche 911 classica della serie F. Foto: Alf van Beem, [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nationale_oldtimerdag_Zandvoort_2010,_1972_PORSCHE_911E,_DM-61-87.JPG).*
 
-## Che cosa controllare prima di comprare una Porsche 911 F?
+## Cosa controllare prima di comprare una Porsche 911 F?
 
-Confronti VIN, punzonature, targa, motore, cambio, colore ed equipaggiamento con anno e record di mercato. Su S, prima Targa e RS, controlla spessori lamiere, date vetri, strumenti e parti specifiche. Una replica ben fatta è pur sempre una replica.
+Incrociate VIN, punzonature, targhetta, motore, cambio, colore e dotazioni con i registri dell'anno e del mercato. Su una S, una Targa delle origini o una RS verificate spessore delle lamiere, date dei vetri, strumenti e componenti specifici. Una replica ben fatta resta una replica.
 
-Ispezionare i vani batteria, il pannello anteriore, il supporto del bracciolo e del rack, le torrette, i gradini, le soglie laterali, le basi dei pilastri, i pavimenti, i tubi del riscaldatore, il vassoio posteriore e gli ancoraggi della barra di torsione. Utilizzare un calibro e osservare le saldature da entrambi i lati.
+Ispezionate vani batteria, frontale, supporti della scatola dello sterzo e dei bracci, duomi delle sospensioni, passaruota, sottoporta, piedi dei montanti, pianali, tubi del riscaldamento, ripiano posteriore e attacchi delle barre di torsione. Usate uno spessimetro e guardate le saldature da entrambi i lati.
 
-Misurare le diagonali e le altezze ed osservare la regolazione delle porte con la vettura sostenuta e sollevata. Nel passo corto, una riparazione errata altera la stabilità. In Targa, la modifica delle distanze può rivelare rinforzi flettenti o danneggiati.
+Misurate diagonali e altezze e osservate l'allineamento delle porte con l'auto a terra e sollevata. Su un passo corto, una riparazione sbagliata altera la stabilità. Su una Targa, luci che cambiano possono rivelare una flessione o rinforzi danneggiati.
 
 ![Porsche 911 classica della serie F](/img/magazine/guia-porsche-911-f-02.jpg)
 
 *Porsche 911 classica della serie F. Foto: Ethan Llamas, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1972_Porsche_911_2.4_S,_front_left,_05-18-2024.jpg).*
 
-Avviamento a freddo e controllo pressione, fumo, perdite e rumore della catena. Misurare la compressione e le perdite, esaminare le candele e verificare che la cilindrata e i componenti corrispondano a quanto fatturato. Un motore ricostruito richiede misurazioni e lavoro documentato.
+Avviate a freddo e verificate pressione dell'olio, fumo, perdite e rumore delle catene. Misurate compressione e tenuta, esaminate le candele e verificate che cilindrata e componenti corrispondano alle fatture. Un motore revisionato deve avere misure e lavori documentati.
 
-Nei carburatori controllare la sincronizzazione, gli alberi, i galleggianti e l'anticipo. Nell'MFI si applica la sequenza corretta: compressione, valvole, accensione, pressione del carburante, collegamento e infine pompa. Regolando prima la pompa si creano consumi, fumo e lavaggio dei cilindri.
+Sui carburatori controllate sincronizzazione, alberini, galleggianti e anticipo. Sulla MFI seguite l'ordine giusto: compressione, valvole, accensione, pressione della benzina, tiranteria e solo alla fine la pompa. Regolare prima la pompa porta a consumi eccessivi, fumo e cilindri lavati dalla benzina.
 
-Provi il cambio 901/911 o 915 a caldo, senza forzare. Graffi, salti di marcia o rumori richiedono la separazione della frizione, delle boccole, del collegamento e dei sincronizzatori. Controlli freni, cuscinetti, ammortizzatori, sterzo e pneumatici prima di un rapido test.
+Provate il cambio 901/911 o 915 a caldo, senza forzarlo. Un grattamento, una marcia che salta o un rumore obbligano a distinguere frizione, boccole, tiranteria e sincronizzatori. Controllate freni, cuscinetti, ammortizzatori, sterzo e pneumatici prima di qualsiasi prova veloce.
 
 ## Guasti noti della Porsche 911 F
 
 ### Corrosione strutturale
 
-La ruggine sulla parte anteriore, sul tallone o sugli ancoraggi influisce sulla geometria e sulla sicurezza prima di perforare la vernice. Rimuovere il sigillante nei punti rappresentativi e misurare su un banco in caso di dubbio. La saldatura di pannelli senza riferimenti può deformare la carrozzeria.
+La ruggine del frontale, dei sottoporta o degli attacchi incide su geometria e sicurezza molto prima di bucare la vernice. Togliete il sigillante in punti rappresentativi e misurate sulla dima in caso di dubbio. Saldare pannelli senza riferimenti può fissare una scocca svergolata.
 
-### Basamento in magnesio e prigionieri
+### Carter in magnesio e prigionieri
 
-Perdite, perdita di compressione o filettature compromesse richiedono la misurazione e l'allineamento del basamento. Gli inserti, la progettazione e la lavorazione devono essere documentati. Il montaggio di cilindri e teste su una base fuori tolleranza provoca ripetute perdite e riduce la durata del motore.
+Perdite, calo di compressione o filetti spanati obbligano a misurare il carter e il suo allineamento. Inserti, spianatura e lavorazioni vanno documentati. Montare cilindri e teste su una base fuori tolleranza fa tornare le perdite e accorcia la vita del motore.
 
-### Catene e tenditori
+### Catene e tendicatena
 
-Il rumore all'avviamento o il caldo possono indicare un tenditore, una rampa o una catena affaticati. Gli aggiornamenti successivi migliorano l'affidabilità, ma influiscono sull'originalità e devono essere installati correttamente. Se il distribuzione salta, i pistoni e le valvole possono entrare in contatto.
+Un rumore all'avviamento o a caldo può annunciare un tendicatena, un pattino o una catena affaticati. Le evoluzioni successive migliorano l'affidabilità, ma toccano l'originalità e vanno montate bene. Se la distribuzione salta, pistoni e valvole possono toccarsi.
 
-### MFI o carburatori fuori regolazione
+### MFI o carburatori starati
 
-Ritorni di fiamma, fumo nero, mancanza di risposta e olio diluito sono conseguenze di una miscelazione o accensione errata. L'MFI non viene regolato da una singola vite. Un motore con una compressione irregolare non riuscirà mai a compensare bene il carburante.
+Ritorni di fiamma, fumo nero, poca risposta e olio diluito derivano da una miscela o da un'accensione sbagliate. La MFI non si regola con una sola vite. Un motore con compressioni diverse tra i cilindri non funzionerà mai bene compensando con la benzina.
 
-### Cambio 901/911 e 915
+### Cambi 901/911 e 915
 
-Lo sfregamento in prima o seconda marcia, una leva vaga o una marcia espulsa non sono caratteristiche da accettare. Le boccole e la regolazione sono economiche rispetto ai sincronizzatori e ai denti. Forzare un cambio freddo accelera i danni e rende più costosa la futura ricostruzione.
+Un grattamento in prima o in seconda, una leva vaga o una marcia che salta non sono tratti da accettare. Boccole e regolazioni costano poco rispetto a sincronizzatori e dentature. Forzare un cambio freddo accelera i danni e rende più cara una revisione futura.
 
-### Alimentazione, freni e tubi flessibili
+### Carburante, freni e tubi
 
-Condotti induriti, pompe rumorose, pinze grippate o vecchi tubi flessibili pregiudicano la sicurezza anche se l'auto marcia poco. L'odore di benzina richiede di essere fermato. Il rinnovo con le specifiche corrette precede qualsiasi aumento o evento di potenza.
+Tubi induriti, pompe rumorose, pinze bloccate o vecchi flessibili incidono sulla sicurezza, anche se l'auto percorre pochi chilometri. Un odore di benzina impone di fermarsi. Rinnovare secondo la specifica corretta viene prima di qualsiasi aumento di potenza o evento.
 
-Queste sono le aree dell'officina che intervengono quando la diagnosi lo conferma: [verniciatura e carrozzeria](/it/officina-porsche/verniciatura-carrozzeria), [motori](/it/officina-porsche/motori) e [cambi](/it/officina-porsche/cambi).
+Ecco i servizi dell'officina che intervengono quando la diagnosi lo conferma: [verniciatura e carrozzeria](/it/officina-porsche/verniciatura-carrozzeria), [motori](/it/officina-porsche/motori) e [cambi](/it/officina-porsche/cambi).
 
-## Come si mantiene una Porsche 911 F?
+## Come mantenere una Porsche 911 F?
 
-Olio e filtri o reti a seconda delle versioni, la regolazione delle valvole, delle candele, dei platini o dell'accensione e le perdite richiedono intervalli frequenti. Registrare ciascuna valvola e pressione. L'uso poco frequente non impedisce l'invecchiamento del carburante, delle guarnizioni e dei freni.
+Olio e filtro o retine secondo la versione, gioco valvole, candele, puntine o accensione e perdite richiedono intervalli frequenti. Annotate ogni valvola e la pressione dell'olio. Usare poco l'auto non impedisce l'invecchiamento di carburante, guarnizioni e freni.
 
-Mantenere il completo raffreddamento dell'aria: cinghia motore, turbina, piastre, termostato, serrande e gomma perimetrale. Un pezzo mancante fa ricircolare l'aria calda. Pulire l'olio dagli scambiatori ed evitare che una perdita raggiunga lo scarico o il riscaldamento.
+Mantenete completo il raffreddamento ad aria: cinghia, ventola, lamiere, termostato, sportelli e guarnizione perimetrale. Un pezzo mancante fa ricircolare aria calda. Pulite l'olio dagli scambiatori e fate in modo che nessuna perdita arrivi allo scarico o al riscaldamento.
 
-In MFI seguire la sequenza di regolazione e conservare l'olio della pompa quando appropriato; Nei carburatori controllare fasatura e pressione. Ispezionare le linee del carburante per verificare l'età. Una miscela corretta protegge i pistoni e mantiene l'olio non diluito.
+Sulla MFI seguite l'ordine di regolazione e mantenete l'olio della pompa quando previsto; sui carburatori controllate sincronizzazione e pressione. Ispezionate i tubi della benzina in base all'età. Una miscela corretta protegge i pistoni ed evita la diluizione dell'olio. Verificate anche il gioco dell'acceleratore e il suo ritorno completo.
 
-Rinnovare il liquido dei freni, lubrificare e controllare i cuscinetti, lo sterzo, i pedali, la frizione e il collegamento. Lubrificante per uso cambio e differenziale adatto per sincronizzatori. Proteggere cavità e drenaggi e controllare ogni anno la corrosione.
+Rinnovate il liquido dei freni, ingrassate e controllate cuscinetti, sterzo, pedaliera, frizione e tiranteria. Cambio e differenziale richiedono un lubrificante adatto ai sincronizzatori. Proteggete scatolati e scarichi e controllate la corrosione ogni anno.
 
-Dopo un restauro conserva fotografie del metallo, spessori, riferimenti dei pannelli, dimensioni e numeri. Annotare le impostazioni della valvola, la pressione, la compressione e la miscela MFI. Questo file ci permette di distinguere il normale invecchiamento da una riparazione che inizia a muoversi o corrodersi.
+Dopo un restauro conservate le foto della lamiera, gli spessori, i codici dei pannelli, le misure e i numeri. Annotate giochi valvole, pressione, compressione e miscela MFI. Questo dossier permette di distinguere l'invecchiamento normale da una riparazione che inizia a muoversi o a corrodersi.
 
-Se l'auto partecipa a prove di regolarità per classiche o circuiti, ispeziona freni, cuscinetti, pneumatici, perdite e ancoraggi. Riduca gli intervalli senza confondere la preparazione con la manutenzione: un aggiornamento delle sospensioni non compensa l'indebolimento del supporto della barra di torsione.
+Se l'auto partecipa a gare di regolarità o a giornate in pista, ispezionate dopo freni, cuscinetti, pneumatici, perdite e attacchi. Riducete gli intervalli senza confondere preparazione e manutenzione: un miglioramento delle sospensioni non compensa un attacco della barra di torsione indebolito.
 
-Le [tariffe di manutenzione della 911](/it/manutenzione-porsche-911) orientano l'ampiezza di ogni tagliando. Il preventivo finale dipende da quello che emerge sulla vettura.
+Le nostre [tariffe di manutenzione della 911](/it/manutenzione-porsche-911) danno un'idea della portata di ogni tagliando. Il preventivo finale dipende da ciò che rivela l'auto.
 
-## Quello che abbiamo fatto in Valentín Motors
+## Che cosa abbiamo fatto in Valentín Motors
 
-Valentín Motors ha pubblicato restauri di una 911 del 1965, motori 2.2 del 1970 e 1971, tappezzeria originale della Serie F e progetti completi di carrozzeria.
+Valentín Motors ha pubblicato restauri di una 911 del 1965, di motori 2.2 del 1970 e del 1971, di tappezzeria originale della serie F e progetti completi di carrozzeria.
 
-I casi mostrano perché il metallo, i numeri, la lavorazione e l'assemblaggio sono documentati. Una foto finale non ci consente di valutare la struttura o l'autenticità di un restauro.
+Questi casi mostrano perché si documentano lamiera, numeri, lavorazioni e montaggio. Una foto finale non permette di giudicare né la struttura né l'autenticità di un restauro.
 
-## A chi conviene una Porsche 911 F?
+## A chi è adatta una Porsche 911 F?
 
-È adatta a coloro che amano la leggerezza, lo sterzo senza assistenza e il lavoro di manutenzione di un vecchio classico, e pagheranno per la struttura e la tracciabilità piuttosto che per la verniciatura. Un sano T o E può essere più utile che perseguire una ricreazione S; una RS autentica richiede un altro livello di competenza.
+È adatta a chi apprezza la leggerezza, lo sterzo senza servoassistenza e il lavoro che richiede una classica antica, e pagherà la struttura e la tracciabilità prima della vernice. Una T o una E sana può dare più soddisfazione che inseguire una ricreazione di S; una RS autentica richiede una perizia di tutt'altra portata.
 
-Non è adatto a chi necessita di aria condizionata, protezione moderna o lunghi periodi senza attenzioni. Un 911 G offre una sostituzione e un utilizzo più semplici; un 964 aggiunge ABS e servosterzo; un 356 riduce la potenza e regredisce ulteriormente nell'ergonomia.
+Non è adatta a chi ha bisogno di climatizzatore, protezione moderna o lunghi intervalli senza attenzioni. Una 911 serie G offre ricambi e uso più semplici; una 964 aggiunge ABS e servosterzo; una 356 riduce la potenza e va ancora più indietro nell'ergonomia.
 
 ## Lavori correlati
 

@@ -16,126 +16,126 @@ ctas: []
 
 *Porsche 944, profilo di riferimento della generazione.*
 
-La Porsche 944 abbina motore anteriore e cambio posteriore in un'architettura transaxle che distribuisce bene il peso e offre una guida molto diversa dalla 911. La gamma evolve dalla 2,5 aspirata alla Turbo e alla S2 di tre litri, con freni, sospensioni, elettronica e interni che cambiano secondo la serie.
+La Porsche 944 unisce motore anteriore e cambio posteriore in un'architettura transaxle che distribuisce bene le masse e offre una guida molto diversa da quella della 911. La gamma si è evoluta dal 2,5 aspirato alle Turbo e S2 da tre litri, con freni, sospensioni, elettronica e interni che cambiano secondo le fasi.
 
-Il suo prezzo d'acquisto può sembrare abbordabile, ma un'unità con cinghie obsolete, frizione originale, perdite allo sterzo ed elettricità intervenuta consuma presto la differenza. In queste vetture, manutenzione preventiva non è una frase generica: perdere la distribuzione può piegare le valvole e trasformare un'ispezione in sospeso in una riparazione della testata.
+Il prezzo d'acquisto può sembrare accessibile, ma un'auto con cinghie senza data, frizione originale, perdite dello sterzo e impianto elettrico rabberciato assorbe in fretta la differenza. Su queste auto la manutenzione preventiva non è una formula fatta: perdere la distribuzione può piegare le valvole e trasformare un tagliando in ritardo in una riparazione della testata.
 
-L'ispezione dovrebbe iniziare con l'evidenza della cinghia, dei rulli e della pompa, continuare con il carburante e il raffreddamento e terminare con l'asse posteriore, la frizione e la carrozzeria. Un 944 ben messo a punto è stabile e preciso; uno con silent block, pneumatici o geometria usurati può sembrare goffo senza che il design ne sia la causa.
+L'ispezione deve iniziare dalle prove su cinghia, rulli e pompa, proseguire con alimentazione e raffreddamento e finire con asse posteriore, frizione e carrozzeria. Una 944 ben a punto è stabile e precisa; un'altra con silentblock, pneumatici o assetto stanchi può sembrare goffa senza che sia colpa del progetto.
 
-## Scheda della Porsche 944
+## La Porsche 944 in breve
 
 :::ficha
 - **Anni** · 1982-1991
 - **Carrozzerie** · Coupé e Cabriolet
-- **Motore** · Anteriore a quattro cilindri, 2,5-3,0 l; atmosferico o turbo
+- **Motore** · Quattro cilindri anteriore, 2,5-3,0 l; aspirato o turbo
 - **Potenza** · 150-250 CV nelle principali versioni europee
-- **Cambio** · Manuale a 5 velocità o automatico a 3 velocità
-- **Produzione** · Più di 163.000 unità
+- **Cambio** · Manuale a 5 marce o automatico a 3
+- **Produzione** · Oltre 163.000 esemplari
 :::
 
-## Quale versione della Porsche 944 scegliere?
+## Quale Porsche 944 scegliere?
 
 ### 944 2.5
 
-Prima serie dal 1982, normalmente 163 CV in Europa, con interni iniziali. La fase successiva adotta plancia ovale e modifiche meccaniche; Identificare l'anno in cui ordinare il sistema di distribuzione e i componenti del motore.
+La prima serie, dal 1982, di solito 163 CV in Europa, con gli interni iniziali. La fase successiva adotta la plancia ovale ed evoluzioni meccaniche; identificate l'anno per ordinare distribuzione e componenti.
 
 ### 944 S
 
-Motore 2,5 16 valvole da 190 cv dal 1987 al 1988. Aggiunta catena e pattino tra gli alberi da controllare oltre alla cinghia principale.
+Motore 2,5 a 16 valvole e 190 CV, dal 1987 al 1988. Aggiunge una catena e un pattino tra gli alberi a camme, da controllare oltre alla cinghia principale.
 
 ### 944 2.7
 
-Versione atmosferica del 1989 con 165 CV e produzione breve. Condivide molte esigenze in fase avanzata, ma lo spostamento e alcune parti specifiche devono essere confermate.
+Versione aspirata del 1989, 165 CV e produzione breve. Condivide molte esigenze con la fase finale, ma cilindrata e alcuni componenti specifici vanno confermati.
 
 ### 944 S2
 
-Motore 3,0 16 valvole da 211 CV dal 1989, disponibile Coupé e Cabriolet. Coppia, freni e utilizzo quotidiano la rendono appetibile, con particolare attenzione alla distribuzione del motore e alla catena di distribuzione.
+Motore 3,0 a 16 valvole e 211 CV dal 1989, in Coupé e Cabriolet. Coppia, freni e uso quotidiano la rendono interessante, con un'attenzione particolare a distribuzione e catena degli alberi a camme.
 
 ### 944 Turbo
 
-Dal 1985, 220 CV; Turbo S e le ultime versioni raggiungono i 250 CV. Controllare turbo, valvola di scarico, tubi flessibili, raffreddamento, frizione e modifiche alla pressione o alla centralina elettronica.
+Dal 1985, 220 CV; la Turbo S e le versioni finali arrivano a 250 CV. Controllate turbo, wastegate, tubi, raffreddamento, frizione e modifiche di pressione o centralina.
 
-### Edizioni speciali
+### Serie speciali
 
-Le serie Turbo S, Celebration e aftermarket possono fornire sospensioni, differenziali, colori o equipaggiamenti specifici. Confermi codici e fatture prima di pagare un premio per le parti aggiunte in seguito.
+La Turbo S, la Celebration e le serie di mercato possono portare sospensioni, differenziale, colore o dotazioni specifici. Confermate codici e fatture prima di pagare un sovrapprezzo per componenti aggiunti in seguito.
 
 ![Porsche 944 a motore anteriore](/img/magazine/guia-porsche-944-01.jpg)
 
 *Porsche 944 a motore anteriore. Foto: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1990_Porsche_944_S2_(84139).jpg).*
 
-## Che cosa controllare prima di comprare una Porsche 944?
+## Cosa controllare prima di comprare una Porsche 944?
 
-Richieda una fattura con data e chilometraggio per cinghia di distribuzione, cinghia dei contralberi, rulli, tenditori e pompa dell'acqua. Un segno di pennarello non dimostra quali pezzi siano stati montati o la corretta tensione. Senza prove attendibili, preventivi l'intervento prima di usare l'auto.
+Esigete una fattura datata, con chilometraggio, di cinghia di distribuzione, cinghia di equilibratura, rulli, tenditori e pompa dell'acqua. Una scritta a pennarello non dimostra né i pezzi né la tensione. Senza una prova affidabile, mettete a budget la manutenzione prima di usare l'auto.
 
-Nei motori a 16 valvole, rimuovere la copertura necessaria per valutare la catena, i pattini, il tenditore e i denti dell'albero. Un pattino rotto o una catena fuori tolleranza possono danneggiare la testata. Non dare per scontato che la sostituzione della cinghia si occupi di questo assemblaggio.
+Sui motori a 16 valvole smontate il coperchio necessario per valutare catena, pattini, tenditore e dentature degli alberi. Un pattino rotto o una catena fuori tolleranza possono danneggiare la testata. Non date per scontato che il cambio cinghia copra questo insieme.
 
-Avviamento a freddo e controllo pressione olio, fumo, vibrazioni e rumore. Una cinghia di bilanciamento del motore mal regolata o tesa altera le sensazioni di guida. Controllare l'olio nel liquido di raffreddamento e viceversa, le perdite nell'alloggiamento del radiatore e la stabilità termica.
+Avviate a freddo e controllate pressione dell'olio, fumo, vibrazioni e rumori. Una cinghia di equilibratura fuori fase o mal tesa cambia la sensazione. Cercate olio nel liquido di raffreddamento e viceversa, perdite dalla scatola del radiatore dell'olio e stabilità termica.
 
 ![Porsche 944 a motore anteriore](/img/magazine/guia-porsche-944-02.jpg)
 
 *Porsche 944 a motore anteriore. Foto: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1986_Porsche_944_(46751).jpg).*
 
-Ispezionare le linee del carburante, l'ammortizzatore e il regolatore nel vano, gli iniettori e i tubi posteriori. L'odore o l'umidità richiedono l'immobilizzazione. In Turbo aggiunge pressione, perdite di aspirazione, turbo, Wastegate e modifiche documentate.
+Ispezionate i tubi della benzina, lo smorzatore e il regolatore nel vano motore, gli iniettori e i tubi posteriori. Un odore o dell'umidità impongono di fermare l'auto. Su una Turbo aggiungete pressione, perdite dell'aspirazione, turbo, wastegate e modifiche documentate.
 
-Provi la frizione sotto carico e in manovra e ascolti il tubo di torsione e il transaxle in accelerazione e in rilascio. Un nucleo di gomma deteriorato provoca gioco e colpi. Distingua i problemi di cuscinetti, giunti omocinetici, differenziale e leveraggi prima di preventivare l'intervento.
+Provate la frizione sotto carico e in manovra, e ascoltate albero di trasmissione e transaxle in accelerazione e in rilascio. Un mozzo in gomma degradato provoca gioco e strappi. Distinguete cuscinetti, semiassi, differenziale e tiranteria prima di fare un preventivo.
 
-Controllare le soglie laterali, i punti di sollevamento, i gradini, l'area della batteria, il tetto, gli scarichi e il telaio del portellone. Il lunotto può staccarsi dal telaio e causare rumore o rumore. Controllare fari retrattili, alzacristalli elettrici, telaio, ventilatori e aria condizionata.
+Controllate sottoporta, punti di sollevamento, passaruota, zona della batteria, tetto, scarichi e cornice del portellone. Il lunotto può staccarsi dal telaio e provocare rumori o infiltrazioni. Verificate fari a scomparsa, alzacristalli, strumenti, ventole e climatizzatore.
 
 ## Guasti noti della Porsche 944
 
-### Distribuzione, bilanciamento e pompa dell'acqua
+### Distribuzione, equilibratura e pompa dell'acqua
 
-Fischi, colpi della cinghia, perdite della pompa o mancanza di cronologia giustificano l'interruzione dell'uso. Un distribuzione rotto provoca il contatto della valvola. La tensione deve essere controllata con la procedura e lo strumento adeguati dopo il rodaggio, non solo durante il montaggio.
+Un sibilo, uno sbattimento della cinghia, una perdita alla pompa o l'assenza di storico giustificano di smettere di guidare. Una distribuzione rotta provoca un contatto delle valvole. La tensione va controllata secondo la procedura, con l'attrezzo adatto, dopo il rodaggio e non solo al montaggio.
 
-### Catena e pattini sui motori a 16 valvole
+### Catena e pattini dei 16 valvole
 
-Rumore in alto, trucioli di plastica o pattini sottili sono segnali da aprire e ispezionare. Se la catena salta o danneggia i denti dell'albero, la riparazione si sviluppa rapidamente. Sostituisca per condizioni e specifiche, non solo per il rumore.
+Un rumore nella parte alta del motore, frammenti di plastica o un pattino assottigliato sono segnali per aprire e ispezionare. Se la catena salta o danneggia le dentature dell'albero, la riparazione si appesantisce in fretta. Sostituite in base a stato e specifica, non al solo rumore.
 
-### Scambiatore dell'olio e guarnizioni
+### Radiatore dell'olio e guarnizioni
 
-L'olio nel vaschetta di espansione, l'emulsione o una perdita esterna possono provenire dall'alloggiamento del radiatore, ma anche dalla testata o da altra fonte. Testare la pressione e pulire il circuito dopo la riparazione. La circolazione con fluidi misti deteriora cuscinetti, manicotti e capacità termica.
+Olio nel vaso, un'emulsione o una perdita esterna possono venire dalla scatola del radiatore dell'olio, ma anche dalla testata o da altrove. Provate la pressione e lavate il circuito dopo la riparazione. Guidare con fluidi mescolati rovina bronzine, tubi e capacità termica.
 
-### Frizione con nucleo in gomma
+### Frizione con mozzo in gomma
 
-Colpi aprendo o chiudendo il gas e gioco nella trasmissione compaiono spesso quando il nucleo si deteriora. Continuare a usare l'auto sollecita il tubo di torsione e il transaxle. L'intervento richiede molte ore, quindi durante lo smontaggio conviene controllare paraolio, cuscinetto, forcella e condizioni del gruppo.
+Uno strappo al rilascio e alla ripresa e un gioco nella trasmissione compaiono spesso quando il mozzo si degrada. Continuare maltratta albero di trasmissione e transaxle. L'intervento è lungo; meglio controllare paraolio, reggispinta, forcella e stato dell'insieme durante lo smontaggio.
 
-### Servosterzo e alimentazione
+### Servosterzo e carburante
 
-Tubi sterzo bagnati, boccole e alternatore sporchi; le tubazioni del carburante invecchiate possono causare incendi. Non normalizzare l'odore né effettuare rabbocchi periodici. Individuare la pressione, il materiale e il percorso corretti e pulire per verificare che la riparazione rimanga asciutta.
+Tubi dello sterzo umidi sporcano silentblock e alternatore; tubi della benzina invecchiati possono provocare un incendio. Non banalizzate né un odore né rabbocchi regolari. Ripristinate la pressione, il materiale e il percorso corretti e pulite per verificare che la riparazione resti asciutta.
 
 ### Portellone, tetto e impianto elettrico
 
-Il distacco del finestrino, degli ingranaggi del tetto, dei fari o del pannello degli indicatori di solito condivide l'età, l'acqua e le masse povere. Forzare il tetto rompe i meccanismi. Controllare gli drenaggi, i connettori e l'alimentazione prima di acquistare motori o unità di seconda mano.
+Un lunotto staccato, ingranaggi del tetto, fari o strumenti intermittenti hanno spesso in comune età, acqua e masse cattive. Forzare il tetto rompe i meccanismi. Controllate scarichi, connettori e alimentazione prima di comprare motorini o moduli usati.
 
-Queste sono le aree dell'officina che intervengono quando la diagnosi lo conferma: [motori](/it/officina-porsche/motori) e [cambi](/it/officina-porsche/cambi).
+Ecco i servizi dell'officina che intervengono quando la diagnosi lo conferma: [motori](/it/officina-porsche/motori) e [cambi](/it/officina-porsche/cambi).
 
-## Come si mantiene una Porsche 944?
+## Come mantenere una Porsche 944?
 
-Il distribuzione è gestito per data e chilometraggio, con controllo della tensione secondo procedura. Sostituire la pompa, i rulli o le guarnizioni quando le loro condizioni e la portata lo rendono consigliabile. Annoti le parti e le misure in modo che il prossimo proprietario non debba indovinare.
+La distribuzione si gestisce per data e chilometraggio, con controllo della tensione secondo la procedura. Cambiate pompa, rulli o paraolio quando lo stato e la portata del lavoro lo giustificano. Annotate pezzi e misure perché il proprietario successivo non debba indovinare.
 
-La base è costituita da olio e filtro annuali, liquido refrigerante corretto e liquido freni temporizzato. Controllare il radiatore, i tubi flessibili, le ventole e il termocontatto. In Turbo permette alla temperatura di stabilizzarsi e si occupa dell'olio, dell'aspirazione e dello scarico ad intervalli in base al carico.
+Olio e filtro ogni anno, liquido di raffreddamento corretto e liquido dei freni in base al tempo sono la base. Controllate radiatore dell'olio, tubi, ventole e termocontatto. Su una Turbo lasciate stabilizzare la temperatura e curate olio, aspirazione e scarico con intervalli adatti al carico.
 
-La manutenzione di transaxle, differenziale, giunti omocinetici, cuscinetti e leveraggi evita di attribuire ogni rumore al cambio. Controlli frizione e tubo di torsione. Sulle automatiche verifichi fluido, perdite e cambiate alla temperatura di esercizio.
+La manutenzione di transaxle e differenziale, semiassi, cuscinetti e tiranteria evita di attribuire ogni rumore al cambio. Controllate frizione e albero di trasmissione. Su un automatico verificate fluido, perdite e cambiate in temperatura.
 
-Mantenga freni, sospensioni e geometria come un sistema. Proteggi le soglie laterali e i punti di sollevamento, pulisci gli drenaggi e mantieni il portellone e il tetto ben chiusi. Un controllo elettrico delle masse e del carico evita molte sostituzioni inutili.
+Mantenete freni, sospensioni e assetto come un sistema. Proteggete sottoporta e punti di sollevamento, pulite gli scarichi e tenete ben regolati portellone e tetto. Un controllo elettrico di masse e ricarica evita molte sostituzioni inutili.
 
-Ogni due controlli confronti compressione, consumo, pressione e residui con i dati precedenti se l'auto ha un chilometraggio elevato o un uso sportivo. Un andamento stabile permette di continuare a usare i componenti sani; una variazione rilevata in anticipo consente di intervenire prima di danneggiare testata o transaxle.
+Ogni due tagliandi confrontate compressione, consumo, pressione e residui con le letture precedenti se l'auto ha un chilometraggio alto o un uso sportivo. Una tendenza stabile permette di continuare con componenti sani; una variazione precoce lascia il tempo di intervenire prima di danneggiare testata o transaxle.
 
-Dopo qualsiasi intervento sul distribuzione, controllare nuovamente la tensione e le perdite dopo il periodo indicato. Conserva riferimenti e valori, perché una fattura con pompa, rulli e cinghie identificati ti permette di programmare il prossimo tagliando senza smontare per scoprire cosa è stato installato.
+Dopo qualsiasi intervento sulla distribuzione ricontrollate tensione e perdite dopo il periodo indicato. Conservate codici e valori, perché una fattura che identifica pompa, rulli e cinghie permette di pianificare la manutenzione successiva senza smontare per sapere cosa è stato montato.
 
-Le [tariffe di manutenzione delle transaxle](/it/manutenzione-porsche-transaxle) orientano l'ampiezza di ogni tagliando. Il preventivo finale dipende da quello che emerge sulla vettura.
+Le nostre [tariffe di manutenzione delle transaxle](/it/manutenzione-porsche-transaxle) danno un'idea della portata di ogni tagliando. Il preventivo finale dipende da ciò che rivela l'auto.
 
-## Quello che abbiamo fatto in Valentín Motors
+## Che cosa abbiamo fatto in Valentín Motors
 
-Gli interventi di ripristino dei freni e le ispezioni degli elementi essenziali pubblicati da Valentín Motors illustrano il metodo corretto per una vettura transaxle: misurare prima di sostituire e verificare la sicurezza prima dell'estetica.
+I restauri dei freni e i controlli essenziali pubblicati da Valentín Motors mostrano il metodo giusto per una transaxle: misurare prima di sostituire e verificare la sicurezza prima dell'estetica.
 
-Non colleghiamo il restauro di un altro modello come se fosse un 944. Quando viene pubblicato un caso specifico, è possibile incorporarlo senza modificare la struttura della guida.
+Non presentiamo un restauro di un altro modello come se fosse una 944. Quando sarà pubblicato un caso specifico, potrà essere aggiunto senza cambiare la struttura della guida.
 
-## A chi conviene una Porsche 944?
+## A chi è adatta una Porsche 944?
 
-È adatta a chi cerca l'equilibrio del telaio, la praticità di una berlina e una guida classica senza pagare il sovrapprezzo di una 911. Un semplice 2.5 riduce la complessità; S2 aggiunge pari; Turbo offre prestazioni elevate al cambio di temperatura e più sistemi.
+È adatta a chi cerca l'equilibrio del telaio, la praticità di un portellone e una guida classica senza pagare il sovrapprezzo di una 911. Una 2.5 semplice riduce la complessità; la S2 aggiunge coppia; la Turbo offre alte prestazioni al prezzo del calore e di sistemi in più.
 
-Non è adatto a chi acquista a prezzo scontato e rimanda il motore o il sistema di distribuzione del carburante. Un 924 è più semplice e più lento; un 968 perfeziona la stessa idea con costi maggiori dei pezzi; una Boxster 986 offre un motore centrale e una decappottabile, con un altro elenco di rischi.
+Non è adatta a chi compra sul prezzo e rimanda distribuzione o impianto di alimentazione. Una 924 è più semplice e più lenta; una 968 affina la stessa idea con ricambi più cari; un Boxster 986 offre motore centrale e scoperta, con un altro elenco di rischi.
 
 ## Lavori correlati
 
