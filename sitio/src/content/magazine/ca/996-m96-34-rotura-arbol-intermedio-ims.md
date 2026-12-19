@@ -1,12 +1,12 @@
 ---
-title: "996 M96 3.4 reparació motor per trencament arbre intermedi IMS"
+title: "996 M96 3.4: reparació del motor pel trencament de l'arbre intermedi IMS"
 slugSquarespace: "porscheroturasmotorm96valentin"
 slugFinal: "996-m96-34-rotura-arbol-intermedio-ims"
 slugOriginal: "porscheroturasmotorm96valentin"
 date: 2024-01-23T18:02:45.751000Z
 lang: ca
 categories: ["articulos"]
-excerpt: "Reparacio motor 3.4"
+excerpt: "Reparació d'un motor 3.4"
 metaDescripcion: "Reparació d'un M96 3.4 després del trencament de l'arbre intermedi i el despreniment del rodament IMS: símptomes, solucions i procés complet."
 metaTitulo: "Trencament de l'arbre intermedi IMS en un 996 M96 3.4"
 author: "Jordi Edo"
@@ -18,31 +18,31 @@ ctas:
 ---
 ![bloc motor ja tancat](/img/magazine/ca4830fe-motor-1-7-.jpg)
 
-*bloc motor ja tancat*
+*El bloc del motor, ja tancat*
 
-Hi ha diverses solucions davant del trencament del arbre intermedi amb despreniment de les boles del rodament IMS
+Hi ha diverses maneres d'afrontar el trencament de l'arbre intermedi, quan les boles del rodament IMS es deixen anar.
 
-El primer símptoma pot ser trobar partícules metàl·liques a l'oli.
+El primer símptoma pot ser la presència de partícules metàl·liques a l'oli.
 
-A Valentin Motors repararem els motors M96 i M97 amb la millor solució i garantia .
+A Valentin Motors reparem els motors M96 i M97 amb una solució pròpia, coberta per una garantia.
 
-## Quin símptoma és clar?
+## Quin és el símptoma més clar?
 
-Trobar partícules metàl·liques a l'oli és signe d'alarma per verificar físicament la zona.
+Les partícules metàl·liques a l'oli són un senyal d'alarma: cal revisar la zona físicament.
 
-Desmuntar caixa i veure zona RMS + IMS
+Cal desmuntar el canvi i inspeccionar la zona del RMS i de l'IMS.
 
-## Sorolls?
+## Hi ha sorolls?
 
-Auscultar la zona entre motor i caixa per verificar algun soroll addicional de fricció.
+Escolteu la zona entre el motor i el canvi per detectar un possible soroll de fregament.
 
 ## La importància de les culates
 
-Als motors 3.4 les culates pateixen de manera especial.
+En els motors 3.4 les culates pateixen especialment.
 
-Hem de tenir especial precaució en les pautes dels serveis de manteniment amb la verificació i la neteja dels radiadors, especialment entre el condensador i el radiador per poder tenir un flux d'aire normal i evitar que la temperatura d'aigua superi els graus 82 en condicions de circulació.
+El manteniment mereix una atenció especial: revisar i netejar els radiadors, sobretot l'espai entre el condensador i el radiador, perquè l'aire hi passi en quantitat suficient i el líquid refrigerant es mantingui per sota dels 82 graus en els embussos.
 
-Desmuntar completament culates i fer seients de vàlvules i guies és clau en el procés.
+El desmuntatge complet de les culates i la rectificació dels seients i les guies de vàlvula són passos clau del procés.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Bloc del motor M96 3.4 sobre el cavallet, amb els cilindres a la vista](/img/magazine/fd76012d-foto-2.jpg)
@@ -62,16 +62,16 @@ Desmuntar completament culates i fer seients de vàlvules i guies és clau en el
 ![Bloc de l'M96 amb l'intercanviador d'oli muntat, sobre el cavallet del taller](/img/magazine/3c3f99a1-PHOTO-2024-01-24-18-08-04.jpg)
 :::
 
-## Manteniment preventiu del IMS
+## Manteniment preventiu de l'IMS
 
-- Màxima qualitat d'oli motor.
-- verificar cada 2 anys o 20.000 kms el IMS reforçat
-- Conèixer la qualitat del IMS inserit i fabricant
-- Segellar llibre de manteniment amb data i intervenció.
-- Canviar l'oli de manera regular **cada 12 mesos.**
+- Fer servir un oli de motor de primeríssima qualitat.
+- Revisar l'IMS reforçat cada 2 anys o cada 20.000 km.
+- Conèixer la qualitat i el fabricant de l'IMS muntat.
+- Fer segellar el llibre de manteniment amb la data i les feines fetes.
+- Canviar l'oli amb regularitat, **cada 12 mesos.**
 
-## Què IMS porto en un bloc motor nou alleugerit.
+## Quin IMS porta un bloc de motor nou alleugerit?
 
-Encara que la unitat sigui de 1998 fins al 2004 amb generacions de IMS primera i segona, un motor alleugerat nou ens vindràs amb la solució IMS de tercera.
+Encara que el cotxe sigui del període 1998-2004 i porti un IMS de primera o segona generació, un motor nou alleugerit es lliura amb la solució IMS de tercera generació.
 
-Si vols [més informació](/contacto), contacta amb nosaltres.
+Per [saber-ne més](/ca/contacte), contacteu-nos.

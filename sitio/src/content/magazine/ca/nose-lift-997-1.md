@@ -1,12 +1,12 @@
 ---
-title: "Nose lift system per a 997.1 (sistema d'alçat tren davanter)"
+title: "Nose lift per al 997.1, elevació de l'eix davanter"
 slugSquarespace: "porsche9971noselift-f3whn-trwdw"
 slugFinal: "nose-lift-997-1"
 slugOriginal: "porsche9971noselift-f3whn-trwdw"
 date: 2023-12-11T18:12:47.621000Z
 lang: ca
 categories: ["articulos"]
-excerpt: "Nose lift front system"
+excerpt: "Sistema d'elevació de l'eix davanter"
 metaDescripcion: "Sistema d'elevació de l'eix davanter per al 997.1: dos segons i un botó per evitar que el para-xocs o el front lip freguin. Avantatges i instal·lació."
 metaTitulo: "Nose lift per a Porsche 997.1: elevació del tren davanter"
 author: "Jordi Edo"
@@ -18,23 +18,23 @@ ctas:
 ---
 ![sistema d'elevació elèctrica eix davanter](/img/magazine/5366029a-IMG_9767.jpg)
 
-*sistema d'elevació elèctrica eix davanter*
+*Sistema elèctric d'elevació de l'eix davanter*
 
-Per a vehicles amb suspensió coilover o molls baixos
+Per a cotxes amb suspensió roscada o molles curtes.
 
-Si volem conservar els front lips o simplement no fer malbé parts baixes de para-xocs davanter aquest sistema mitjançant botó interior ens eleva l'eix davanter en 2 segons.
+Per no fer malbé l'spoiler davanter ni la part baixa del para-xocs, aquest sistema eleva l'eix davanter en 2 segons prement un botó de l'habitacle.
 
-## Què guanyem?
+## Què s'hi guanya?
 
-Sobretot tranquil·litat si som d'aquells que estem constantment patint a causar algun dany al nostre Porsche ja que augmentem l'alçada lliure al sol a 100 mm.
+Sobretot tranquil·litat per a qui tem fer malbé el seu Porsche, perquè afegeix 100 mm d'alçada lliure.
 
-## Per què fer-ho?
+## Per què instal·lar-lo?
 
-En variant s991 i 992 el fabricant ho ofereix com a opció de fàbrica i sobretot, molt recomanable als GT,S
+Als 991 i 992, Porsche l'ofereix com a opció de fàbrica, i és especialment recomanable als models GT.
 
-## Afecta el valor de la unitat?
+## Canvia el valor del cotxe?
 
-Estem convençuts que és un upgrade que no afecta la originalitat i sí la comoditat del sistema.
+Estem convençuts que és una millora que no compromet l'originalitat i fa el cotxe més fàcil de viure.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Amortidors regulables KW a la seva caixa, per al nose lift del 997.1](/img/magazine/a9e48a52-099977DF-48D2-4AAB-9D23-F30138669EED.JPG)

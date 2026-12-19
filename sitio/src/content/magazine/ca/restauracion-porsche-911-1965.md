@@ -1,12 +1,12 @@
 ---
-title: "Restauració integral de Porsche 911 sèrie F 1965"
+title: "Restauració integral d'un Porsche 911 sèrie F del 1965"
 slugSquarespace: "restauracion-porsche-911-1965"
 slugFinal: "restauracion-porsche-911-1965"
 slugOriginal: "restauracion-porsche-911-1965"
 date: 2022-04-13T06:38:25.602000Z
 lang: ca
 categories: ["restauraciones"]
-excerpt: "El projecte va arribar en caixes desordenades, mal desmuntat i amb peces perdudes després de 7 anys de mudances entre locals."
+excerpt: "El projecte va arribar en caixes desordenades, mal desmuntat i amb peces perdudes després de set anys de trasllats."
 metaDescripcion: "Un 911 sèrie F de 1965 va arribar en caixes desordenades, amb peces que faltaven i després de set anys de trasllats. La restauració integral, pas a pas."
 metaTitulo: "Restauració integral d'un Porsche 911 sèrie F de 1965"
 author: "Enric Godes"
@@ -16,29 +16,29 @@ ctas: []
 ---
 ![Restauració integral d'un Porsche 911 sèrie F de 1965, 1](/img/magazine/9f4a6b14-DSC04840.JPG)
 
-## 911 sèrie F, l'inici de la saga.
+## El 911 sèrie F, el començament de la saga
 
-**A 1963 Porsche presentava el seu nou model**, un topall de gamma que naixia, més que per donar relleu al 356, per pujar un esglaó per sobre d'aquest. **Dissenyat per Butzi Porsche**, el **nou Porsche 901** (així es va presentar a la premsa abans d'haver de [canviar el 0 per un 1 per evitar problemes amb Peugeot](https://periodismodelmotor.com/disputas-marcas-nombres-modelos/238749/)) donava a la diana amb una imatge que de seguida es va guanyar el beneplàcit del públic, amb unes línies molt personals i proporcionades.
+**El 1963 Porsche presenta el seu nou model**, un cotxe de gamma alta pensat no tant per substituir el 356 com per situar-se un graó per sobre. **Dissenyat per Butzi Porsche**, el **nou Porsche 901** (així es va presentar a la premsa, abans d'haver de [canviar el 0 per un 1 per evitar un conflicte amb Peugeot](https://periodismodelmotor.com/disputas-marcas-nombres-modelos/238749/)) es distingia per unes línies personals i ben proporcionades, que aviat van conquerir el públic.
 
 ## L'estat inicial
 
-Aquest projecte ens va arribar de la pitjor manera possible, en caixes desordenades, amb material perdut, mal desmuntat i amb 7 anys de mudances d'un local a l'altre per part de qui custodiava la unitat.
+Aquest projecte ens va arribar en condicions difícils: en caixes desordenades, amb material perdut, peces mal desmuntades i després de set anys de trasllats d'un local a un altre per part de qui en tenia cura.
 
-Si hi ha un moment important a l'hora d'una restauració és el moment de desmuntar components i parts, l'ordre i la classificació és molt important per a nosaltres.
+Si hi ha una fase decisiva en una restauració, és el desmuntatge de components i peces. Per a nosaltres l'ordre i la classificació compten moltíssim.
 
 ![Restauració integral d'un Porsche 911 sèrie F de 1965, 2](/img/magazine/4d0ec249-IMG_5792.JPG)
 
-### L'opinió de Jordi
+### L'opinió d'en Jordi
 
-**Porsche 911 xassís curt: el concepte original**
+**El Porsche 911 de batalla curta: el concepte original**
 
-Entre les característiques dels primers Porsche 901/911 estava la seva curta distància entre eixos de només 2.111 mm, només 11 mm més que la del 356. Amb un motor força més pesat i que, a més, col·locat més encara per darrere de l'eix del darrere, el comportament dinàmic dels primers Porsche 911 era massa nerviós i va rebre nombroses crítiques, sobretot al mercat més important, l'americà.
+Entre les característiques dels primers Porsche 901/911 hi havia la batalla curta, de només 2.111 mm, tot just 11 mm més que el 356. Amb un motor molt més pesant i situat encara més darrere de l'eix posterior, el comportament dels primers 911 era massa nerviós i va rebre moltes crítiques, sobretot al mercat més important, els Estats Units.
 
-Vam començar amb un inventari bàsic de components i peces i la tasca laboriosa d'identificar les peces perdudes durant els trasllats i es van començar a posar les bases de les tres partides, carrosseria, mecànica i electricitat.
+Vam començar per un inventari bàsic de components i peces, i després per la feina pacient d'identificar què s'havia perdut en els trasllats. Tot seguit vam establir les bases de les tres àrees de treball: carrosseria, mecànica i electricitat.
 
 ## Rehabilitació del motor
 
-En aquest cas el procediment va començar a descarbonitzar i analitzar peça a peça per reconstruir segons els estàndards de la marca aquest propulsor de 2.000cms cúbics i 6 cilindres amb 130hp.
+Aquí la feina va començar descarbonitzant i analitzant cada peça, per reconstruir segons els estàndards de la marca aquest sis cilindres de 2.000 cc i 130 CV.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Restauració integral d'un Porsche 911 sèrie F de 1965, 3](/img/magazine/444711eb-DSC04842.JPG)
@@ -47,11 +47,11 @@ En aquest cas el procediment va començar a descarbonitzar i analitzar peça a p
 ![Restauració integral d'un Porsche 911 sèrie F de 1965, 6](/img/magazine/f3ce3b7c-DSC04845.JPG)
 :::
 
-Aquesta és la imatge del motor un cop acabat i instal·lat.
+Aquí teniu el motor acabat i instal·lat.
 
 ![Foto motor instal·lat](/img/magazine/07326bfa-PHOTO-2022-04-12-12-56-21.jpg)
 
-*Foto motor instal·lat*
+*El motor instal·lat*
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
 ![Restauració integral d'un Porsche 911 sèrie F de 1965, 8](/img/magazine/a197e09c-PHOTO-2022-04-12-12-56-42.jpg)
@@ -62,15 +62,15 @@ Aquesta és la imatge del motor un cop acabat i instal·lat.
 
 ![Restauració integral d'un Porsche 911 sèrie F de 1965, 12](/img/magazine/6f0bf629-IMG_5792.JPG)
 
-### L'opinió de Jordi
+### L'opinió d'en Jordi
 
-Per als més puristes, els 911 de xassís curt són una cosa així com el Sant Grial del model i, encara que els models posteriors tenen millors prestacions, el motor 2 litres resulta molt alegre agafant voltes, el so de la seva fuita aen règim alt enamora i aquell temperat en aquest alt enamora i aquest temperat.
+Per als puristes, els 911 de batalla curta són una mena de Grial del model. Els posteriors corren més, però el 2 litres puja de voltes amb alegria, l'escapament sona de meravella a règim alt i la batalla curta li dona un caràcter especial que els aficionats adoren.
 
-## Els detalls de l'interior són la clau
+## Els detalls de l'interior marquen la diferència
 
-Una de les nostres obsessions és deixar els vehicles segons les especificacions originals. D'aquesta manera, podem tallar el pas del temps i un vehicle de més de quaranta anys tenir l'aparença d'un model acabat de sortir de fàbrica. El procés passa per conèixer cada detall del seu interior.
+Un dels nostres objectius és tornar els cotxes a les especificacions originals. Així podem esborrar el pas del temps i donar a un cotxe de més de quaranta anys l'aspecte d'un model acabat de sortir de fàbrica. Per fer-ho cal conèixer cada detall del seu interior.
 
-**El valor de la restauració està en els detalls.**
+**El valor d'una restauració és als detalls.**
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="square" lightbox}
 ![Restauració integral d'un Porsche 911 sèrie F de 1965, 13](/img/magazine/feb978bf-PHOTO-2021-04-16-12-36-05.jpg)

@@ -1,5 +1,5 @@
 ---
-title: "Presentació de l'Esdeveniment PA10/01 a Madrid"
+title: "Presentació del PA10/01 a Madrid"
 slugSquarespace: "presentacionpa10-01/madrid"
 slugFinal: "presentacion-pa10-01-madrid"
 slugOriginal: "presentacionpa10-01/madrid"
@@ -15,7 +15,7 @@ ctas: []
 ---
 ![El cotxe cobert amb una tela vermella mentre es presenta el PA10/01 davant dels convidats](/img/magazine/3994734b-DSC03536.jpg)
 
-**Valentin Motors Madrid** presenta el **PA10/01** al seu nou esdeveniment: Una obra mestra **única**, el primer **Porsche 911** Reimaginat de manera integral a la capital. Representa la fusió entre l'herència icònica del **911** i la visió contemporània de **Valentin**, cada element ha estat dissenyat i executat amb un únic propòsit: Oferir una experiència irrepetible reservada per als que entenen que la veritable exclusivitat no es compra, es **crea**.
+**Valentin Motors Madrid** presenta el **PA10/01** en un nou esdeveniment. És un cotxe **singular**, el primer **Porsche 911** completament reinterpretat a la capital. El projecte uneix l'herència del **911** amb la visió contemporània de **Valentin**. Cada element s'ha pensat i fabricat amb un sol objectiu: una experiència coherent i feta a mida, que no simplement es compra, sinó que es **crea**.
 
 :::galeria{diseno="cuadricula" porFila="4" proporcion="three-four-vertical" lightbox}
 ![Dos 911 aparcats de nit sota les garlandes de llums d'una terrassa](/img/magazine/a530bcb4-DSC03509.jpg)
@@ -38,8 +38,8 @@ ctas: []
 ![Un convidat posa al costat del PA10/01, amb el cartell de competició al fons](/img/magazine/c5de310e-DSC03597.jpg)
 :::
 
-El **PA10/01** va ser presentat al nostre esdeveniment privat a les **Instalaciones de Madrid**, reservat per a clients selectes, premsa especialitzada i apassionats del motor que comparteixen la nostra visió d'excel·lència.
+El **PA10/01** es va presentar en un acte privat a les nostres **instal·lacions de Madrid**, davant de clients, premsa especialitzada i aficionats al motor.
 
-Per a més informació tenim un article especialitzat a la nostra secció de **Magazine**.
+Per saber-ne més, llegiu l'article complet al nostre **Magazine**.
 
 ![Zaga del PA10/01 amb la inscripció 01|PA10 i les portes obertes](/img/magazine/007e1dae-DSC03555.jpg)

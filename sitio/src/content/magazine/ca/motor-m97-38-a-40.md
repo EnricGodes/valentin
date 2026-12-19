@@ -1,12 +1,12 @@
 ---
-title: "Motor M97 3.8 a 4.0"
+title: "Motor M97, de 3.8 a 4.0"
 slugSquarespace: "porschem9738a40"
 slugFinal: "motor-m97-38-a-40"
 slugOriginal: "porschem9738a40"
 date: 2024-11-26T16:01:14.563000Z
 lang: ca
 categories: ["articulos"]
-excerpt: "3.8 a 4.0 M97"
+excerpt: "M97 de 3.8 a 4.0"
 metaDescripcion: "Rehabilitació d'un motor M97 3.8 amb bore scoring i pas a 4.0 litres: diagnòstic, procés i reconstrucció completa."
 author: "Jordi Edo"
 squarespaceId: "6740b22b8f9098290aa92659"
@@ -17,17 +17,17 @@ ctas:
 ---
 ![Motor acabat llest per a](/img/magazine/144374fd-ba3af457-d7d0-44c2-93c4-f9f1f38289b4.jpg)
 
-*Motor acabat llest per*
+*El motor acabat, a punt per muntar*
 
-Procés complet de rehabilitació de motor M97
+La rehabilitació completa d'un motor M97.
 
-## Motius principals?
+## Quines en van ser les causes?
 
-Bore Scoring
+Bore Scoring.
 
-## Proves?
+## Quines comprovacions es fan?
 
-Compressió motor i BS
+Una prova de compressió i una revisió del Bore Scoring.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Mitja carcassa del motor M97 3.8 amb els tres cilindres i la cadena muntada](/img/magazine/9de21a34-2bbded00-2bc8-458e-95de-ca890ea35ef4.jpg)

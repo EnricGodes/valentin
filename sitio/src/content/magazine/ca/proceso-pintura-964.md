@@ -1,12 +1,12 @@
 ---
-title: "Procés standart pintura a 964 "
+title: "El procés de pintura estàndard en un 964"
 slugSquarespace: "porschepinturaclasica964-9fcrx"
 slugFinal: "proceso-pintura-964"
 slugOriginal: "porschepinturaclasica964-9fcrx"
 date: 2025-03-27T08:37:05.012000Z
 lang: ca
 categories: ["articulos"]
-excerpt: "procés de pintura estàndard a 964"
+excerpt: "Procés de pintura estàndard en un 964"
 metaDescripcion: "El procés estàndard de xapa i pintura sobre una carrosseria 964 RS, fase a fase, tal com es fa al taller."
 author: "Jordi Edo"
 squarespaceId: "67ac64971d833a36f15f5734"
@@ -17,19 +17,19 @@ ctas:
 ---
 ![Carrosseria 964 RS](/img/magazine/7061f8b9-b08f513e-3f0d-41cf-ad82-6494a7d35e92.jpg)
 
-*Carrosseria 964 RS*
+*Carrosseria de 964 RS*
 
-Procés estàndard de carrosseria i pintura a 911 clàssic
+El procés estàndard de carrosseria i pintura en un 911 clàssic.
 
-## Motius principals?
+## Per quins motius?
 
-Restauracions o refresc de pintura completa en clàssics 911 que ja necessiten aquests treballs.
+Les restauracions o els repintats complets de 911 clàssics que ho requereixen.
 
-## Quan fer-ho?
+## Quan cal fer-ho?
 
-És possiblement una de les decisions més complexes de prendre a l'hora d'emprendre refresc de pintura externa als 911 clàssics.
+És una de les decisions més difícils quan s'afronta un repintat exterior d'un 911 clàssic.
 
-Treballs de desmuntar vehicle complet per a una bona preparació de la carrosseria i fondeig.
+La feina obliga a desmuntar completament el cotxe per preparar bé la carrosseria i els aparelladors.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Peces del 964 acabades de pintar en vermell: anells de far, retrovisors i suports](/img/magazine/923a7e89-0d15c0ac-e405-46c2-a4c7-069b9e51c8bd.jpg)

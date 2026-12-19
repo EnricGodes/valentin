@@ -1,12 +1,12 @@
 ---
-title: "Rehabilitació completa motor 964 (M6401 3.6 ) "
+title: "Rehabilitació completa del motor d'un 964 (M64/01 3.6)"
 slugSquarespace: "restauracion-motor-964-36"
 slugFinal: "restauracion-motor-964-36"
 slugOriginal: "restauracion-motor-964-36"
 date: 2022-05-09T16:56:46.117000Z
 lang: ca
 categories: ["restauraciones"]
-excerpt: "El molest d'estar amb el 964 al ralentí en calent i observar el fum blanc que treu el cap pel buit de les rodes del darrere amb la seva olor específica a oli…"
+excerpt: "La molèstia d'estar al ralentí amb el 964 i veure sortir fum blanc pel passaruta del darrere, amb aquella olor d'oli tan característica."
 author: "Enric Godes"
 squarespaceId: "62794409e5ff7861bb8fefde"
 originalUrl: "https://www.valentinmotors.es/magazine/restauracion-motor-964-36"
@@ -14,43 +14,43 @@ ctas: []
 ---
 ![Aspecte final motor ja acoblat](/img/magazine/0aad4e31-foto-14.jpg)
 
-*Aspecte final motor ja acoblat*
+*El motor acabat i instal·lat*
 
-## M6401
+## M64/01
 
-En tota la generació 964 Porsche va fer servir el bloc de 3.600 cc que tanta fiabilitat i satisfaccions ha proporcionat als seus propietaris.
+En tota la generació 964, Porsche va fer servir el motor de 3.600 cc, que va donar fiabilitat i satisfaccions als seus propietaris.
 
-Propulsor disposició boxer de 6 cilindres amb 2 vàlvules per cap i doble encès.
+Un sis cilindres bòxer, amb dues vàlvules per cilindre i doble encesa.
 
-El bloc Mezger és l'estendard de disseny i fiabilitat tant usat al carrer com a la competició.
+El bloc Mezger és una referència de disseny i fiabilitat, tant al carrer com en competició.
 
 ## L'estat inicial
 
-Aquí tenim un exemple comú de fuites d'oli massives per bloc motor cosa que ens obliga a obrir motor complet.
+Un cas típic de fuites d'oli fortes al bloc del motor, que obliguen a obrir-lo del tot.
 
 ![Al volant d'un Porsche per autopista, a última hora de la tarda](/img/magazine/49e62d8d-IMG_5792.JPG)
 
-### L'opinió de Jordi
+### L'opinió d'en Jordi
 
-Si el nostre 964 ja fuga a ceit pel bloc no ens queda cap altra que la rehabilitació completa.
+Si el nostre 964 ja perd oli pel bloc, cal una rehabilitació completa.
 
-Això obliga a desmuntatge complet del motor i substituir peces internes de desgast com segments, coixinets de biela, bancada, semicoixinets de bomba, cadenes i joc de juntes complet part alta i baixa.
+Vol dir desmuntar completament el motor i substituir les peces de desgast internes: segments, coixinets de biela i de bancada, coixinets de la bomba d'oli, cadenes i el joc complet de juntes de la part alta i baixa del motor.
 
-Recomanem substituir els 24 espàrrecs de bloc pels de “dilavar” per evitar un trencament inesperat d'un.
+Recomanem substituir els 24 espàrrecs dels cilindres per espàrrecs Dilavar, perquè cap no es trenqui sense avisar.
 
-Els cilindres al Nicasil ens donen una vida gairebé il·limitada.
+Els cilindres de Nikasil tenen una vida molt llarga.
 
-En el nostre cas, el procés de neteja, descarbonització, verificació i pesatge de peces és clau.
+Per a nosaltres netejar, descarbonitzar, revisar i pesar les peces és essencial.
 
-Sempre la primera fase de desmuntatge és important per verificar l'estat de tots els components i poder diagnosticar algun problema ocult.
+La primera fase, el desmuntatge, sempre és important per verificar l'estat de cada component i detectar possibles problemes ocults.
 
 ## Rehabilitació del motor
 
-Cal diferenciar dos conceptes diferents:
+Cal distingir dos conceptes:
 
--Rehabilitació de motor és quan realitzem desmuntatge complet de tots els components del motor, cargol a cargol i peça a peça per al seu posterior mesurament neteja i pesatge i muntatge del mateix per obtenir un motor amb màxima compressió i km 0.
+- Rehabilitació del motor: desmuntem cada component, cargol a cargol i peça a peça, per mesurar-lo, netejar-lo i pesar-lo. Després el motor es torna a muntar per recuperar la màxima compressió, com si fos nou.
 
--Gran aturada: aquí a Valentin Motors anomenem gran aturada el procés d'intervenció de desacoblament motor i caixa i protocol de revisió completa de sistemes però sense desmuntar el motor complet.
+- Gran revisió: a Valentin Motors anomenem així el desacoblament del conjunt de motor i canvi, seguit d'un protocol de revisió completa de cada sistema, sense desmuntar del tot el motor.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Motor bòxer desmuntat sobre la bancada, amb el col·lector i l'escapament a la vista](/img/magazine/ce5c9824-foto-1.jpg)
@@ -69,18 +69,18 @@ Cal diferenciar dos conceptes diferents:
 ![Rehabilitació completa d'un motor de 964 (M64/01 3.6), 16](/img/magazine/1d0df587-foto-14.jpg)
 :::
 
-Procés de muntatge
+El muntatge.
 
 ![Moment de l'acoblament del motor](/img/magazine/ead23d0d-foto-12.jpg)
 
-*Moment de l'acoblament del motor*
+*El moment en què el motor torna al seu lloc*
 
 ![Rehabilitació completa d'un motor de 964 (M64/01 3.6), 18](/img/magazine/776aa0e5-foto-jordi-2.jpg)
 
-### El tip tecnic de Jordi
+### El consell tècnic d'en Jordi
 
-Recomanem substituir sempre la corretja del delco que distribueix els dos encesos.
+Recomanem canviar sempre la corretja del doble distribuïdor que mou les dues enceses.
 
-Fins avui no se subministra en origen però es pot trobar fàcilment aftermarket.
+Encara no existeix com a recanvi original, però es troba fàcilment com a recanvi alternatiu.
 
-Realitzar sempre guies i seients de vàlvules i sobretot línies dels culatins.
+Les guies i els seients de vàlvula s'han de rectificar sempre, i els conductes d'oli cap a les culates mereixen una revisió atenta.

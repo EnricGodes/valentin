@@ -1,33 +1,33 @@
 ---
-title: "9 eleven headlights per a 964"
+title: "Pilots 9 eleven per al 964"
 slugSquarespace: "porscheclassicseries2023-z4gbf"
 slugFinal: "9-eleven-headlights-964"
 slugOriginal: "porscheclassicseries2023-z4gbf"
 date: 2023-05-10T07:07:15.135000Z
 lang: ca
 categories: ["eventos"]
-excerpt: "9 eleven headlights"
+excerpt: "Pilots 9 eleven"
 metaDescripcion: "Fars i pilots 9 eleven per al 911 sèrie G i el 964: il·luminació actualitzada que respecta les línies originals. Muntatge a Valentín Motors."
 author: "Jordi Edo"
 squarespaceId: "645b3f4038fec05748ef15b6"
 originalUrl: "https://www.valentinmotors.es/magazine/porscheclassicseries2023-z4gbf"
 ctas: []
 ---
-## Disponibles en gamma sèrie G i 964
+## Disponibles per a la sèrie G i el 964
 
-### Bellesa, eficàcia i actualització.
+### Estètica, prestacions i actualització
 
-9 eleven va presentar la seva gamma de tail laights per a tota la sèrie G i 964.
+9 eleven ha presentat la seva gamma de pilots posteriors per a tota la sèrie G i el 964.
 
-El resultat a nivell de qualitat del producte i look és espectacular.
+El producte ofereix un bon nivell de qualitat i un aspecte més actual.
 
 ![Pilot posterior LED encès en un 964 blanc, amb la banda PORSCHE il·luminada](/img/magazine/31da80de-6d1eca3b-32a4-4a41-adff-b30c183d1cf0.jpg)
 
-### Instal·lació i muntatge
+### Muntatge
 
-A Valentin Motors disposem dels kits d'instal·lació i producte.
+A Valentin Motors tenim el producte i els kits de muntatge en estoc.
 
-## Canvi de look per al 964
+## Un nou aspecte per al 964
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Detall del pilot LED del 964 blanc vist des del darrere, amb l'aleta i el para-xocs](/img/magazine/fb8eae21-6d1eca3b-32a4-4a41-adff-b30c183d1cf0.jpg)

@@ -1,12 +1,12 @@
 ---
-title: "Restauració completa sistema injecció CIS (911 des de 1975 fins 1982)"
+title: "Restauració completa del sistema d'injecció CIS (911 del 1975 al 1982)"
 slugSquarespace: "restauracionsistemacis"
 slugFinal: "restauracion-sistema-inyeccion-cis"
 slugOriginal: "restauracionsistemacis"
 date: 2025-03-27T08:50:45.705000Z
 lang: ca
 categories: ["articulos"]
-excerpt: "Restauració CIS"
+excerpt: "Restauració del CIS"
 metaDescripcion: "Restauració completa del sistema d'injecció CIS d'un 911 de 1975 a 1982: per què és tan important com la mecànica en reconstruir un motor."
 metaTitulo: "Restauració del sistema d'injecció CIS d'un 911"
 author: "Jordi Edo"
@@ -18,19 +18,19 @@ ctas:
 ---
 ![Plat Sonda abans i després](/img/magazine/3c2d72f2-b4bd5275-558c-4eae-ba55-99ab322981e6.jpg)
 
-*Plat Sonda abans i després*
+*El plat sonda, abans i després*
 
-Procés complet de restauració completa sistema CIS
+La restauració completa d'un sistema CIS.
 
-## Motius principals?
+## Per quins motius?
 
-Quan reconstruïm un motor complet no només són les peces mecàniques, la injecció compta amb un paper principal en tot el procés i en el funcionament final del treball.
+Quan rehabilitem un motor complet, la mecànica no ho és tot: la injecció té un paper principal en el procés i en el funcionament final del motor.
 
-**REALITZEM RESTAURACIONS DEL SISTEMA PER A ALTRES TALLERS**
+**També restaurem aquests sistemes per a altres tallers**
 
 ## Components
 
-Actueu-vos al plat sonda, comprovació d'injector en fred, sanejament i reconstrucció del distribuïdor, substitució de membranes, juntes, sanejament del cilindre intern, reconstrucció del regulador, resistència del regulador, filtre, papallona prèvia arrencada, vàlvula auxiliar d'aire, i comprovació
+Treballem el plat sonda i revisem els injectors d'arrencada en fred, netegem i reconstruïm el dosificador-distribuïdor, canviem membranes i juntes, netegem el pistó de comandament, reconstruïm el regulador d'escalfament, comprovem la resistència del regulador i el filtre, revisem la papallona i la vàlvula d'aire addicional, i ho provem tot al banc.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Restauració completa d'un sistema d'injecció CIS (911 de 1975 a 1982), 2](/img/magazine/3fc47bb8-9be26eb6-ca12-4ddb-9216-7d8916899168.jpg)

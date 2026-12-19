@@ -1,12 +1,12 @@
 ---
-title: "997.1 turbo (Rehabilitació motor per avaria)"
+title: "997.1 Turbo: rehabilitació del motor després d'una avaria"
 slugSquarespace: "porsche9971turbo"
 slugFinal: "9971-turbo-rehabilitacion-motor"
 slugOriginal: "porsche9971turbo"
 date: 2024-10-22T12:34:45.654000Z
 lang: ca
 categories: ["articulos"]
-excerpt: "Reparació motor 997.1 turbo"
+excerpt: "Reparació del motor d'un 997.1 Turbo"
 metaDescripcion: "Rehabilitació completa del motor d'un 997.1 Turbo amb soroll intern: diagnòstic, desmuntatge i reconstrucció a la nostra sala de motors."
 author: "Jordi Edo"
 squarespaceId: "671772daf31416031694012b"
@@ -17,15 +17,15 @@ ctas:
 ---
 ![El motor del 997.1 Turbo embalat en un palet, dins la furgoneta](/img/magazine/d42ebe6b-IMG-20240702-WA0005.jpeg)
 
-Procés complet de rehabilitació de motor de 997.1 turbo
+La rehabilitació completa del motor d'un 997.1 Turbo.
 
-## Motius principals?
+## Quines en van ser les causes?
 
-Soroll intern motor
+Un soroll intern al motor.
 
-## Proves?
+## Quines comprovacions es fan?
 
-Compressió motor i endoscopi cilindres.
+Una prova de compressió i una endoscòpia dels cilindres.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Motor del 997.1 Turbo acabat de descarregar, amb la caixa del filtre d'aire a sobre](/img/magazine/8ca378e5-20240315_143644.jpg)

@@ -1,12 +1,12 @@
 ---
-title: "Motor sèrie G 3.2"
+title: "Motor 3.2 de la sèrie G"
 slugSquarespace: "porschem9738a40-y4b85"
 slugFinal: "motor-serie-g-32"
 slugOriginal: "porschem9738a40-y4b85"
 date: 2025-09-18T11:03:04.182000Z
 lang: ca
 categories: ["articulos"]
-excerpt: "3.2 rehabilitació completa"
+excerpt: "Rehabilitació completa d'un motor 3.2"
 metaDescripcion: "Rehabilitació completa del motor 3.2 d'un 911 sèrie G: desmuntatge, verificació de cada component i reconstrucció, fase a fase."
 author: "Jordi Edo"
 squarespaceId: "68cbbfc5f6f39476e82c54de"
@@ -17,7 +17,7 @@ ctas:
 ---
 ![Motor sèrie G 3.2 turboalimentat acabat, amb la turbina en marfil i el filtre cònic vermell](/img/magazine/6da1e3ca-WhatsApp-Image-2025-09-10-at-18.05.26-1-.jpeg)
 
-Procés complet de rehabilitació de motor 3.2
+La rehabilitació completa d'un motor 3.2.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Carcassa del motor 3.2 sèrie G tancada, amb les cadenes de distribució penjant](/img/magazine/32fa31a1-WhatsApp-Image-2025-06-07-at-08.20.55.jpeg)

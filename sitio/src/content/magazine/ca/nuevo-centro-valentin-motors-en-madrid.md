@@ -6,7 +6,7 @@ slugOriginal: "nuevo-centro-valentin-motors-en-madrid"
 date: 2023-12-29T11:29:37.395000Z
 lang: ca
 categories: []
-excerpt: "En Jordi Edo explica els serveis que el nou centre de Leganes ofereix a la comunitat porschista de Madrid."
+excerpt: "En Jordi Edo explica els serveis que el nou centre de Leganés ofereix a la comunitat Porsche de Madrid."
 metaTitulo: "El nou centre Valentín Motors a Madrid, per Jordi Edo"
 author: "Jordi Edo"
 squarespaceId: "658d71ca44f03b70c0181754"

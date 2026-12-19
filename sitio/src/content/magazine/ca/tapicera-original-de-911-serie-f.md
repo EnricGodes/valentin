@@ -1,12 +1,12 @@
 ---
-title: "Treballs de tapisseria original de 911 sèrie F"
+title: "La tapisseria original del 911 sèrie F"
 slugSquarespace: "tapicera-original-de-911-serie-f"
 slugFinal: "tapicera-original-de-911-serie-f"
 slugOriginal: "tapicera-original-de-911-serie-f"
 date: 2022-10-10T12:32:30.077000Z
 lang: ca
 categories: ["restauraciones"]
-excerpt: "Els entapissats d'un 911 són part clau de la restauració."
+excerpt: "La tapisseria d'un 911 és una part clau de la restauració."
 metaDescripcion: "Tapisseria original d'un 911 sèrie F: investigació i col·locació dels materials correctes, una feina que afecta directament el valor final de la unitat."
 author: "Enric Godes"
 squarespaceId: "63440f878646c219817264fc"
@@ -15,19 +15,19 @@ ctas: []
 ---
 ![Aspecte final motor ja acoblat](/img/magazine/a9f21c0f-tap-8.jpg)
 
-*Aspecte final motor ja acoblat*
+*L'interior acabat*
 
 ## Interiors clàssics
 
-El treball als interiors dels 911 clàssics és complet a nivell de recerca i de qualitats.
+La feina en els interiors dels 911 clàssics exigeix una recerca minuciosa i materials de qualitat.
 
-L'elecció dels materials i de la seva col·locació és clau i afecta el valor de la unitat en un alt índex.
+L'elecció dels materials i la manera de col·locar-los són decisives, i pesen molt en el valor del cotxe.
 
 ![Al volant d'un Porsche per autopista, a última hora de la tarda](/img/magazine/49e62d8d-IMG_5792.JPG)
 
-### L'opinió de Jordi
+### L'opinió d'en Jordi
 
-Un dels moments més delicats a la restauració són els interiors. Triar bé les teles, la qualitat i el treball és un procés clau en qualsevol restauració.
+L'interior és una de les parts més delicades d'una restauració. Triar els teixits adequats, assegurar-ne la qualitat i cuidar l'execució és essencial en qualsevol projecte.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Tapisseria original d'un 911 sèrie F, 3](/img/magazine/e26cff74-tap-2.jpg)
@@ -40,4 +40,4 @@ Un dels moments més delicats a la restauració són els interiors. Triar bé le
 ![Tapisseria original d'un 911 sèrie F, 10](/img/magazine/c8547faf-tap-9.jpg)
 :::
 
-Procés de muntatge
+El muntatge.

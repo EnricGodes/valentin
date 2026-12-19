@@ -1,12 +1,12 @@
 ---
-title: "Rehabilitació motor complet 3.2 sèrie G coupe 1985"
+title: "Rehabilitació completa del motor 3.2 d'un 911 sèrie G coupé del 1985"
 slugSquarespace: "porscheroturasmotorm96valentin-ey2wg"
 slugFinal: "rehabilitacion-motor-32-serie-g-1985"
 slugOriginal: "porscheroturasmotorm96valentin-ey2wg"
 date: 2024-10-21T15:43:36.532000Z
 lang: ca
 categories: ["articulos"]
-excerpt: "Reparació motor 3.2"
+excerpt: "Reparació d'un motor 3.2"
 metaDescripcion: "Rehabilitació del motor 3.2 d'un 911 sèrie G coupé de 1985 després de valors de compressió baixos i fuites d'oli procedents del bloc."
 metaTitulo: "Rehabilitació del motor 3.2 d'un 911 sèrie G de 1985"
 author: "Jordi Edo"
@@ -18,23 +18,23 @@ ctas:
 ---
 ![Rehabilitació d'un motor 3.2 de la sèrie G, 1](/img/magazine/f2e62726-20240809_143706.jpg)
 
-*bloc motor ja tancat*
+*El bloc del motor, ja tancat*
 
-Procés complet de rehabilitació de motor d'un 3.2 sèrie G.
+La rehabilitació completa d'un motor 3.2 de la sèrie G.
 
-## Motius principals?
+## Per quins motius?
 
-Principalment per prova de compressions motor no òptimes i fuites d'oli per bloc motor.
+Sobretot valors de compressió insuficients i fuites d'oli al bloc del motor.
 
-## Proves?
+## Quines comprovacions es fan?
 
-Realitzem proves de compressió motor.
+Fem una prova de compressió.
 
 ## Fuites d'oli
 
-Les més propenses són les de distribució i tapes de balancins part baixa, encara que part alta es realitzen en conjunt.
+Les zones més propenses a fuites són les tapes de la distribució i les tapes de balancins inferiors, tot i que també es revisen les superiors.
 
-Si les fuites d'oli són per bloc ja ens obliga a fer motor complet.
+Si l'oli surt del bloc, cal rehabilitar el motor sencer.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![El motor 3.2 sèrie G tal com va arribar al taller, sobre el cavallet](/img/magazine/be4e380c-20240328_084511.jpg)

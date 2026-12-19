@@ -6,7 +6,7 @@ slugOriginal: "restauracion964backdating2023-kdlc4-mjz6r"
 date: 2023-06-14T12:51:23.869000Z
 lang: ca
 categories: ["restauraciones"]
-excerpt: "Segueix el procés de restauració d’aquest backdating de 964."
+excerpt: "Seguiu la restauració d'aquest backdating sobre base 964."
 metaDescripcion: "El backdating d'un 964 de principi a fi: sense manual ni còpia de Singer. El projecte defineix la identitat del cotxe i el seu valor futur."
 author: "Jordi Edo"
 squarespaceId: "6489aee265f5d357c2638f98"

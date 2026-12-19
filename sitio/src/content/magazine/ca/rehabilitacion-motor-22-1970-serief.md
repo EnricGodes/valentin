@@ -1,12 +1,12 @@
 ---
-title: "Rehabilitació completa motor 2.2 1970 sèrie F"
+title: "Rehabilitació completa del motor 2.2 d'un 911 sèrie F del 1970"
 slugSquarespace: "rehabilitacion-motor-22-1970-serief"
 slugFinal: "rehabilitacion-motor-22-1970-serief"
 slugOriginal: "rehabilitacion-motor-22-1970-serief"
 date: 2022-10-10T12:48:20.445000Z
 lang: ca
 categories: ["restauraciones"]
-excerpt: "motor 2.2 1970"
+excerpt: "Motor 2.2 del 1970"
 metaDescripcion: "Rehabilitació completa del motor 2.2 d'un 911 sèrie F de 1970: desmuntatge, verificació de cada component i reconstrucció."
 metaTitulo: "Rehabilitació del motor 2.2 d'un 911 sèrie F de 1970"
 author: "Enric Godes"
@@ -16,21 +16,21 @@ ctas: []
 ---
 ![Aspecte final motor ja acoblat](/img/magazine/4507843c-motor-1.jpg)
 
-*Aspecte final motor ja acoblat*
+*El motor acabat i instal·lat*
 
 ## Motor 2.2
 
-Rehabilitació completa motor 1970
+Rehabilitació completa d'un motor del 1970.
 
-Sempre la primera fase de desmuntatge és important per verificar l'estat de tots els components i poder diagnosticar algun problema ocult.
+La primera fase, el desmuntatge, sempre és important per verificar l'estat de cada component i detectar possibles problemes ocults.
 
 ## Rehabilitació del motor
 
-Cal diferenciar dos conceptes diferents:
+Cal distingir dos conceptes:
 
--Rehabilitació de motor és quan realitzem desmuntatge complet de tots els components del motor, cargol a cargol i peça a peça per al seu posterior mesurament neteja i pesatge i muntatge del mateix per obtenir un motor amb màxima compressió i km 0.
+- Rehabilitació del motor: desmuntem cada component, cargol a cargol i peça a peça, per mesurar-lo, netejar-lo i pesar-lo. Després el motor es torna a muntar per recuperar la màxima compressió, com si fos nou.
 
--Gran aturada: aquí a Valentin Motors anomenem gran aturada el procés d'intervenció de desacoblament motor i caixa i protocol de revisió completa de sistemes però sense desmuntar el motor complet.
+- Gran revisió: a Valentin Motors anomenem així el desacoblament del conjunt de motor i canvi, seguit d'un protocol de revisió completa de cada sistema, sense desmuntar del tot el motor.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Vano motor del 911 sèrie F vermell amb el motor 2.2 muntat i la turbina daurada](/img/magazine/d4e57210-motor-1.jpg)

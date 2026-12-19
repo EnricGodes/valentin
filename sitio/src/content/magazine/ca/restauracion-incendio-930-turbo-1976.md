@@ -1,12 +1,12 @@
 ---
-title: "Restauració per incendi 911 930 turbo 1975"
+title: "Restauració després d'un incendi: 911 Turbo 930 del 1975"
 slugSquarespace: "restauracion-incendio-930-turbo-1976"
 slugFinal: "restauracion-incendio-930-turbo-1976"
 slugOriginal: "restauracion-incendio-930-turbo-1976"
 date: 2022-10-11T05:48:02.030000Z
 lang: ca
 categories: ["restauraciones"]
-excerpt: "Segueix el procés de restauració d'aquest preciós 930, que va arribar a les nostres instal·lacions després d'haver patit un incendi a la zona motor."
+excerpt: "Seguiu la restauració d'aquest preciós 930, que ens va arribar després d'un incendi al compartiment del motor."
 author: "Enric Godes"
 squarespaceId: "6344fd2a926bac6467fd8627"
 originalUrl: "https://www.valentinmotors.es/magazine/restauracion-incendio-930-turbo-1976"
@@ -17,29 +17,29 @@ ctas: []
 
 ## L'estat inicial
 
-Aquest 930 va arribar a les nostres instal·lacions després d'haver patit un incendi a la zona motor probablement per vellesa de les canonades de gasolina o *racors* que van causar l'incendi que no va ser possible apagar fins al cap de quaranta minuts.
+Aquest 930 ens va arribar després d'un incendi al compartiment del motor, probablement per l'envelliment dels tubs de gasolina o dels *racords*. El foc no es va poder apagar fins al cap de quaranta minuts.
 
-El temps és clau en els incendis i aquesta vegada va destruir completament el 75% dels components de motor com podeu apreciar a les fotos de desmuntatge.
+En un incendi el temps és decisiu; aquí el foc va destruir completament el 75% dels components del motor, com mostren les fotos del desmuntatge.
 
 ![Restauració 930 incenci](/img/magazine/0aa6bda0-f19.jpg)
 
-*Aspecte de la unitat nouvinguda als nostres tallers de la Gran Via de Barcelona al juliol 2022*
+*El cotxe quan va arribar al nostre taller de la Gran Via, a Barcelona, el juliol del 2022*
 
 ![Al volant d'un Porsche per autopista, a última hora de la tarda](/img/magazine/49e62d8d-IMG_5792.JPG)
 
-### L'opinió de Jordi
+### L'opinió d'en Jordi
 
-Aquests reptes ens encanten.
+Els reptes d'aquest tipus ens motiven.
 
-Tenir l'oportunitat i la confiança del client dipositada a la nostra feina ens empeny a realitzar aquests projectes que sens dubte es valoren pels detalls.
+L'oportunitat de tirar endavant aquest projecte i la confiança del client en la nostra feina ens empenyen a fer restauracions el valor de les quals és als detalls.
 
-Una de les fases va ser esbrinar quins entapissats portava de fàbrica, ja que en una anterior restauració es va entapissar tot l'interior en negre, després vam descobrir que el seu interior era al preciós *copper* combinat amb negre i cel blanc que recuperarem.
+Una de les fases va ser recuperar la tapisseria de fàbrica. En una restauració anterior tot l'interior s'havia refet en negre, però vam descobrir que originalment era *copper*, combinat amb negre i un cel de sostre blanc, que recuperarem.
 
-La primera fase de desmuntatge és important per verificar l'estat de tots els components i planificar el procés de restauració.
+La primera fase, el desmuntatge, és important per verificar l'estat de cada component i planificar la restauració.
 
-## Estat inicial del procés
+## El projecte al començament
 
-Aquí mostrem algunes imatges de l'estat inicial del projecte i la magnitud.
+Aquí teniu algunes imatges del projecte en les primeres fases i del seu abast.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![El 911 930 Turbo blau després de l'incendi, amb la zaga i l'aleta calcinades](/img/magazine/a5dee6d3-f-1.jpg)
@@ -64,7 +64,7 @@ Aquí mostrem algunes imatges de l'estat inicial del projecte i la magnitud.
 
 ## Mecànica: restauració del motor
 
-Treballs associats al procés de restauració del motor
+Treballs fets dins de la restauració del motor.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
 ![Càrter del 930 Turbo obert amb el cigonyal, les bieles i la cadena](/img/magazine/8abff257-f25.jpg)
@@ -83,9 +83,9 @@ Treballs associats al procés de restauració del motor
 ![El motor del 930 Turbo muntat sobre la seva bancada, amb l'escapament i el silenciador](/img/magazine/408950f7-54d92ded-4051-4da9-a296-2a3abd9560f0.jpg)
 :::
 
-## Carrosseria i interiors
+## Carrosseria i interior
 
-L'incendi va provocar grans danys a la carrosseria i va desaparèixer gairebé tota la part interior del darrere
+L'incendi va malmetre greument la carrosseria i va destruir gairebé tota la part posterior de l'habitacle.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
 ![Restauració d'un 911 930 Turbo de 1975 després d'un incendi, 35](/img/magazine/8e3c0ccc-restauraci-n_930-7-.jpeg)

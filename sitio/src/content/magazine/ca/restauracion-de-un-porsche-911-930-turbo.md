@@ -1,12 +1,12 @@
 ---
-title: "Restauració integral de Porsche 911 930 Turbo"
+title: "Restauració integral d'un Porsche 911 Turbo 930"
 slugSquarespace: "restauracion-de-un-porsche-911-930-turbo"
 slugFinal: "restauracion-de-un-porsche-911-930-turbo"
 slugOriginal: "restauracion-de-un-porsche-911-930-turbo"
 date: 2022-01-08T10:21:45.070000Z
 lang: ca
 categories: ["restauraciones"]
-excerpt: "Restauració integral d'un 911 Turbo 930 de 1988. En aquesta intervenció vam fer la gran aturada del motor, la transmissió la carrosseria i interiors"
+excerpt: "Restauració integral d'un 911 Turbo 930 del 1988: rehabilitació del motor i de la transmissió, carrosseria i interior."
 metaDescripcion: "Restauració integral d'un 911 Turbo 930 de 1988: gran revisió de motor i transmissió, més carrosseria i interiors restaurats completament."
 author: "Enric Godes"
 squarespaceId: "61d561368ce7d244c37cdc55"
@@ -15,45 +15,45 @@ ctas: []
 ---
 ![Restauració integral Porsche 911 930 Turbo](/img/magazine/353f5822-WhatsApp-Image-2019-05-06-at-16.38.40-3.jpeg)
 
-*Peces de la carrosseria preparades per a la seva instal·lació*
+*Elements de carrosseria a punt per muntar*
 
-## 911 Turbo una icona Porsche
+## El 911 Turbo, una icona de Porsche
 
-L'any 1975 Porsche va llançar al mercat el model 930, un vehicle turboalimentat amb gasos d'escapament. El 930 tenia un spoiler del darrere que li va conferir la seva silueta característica.
+El 1975 Porsche va llançar el 930, un cotxe sobrealimentat amb turbocompressor de gasos d'escapament. El 930 portava un aleró posterior que li donava la seva silueta característica.
 
-Des de llavors han sorgit diverses motoritzacions, des de l'original 3.0 de 260 CV fins a la 3.3 de 300 CV, convertint-se en objecte de desig dels amants dels clàssics *aircooled*.
+Van seguir diversos motors, del 3.0 original de 260 CV al 3.3 de 300 CV, i el model es va convertir en un objecte de desig per als aficionats als clàssics *refrigerats per aire*.
 
 ## L'estat inicial
 
-Aquest projecte ens va arribar a través d'un nou client que acabava d'adquirir aquesta unitat en una fira de vehicle clàssic d'ocasió i estava buscant una restauració completa totalment original del vehicle.
+El projecte ens va arribar d'un client nou, que acabava de comprar el cotxe en una fira de vehicles clàssics d'ocasió i volia una restauració completa que respectés la configuració original.
 
-El seu primer propietari va ser una model de Tenerife guanyadora del concurs de Miss Espanya allà pels anys 80 i vam poder verificar que el seu quilometratge era real i mantenia molts aspectes importants d'inversió i valor futur.
+La primera propietària va ser una model de Tenerife, escollida Miss Espanya als anys vuitanta. Vam poder comprovar que el quilometratge era real i que el cotxe conservava elements importants per al seu valor i per a una inversió futura.
 
 ![Olga Delgado](/img/magazine/8edb2bd6-olga.jpg)
 
-### L'opinió d'Olga
+### L'opinió de l'Olga
 
-Després de diverses trucades telefòniques i converses ens va arribar la unitat al taller i vam poder comprovar que estava en un estat original però amb alguns treballs realitzats a mitges i que presentava els defectes i desperfectes d'unitats amb molts anys sense manteniment ni cures.
+Després de diverses trucades i converses, el cotxe va arribar al taller. Vam veure que conservava la configuració original, però amb algunes feines a mitges i els defectes propis d'un cotxe que ha passat molts anys sense manteniment ni atencions.
 
-Sempre la primera fase és de proves, provar la unitat a l'estat que ve i veure els punts que realment necessiten treballs a fons o que han deixat de ser operatius en el temps.
+La primera fase sempre consisteix a provar el cotxe: el conduïm tal com arriba i determinem quins punts demanen una feina a fons o han deixat de funcionar amb el temps.
 
-Posteriorment procedim a desacoblar la càpsula motor/canvi i la portem a la sala de motors.
+Després desacoblem el conjunt de motor i canvi i el portem al taller de motors.
 
-L'això del vehicle va passar a la sala de restauració per acuradament començar a desmuntar-se guardant bé tots els cargols i amb màxim ordre i pulcritud.
+La resta del cotxe va passar al taller de restauració, on es va desmuntar amb cura, amb tota la cargoleria desada en un ordre rigorós.
 
-La carrosseria es va deixar completament nua i començar amb els processos de sanejament de planxa i pintura.
+La carrosseria es va deixar completament a la xapa per començar la planxisteria i la pintura.
 
-Mentrestant a la sala de motors es van començar els treballs de desmuntatge motor complet, revisió completa de caixa de canvis i kit de transmissió i embragatge.
+Mentrestant, al taller de motors, l'equip va desmuntar completament el motor, va revisar el canvi i va comprovar la transmissió i el kit d'embragatge.
 
-El muntatge del motor es va fer sota els màxims estendards de qualitat i originalitat.
+El motor es va tornar a muntar amb criteris estrictes de qualitat i originalitat.
 
 ## Rehabilitació del motor
 
-Cal diferenciar dos conceptes diferents:
+Cal distingir dos conceptes:
 
--Rehabilitació de motor és quan realitzem desmuntatge complet de tots els components del motor, cargol a cargol i peça a peça per al seu posterior mesurament neteja i pesatge i muntatge del mateix per obtenir un motor amb màxima compressió i km 0.
+- Rehabilitació del motor: desmuntem cada component, cargol a cargol i peça a peça, per mesurar-lo, netejar-lo i pesar-lo. Després el motor es torna a muntar per recuperar la màxima compressió, com si fos nou.
 
--Gran aturada: aquí a Valentin Motors anomenem gran aturada el procés d'intervenció de desacoblament motor i caixa i protocol de revisió completa de sistemes però sense desmuntar el motor complet.
+- Gran revisió: a Valentin Motors anomenem així el desacoblament del conjunt de motor i canvi, seguit d'un protocol de revisió completa de cada sistema, sense desmuntar del tot el motor.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![El motor del 930 Turbo muntat al cotxe vermell, amb el turbo i l'admissió](/img/magazine/ed0e7f8d-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.40.32-6.jpeg)
@@ -70,11 +70,11 @@ Cal diferenciar dos conceptes diferents:
 ![El motor del 930 Turbo muntat al suport, amb el turbo i els tubs](/img/magazine/f3c9e0fa-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.40.32-5.jpeg)
 :::
 
-Finalment el motor va quedar en un estat impecable, tenim una comparativa de l'abans/després:
+Al final el motor va quedar en un estat impecable. La comparació següent mostra l'abans i el després:
 
 ![Comparativa de l'estat inicial del motor amb el resultat final](/img/magazine/7e1e7c4a-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.38.37-1.jpg)
 
-*Comparativa de l'estat inicial del motor amb el resultat final*
+*El motor abans i després*
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
 ![Motor i caixa del 930 Turbo acoblats sobre el suport de treball](/img/magazine/3c04a686-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.40.32-4.jpeg)
@@ -83,15 +83,15 @@ Finalment el motor va quedar en un estat impecable, tenim una comparativa de l'a
 
 ![Retrat de Valentín al taller, durant la restauració del 930 Turbo](/img/magazine/755aa9de-valenti.jpg)
 
-### L'opinió de Valentí
+### L'opinió d'en Valentí
 
-L'any model 1989 la caixa de canvis manual de 4 velocitats es va substituir per una de 5 velocitats, això va fer que la reconstrucció fos més senzilla ja que coneixem a la de 1990.
+Per a l'any model 1989, el canvi manual de 4 marxes es va substituir per un de 5. La reconstrucció va ser més senzilla, perquè coneixem perfectament aquest canvi, proper als dels cotxes dels anys noranta.
 
-## La carrosseria i la pintura del 930 Turbo
+## Carrosseria i pintura del 930 Turbo
 
-Una de les nostres obsessions és deixar els vehicles segons les especificacions originals. D'aquesta manera, podem tallar el pas del temps i un vehicle de més de quaranta anys tenir l'aparença d'un model acabat de sortir de fàbrica. El procés passa per:
+Un dels nostres objectius és tornar els cotxes a les especificacions originals. Així podem esborrar el pas del temps i donar a un cotxe de més de quaranta anys l'aspecte d'un model acabat de sortir de fàbrica. El procés inclou:
 
-### Desmuntar els components
+### Desmuntatge dels components
 
 :::galeria{diseno="carrusel" porFila="3" proporcion="standard"}
 ![El 930 Turbo granat sense motor ni para-xocs, sobre l'elevador](/img/magazine/bf4d89c9-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.38.37-4.jpeg)
@@ -115,6 +115,6 @@ Una de les nostres obsessions és deixar els vehicles segons les especificacions
 ![El 930 Turbo granat ja muntat, de tres quarts davanter al taller](/img/magazine/082b6e57-1-images-930.Turbo-WhatsApp-Image-2019-05-06-at-16.40.32-2.jpeg)
 :::
 
-## El resultat final: 911 Turbo restauració integral
+## El resultat: una restauració integral de 911 Turbo
 
-El resultat final és un vehicle espectacular que permet tornar a sentir les sensacions amb què vehicle va ser originalment construït. Una tasca de diversos mesos el fruit de la qual és l'orgull del taller
+El resultat permet recuperar les sensacions per a les quals es va dissenyar el cotxe. És fruit de diversos mesos de feina.

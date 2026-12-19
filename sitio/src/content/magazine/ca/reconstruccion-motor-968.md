@@ -1,12 +1,12 @@
 ---
-title: "Reconstrucció motor 968"
+title: "Rehabilitació del motor d'un 968"
 slugSquarespace: "porsche968"
 slugFinal: "reconstruccion-motor-968"
 slugOriginal: "porsche968"
 date: 2026-01-23T14:38:06.787000Z
 lang: ca
 categories: ["articulos"]
-excerpt: "motor 968"
+excerpt: "Motor de 968"
 metaDescripcion: "Reconstrucció del motor d'un Porsche 968 que va perdre la pressió d'oli per una avaria de la bomba: diagnòstic i procés complet."
 author: "Jordi Edo"
 squarespaceId: "697386404e017262ea3e3595"
@@ -17,13 +17,13 @@ ctas:
 ---
 ![Motor del 968 acabat sobre el palet, amb el volant bimassa i el col·lector d’admissió muntats](/img/magazine/387b36ed-d328efb7-553e-456e-9f8c-43ec749a173b.jpg)
 
-*Motor acabat llest per entrega*
+*El motor acabat, a punt per lliurar*
 
-Procés complet de rehabilitació de motor de 968 per manca de pressió d'oli
+La rehabilitació completa del motor d'un 968 després d'una pèrdua de pressió d'oli.
 
-## Motius principals?
+## Quines en van ser les causes?
 
-Manca de pressió d'oli motor per error de bomba
+Una pèrdua de pressió d'oli del motor per una avaria de la bomba.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Bloc del motor del 968 obert, amb els cilindres i els coixinets a la vista](/img/magazine/6e767ff7-0bbaf15e-eebb-456c-85f6-4d60cbe1fc13.jpg)

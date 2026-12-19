@@ -1,12 +1,12 @@
 ---
-title: "Deu coses que has de saber abans de comprar un Porsche 911"
+title: "Deu coses que cal saber abans de comprar un Porsche 911"
 slugSquarespace: "10-cosas-que-debes-saber-antes-de-comprar-un-porsche-911"
 slugFinal: "10-cosas-que-debes-saber-antes-de-comprar-un-porsche-911"
 slugOriginal: "10-cosas-que-debes-saber-antes-de-comprar-un-porsche-911"
 date: 2019-08-28T17:04:00.360000Z
 lang: ca
 categories: ["articulos"]
-excerpt: "10 consells que has de seguir abans d'adquirir un Porsche 911. Saps com detectar si ha patit un accident? saps que pots sol·licitar un informe detallat? quines comprovacions són importants?"
+excerpt: "10 consells abans de comprar un Porsche 911. Sabeu detectar si ha tingut un accident? Sabeu que podeu demanar un informe detallat? Quines comprovacions compten?"
 metaDescripcion: "Deu comprovacions abans de comprar un 911: com detectar danys d'accident, quins informes pots demanar i què cal revisar abans de pagar."
 metaTitulo: "Deu comprovacions abans de comprar un Porsche 911"
 author: "Enric Godes"
@@ -14,98 +14,98 @@ squarespaceId: "61b09080eb819c495a74a928"
 originalUrl: "https://www.valentinmotors.es/magazine/10-cosas-que-debes-saber-antes-de-comprar-un-porsche-911"
 ctas: []
 ---
-Els conductors es deixen emportar pel preu o el disseny abans de comprar un cotxe, però hi ha altres factors importants a considerar. Enumerem a continuació 10 consells per a la compra d'un 911 de segona mà.
+Qui compra es deixa guiar sovint pel preu o pel disseny, però hi entren en joc altres factors importants. Aquí teniu 10 consells per comprar un 911 de segona mà.
 
 ![10 coses que has de saber](/img/magazine/0d369871-10cosassaberantesdecomprar.jpg)
 
-*Consells per adquirir el cotxe somiat*
+*Consells per comprar el cotxe dels vostres somnis*
 
-## 1. El llibre de servei
+## 1. El llibre de manteniment
 
-El **llibre de manteniment** del cotxe habitualment conté les instruccions de conservació i manteniment del cotxe. És un registre de **totes les intervencions realitzades**, degudament segellades pels tallers. En definitiva, és l'historial de serveis a més d'una guia per conèixer la vida actual d'un vehicle. Ens donarà pistes sobre:
+El **llibre de manteniment** del cotxe sol contenir les seves indicacions de manteniment. S'hi registren **totes les feines fetes**, segellades pels tallers. En resum, és l'historial de manteniment i la guia de la vida del cotxe. Ens diu:
 
-1. Les **cures** que ha proporcionat el propietari.
-2. Si ha estat revisat per **tallers especialitzats**.
-3. Si s'han seguit les **especificacions** del fabricant.
+1. Amb quina **cura** l'ha tractat el propietari.
+2. Si l'han mantingut **tallers especialitzats**.
+3. Si s'han respectat les **especificacions** del fabricant.
 
-Desconfia, per tant, de llibres que no estiguin segellats o l'activitat dels quals no sigui consistent amb les revisions aconsellades.
+Desconfieu, doncs, dels llibres sense segells o amb registres que no corresponen als intervals de manteniment recomanats.
 
-## 2. Revisió pre-compra
+## 2. Inspecció abans de la compra
 
-A **Valentín Motores realitzem revisions prèvies** a l'adquisició de vehicles, busquem possibles fallades mecàniques o incidències no visibles que passen inadvertides als ulls dels no especialitzats a Porsche.
-Si vols revisar un Porsche 911 pel teu compte, aquests són alguns dels punts que hauries de revisar:
+**A Valentín Motors fem inspeccions abans de la compra**. Busquem els defectes mecànics o els problemes ocults que poden passar fàcilment per alt a qui no coneix Porsche com un especialista.
+Si voleu examinar vosaltres mateixos un Porsche 911, aquí teniu alguns punts per revisar:
 
-1. **Quilometratge**. La mitjana anual d'un vehicle és aproximadament 20.000 quilòmetres. Desconfia de vehicles amb un quilometratge injustificadament baix.
-2. **Pintura**. Al voltant del tub de fuita, en motllures i finestres poden aparèixer signes que indiquen si un automòbil ha estat repintat.
-3. Vehicles que han patit una **col·lisió**. Si les juntes del cos estan desalineades segurament el vehicle ha patit algun accident. La rugositat als contorns dels panells del cossos és indicatiu que ha estat reparat. Inspecciona també l'estat de les motllures, les defenses i la graella.
-4. **Fuites**. Les úniques pèrdues del líquid que hauria de patir un vehicle són les que provenen del condensador. Si tens oportunitat, revisa els baixos.
-5. **Pneumàtics**. Revisa que el desgast sigui simètric. Si no és així pot indicar que cal un equilibrat o un alineació de rodes.
-6. **Oxidació**. Qualsevol signe d'oxidació representa un problema ja que no hi ha una solució econòmica per aturar-ne l'avenç.
-7. **Amortidors**. En exercir una forta pressió en un extrem del teu cotxe, la carrosseria hauria de baixar i tornar a la seva posició original de forma lenta i sense rebotar.
-8. **Interior**. Inspecciona detalladament l'interior. Un cert desgast entra dins dins del que és raonable però resulten sospitosos retapissats en seients tous, cobertes de pedal noves o descansabraços desgastats. Aixequeu les estoretes a la recerca d'evidència de fuites d'aigua o oxidació. Soldadures noves indiquen reparacions recents.
-9. **Mangueres**. Inspecciona les mànegues buscant desgasts o punts febles.
-10. **Bateria**. Un baix nivell electrolític, terminals corroïdes o una base esquerdada indiquen una manca de manteniment.
-11. **Radiador i anticongelant**. Busca corrosió o oxidació al voltant del radiador, indicatiu que hi ha una fuita. La brutícia a l'anticongelant indica manca de manteniment.
-12. **Filtre d'aire**. Un filtre d'aire brut usualment significa una manca de manteniment preventiu.
-13. **Cables de bugies**. Revisa els cables de bugies per detectar esquerdes, punts cremats o desgast.
-14. **Nivell d'oli**. Si el nivell d'oli és baix, podeu indicar que el motor consumeix oli.
-15. **Escape**. Reviseu el color del fum d'escapament. El fum blau sol produir-se pel consum d'oli, el fum negre per una mala combustió i el fum blanc per un greu problema al motor, potser a la culata.
+1. **Quilometratge**. Un cotxe fa de mitjana uns 20.000 quilòmetres l'any. Desconfieu dels cotxes amb quilometratges anormalment baixos.
+2. **Pintura**. Al voltant de l'escapament, les motllures i els vidres hi pot haver rastres d'un repintat.
+3. **Senyals d'accident**. Si les juntes entre panells de la carrosseria són irregulars, és molt probable que el cotxe hagi tingut un accident. Unes vores irregulars als panells indiquen que s'ha reparat. Reviseu també l'estat de motllures, para-xocs i graella.
+4. **Fuites**. L'única fuita de líquid acceptable és la condensació de l'aire condicionat. Si podeu, mireu sota el cotxe.
+5. **Pneumàtics**. Comproveu que el desgast sigui regular. Si no ho és, potser el cotxe necessita un equilibrat o una revisió de la geometria.
+6. **Rovell**. Qualsevol rastre de rovell és un problema, perquè no hi ha cap manera barata d'aturar-ne l'avanç.
+7. **Amortidors**. Si premeu fort un extrem del cotxe, la carrosseria ha de baixar i tornar lentament a la seva posició, sense rebotar.
+8. **Interior**. Examineu l'interior amb atenció. Un cert desgast és normal, però uns seients tous i entapissats de nou, unes gomes de pedal noves o uns reposabraços gastats són sospitosos. Aixequeu les catifes per buscar rastres d'entrades d'aigua o de rovell. Unes soldadures recents indiquen reparacions recents.
+9. **Mànegues**. Reviseu el desgast o els punts febles de les mànegues.
+10. **Bateria**. Un nivell d'electròlit baix, uns borns oxidats o un suport esquerdat indiquen poc manteniment.
+11. **Radiador i líquid refrigerant**. Busqueu corrosió o rovell al voltant del radiador, possible senyal d'una fuita. Un líquid brut revela poc manteniment.
+12. **Filtre d'aire**. Un filtre d'aire brut sol indicar poc manteniment preventiu.
+13. **Cables de les bugies**. Comproveu que els cables no tinguin esquerdes, marques de cremades ni desgast.
+14. **Nivell d'oli**. Un nivell d'oli baix pot voler dir que el motor consumeix oli.
+15. **Escapament**. Fixeu-vos en el color del fum. El fum blau sol indicar que el motor crema oli; el negre, una mala combustió; el blanc, un problema greu al motor, potser a la culata.
 
-## 3. Hores de servei del motor
+## 3. Hores de funcionament del motor
 
-A les unitats a partir 996 es pot consultar **les hores de servei de motor**, això ens donarà una idea del quilometratge real. Si no coincideix amb el que marca el comptaquilòmetres, desconfia.
+En els cotxes a partir del 996 es poden llegir **les hores de funcionament del motor**, que donen una idea del quilometratge real. Si no quadren amb el comptaquilòmetres, desconfieu.
 
 ## 4. IMS
 
-L'Intermediate Shaft, més conegut com IMS és el rodament que subjecta el arbre intermedi i transmet el moviment a les cadenes que van a cadascuna de les culates. Als motors tipus M96 des 1998 a 2004 i tipus M97 des 2004 a 2006 **el rodament intermedi falla i pot produir el trencament del motor** per fallada de distribució i interferència. Abans d'adquirir un 911 fabricat entre 1998 fins 2006 cal revisar l'estat del IMS.
+L'arbre intermedi, més conegut com a IMS, és el rodament que sosté l'arbre intermedi i mou les cadenes cap a cada culata. En els motors M96 del 1998 al 2004 i M97 del 2004 al 2006, **el rodament intermedi pot cedir i destruir el motor**, per un error de distribució i el contacte entre vàlvules i pistons. Abans de comprar un 911 construït entre el 1998 i el 2006 cal revisar l'estat de l'IMS.
 
-A Valentín Motors tenim una gran experiència [verificant i canviant IMS](/magazine/que-es-el-ims-de-porsche).
+A Valentín Motors tenim una llarga experiència en la [revisió i la substitució de l'IMS](/ca/magazine/que-es-el-ims-de-porsche).
 
 ## 5. Historial de propietaris
 
-A la següent pàgina de la DGT [https://sede.dgt.gob.es/es/vehiculos/informe-de-vehiculo/](https://sede.dgt.gob.es/es/vehiculos/informe-de-vehiculo/) és possible sol·licitar el **informe detallat d'un vehicle**, previ pagament de 9 euros. Hi obtindrem un informe amb la informació pública que disposa la DGT, entre altres coses inclou:
+En aquesta pàgina de la DGT, la Direcció General de Trànsit, [https://sede.dgt.gob.es/es/vehiculos/informe-de-vehiculo/](https://sede.dgt.gob.es/es/vehiculos/informe-de-vehiculo/), es pot demanar un **informe detallat del vehicle** per 9 euros. Recull la informació pública que té la DGT, entre la qual:
 
-1. Situació administrativa: Si està **autoritzat per circular** o si té qualsevol incidència denegatòria que n'impedeixi la transferència, si la ITV està al corrent.
-2. Dades del titular: **propietari** i cotitulars si existissin.
-3. **Identificació** del vehicle: Matrícula, bastidor, marca, model, data matriculació, servei, etc.
-4. Si s'ha **rematriculat** ens informa i data, o si el vehicle és de rènting.
-5. **Informació tècnica** del vehicle.
-6. Dades de la **assegurança**: també indica si el vehicle té l'assegurança vigent.
-7. **Càrregues** o gravàmens: conèixer si el vehicle té alguna càrrega, però, precinte o hi ha impagament de l'IVTM i data.
-8. **Historial de titulars**: tipus de propietari, empresa o particular, i les dates del període.
-9. Historial de **inspeccions tècniques** (ITV): totes les inspeccions tècniques, amb resultat i data.
-10. Historial de **quilometratge**: des que han estat anotats per l'estació ITV
-11. Historial de **baixes**: Indica la baixa o baixes si n'ha tingut, motiu i les dates.
+1. Situació administrativa: si el cotxe està **autoritzat per circular**, si alguna cosa n'impedeix la transferència i si té la ITV al dia.
+2. Titular: el **propietari** i els possibles cotitulars.
+3. **Identificació** del vehicle: matrícula, número de bastidor, marca, model, data de matriculació, tipus d'ús, etc.
+4. Si s'ha **rematriculat**, i quan, o si és un vehicle de rènting.
+5. **Informació tècnica** del cotxe.
+6. Dades de l'**assegurança**, inclòs si el cotxe està assegurat ara mateix.
+7. **Càrregues**: si el cotxe té una reserva de domini, un embargament, una immobilització o impostos de circulació pendents, i des de quan.
+8. **Historial de propietaris**: tipus de propietari, empresa o particular, i dates.
+9. Historial d'**inspeccions** (ITV): cada inspecció, amb el resultat i la data.
+10. Historial del **quilometratge**: les lectures registrades a les ITV.
+11. Historial de **baixes**: possibles baixes, motius i dates.
 12. Informació **mediambiental**.
 13. **Seguretat** del vehicle.
 
-Com que es tracta d'informació oficial no és alterable i ens pot explicar quin ús ha tingut un vehicle i si les seves característiques coincideixen amb l'oferta del venedor.
+Com que és informació oficial, no es pot modificar, i mostra com s'ha fet servir el cotxe i si les seves dades corresponen a la descripció del venedor.
 
-## 6. Consulta un especialista
+## 6. Demaneu l'opinió d'un especialista
 
-El primer Porsche 911 es va construir a 1964. Des de llavors han estat fabricats multitud de models amb característiques completament diferents. Quin ús us donaràs al vehicle? Quin tipus de sensacions estan buscant? Quin és el teu pressupost?Coneixes la història darrere de cada model? Un especialista podrà guiar-te en el complex procés de **seleccionar el model adequat** a partir dels teus requisits. A Valentín Motors podem assessorar-te gràcies a la nostra extensa experiència en la comercialització de 911.
+El primer Porsche 911 es va construir el 1964. Des d'aleshores han sortit moltíssims models amb característiques molt diferents. Quin ús en fareu? Quina experiència de conducció busqueu? Quin pressupost teniu? Coneixeu la història de cada model? Un especialista us pot guiar en l'elecció complexa del **model adequat** a les vostres necessitats. A Valentín Motors, la nostra experiència en la venda de 911 ens permet aconsellar-vos.
 
-## 7. Unitats importades
+## 7. Cotxes importats
 
-Les unitats importades de països europeus acostumen a tenir preus atractius i amb nivells alts d'equipaments. Però cal vigilar els detalls següents:
+Els cotxes importats d'altres països europeus sovint s'ofereixen a preus atractius i ben equipats. Tot i així, pareu atenció als punts següents:
 
-1. Habitualment provenen de països amb alts índexs de precipitacions i no és estrany trobar **òxid als seus baixos**.
-2. De la mateixa manera, és possible que si prové d'un país on neva a l'hivern, no és estrany trobar **acumulació de la sal** que es fa servir per desfer la neu de la carretera.
-3. Val la pena comprar la matrícula o el número del bastidor per descobrir **si ha patit robatoris o danys**.
-4. Alguns compra/vendes **manipulen el comptaquilòmetres** o les dades de matriculació.
+1. Sovint vénen de països molt plujosos, i no és estrany trobar-hi **rovell sota la carrosseria**.
+2. De la mateixa manera, si vénen d'un país on neva a l'hivern, sovint hi ha **dipòsits de sal** de les carreteres tractades.
+3. Convé comprovar la matrícula o el número de bastidor per saber **si el cotxe ha estat robat o ha tingut un accident**.
+4. Alguns venedors **manipulen el comptaquilòmetres** o les dades de matriculació.
 
-## 8. Lliure d'accidents
+## 8. Sense accidents
 
-Un cotxe que ha patit un accident de gravetat pot tenir el xassís afectat. Si ha estat mal reparat, no comptarà amb el mateix nivell de seguretat passiva. El que has d'examinar en un cotxe:
+Un cotxe que ha tingut un accident greu pot tenir el xassís danyat. Si s'ha reparat malament, ja no oferirà el mateix nivell de seguretat passiva. Això és el que cal mirar:
 
-1. **Pintura**: si el gruix és excessiu indica que en aquest punt ha patit un cop. Mitjançant un imant és possible comprovar si hi ha zones amb molta massilla o amb diverses capes de pintura.
-2. **Peces de xapa**: tots els elements de xapa han de tenir la mateixa folgança i no estar desquadrat. Els cargols que les suporten acostumen a estar pintats de fàbrica, per tant, si tenen un altre color hauria d'aixecar sospites.
-3. **Interior**: els panells interiors i les motllures han d'estar enganxats i no presentar desquadres. Les gomes de les portes han de ser ajustades i no deixar espais lliures. Si les tapes del coixí de seguretat del volant o tauler de control presenten un color diferent o són nous potser hagin estat usats.
+1. **Pintura**: un gruix excessiu indica que el cotxe s'ha tocat en aquell punt. Un imant revela les zones carregades de massilla o de capes de pintura.
+2. **Panells**: cada element ha de tenir la mateixa junta i estar ben alineat. Els cargols que els subjecten solen estar pintats de fàbrica; un color diferent ha d'aixecar sospites.
+3. **Interior**: els panells i revestiments interiors han d'estar ben fixats i alineats. Les gomes de les portes han de tancar sense escletxes. Si les tapes dels airbags del volant o del quadre són d'un altre to o noves, potser els airbags s'han disparat.
 
-## 9. Motor de fàbrica
+## 9. Motor original
 
-El terme *matching numbers*s'aplica quan el nombre de xassís coincideix amb el **número de motor i caixa de canvi** amb què el vehicle va sortir de la fàbrica. Les unitats els números de les quals no coincideixen tenen un valor d'apreciació més baix o són indicatius que ha patit reparacions importants.
+*Matching numbers* vol dir que el número de bastidor correspon als **números del motor i del canvi** amb què el cotxe va sortir de fàbrica. Els cotxes amb números que no coincideixen valen menys i poden haver tingut reparacions importants.
 
-## 10. Prova-ho.
+## 10. Conduïu-lo
 
-Exigeix **provar el cotxe**. És només mitjançant un *test drive* on podràs comprovar la resposta del motor, la fermesa de la direcció, la fiabilitat dels frens, el comportament general. A més de confirmar allò que has pogut observar externament, et servirà per saber si el cotxe t'enamora. **Recordeu que a l'adquisició d'un Porsche es realitza des del cor.**
+Val la pena **conduir el cotxe**. Només una *prova en carretera* permet comprovar la resposta del motor, la direcció, els frens i el comportament general. A més de confirmar el que heu vist per fora, us ajudarà a saber si el cotxe és per a vosaltres. **La decisió s'ha de basar tant en aquestes comprovacions com en les sensacions al volant.**

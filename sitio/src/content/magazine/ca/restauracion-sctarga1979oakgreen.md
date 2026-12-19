@@ -1,12 +1,12 @@
 ---
-title: "Restauració 3.0 SC Targa 1979"
+title: "Restauració d'un 3.0 SC Targa del 1979"
 slugSquarespace: "restauracion-sctarga1979oakgreen"
 slugFinal: "restauracion-sctarga1979oakgreen"
 slugOriginal: "restauracion-sctarga1979oakgreen"
 date: 2023-03-31T08:34:36.240000Z
 lang: ca
 categories: ["restauraciones"]
-excerpt: "Segueix el procés de restauració d'aquest SC Targa de 1979 que estem preparant per a la venda."
+excerpt: "Seguiu la restauració d'aquest SC Targa del 1979 que estem preparant per a la venda."
 author: "Enric Godes"
 squarespaceId: "642696dfdbc15c2921d768d5"
 originalUrl: "https://www.valentinmotors.es/magazine/restauracion-sctarga1979oakgreen"
@@ -14,29 +14,29 @@ ctas: []
 ---
 ## L'estat inicial
 
-Aquest SC de 1979 ens va atreure per la seva carrosseria Targa i sobretot pel seu preciosos color original verd Oak Green.
+Aquest SC del 1979 ens va cridar l'atenció per la carrosseria Targa i, sobretot, per la pintura Oak Green original.
 
-Mantenia un estatus de mai restaurat, pàtina original i en tots els components motor necessitava feines urgents.
+No s'havia restaurat mai i conservava la pàtina original, però totes les parts del motor demanaven una intervenció urgent.
 
-Decidim fer una restauració integral en tots els apartats del vehicle.
+Vam optar per una restauració completa de totes les parts del cotxe.
 
 ![Aspecte de la unitat justa sortida de cabina de pintura](/img/magazine/3ba88f8b-efa871d3-06cd-4c03-ad1e-94aa3ed556e6.jpg)
 
-*Aspecte de la unitat justa sortida de cabina de pintura*
+*El cotxe a la sortida de la cabina de pintura*
 
 ![Al volant d'un Porsche per autopista, a última hora de la tarda](/img/magazine/49e62d8d-IMG_5792.JPG)
 
-### L'opinió de Jordi
+### L'opinió d'en Jordi
 
-Tornar aquestes unitats al seu estat inicial sempre són reptes motivadors.
+Tornar aquests cotxes al seu estat original sempre és un repte engrescador.
 
-Pots discernir com ha estat la vida del vehicle, fins i tot si hi ha hagut períodes de poc manteniment o feines parcials.
+Es llegeix la vida que ha fet el cotxe, inclosos períodes de poc manteniment o de feines a mitges.
 
-La primera fase de desmuntatge és important per verificar l'estat de tots els components i planificar el procés de restauració.
+La primera fase, el desmuntatge, és important per verificar l'estat de cada component i planificar la restauració.
 
-## Estat inicial del procés
+## El projecte al començament
 
-Aquí mostrem algunes imatges de l'estat inicial del projecte i la magnitud.
+Aquí teniu algunes imatges del projecte en les primeres fases i del seu abast.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Restauració d'un 3.0 SC Targa de 1979, 3](/img/magazine/a74f02ce-6a3183d6-9711-45bd-9285-a64b611047fc.jpg)
@@ -55,7 +55,7 @@ Aquí mostrem algunes imatges de l'estat inicial del projecte i la magnitud.
 
 ## Mecànica: restauració del motor
 
-Treballs associats al procés de restauració del motor
+Treballs fets dins de la restauració del motor.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
 ![Restauració d'un 3.0 SC Targa de 1979, 15](/img/magazine/a7ef1889-9a8ffddc-84d0-40cb-bec5-6e729aba9693.jpg)
@@ -68,7 +68,7 @@ Treballs associats al procés de restauració del motor
 
 ## Carrosseria
 
-Resultat de treballs de pintura
+El resultat de la pintura.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="standard" lightbox}
 ![Restauració d'un 3.0 SC Targa de 1979, 21](/img/magazine/d593e747-1a5482c8-c31b-4f14-ac74-5c676b4fe9e5.jpg)

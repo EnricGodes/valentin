@@ -1,12 +1,12 @@
 ---
-title: "Procés standart pintura a 911 classe G."
+title: "El procés de pintura estàndard en un 911 sèrie G"
 slugSquarespace: "porschepinturaclasica911"
 slugFinal: "proceso-pintura-911-clase-g"
 slugOriginal: "porschepinturaclasica911"
 date: 2025-02-12T09:09:51.840000Z
 lang: ca
 categories: ["articulos"]
-excerpt: "procés de pintura estàndard a 911 G"
+excerpt: "Procés de pintura estàndard en un 911 sèrie G"
 metaDescripcion: "El procés estàndard de planxa i pintura sobre un 911 sèrie G, de la preparació al color final, documentat amb fotografies de totes les fases."
 author: "Jordi Edo"
 squarespaceId: "6761b49781b18979ffb114a9"
@@ -17,19 +17,19 @@ ctas:
 ---
 ![911 G](/img/magazine/6cec3ac3-dbe2351b-b7fc-4273-9b35-78f76f439dc0.jpg)
 
-*911 G*
+*911 sèrie G*
 
-Procés estàndard de carrosseria i pintura a 911 clàssic
+El procés estàndard de carrosseria i pintura en un 911 clàssic.
 
-## Motius principals?
+## Per quins motius?
 
-Restauracions o refresc de pintura completa en clàssics 911 que ja necessiten aquests treballs.
+Les restauracions o els repintats complets de 911 clàssics que ho requereixen.
 
-## Quan fer-ho?
+## Quan cal fer-ho?
 
-És possiblement una de les decisions més complexes de prendre a l'hora d'emprendre refresc de pintura externa als 911 clàssics.
+És una de les decisions més difícils quan s'afronta un repintat exterior d'un 911 clàssic.
 
-Treballs de desmuntar vehicle complet per a una bona preparació de la carrosseria i fondeig.
+La feina obliga a desmuntar completament el cotxe per preparar bé la carrosseria i els aparelladors.
 
 :::galeria{diseno="cuadricula" porFila="2" proporcion="square"}
 ![Carrosseria d'un 911 sèrie G emmascarada al taller de xapa i pintura](/img/magazine/586a0656-3d27e9c7-2364-4e70-87d9-3c02b3fff360.jpg)

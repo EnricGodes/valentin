@@ -1,5 +1,5 @@
 ---
-title: "Restauració completa motor 965 (964 turbo 3.3)"
+title: "Restauració completa del motor 965 (964 Turbo 3.3)"
 slugSquarespace: "restauracion-motor-965-turbo-33"
 slugFinal: "restauracion-motor-965-turbo-33"
 slugOriginal: "restauracion-motor-965-turbo-33"
@@ -15,47 +15,47 @@ ctas: []
 ---
 ![Aspecte final carcassa i ventilador](/img/magazine/884670f3-PHOTO-2022-03-11-10-45-30.jpg)
 
-*Aspecte final carcassa i ventilador*
+*La carcassa de la turbina i el ventilador, acabats*
 
-## 964 Turbo una llegenda
+## El 964 Turbo, una llegenda
 
-Als anys model 1991-92, el 911 Turbo s'impulsava amb un motor sobrealimentat de 3,3 litres i 320 CV. L'any model 1993 es va equipar amb un motor de 3,6 litres amb una potència de 360 CV. Entre altres elements, aquesta versió es reconeixia per les mordasses de fre vermelles.
+Per als anys model 1991 i 1992 el 911 Turbo portava un motor sobrealimentat de 3,3 litres i 320 CV. Per a l'any model 1993 va passar a un 3,6 litres de 360 CV. Aquesta versió es reconeixia, entre altres coses, per les pinces de fre vermelles.
 
 ## L'estat inicial
 
-Aquest projecte ens va arribar a través d'un client del sud d'Espanya que feia temps que volia renovar l'estat mecànic de la seva unitat excel·lent.
+El projecte ens va arribar d'un client del sud d'Espanya que feia temps que volia posar al dia la mecànica del seu cotxe.
 
-El degoteig d'oli motor a terra i la manca de finor i potència del propulsor el va animar a contactar amb nosaltres i posar-nos fil a l'agulla.
+Les gotes d'oli sota el motor i un motor que havia perdut finor i potència el van decidir a contactar-nos i fer el pas.
 
 ![Restauració completa d'un motor 965 (964 Turbo 3.3), 2](/img/magazine/ff41b840-foto-jordi.jpg)
 
-### L'opinió de Jordi
+### L'opinió d'en Jordi
 
-Si hi ha una versió de la generació de 911 que no us deixa indiferents és el 964 turbo.
+Si hi ha una versió del 911 que no deixa ningú indiferent, és el 964 Turbo.
 
-Realment i amb sinceritat és una màquina sense domar creada a Zuffenhausen.
+Una màquina de Zuffenhausen difícil de dominar.
 
-Quan l'enorme turbo té la velocitat adequada allà sobre les 2.800 rpm has de tenir molt clar el que estàs fent i on estàs per no ficar-te en un embolic seriós.
+Quan el turbo gros entra en acció, cap a les 2.800 rpm, cal saber exactament què fas i on ets, o et pots posar en un bon embolic.
 
-Poques màquines emeten sensació de por com aquesta.
+Poques màquines imposen tant de respecte.
 
-Sempre la primera fase és de proves, provar la unitat a l'estat que ve i veure els punts que realment necessiten treballs a fons o que han deixat de ser operatius en el temps.
+La primera fase sempre consisteix a provar el cotxe: el conduïm tal com arriba i determinem quins punts demanen una feina a fons o han deixat de funcionar amb el temps.
 
-Posteriorment procedim a desacoblar la càpsula motor/canvi i la portem a la sala de motors.
+Després desacoblem el conjunt de motor i canvi i el portem al taller de motors.
 
-La resta del vehicle va passar a la sala de restauració per acuradament començar a desmuntar-se guardant bé tots els cargols i amb màxim ordre i pulcritud.
+La resta del cotxe va passar al taller de restauració, on es va desmuntar amb cura, amb tota la cargoleria desada en un ordre rigorós.
 
-Mentrestant a la sala de motors es van començar els treballs de desmuntatge motor complet, revisió completa de caixa de canvis i kit de transmissió i embragatge.
+Mentrestant, al taller de motors, l'equip va desmuntar completament el motor, va revisar el canvi i va comprovar la transmissió i el kit d'embragatge.
 
-El muntatge del motor es va fer sota els màxims estendards de qualitat i originalitat.
+El motor es va tornar a muntar amb criteris estrictes de qualitat i originalitat.
 
 ## Rehabilitació del motor
 
-Cal diferenciar dos conceptes diferents:
+Cal distingir dos conceptes:
 
--Rehabilitació de motor és quan realitzem desmuntatge complet de tots els components del motor, cargol a cargol i peça a peça per al seu posterior mesurament neteja i pesatge i muntatge del mateix per obtenir un motor amb màxima compressió i km 0.
+- Rehabilitació del motor: desmuntem cada component, cargol a cargol i peça a peça, per mesurar-lo, netejar-lo i pesar-lo. Després el motor es torna a muntar per recuperar la màxima compressió, com si fos nou.
 
--Gran aturada: aquí a Valentin Motors anomenem gran aturada el procés d'intervenció de desacoblament motor i caixa i protocol de revisió completa de sistemes però sense desmuntar el motor complet.
+- Gran revisió: a Valentin Motors anomenem així el desacoblament del conjunt de motor i canvi, seguit d'un protocol de revisió completa de cada sistema, sense desmuntar del tot el motor.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Restauració completa d'un motor 965 (964 Turbo 3.3), 3](/img/magazine/4fd92095-PHOTO-2022-02-15-10-56-04.jpg)
@@ -71,16 +71,16 @@ Cal diferenciar dos conceptes diferents:
 ![Restauració completa d'un motor 965 (964 Turbo 3.3), 13](/img/magazine/df72751a-PHOTO-2022-02-28-11-30-44.jpg)
 :::
 
-Finalment el motor va quedar en un estat impecable, tenim una comparativa de l'abans/després:
+Al final el motor va quedar en un estat impecable. La comparació següent mostra l'abans i el després:
 
 ![Estat del bloc ja en muntatge](/img/magazine/f907bdb4-PHOTO-2022-03-04-16-21-30.jpg)
 
-*Estat del bloc ja en muntatge*
+*El bloc durant el remuntatge*
 
 ![Rehabilitació completa d'un motor de 964 (M64/01 3.6), 18](/img/magazine/776aa0e5-foto-jordi-2.jpg)
 
-### El tip tecnic de Jordi
+### El consell tècnic d'en Jordi
 
-La gràcia de tos motors amb un sol turbo és el **LAG** que has de controlar i sentir just en el moment i en la situació que estiguis.
+La particularitat d'aquests motors d'un sol turbo és el **retard de resposta**, que s'ha de gestionar i sentir segons el moment i la situació.
 
-Hi ha opcions de*“minimitzar”* aquest **lag** com un moll de descàrrega especial o la vàlvula de pressió, però ja estem adulterant l'essència d'aquest motor.
+Hi ha maneres de *«reduir»* aquest **retard de resposta**, com una molla especial de la wastegate o una vàlvula de pressió, però així es toca l'essència mateixa del motor.

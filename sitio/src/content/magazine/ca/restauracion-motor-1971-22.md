@@ -1,12 +1,12 @@
 ---
-title: "Motor 1971 2.2"
+title: "Motor 2.2 del 1971"
 slugSquarespace: "restauracion-motor-1971-22"
 slugFinal: "restauracion-motor-1971-22"
 slugOriginal: "restauracion-motor-1971-22"
 date: 2022-10-10T12:52:17.712000Z
 lang: ca
 categories: ["restauraciones"]
-excerpt: "Motor 2.2"
+excerpt: "Rehabilitació d'un motor 2.2"
 metaDescripcion: "Reconstrucció total del motor 2.2 d'un Porsche 911 de 1971, del desmuntatge a la posada a punt final."
 author: "Enric Godes"
 squarespaceId: "634414dcb1e88a6180c8ebef"
@@ -15,11 +15,11 @@ ctas: []
 ---
 ![Aspecte final motor ja acabat](/img/magazine/3f3f8ed2-motor-1.jpg)
 
-*Aspecte final motor ja acabat*
+*El motor acabat*
 
-## Motor 2.2 1971
+## Motor 2.2 del 1971
 
-Reconstrucció total motor 2.2 1971
+Rehabilitació completa d'un motor 2.2 del 1971.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Motor bòxer amb carburadors de doble cos i xapa taronja, a punt al banc](/img/magazine/9a95c90f-motor-3.jpg)

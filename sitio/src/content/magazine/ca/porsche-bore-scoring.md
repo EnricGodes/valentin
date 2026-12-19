@@ -1,6 +1,6 @@
 ---
-title: "Què és el bore scoring de Porsche?"
-metaTitulo: "Bore scoring en Porsche: causes, símptomes i solució"
+title: "Què és el Bore Scoring en un Porsche?"
+metaTitulo: "Bore Scoring en Porsche: causes, símptomes i solució"
 metaDescripcion: "El bore scoring afecta els M96 i M97 del 1997 al 2008. Com reconèixer-lo, per què pateix el sisè cilindre i per què el NSC és l’única solució."
 slugSquarespace: "porsche-bore-scoring"
 slugFinal: "porsche-bore-scoring"
@@ -8,7 +8,7 @@ slugOriginal: "porsche-bore-scoring"
 date: 2023-01-21T09:03:06.642000Z
 lang: ca
 categories: ["articulos"]
-excerpt: "El bore scoring afecta els motors M97 de les versions 997.1, amb l’excepció dels GT. Es produeix quan els cilindres es desgasten de manera desigual i deixen ratllades a les parets."
+excerpt: "El Bore Scoring afecta els motors M97 dels 997.1, llevat dels GT. Es produeix quan els cilindres es desgasten de manera desigual i deixen ratlles a les parets."
 author: "Enric Godes"
 squarespaceId: "63cbaa4aa68f813126800e9b"
 originalUrl: "https://www.valentinmotors.es/magazine/porsche-bore-scoring"

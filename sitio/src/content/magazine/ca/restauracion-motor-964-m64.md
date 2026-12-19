@@ -1,12 +1,12 @@
 ---
-title: "Rehabilitació completa motor 964 M64"
+title: "Rehabilitació completa del motor M64 d'un 964"
 slugSquarespace: "restauracion-motor-964-m64"
 slugFinal: "restauracion-motor-964-m64"
 slugOriginal: "restauracion-motor-964-m64"
 date: 2022-10-10T12:44:29.816000Z
 lang: ca
 categories: ["restauraciones"]
-excerpt: "Rehabilitació de motor 964 tipus M64"
+excerpt: "Rehabilitació del motor M64 d'un 964"
 metaDescripcion: "Rehabilitació completa d'un motor M64: el bòxer de 3.600 cc amb doble encesa que Porsche va muntar a tota la generació 964."
 author: "Enric Godes"
 squarespaceId: "634412c7d64dc3321938d332"
@@ -15,29 +15,29 @@ ctas: []
 ---
 ![Aspecte final motor 964.2](/img/magazine/18437657-mot-1.jpg)
 
-*Aspecte final motor 964.2*
+*El motor del 964.2 acabat*
 
 ## M64
 
-En tota la generació 964 Porsche va fer servir el bloc de 3.600 cc que tanta fiabilitat i satisfaccions ha proporcionat als seus propietaris.
+En tota la generació 964, Porsche va fer servir el motor de 3.600 cc, que va donar fiabilitat i satisfaccions als seus propietaris.
 
-Propulsor disposició boxer de 6 cilindres amb 2 vàlvules per cap i doble encès.
+Un sis cilindres bòxer, amb dues vàlvules per cilindre i doble encesa.
 
-El bloc Mezger és l'estendard de disseny i fiabilitat tant usat al carrer com a la competició.
+El bloc Mezger és una referència de disseny i fiabilitat, tant al carrer com en competició.
 
 ## 964.2
 
-Alguns canvis interns i externs van patir la generació de motor 964.
+El motor de la generació 964 va rebre alguns canvis interns i externs.
 
-Sempre la primera fase de desmuntatge és important per verificar l'estat de tots els components i poder diagnosticar algun problema ocult.
+La primera fase, el desmuntatge, sempre és important per verificar l'estat de cada component i detectar possibles problemes ocults.
 
 ## Rehabilitació del motor
 
-Cal diferenciar dos conceptes diferents:
+Cal distingir dos conceptes:
 
--Rehabilitació de motor és quan realitzem desmuntatge complet de tots els components del motor, cargol a cargol i peça a peça per al seu posterior mesurament neteja i pesatge i muntatge del mateix per obtenir un motor amb màxima compressió i km 0.
+- Rehabilitació del motor: desmuntem cada component, cargol a cargol i peça a peça, per mesurar-lo, netejar-lo i pesar-lo. Després el motor es torna a muntar per recuperar la màxima compressió, com si fos nou.
 
--Gran aturada: aquí a Valentin Motors anomenem gran aturada el procés d'intervenció de desacoblament motor i caixa i protocol de revisió completa de sistemes però sense desmuntar el motor complet.
+- Gran revisió: a Valentin Motors anomenem així el desacoblament del conjunt de motor i canvi, seguit d'un protocol de revisió completa de cada sistema, sense desmuntar del tot el motor.
 
 :::galeria{diseno="cuadricula" porFila="3" proporcion="standard" lightbox}
 ![Rehabilitació completa d'un motor 964 M64, 2](/img/magazine/29529723-mot-2.jpg)
