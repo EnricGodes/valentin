@@ -16,122 +16,122 @@ ctas: []
 
 *Porsche 930 Turbo, Referenzprofil der Generation.*
 
-Der Porsche 930 machte den 911 Turbo zum Serienmodell und behielt über Jahre hinweg eine ganz besondere Mechanik bei: starke Ansprechverzögerung, luftgekühlter Motor, CIS-Einspritzung und bis 1988 ein Vierganggetriebe. Es ist kein Carrera mit breiten Kotflügel. Die thermische Belastung, die Kraftstoffleitungen, der Turbolader und die Drehmomentabgabe zwingen Sie dazu, anders zu prüfen und zu fahren.
+Der Porsche 930 machte den 911 Turbo zum Serienmodell und behielt über Jahre eine sehr eigene Technik: ein deutliches Turboloch, einen luftgekühlten Motor, CIS-Einspritzung und bis 1988 ein Vierganggetriebe. Er ist kein Carrera mit breiten Kotflügeln. Die thermische Belastung, die Kraftstoffleitungen, der Turbolader und die Drehmomententfaltung verlangen, ihn anders zu prüfen und anders zu fahren.
 
-Sein heutiger Wert hat hervorragende Restaurierungen und auch Rekonstruktionen begünstigt, die so angefertigt wurden, dass sie auf Fotos korrekt aussehen. Der Kauf erfordert die Authentifizierung von Fahrgestell, Motor, Getriebe, Farbe, Ausstattung und Land, die Vermessung der Karosserie und die Dokumentation etwaiger Spezifikationsänderungen. Ein optisch veränderter 911 G erhält dadurch nicht die Identität eines 930.
+Sein heutiger Wert hat hervorragende Restaurierungen hervorgebracht, aber auch Aufbauten, die vor allem auf Fotos korrekt aussehen sollen. Der Kauf verlangt die Prüfung von Fahrgestell, Motor, Getriebe, Farbe, Ausstattung und Herkunftsland, eine Vermessung der Karosserie und die Dokumentation jeder Änderung der Spezifikation. Ein optisch umgebauter 911 G erhält dadurch nicht die Identität eines 930.
 
-Aus der Werkstatt geht Sicherheit vor Leistung: Kraftstoff- und Öldichtheit, Zündung, Gemisch, Steuerdruck, Bremsen, Reifen und Aufbau. Erst dann macht es Sinn, Ladedruck oder Verbesserungen zu bewerten. Eine schlechte CIS-Einstellung kann dazu führen, dass ein Auto anspringt und unter Last trotzdem gefährlich läuft.
+Aus Sicht der Werkstatt geht Sicherheit vor Leistung: Dichtheit von Kraftstoff- und Ölsystem, Zündung, Gemisch, Steuerdruck, Bremsen, Reifen und Struktur. Erst danach lohnt es sich, Ladedruck oder Verbesserungen zu bewerten. Eine zu magere CIS-Einstellung kann ein Auto anspringen lassen, das unter Last trotzdem gefährlich arbeitet.
 
-## Datenblatt zum Porsche 930 Turbo
+## Steckbrief Porsche 930 Turbo
 
 :::ficha
 - **Baujahre** · 1975-1989
-- **Karosserievarianten** · Coupé; Targa, Cabriolet und Slantnose in späteren Jahren
-- **Motor** · Luftgekühlter Turbo-Sechszylinder-Boxermotor, 3,0 und 3,3 l
-- **Leistung** · 260-330 CV in europäischen Serienversionen
-- **Getriebe** · 4-Gang-Schaltgetriebe; 5-Gang G50 im Jahr 1989
-- **Produktion** · Ungefähr 21.500 Einheiten
+- **Karosserien** · Coupé; in späteren Jahren Targa, Cabriolet und Slantnose
+- **Motor** · Luftgekühlter Sechszylinder-Boxer mit Turbo, 3,0 und 3,3 l
+- **Leistung** · 260-330 PS bei den europäischen Serienversionen
+- **Getriebe** · 4-Gang-Schaltgetriebe; 1989 5-Gang-G50
+- **Produktion** · Rund 21.500 Exemplare
 :::
 
-## Welche Version des Porsche 930 Turbo sollten Sie wählen?
+## Welcher Porsche 930 Turbo soll es sein?
 
 ### Turbo 3.0
 
-Von 1975 bis 1977, mit 260 CV in Europa, Heckspoiler und speziellen Erstbremsen. Aufgrund der geringen Produktion sind Authentizität und Respekt vor historischen Bestandteilen unerlässlich.
+Von 1975 bis 1977, mit 260 PS in Europa, Heckspoiler und eigenen frühen Bremsen. Die geringe Stückzahl macht Echtheit und zeitgenössisch korrekte Bauteile unverzichtbar.
 
 ### Turbo 3.3
 
-Seit 1978, 300 CV, Ladeluftkühler und neu gestalteter Spoiler. Es entwickelt sich über mehr als ein Jahrzehnt weiter, daher müssen Bremsen, Klimaanlage, Räder und Details mit dem genauen Jahr verglichen werden.
+Ab 1978, 300 PS, Ladeluftkühler und neu gestalteter Heckspoiler. Er entwickelt sich über mehr als zehn Jahre, deshalb müssen Bremsen, Klimaanlage, Räder und Details mit dem genauen Baujahr abgeglichen werden.
 
 ### Turbo 3.3 mit Katalysator
 
-Einige Märkte erhielten unterschiedliche Befugnisse und Umweltschutzsysteme. Import, Verdichtungsverhältnis, Auspuff und CIS müssen identifiziert werden, bevor Werte verglichen oder Teile bestellt werden.
+Einige Märkte bekamen andere Leistungen und Abgasreinigungssysteme. Import, Verdichtung, Abgasanlage und CIS müssen bestimmt werden, bevor man Werte vergleicht oder Teile bestellt.
 
 ### Targa und Cabriolet
 
-Die offenen Körper kamen in der Endphase an. Überprüfen Sie Verstärkungen, Türsitz, Stoffdach, Abflüsse und Korrosion; Schlechtes Strukturverhalten lässt sich mit neuen Stoßdämpfern nicht beheben.
+Die offenen Karosserien kamen in der letzten Phase. Prüfen Sie Verstärkungen, Türsitz, Verdeck, Abläufe und Rost; ein schlechtes strukturelles Verhalten lässt sich nicht mit neuen Stoßdämpfern beheben.
 
 ### Slantnose
 
-Fabrik-Flachbau-Varianten sind selten und werden vielfach kopiert. Scheinwerfer, Lamellen, Einlässe, Optionscodes und Quelldokumentation sollten von jemandem überprüft werden, der mit dieser Serie vertraut ist.
+Die werksseitigen Flachbau-Varianten sind selten und oft kopiert. Scheinwerfer, Kotflügel, Lufteinlässe, Optionscodes und Herkunftsunterlagen sollte jemand prüfen, der diese Serien kennt.
 
 ### Modelljahr 1989 mit G50
 
-Letztes Jahr Fünfganggetriebe und hydraulische Kupplung. Die Marktprämie erfordert die Bestätigung, dass das Set original ist; Das Fahrverhalten ändert sich, aber Motor- und Karosserieüberarbeitungen bleiben nicht aus.
+Das letzte Jahr, mit Fünfganggetriebe und hydraulischer Kupplung. Der Marktaufschlag verlangt die Bestätigung, dass das Ganze original ist; das Fahrgefühl ändert sich, die Prüfung von Motor und Karosserie bleibt aber nötig.
 
 ![Porsche 911 Turbo der Generation 930](/img/magazine/guia-porsche-930-01.jpg)
 
 *Porsche 911 Turbo der Generation 930. Foto: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_911_Turbo_930.jpg).*
 
-## Was sollten Sie vor dem Kauf eines Porsche 930 Turbo prüfen?
+## Was vor dem Kauf eines Porsche 930 Turbo zu prüfen ist
 
-Beginnen Sie mit der Identität. VIN-Kontrast, Motornummer, Getriebe, Lackschild, Optionen und Importdokumentation. Überprüfen Sie, ob Spoiler, Kotflügel, Bremsen, Innenraum und Räder dem Baujahr entsprechen. Fotografieren Sie Einschlagnummern und achten Sie auf Anzeichen einer Neugravur oder einer nicht dokumentierten Ersetzung.
+Beginnen Sie mit der Identität. Gleichen Sie FIN, Motor- und Getriebenummer, Farbschild, Optionen und Importunterlagen ab. Prüfen Sie, ob Spoiler, Kotflügel, Bremsen, Innenraum und Räder zum Baujahr passen. Fotografieren Sie die Prägungen und suchen Sie nach Spuren von Nachprägung oder undokumentiertem Tausch.
 
-Messen Sie Dicke und Geometrie, prüfen Sie die Frontplatte, das Batteriegehäuse, die Türme, die Stufen, die Seitenschweller, den Säulenfuß, die hintere Ablage und die Hebepunkte. Ein früherer Schlag kann dazu geführt haben, dass die Anker verschoben wurden, auch wenn die Außenabstände gleichmäßig erscheinen.
+Messen Sie Lackdicke und Geometrie und prüfen Sie Frontblech, Batteriekasten, Federbeindome, Radhäuser, Schweller, Säulenfüße, hintere Ablage und Wagenheberaufnahmen. Ein alter Unfall kann Aufnahmen verschoben haben, auch wenn die äußeren Spaltmaße gleichmäßig wirken.
 
-Untersuchen Sie die Kraftstoffleitungen vom Tank zum Motor, Druckspeicher, Pumpe, CIS-Anschlüssen und Einspritzdüsen. Geruch, Feuchtigkeit oder undatierte Schläuche verhindern eine anspruchsvolle Prüfung. In einem heißen und aufgeladenen Raum hat ein kleines Leck unverhältnismäßige Folgen.
+Prüfen Sie die Kraftstoffleitungen vom Tank bis zum Motor, Druckspeicher, Pumpe, CIS-Anschlüsse und Einspritzdüsen. Geruch, Feuchtigkeit oder Schläuche ohne Datum schließen eine harte Probefahrt aus. In einem heißen, aufgeladenen Motorraum hat ein kleines Leck unverhältnismäßige Folgen.
 
 ![Porsche 911 Turbo der Generation 930](/img/magazine/guia-porsche-930-02.jpg)
 
 *Porsche 911 Turbo der Generation 930. Foto: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1988_Porsche_911_930_Turbo.jpg).*
 
-Kalt beginnen und heiß wiederholen. Messen Sie Kraftstoff- und Kontrolldrücke, Gemisch unter Last, Kompression und Leckagen. Beobachten Sie Rauch vor und nach dem Abbremsen bei geschlossener Drosselklappe, Öldruck und Turborücklauf. Passen Sie das Gemisch nicht an, um ein Druck-, Vakuum- oder Zündproblem zu verbergen.
+Starten Sie kalt und wiederholen Sie es warm. Messen Sie Kraftstoff- und Steuerdruck, Gemisch unter Last, Kompression und Druckverlust. Achten Sie vor und nach dem Schiebebetrieb auf Rauch, Öldruck und den Ölrücklauf des Turboladers. Stellen Sie das Gemisch nicht nach, um ein Problem mit Druck, Unterdruck oder Zündung zu verbergen.
 
-Überprüfen Sie den Turbo auf Spiel, Lecks, Ansprechverhalten und Druck sowie Ladeluftkühler, Wastegate, Auspuff und Modifikationen. Ein Auto, das eine hohe Spitzenleistung liefert, ist nicht unbedingt gesund; Es kann schlecht funktionieren, explodieren oder den erwarteten Druck überschreiten.
+Prüfen Sie den Turbolader auf Spiel, Undichtigkeiten, Ansprechen und Ladedruck, dazu Ladeluftkühler, Wastegate, Abgasanlage und Umbauten. Ein Auto mit hoher Spitzenleistung ist nicht unbedingt gesund; es kann zu mager laufen, klopfen oder über dem vorgesehenen Ladedruck arbeiten.
 
-Getriebe und Kupplung bereits warm testen. Verwenden Sie in vier Gängen Synchronisierungen ohne Gewalt; im G50, Pedal, Zylinder und Auswahl. Überprüfen Sie Bremsen, Schläuche, Lager, Stoßdämpfer und Reifenalter, bevor Sie die Funktionen erkunden.
+Testen Sie Getriebe und Kupplung im warmen Zustand. Beim Vierganggetriebe beurteilen Sie die Synchronringe, ohne zu zwingen; beim G50 Pedal, Nehmer- und Geberzylinder und Schaltbarkeit. Prüfen Sie Bremsen, Bremsschläuche, Radlager, Stoßdämpfer und Reifenalter, bevor Sie die Fahrleistungen ausloten.
 
 ## Bekannte Schwachstellen des Porsche 930 Turbo
 
-### Undichtigkeiten und Alterung des Kraftstoffsystems
+### Undichtigkeiten und Alterung der Kraftstoffanlage
 
-Geruch, Startschwierigkeiten, Feuchtigkeit in Armaturen oder gerissene Schläuche erfordern eine Immobilisierung und Druckprüfung. Die Folge ist nicht nur Leistungsverlust: Der Kraftstoff kann in die Zündung, in den Auspuff oder in den Turbo gelangen. Ersetzen Sie Leitungen durch das richtige Material und die richtige Verlegung, keine provisorische Lösung.
+Geruch, schlechtes Anspringen, feuchte Anschlüsse oder rissige Schläuche verlangen, das Auto stillzulegen und den Druck zu prüfen. Die Folge ist nicht nur Leistungsverlust: Kraftstoff kann Zündung, Abgasanlage oder Turbolader erreichen. Ersetzen Sie die Leitungen mit richtigem Material und richtiger Verlegung, nicht mit einer Behelfslösung.
 
-### CIS-Fehleinstellung oder falscher Druck
+### Verstellte CIS oder falscher Druck
 
-Längere Heißstarts, schwankender Leerlauf, Ruckeln und Kraftstoffmangel unter Last können vom Akkumulator, Regler, Lufteinlässen, Pumpen oder Einspritzdüsen herrühren. Das Drehen der Gemischschraube ohne Messung kann das Symptom im Leerlauf verdecken und die Sicherheit bei Volllast verschlechtern.
+Langes Orgeln beim Warmstart, ein schwankender Leerlauf, Ruckeln und Kraftstoffmangel unter Last können von Druckspeicher, Regler, Falschluft, Pumpen oder Einspritzdüsen kommen. Wer ohne Messung an der Gemischschraube dreht, kann das Symptom im Leerlauf verdecken und die Sicherheit unter Volllast verschlechtern.
 
-### Turbo, Wellendichtringe und Ölrücklauf
+### Turbolader, Dichtungen und Ölrücklauf
 
-Anhaltender blauer Rauch, Öl im Einlass oder Auslass und ungewöhnliche Reaktionen erfordern eine Überprüfung des Turboladers, des Rücklaufs, des Kurbelgehäusedrucks und des Motorzustands. Ein Austausch des Turboladers ohne Behebung der Entwässerung oder der Ursache des Überdrucks kann zur Wiederholung des Fehlers führen.
+Anhaltender blauer Rauch, Öl in Ansaugung oder Abgasanlage und ungewöhnliches Ansprechen verlangen, Turbolader, Rücklauf, Kurbelgehäusedruck und Motorzustand zu prüfen. Wer den Turbolader tauscht, ohne den Rücklauf oder die Ursache des Überdrucks zu beheben, bekommt den Schaden womöglich wieder.
 
-### Stehbolzen, Zylinderköpfe und Öllecks
+### Stehbolzen, Zylinderköpfe und Ölundichtigkeiten
 
-Klopfen, Undichtigkeiten am Zylinderboden, Kompressionsverlust oder gebrochene Stehbolzen erfordern eine umfassende Beurteilung. Eine weitere Erhöhung des Turbodrucks beschleunigt den Schaden. Wenn es geöffnet wird, müssen das Kurbelgehäuse, die Zylinder, die Zylinderköpfe, das Steuertrieb und die Schmierung gemessen werden, bevor der Umfang festgelegt wird.
+Klopfen, Undichtigkeit am Zylinderfuß, Kompressionsverlust oder gebrochene Stehbolzen verlangen eine vollständige Bewertung. Wer den Ladedruck weiter erhöht, beschleunigt den Schaden. Wird der Motor geöffnet, müssen Gehäuse, Zylinder, Köpfe, Steuerung und Schmierung vermessen werden, bevor der Umfang feststeht.
 
 ### Synchronringe und Kupplung
 
-Kratzen beim Herunterschalten, ein Gang, der nicht eingelegt bleibt, oder eine Kupplung, die beim Boosten durchrutscht, gehören nicht zum Charakter des 930. Erzwungene Veränderungen schädigen Zähne und Selektoren. Eine frühzeitige Diagnose trennt Einstellung, Kupplung, Gestänge und Getriebeüberholung.
+Kratzen beim Zurückschalten, ein Gang, der nicht drin bleibt, oder eine Kupplung, die unter Ladedruck rutscht, gehören nicht zum Charakter des 930. Gewaltsames Schalten beschädigt Verzahnung und Schaltgabeln. Eine frühe Diagnose trennt Einstellung, Kupplung, Gestänge und Getriebeüberholung.
 
-### Korrosion und Unfallreparaturen
+### Rost und Reparaturen nach Unfällen
 
-Die Breite der Kotflügel und der Wert des Modells führen zu häufigen Reparaturen und Umbauten. Schweißnähte, Dichtmittel, Punktsymmetrie und Dicken erzählen die Geschichte. Ein neuer Anstrich ohne Dokumentation sollte zu mehr Inspektion und nicht zu mehr Vertrauen führen.
+Die Breite der Kotflügel und der Wert des Modells machen Reparaturen und Umbauten häufig. Schweißnähte, Dichtmasse, Symmetrie der Aufnahmen und Blechstärken erzählen die Geschichte. Neuer Lack ohne Dokumentation sollte zu mehr Prüfung führen, nicht zu mehr Vertrauen.
 
-Das sind die Werkstattbereiche, die eingreifen, sobald die Diagnose es bestätigt: [Motoren](/de/porsche-werkstatt/motoren), [Getriebe](/de/porsche-werkstatt/getriebe) und [Lack und Karosserie](/de/porsche-werkstatt/lack-karosserie).
+Das sind die Bereiche der Werkstatt, die eingreifen, wenn die Diagnose es bestätigt: [Motoren](/de/porsche-werkstatt/motoren), [Getriebe](/de/porsche-werkstatt/getriebe) und [Lack und Karosserie](/de/porsche-werkstatt/lack-karosserie).
 
 ## Wie wird ein Porsche 930 Turbo gewartet?
 
-Öl und Filter mindestens jährlich prüfen und Verbrauch, Druck und Temperatur unter vergleichbaren Bedingungen kontrollieren. Überprüfen Sie ggf. Siebe oder Stopfen, Kanäle zum Kühler, Turborücklauf und Abgaslecks. Warten Sie, bis sich die Temperatur vor hoher Last stabilisiert hat, und lassen Sie die Temperatur nach intensiver Nutzung sinken.
+Prüfen Sie Öl und Filter mindestens einmal jährlich und kontrollieren Sie Ölverbrauch, Öldruck und Temperatur unter vergleichbaren Bedingungen. Prüfen Sie, wo vorgesehen, Siebe oder Stopfen, die Leitungen zum Ölkühler, den Rücklauf des Turboladers und Undichtigkeiten über der Abgasanlage. Lassen Sie die Temperaturen sich einpendeln, bevor Sie Last abrufen, und lassen Sie den Motor nach harter Fahrt abkühlen.
 
-Der komplette Wartungsservice sollte Ventilsteuerung, Zündkerzen, Zündung, Filter, CIS-Drücke, Einspritzdüsen, Riemen, Turbo und Auspuff umfassen. Moderne Kraftstoffe und lange Stillstandszeiten rechtfertigen eine häufigere Überwachung von Tanks, Pumpen und Speicher.
+Die große Inspektion umfasst Ventilspiel, Zündkerzen, Zündung, Filter, CIS-Drücke, Einspritzdüsen, Riemen, Turbolader und Abgasanlage. Moderner Kraftstoff und lange Standzeiten rechtfertigen, Tank, Pumpen und Druckspeicher häufiger zu prüfen.
 
-Erneuern Sie rechtzeitig die Bremsflüssigkeit und prüfen Sie Bremssättel, Scheiben, Schläuche und Lager. Die Leistung gleicht weder alte Reifen noch abgenutzte Stoßdämpfer aus. Passen Sie Geometrie und Höhen an, nachdem Sie die Abstände beseitigt haben. Beachten Sie dabei die Spezifikation und den Verwendungszweck.
+Erneuern Sie die Bremsflüssigkeit nach Zeit und prüfen Sie Bremssättel, Scheiben, Bremsschläuche und Radlager. Die Leistung gleicht keine alten Reifen oder verbrauchten Stoßdämpfer aus. Stellen Sie Achsgeometrie und Höhen ein, nachdem das Spiel beseitigt ist, nach Spezifikation und Nutzung.
 
-Getriebe, Differenzial und Kupplung müssen auf Undichtigkeiten und korrektes Schmiermittel überprüft werden. 1989 wurde eine hydraulische Kupplung hinzugefügt. Bei Leistungsaufbereitung Intervalle verkürzen und Mischung, Druck, Temperatur und Komponenten dokumentieren; eine nicht dokumentierte Änderung erschwert sowohl die Diagnose als auch den Weiterverkauf.
+Getriebe, Differenzial und Kupplung brauchen eine Prüfung auf Undichtigkeiten und das richtige Öl. 1989 kommt die Kupplungshydraulik hinzu. Bei einer Leistungssteigerung verkürzen Sie die Intervalle und dokumentieren Gemisch, Ladedruck, Temperatur und Bauteile; ein undokumentierter Umbau erschwert die Diagnose ebenso wie den Wiederverkauf.
 
-Die [Wartungspreise für den Turbo](/de/porsche-turbo-wartung) geben den Umfang jeder Inspektion vor. Der endgültige Kostenvoranschlag hängt davon ab, was sich am Fahrzeug zeigt.
+Die [Wartungspreise für den Turbo](/de/porsche-turbo-wartung) zeigen den Umfang jeder Inspektion. Der endgültige Kostenvoranschlag hängt davon ab, was am Auto zum Vorschein kommt.
 
 ## Was wir bei Valentín Motors gemacht haben
 
-Valentín Motors hat Restaurierungen von 930 Turbo 3.0- und 3.3-Motoren, eine vollständige Restaurierung von 930 und die Bergung einer von einem Brand betroffenen Einheit veröffentlicht.
+Valentín Motors hat Restaurierungen von 930-Turbo-Motoren 3.0 und 3.3 veröffentlicht, eine Komplettrestaurierung eines 930 und die Wiederherstellung eines Exemplars nach einem Brand.
 
-Diese Fälle veranschaulichen zwei Prioritäten dieses Leitfadens: Überprüfen Sie Kraftstoff und Wärme, bevor Sie nach Leistung suchen, und messen Sie die Karosserie, bis die tatsächliche Schadensgrenze ermittelt ist.
+Diese Fälle zeigen zwei Prioritäten dieser Kaufberatung: Kraftstoff und Hitze prüfen, bevor man Leistung sucht, und die Karosserie vermessen, bis die tatsächliche Grenze des Schadens gefunden ist.
 
 ## Für wen eignet sich ein Porsche 930 Turbo?
 
-Es passt zu einem Fahrer, der die Leistung eines klassischen Turbos versteht, die Mechanik aufwärmt, Bremsen und Reifen auf höchstem Niveau hält und eine technische Inspektion akzeptiert, bevor er ästhetische Originalität anstrebt. Der 3.3 bietet mehr Verfügbarkeit; ein 3.0- oder Flachbau erfordert strengere Fachkenntnisse.
+Für Fahrer, die die Leistungsentfaltung eines klassischen Turbos verstehen, die Mechanik warmfahren, Bremsen und Reifen auf höchstem Niveau halten und eine technische Prüfung akzeptieren, bevor sie optischer Originalität nachjagen. Der 3.3 ist leichter verfügbar; ein 3.0 oder ein Flachbau verlangt ein strengeres Gutachten.
 
-Als erster Klassiker ist es nicht geeignet, wenn progressive Reaktionen, vorhersehbare Kosten oder häufiger städtischer Einsatz gefragt sind. Ein 911 G mit Saugmotor ist linearer; ein 964 Turbo fügt Hilfssysteme und fünf Gänge hinzu, bleibt aber spezialisiert; ein 996 Turbo bietet mit einer anderen Architektur deutlich mehr Bedienkomfort.
+Nicht als erster Klassiker, wenn Sie ein progressives Verhalten, kalkulierbare Kosten oder häufige Stadtfahrten suchen. Ein 911 G mit Saugmotor ist linearer; ein 964 Turbo bringt Assistenz und fünf Gänge, bleibt aber ein Spezialfall; ein 996 Turbo ist viel einfacher zu fahren, mit einer anderen Architektur.
 
 ## Verwandte Arbeiten
 

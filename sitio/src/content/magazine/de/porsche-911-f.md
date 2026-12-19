@@ -16,126 +16,126 @@ ctas: []
 
 *Porsche 911 F, Referenzprofil der Generation.*
 
-Der Porsche 911 F umfasst die 911 mit kurzem und langem Radstand, die vor Balgstoßstangen hergestellt wurden, vom ersten 2.0 über den 2.4 bis zum Carrera RS 2.7. In weniger als einem Jahrzehnt ändern sie Radstand, Hubraum, Einspritzung, Getriebe, Lichter, Türen und zahlreiche Details. Ein Kaufratgeber sollte das Auto zunächst in sein Baujahr und seinen Markt einordnen.
+Der Porsche 911 F umfasst die 911 mit kurzem und langem Radstand, die vor den Faltenbalg-Stoßfängern gebaut wurden, von den ersten 2.0 über die 2.4 bis zum Carrera RS 2.7. In weniger als zehn Jahren ändern sich Radstand, Hubraum, Einspritzung, Getriebe, Leuchten, Türen und zahlreiche Details. Eine Kaufberatung muss das Auto zuerst in sein Baujahr und seinen Markt einordnen.
 
-Der Körper bestimmt die Operation. Vorne, Batterieträger, Aufhängungshalterungen, Seitenschweller, Säulenfüße, Böden und hintere Anker wurden möglicherweise mehrmals repariert. Hübsche Lackierungen und Abstände zeugen nicht von einwandfreiem Metall oder gesunder Geometrie. Fotos einer Restaurierung sind mehr wert als eine Liste vermeintlich ausgetauschter Bleche.
+Die Karosserie entscheidet über den Kauf. Front, Batteriewanne, Fahrwerksaufnahmen, Schweller, Säulenfüße, Böden und hintere Aufnahmen können mehrfach repariert worden sein. Schöner Lack und gute Spaltmaße beweisen weder gesundes Blech noch korrekte Geometrie. Fotos einer Restaurierung sind mehr wert als eine Liste angeblich getauschter Bleche.
 
-Auch in der Werkstatt wird Originalität von Bedienung getrennt. Vergaser, MFI, Zündung und getauschte Motoren können ein Auto schön machen, ohne dass es zu seinem Fahrwerk passt. Beides gilt, wenn der Preis und die Dokumentation dies besagen. Das Problem entsteht, wenn eine Nachbildung als authentische Version angeboten wird.
+In der Werkstatt trennt man außerdem Originalität und Funktion. Vergaser, MFI, Zündung und getauschte Motoren können ein angenehmes Auto ergeben, das trotzdem nicht zu seinem Fahrgestell passt. Beides ist legitim, wenn Preis und Unterlagen es sagen. Das Problem beginnt, wenn ein Nachbau als echte Version angeboten wird.
 
-## Datenblatt zum Porsche 911 F
+## Steckbrief Porsche 911 F
 
 :::ficha
 - **Baujahre** · 1964-1973
-- **Karosserievarianten** · Coupé und Targa
+- **Karosserien** · Coupé und Targa
 - **Motor** · Luftgekühlter Sechszylinder-Boxer, 2,0-2,7 l
-- **Leistung** · 110–210 CV in den Hauptstraßenversionen
-- **Getriebe** · 901/911 5-Gang-Schaltgetriebe; 915 seit 1972
-- **Produktion** · Ungefähr 112.000 Einheiten
+- **Leistung** · 110-210 PS bei den wichtigsten Straßenversionen
+- **Getriebe** · 5-Gang-Schaltgetriebe 901/911; ab 1972 915
+- **Produktion** · Rund 112.000 Exemplare
 :::
 
-## Welche Version des Porsche 911 F sollten Sie wählen?
+## Welcher Porsche 911 F soll es sein?
 
 ### 911 2.0
 
-Erste Autos seit 1964, je nach Jahr und Markt mit Basis-, T-, L- und S-Versionen. Kurze Schlacht bis 1968; Zahlen, Weber/Solex, Instrumente und Karosserie benötigen jährliche Referenz.
+Die ersten Autos ab 1964, je nach Jahr und Markt als Basisversion, T, L und S. Kurzer Radstand bis 1968; Nummern, Weber oder Solex, Instrumente und Karosserie brauchen einen Abgleich mit dem Baujahr.
 
 ### 911 T
 
-Access-Version mit 110 bis 130 CV je nach 2.0, 2.2 oder 2.4. Vergaser oder MFI hängen vom Markt und Baujahr ab; Seine geringere Leistung mindert nicht die Anforderungen an Authentizität und Rost.
+Die Einstiegsversion mit 110 bis 130 PS je nach 2.0, 2.2 oder 2.4. Vergaser oder MFI hängen von Markt und Jahr ab; die geringere Leistung senkt nicht die Anforderungen an Echtheit und Rostfreiheit.
 
 ### 911 E
 
-Mittelklasseversion mit mechanischer Einspritzung und zwischen 140 und 165 CV. Gut abgestimmtes MFI bietet saubere Ansprache; eine manipulierte Pumpe kann Verschleiß oder eine falsche Konfiguration verbergen.
+Die mittlere Version mit mechanischer Einspritzung und 140 bis 165 PS. Eine gut eingestellte MFI spricht sauber an; eine manipulierte Pumpe kann Verschleiß oder eine falsche Konfiguration verbergen.
 
 ### 911 S
 
-Die Sportversion steigert die Leistung von 160 auf 190 CV, mit spezifischem Motor, Bremsen und Ausstattung. Überprüfen Sie vor einem Umbau Kurbelgehäuse, Zylinderköpfe, MFI-Pumpe, Instrumente und S-Teile.
+Die sportliche Version entwickelt sich von 160 auf 190 PS, mit eigenem Motor, eigenen Bremsen und eigener Ausstattung. Prüfen Sie Gehäuse, Zylinderköpfe, MFI-Pumpe, Instrumente und S-Teile, um einen Umbau auszuschließen.
 
 ### Targa
 
-Erhältlich mit weicher Heckscheibe in den ersten Einheiten und dann mit festem Glas. Bogen, Paneele, Dichtungen, Verschlüsse, Abflüsse und Steifigkeit müssen überprüft werden; Frühe Teile sind schwer zu ersetzen.
+Bei den ersten Exemplaren mit weicher Heckscheibe, später mit fester Glasscheibe. Bügel, Dachteil, Dichtungen, Verschlüsse, Abläufe und Steifigkeit müssen geprüft werden; frühe Teile sind schwer zu ersetzen.
 
 ### Carrera RS 2.7
 
-Homologation von 1973 mit 210 CV und leichter oder Touring-Karosserie. Die Anzahl der Nachholungen erfordert eine vollständige Inspektion des Fahrgestells, des Blechs, des Motors, des MFI, der Lamellen, des Innenraums und der Dokumentation.
+Das Homologationsmodell von 1973 mit 210 PS, als Leichtbau oder Touring. Die Zahl der Nachbauten verlangt ein vollständiges Gutachten von Fahrgestell, Blechen, Motor, MFI, Kotflügeln, Innenraum und Unterlagen.
 
 ![Klassischer Porsche 911 der F-Serie](/img/magazine/guia-porsche-911-f-01.jpg)
 
 *Klassischer Porsche 911 der F-Serie. Foto: Alf van Beem, [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en), über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nationale_oldtimerdag_Zandvoort_2010,_1972_PORSCHE_911E,_DM-61-87.JPG).*
 
-## Was sollten Sie vor dem Kauf eines Porsche 911 F prüfen?
+## Was vor dem Kauf eines Porsche 911 F zu prüfen ist
 
-Vergleichen Sie VIN, Prägungen, Nummernschild, Motor, Getriebe, Farbe und Ausstattung mit Jahres- und Marktdaten. Überprüfen Sie bei S, frühen Targa und RS die Blechstärke, die Glasdaten, die Instrumente und bestimmte Teile. Eine gut gemachte Replik ist immer noch eine Replik.
+Gleichen Sie FIN, Prägungen, Typenschild, Motor, Getriebe, Farbe und Ausstattung mit den Daten von Baujahr und Markt ab. Bei S, frühen Targa und RS prüfen Sie Blechstärken, Datierung der Scheiben, Instrumente und spezifische Teile. Eine gut gemachte Replika bleibt eine Replika.
 
-Untersuchen Sie Batterieträger, Frontplatte, Gestell- und Armstütze, Türme, Stufen, Seitenschweller, Säulenbasen, Böden, Heizrohre, hintere Ablage und Torsionsstabanker. Verwenden Sie eine Lehre und betrachten Sie die Schweißnähte von beiden Seiten.
+Prüfen Sie Batteriewannen, Frontblech, Aufnahmen von Lenkgetriebe und Querlenkern, Federbeindome, Radhäuser, Schweller, Säulenfüße, Böden, Heizungsrohre, hintere Ablage und Aufnahmen der Drehstäbe. Verwenden Sie ein Messgerät und sehen Sie sich Schweißnähte von beiden Seiten an.
 
-Messen Sie Diagonalen und Höhen und beobachten Sie die Türeinstellung bei abgestütztem und angehobenem Fahrzeug. Bei kurzem Radstand beeinträchtigt eine unsachgemäße Reparatur die Stabilität. Bei Targa können sich ändernde Abstände verbiegen oder beschädigte Verstärkungen erkennen lassen.
+Messen Sie Diagonalen und Höhen und beobachten Sie den Türsitz, wenn das Auto auf den Rädern steht und wenn es angehoben ist. Beim kurzen Radstand verändert eine falsche Reparatur die Stabilität. Beim Targa kann ein sich ändernder Spalt Verwindung oder beschädigte Verstärkungen verraten.
 
 ![Klassischer Porsche 911 der F-Serie](/img/magazine/guia-porsche-911-f-02.jpg)
 
 *Klassischer Porsche 911 der F-Serie. Foto: Ethan Llamas, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1972_Porsche_911_2.4_S,_front_left,_05-18-2024.jpg).*
 
-Kaltstart und Prüfung auf Druck, Rauch, Undichtigkeiten und Kettengeräusche. Messen Sie Kompression und Undichtigkeiten, untersuchen Sie Zündkerzen und stellen Sie sicher, dass Hubraum und Komponenten mit der Rechnung übereinstimmen. Ein überholter Motor erfordert Messungen und dokumentierte Arbeiten.
+Starten Sie kalt und prüfen Sie Öldruck, Rauch, Undichtigkeiten und Kettengeräusche. Messen Sie Kompression und Druckverlust, sehen Sie sich die Zündkerzen an und prüfen Sie, ob Hubraum und Bauteile mit den Rechnungen übereinstimmen. Ein überholter Motor braucht dokumentierte Maße und Arbeiten.
 
-Bei Vergasern Synchronisation, Wellen, Schwimmer und Vorlauf prüfen. Bei MFI gilt die richtige Reihenfolge: Kompression, Ventile, Zündung, Kraftstoffdruck, Gestänge und schließlich Pumpe. Durch die Einstellung der Pumpe entsteht zunächst Verbrauch, Rauch und Zylinderspülung.
+Bei Vergasern prüfen Sie Synchronisierung, Wellen, Schwimmer und Zündverstellung. Bei der MFI gilt die richtige Reihenfolge: Kompression, Ventile, Zündung, Kraftstoffdruck, Gestänge und erst zuletzt die Pumpe. Wer zuerst die Pumpe einstellt, erzeugt Verbrauch, Rauch und ausgewaschene Zylinder.
 
-Versuchen Sie es mit 901/911 oder 915 mit warmem Getriebe, ohne Gewalt anzuwenden. Bei Kratzern, Gangsprüngen oder Geräuschen müssen Kupplung, Buchsen, Gestänge und Synchronisierungen getrennt werden. Überprüfen Sie vor einem Schnelltest Bremsen, Lager, Stoßdämpfer, Lenkung und Reifen.
+Testen Sie das Getriebe 901/911 oder 915 warm, ohne zu zwingen. Kratzen, herausspringende Gänge oder Geräusche verlangen, Kupplung, Buchsen, Schaltgestänge und Synchronringe auseinanderzuhalten. Prüfen Sie Bremsen, Radlager, Stoßdämpfer, Lenkung und Reifen vor einer schnellen Probefahrt.
 
 ## Bekannte Schwachstellen des Porsche 911 F
 
-### Strukturelle Korrosion
+### Rost an der Struktur
 
-Rost an der Vorderseite, an der Ferse oder an den Ankern beeinträchtigt die Geometrie und Sicherheit, bevor er den Lack durchdringt. Entfernen Sie das Dichtmittel an repräsentativen Stellen und messen Sie im Zweifelsfall auf einer Werkbank. Das Schweißen von Blechen ohne Referenzen kann zur Schiefstellung der Karosserie führen.
+Rost an Front, Schweller oder Aufnahmen beeinträchtigt Geometrie und Sicherheit, bevor er durch den Lack bricht. Entfernen Sie an typischen Stellen die Dichtmasse und vermessen Sie bei Zweifeln auf der Richtbank. Bleche ohne Bezugspunkte zu schweißen, kann die Karosserie schief fixieren.
 
-### Magnesium-Kurbelgehäuse und Stehbolzen
+### Magnesiumgehäuse und Stehbolzen
 
-Undichtigkeiten, Kompressionsverlust oder beschädigte Gewinde erfordern eine Messung und Ausrichtung des Kurbelgehäuses. Einlagen, Planung und Bearbeitung müssen dokumentiert werden. Die Montage von Zylindern und Köpfen auf einer Basis, die außerhalb der Toleranz liegt, führt zu wiederholten Undichtigkeiten und verringert die Lebensdauer des Motors.
+Undichtigkeiten, Kompressionsverlust oder ausgerissene Gewinde verlangen, Gehäuse und Fluchtung zu vermessen. Gewindeeinsätze, Planen und Bearbeitung müssen dokumentiert sein. Wer Zylinder und Köpfe auf eine Basis außerhalb der Toleranz setzt, bekommt die Undichtigkeiten wieder und verkürzt die Lebensdauer des Motors.
 
-### Ketten und Spanner
+### Ketten und Kettenspanner
 
-Geräusche beim Starten oder im heißen Zustand können auf einen ermüdeten Spanner, eine ermüdete Rampe oder eine ermüdete Kette hinweisen. Spätere Updates verbessern die Zuverlässigkeit, beeinträchtigen jedoch die Originalität und müssen ordnungsgemäß installiert werden. Wenn das Steuersystem des Motors springt, können Kolben und Ventile in Kontakt kommen.
+Geräusche beim Start oder im warmen Zustand können einen ermüdeten Spanner, eine Gleitschiene oder Kette ankündigen. Spätere Nachrüstlösungen verbessern die Zuverlässigkeit, berühren aber die Originalität und müssen korrekt eingebaut sein. Springt die Steuerung über, können Kolben und Ventile kollidieren.
 
-### MFI oder falsch eingestellte Vergaser
+### Verstellte MFI oder Vergaser
 
-Fehlzündungen, schwarzer Rauch, mangelnde Reaktionsfähigkeit und verdünntes Öl sind Folgen einer falschen Mischung oder Zündung. Der MFI wird nicht mit einer einzigen Schraube eingestellt. Ein Motor mit ungleichmäßiger Kompression kann den Kraftstoffverbrauch nie gut ausgleichen.
+Patschen, schwarzer Rauch, schwaches Ansprechen und verdünntes Öl sind Folgen eines falschen Gemischs oder einer falschen Zündung. Die MFI stellt man nicht an einer einzigen Schraube ein. Ein Motor mit ungleicher Kompression läuft nie gut, wenn man es über den Kraftstoff ausgleicht.
 
 ### Getriebe 901/911 und 915
 
-Kratzen im ersten oder zweiten Gang, ein vager Hebel oder ein ausgeworfener Gang sind keine Merkmale, die man hinnehmen sollte. Buchsen und Verstellung sind im Vergleich zu Synchronisierungen und Zähnen wirtschaftlich. Das Erzwingen eines kalten Getriebes beschleunigt den Schaden und macht einen zukünftigen Umbau teurer.
+Kratzen im ersten oder zweiten Gang, ein schwammiger Schalthebel oder ein herausspringender Gang sind keine Eigenheiten, die man hinnehmen sollte. Buchsen und Einstellung sind günstig im Vergleich zu Synchronringen und Verzahnung. Wer ein kaltes Getriebe zwingt, beschleunigt den Schaden und verteuert eine spätere Überholung.
 
-### Kraftstoffsystem, Bremsen und Schläuche
+### Kraftstoff, Bremsen und Schläuche
 
-Verhärtete Leitungen, laute Pumpen, festsitzende Bremssättel oder alte flexible Schläuche beeinträchtigen die Sicherheit, selbst wenn das Auto wenig fährt. Benzingeruch erfordert Anhalten. Eine Erneuerung mit korrekter Spezifikation erfolgt vor jeder Leistungssteigerung oder jedem Ereignis.
+Verhärtete Leitungen, laute Pumpen, festsitzende Bremssättel oder alte Bremsschläuche beeinträchtigen die Sicherheit, auch wenn das Auto wenig fährt. Benzingeruch heißt anhalten. Die Erneuerung mit korrekter Spezifikation kommt vor jeder Leistungssteigerung oder Veranstaltung.
 
-Das sind die Werkstattbereiche, die eingreifen, sobald die Diagnose es bestätigt: [Lack und Karosserie](/de/porsche-werkstatt/lack-karosserie), [Motoren](/de/porsche-werkstatt/motoren) und [Getriebe](/de/porsche-werkstatt/getriebe).
+Das sind die Bereiche der Werkstatt, die eingreifen, wenn die Diagnose es bestätigt: [Lack und Karosserie](/de/porsche-werkstatt/lack-karosserie), [Motoren](/de/porsche-werkstatt/motoren) und [Getriebe](/de/porsche-werkstatt/getriebe).
 
 ## Wie wird ein Porsche 911 F gewartet?
 
-Öl und Filter bzw. Filternetze je nach Ausführung, Einstellung von Ventilen, Zündkerzen, Platinen oder Zündung und Undichtigkeiten erfordern häufige Intervalle. Notieren Sie jedes Ventil und jeden Druck. Eine seltene Verwendung verhindert nicht die Alterung von Kraftstoff, Dichtungen und Bremsen.
+Öl und Filter oder Siebe je nach Version, Ventilspiel, Zündkerzen, Unterbrecherkontakte oder Zündung und Undichtigkeiten verlangen kurze Intervalle. Notieren Sie jedes Ventil und den Öldruck. Seltene Nutzung hält die Alterung von Kraftstoff, Dichtungen und Bremsen nicht auf.
 
-Sorgen Sie für eine vollständige Luftkühlung: Riemen, Turbine, Platten, Thermostat, Dämpfer und Umfangsgummi. Ein fehlendes Teil zirkuliert heiße Luft. Reinigen Sie das Öl aus den Wärmetauschern und verhindern Sie, dass ein Leck in den Auspuff oder die Heizung gelangt.
+Halten Sie die Luftkühlung vollständig: Riemen, Gebläse, Leitbleche, Thermostat, Klappen und umlaufende Gummidichtung. Ein fehlendes Teil lässt heiße Luft zurückströmen. Halten Sie die Wärmetauscher ölfrei und verhindern Sie, dass ein Leck Auspuff oder Heizung erreicht.
 
-Befolgen Sie bei MFI die Einstellreihenfolge und sparen Sie gegebenenfalls Pumpenöl; Überprüfen Sie bei Vergasern die Steuerzeiten und den Druck. Kraftstoffleitungen auf Alter prüfen. Eine richtige Mischung schützt die Kolben und hält das Öl unverdünnt.
+Bei der MFI halten Sie die Einstellreihenfolge ein und pflegen, wo vorgesehen, das Öl der Pumpe; bei Vergasern prüfen Sie Synchronisierung und Druck. Prüfen Sie die Kraftstoffleitungen nach Alter. Ein korrektes Gemisch schützt die Kolben und hält das Öl unverdünnt. Prüfen Sie auch das Spiel des Gaspedals und ob es vollständig zurückkehrt.
 
-Bremsflüssigkeit erneuern, Lager, Lenkung, Pedale, Kupplung und Gestänge schmieren und prüfen. Getriebe und Differential verwenden für Synchronisierungen geeignetes Schmiermittel. Hohlräume und Abflüsse schützen und jährlich auf Korrosion prüfen.
+Erneuern Sie die Bremsflüssigkeit, schmieren Sie ab und prüfen Sie Radlager, Lenkung, Pedale, Kupplung und Schaltgestänge. Getriebe und Differenzial brauchen ein zu den Synchronringen passendes Öl. Schützen Sie Hohlräume und Abläufe und prüfen Sie jedes Jahr auf Rost.
 
-Nach einer Restaurierung bleiben Fotos des Metalls, der Dicke, der Plattenreferenzen, der Abmessungen und der Nummern erhalten. Notieren Sie Ventileinstellungen, Druck, Kompression und MFI-Gemisch. Anhand dieser Datei können wir eine normale Alterung von einer Reparatur unterscheiden, die sich zu bewegen oder zu korrodieren beginnt.
+Bewahren Sie nach einer Restaurierung Fotos vom Blech, Blechstärken, Teilenummern der Bleche, Maße und Nummern auf. Notieren Sie Ventilspiel, Öldruck, Kompression und MFI-Gemisch. Dieses Archiv hilft, normale Alterung von einer Reparatur zu unterscheiden, die zu arbeiten oder zu rosten beginnt.
 
-Wenn das Auto an Gleichmäßigkeitstests für Klassiker oder Rundstrecken teilnimmt, überprüfen Sie Bremsen, Lager, Reifen, Undichtigkeiten und Anker. Reduzieren Sie die Intervalle, ohne Vorbereitung und Wartung zu verwechseln: Eine Aufrüstung der Aufhängung gleicht eine geschwächte Torsionsstabhalterung nicht aus.
+Fährt das Auto Gleichmäßigkeitsprüfungen oder auf der Rennstrecke, prüfen Sie danach Bremsen, Radlager, Reifen, Undichtigkeiten und Aufnahmen. Verkürzen Sie die Intervalle, ohne Tuning mit Wartung zu verwechseln: Ein verbessertes Fahrwerk gleicht keine geschwächte Drehstabaufnahme aus.
 
-Die [Wartungspreise für den 911](/de/porsche-911-wartung) geben den Umfang jeder Inspektion vor. Der endgültige Kostenvoranschlag hängt davon ab, was sich am Fahrzeug zeigt.
+Die [Wartungspreise für den 911](/de/porsche-911-wartung) zeigen den Umfang jeder Inspektion. Der endgültige Kostenvoranschlag hängt davon ab, was am Auto zum Vorschein kommt.
 
 ## Was wir bei Valentín Motors gemacht haben
 
-Valentín Motors hat Restaurierungen eines 911 von 1965, 2.2-Motoren aus den Jahren 1970 und 1971, Originalpolsterungen der F-Serie und komplette Karosserieprojekte veröffentlicht.
+Valentín Motors hat die Restaurierung eines 911 von 1965 veröffentlicht, Motoren 2.2 von 1970 und 1971, eine originale Innenausstattung der F-Serie und komplette Karosserieprojekte.
 
-Die Fälle zeigen, warum Metall, Zahlen, Bearbeitung und Montage dokumentiert werden. Ein abschließendes Foto erlaubt uns keine Beurteilung der Struktur oder Echtheit einer Restaurierung.
+Die Fälle zeigen, warum Blech, Nummern, Bearbeitung und Montage dokumentiert werden. Ein Foto vom fertigen Auto erlaubt weder, die Struktur zu beurteilen, noch die Echtheit einer Restaurierung.
 
 ## Für wen eignet sich ein Porsche 911 F?
 
-Es eignet sich für diejenigen, die Leichtigkeit, Lenkung ohne fremde Hilfe und die Arbeit zur Wartung eines frühen Klassikers schätzen, und zahlt eher für Struktur und Nachverfolgbarkeit als für Lackierung. Ein gesundes T oder E kann sinnvoller sein als eine S-Erholung; ein authentischer RS erfordert ein anderes Maß an Fachwissen.
+Für alle, die die Leichtigkeit, die Lenkung ohne Servo und die Pflege eines frühen Klassikers genießen und für Struktur und Nachvollziehbarkeit zahlen, bevor sie für Lack zahlen. Ein gesunder T oder E kann sinnvoller sein, als einem S-Nachbau hinterherzulaufen; ein echter RS verlangt ein Gutachten anderer Größenordnung.
 
-Es ist nicht für diejenigen geeignet, die eine Klimaanlage, modernen Schutz oder längere Zeit ohne Aufmerksamkeit benötigen. Ein 911 G bietet einen einfacheren Austausch und eine einfachere Nutzung; ein 964 verfügt zusätzlich über ABS und Servolenkung; ein 356 reduziert die Leistung und verschlechtert die Ergonomie noch weiter.
+Nicht für alle, die Klimaanlage, modernen Schutz oder lange Intervalle ohne Pflege brauchen. Ein 911 G bietet bessere Teileversorgung und einfachere Nutzung; ein 964 bringt ABS und Servolenkung; ein 356 hat weniger Leistung und geht bei der Ergonomie noch weiter zurück.
 
 ## Verwandte Arbeiten
 
