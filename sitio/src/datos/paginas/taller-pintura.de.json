@@ -3,11 +3,11 @@
   "tipo": "servicio",
   "ficheroOriginal": "_redactado",
   "meta": {
-    "titulo": "Porsche Karosserie und Lackierung Valentín Motors",
-    "descripcion": "Porsche Karosserie und Lackierung mit Komplettvorbereitung, Originalfarben, Korrosionsschutzbehandlung und spezieller Lackierkabine in Barcelona.",
+    "titulo": "Porsche-Karosserie und Lackierung · Valentín Motors",
+    "descripcion": "Porsche-Karosserie und Lackierung mit gründlicher Vorbereitung, Originalfarben, Korrosionsschutz und eigener Lackierkabine in Barcelona.",
     "ogImagen": ""
   },
-  "h1": "Porsche Karosserie und Lackierung mit Komplettvorbereitung",
+  "h1": "Porsche-Karosserie und Lackierung mit gründlicher Vorbereitung",
   "menu": "Karosserie und Lackierung",
   "acordeones": [],
   "articulos": [
@@ -17,16 +17,16 @@
   "secciones": [
     {
       "nivel": 2,
-      "titulo": "Vorbereitung ist das A und O.",
+      "titulo": "Die Vorbereitung ist die eigentliche Arbeit",
       "parrafos": [
-        "Vor dem Lackieren wird der Spalt jeder Öffnung ausgemessen, Zierleisten werden entfernt statt abgeklebt, und jedes vom Fahrzeug entfernte Zubehörteil wird katalogisiert, damit es wieder an seinen Platz gebracht werden kann. Chromteile, die es benötigen, werden in der Lackierkabine nachlackiert.",
-        "Wir tragen eine Korrosionsschutzbehandlung auf die Bereiche auf, die es benötigen. Bei einem klassischen Porsche sind dies immer dieselben und immer die nicht sichtbaren Bereiche."
+        "Vor dem Lackieren wird das Spaltmaß jeder Öffnung gemessen, Zierleisten werden abgebaut statt abgeklebt, und jedes Anbauteil, das vom Auto kommt, wird katalogisiert, damit es an seinen Platz zurückfindet. Chromteile, die es nötig haben, werden neu verchromt, während die Karosserie in der Kabine ist.",
+        "Korrosionsschutz tragen wir dort auf, wo er gebraucht wird, und das sind bei einem klassischen Porsche immer dieselben Stellen und immer die, die man nicht sieht."
       ],
       "items": [],
       "imagenes": [
         {
           "url": "/img/magazine/586a0656-3d27e9c7-2364-4e70-87d9-3c02b3fff360.jpg",
-          "alt": "Karosserie eines 911 der G-Serie abgeklebt in der Karosserie- und Lackabteilung"
+          "alt": "Abgeklebte Karosserie eines 911 der G-Serie in der Karosserie- und Lackierwerkstatt"
         }
       ]
     },
@@ -34,17 +34,17 @@
       "nivel": 2,
       "titulo": "Was vor dem Lackieren gemessen wird",
       "parrafos": [
-        "Bei einer Porsche Karosserie- und Lackreparatur kommt es mehr auf die Vorbereitung, die Passgenauigkeit und die Materialverträglichkeit als auf den finalen Oberflächenglanz an."
+        "Bei einer Karosserie- und Lackreparatur an einem Porsche kommt es mehr auf Vorbereitung, Passung und Verträglichkeit der Materialien an als auf den Glanz der fertigen Oberfläche."
       ],
       "items": [
-        "Lackdicke",
-        "Spaltmaß",
-        "Korrosion",
-        "Verformungen",
-        "Vorherige Reparaturen",
-        "Farbcode",
-        "Abnehmbare Teile",
-        "Zustand von Zierleisten und Chrom"
+        "Lackschichtdicke.",
+        "Spaltmaße.",
+        "Korrosion.",
+        "Verformungen.",
+        "Frühere Reparaturen.",
+        "Farbcode.",
+        "Abnehmbare Teile.",
+        "Zustand von Zierleisten und Chrom."
       ],
       "imagenes": [
         {
@@ -55,10 +55,10 @@
     },
     {
       "nivel": 2,
-      "titulo": "Ein bestimmter Bereich oder die gesamte Karosserie.",
+      "titulo": "Ein Bereich oder die ganze Karosserie",
       "parrafos": [
-        "Die Arbeiten können sich auf einen bestimmten Bereich beziehen oder in eine Komplettrestaurierung integriert werden. Die spezielle Lackierkabine in Barcelona ermöglicht eine koordinierte Vorbereitung, Lackierung und Montage.",
-        "Die Demontage erfolgt nach Bedarf, um Abklebekanten zu vermeiden. Anschließend wird entschieden, ob Teile erhalten, repariert oder ersetzt werden sollen. Bei Oldtimern erfordert sichtbare Korrosion eine Inspektion der betroffenen Bereiche."
+        "Die Arbeit kann einen bestimmten Bereich betreffen oder Teil einer Komplettrestaurierung sein. Mit der eigenen Kabine in Barcelona lassen sich Vorbereitung, Lackierung und Montage aufeinander abstimmen.",
+        "Abgebaut wird, was nötig ist, um Abklebekanten zu vermeiden, und es wird festgelegt, ob Teile erhalten, repariert oder ersetzt werden. Bei Klassikern zwingt sichtbare Korrosion dazu, die angrenzenden Bereiche zu prüfen."
       ],
       "items": [],
       "imagenes": [
@@ -70,10 +70,10 @@
     },
     {
       "nivel": 2,
-      "titulo": "Originalfarben und spezielle Lackierkabine.",
+      "titulo": "Werksfarben und eigene Kabine",
       "parrafos": [
-        "Reparatur und Lackierung nach Porsche-Vorgaben mit Original-Werksfarben und dem aktuellen Lackcodierungssystem. Spezielle Lackierkabine in der Werkstatt in Barcelona.",
-        "Eine gute Lackierung ist unsichtbar. Auffällig ist die mangelhafte Verarbeitung: ungleichmäßige Spaltmaße, eine Farbe, die nicht zum Interieur passt, und Zierteile, die nicht mehr richtig sitzen."
+        "Reparatur und Lackierung nach Porsche-Vorgaben, mit originalen Werksfarben und dem aktuellen System der Farbcodes. Eigene Kabine in der Werkstatt in Barcelona.",
+        "Eine gute Lackierung fällt nicht auf. Auffällig ist die schlechte: ungleiche Spaltmaße, eine Farbe, die nicht zum Motorraum passt, eine Zierleiste, die nicht mehr sitzt."
       ],
       "items": [],
       "imagenes": [
@@ -89,16 +89,16 @@
     },
     {
       "nivel": 2,
-      "titulo": "Was eine Lackschicht nicht beheben kann.",
+      "titulo": "Was eine Schicht Lack nicht behebt",
       "parrafos": [
-        "Der Lack ist das Letzte, was man sieht, und das Erste, was das Darunterliegende offenbart."
+        "Die Oberfläche ist das Letzte, was man sieht, und das Erste, was verrät, was darunter ist."
       ],
       "items": [
-        "Unter der Platte fortbestehende Korrosion tritt an derselben Stelle erneut auf.",
-        "Ein ungleichmäßiger Spalt wird nicht durch Lackieren, sondern durch Anpassen behoben.",
-        "Ein abgeklebtes statt entferntes Zierteil hinterlässt bei Gegenlicht eine sichtbare Kante.",
-        "Eine Farbe, die nicht zu den Zierteilen und dem Interieur passt, verrät die Reparatur.",
-        "Ein Radlauf ohne Korrosionsschutzbehandlung führt zu einem erneuten Reparaturvorgang."
+        "Korrosion, die unter dem Blech weiterarbeitet, kommt an derselben Stelle wieder.",
+        "Ein ungleiches Spaltmaß korrigiert man nicht mit Lack, sondern durch Einstellen.",
+        "Eine abgeklebte statt abgebaute Zierleiste hinterlässt eine Kante, die man im Gegenlicht sieht.",
+        "Eine Farbe, die nicht zu Motorraum und Innenraum passt, verrät die Reparatur.",
+        "Ein Radlauf ohne Korrosionsschutz lässt den Kreislauf von vorn beginnen."
       ],
       "imagenes": [
         {
@@ -109,9 +109,9 @@
     },
     {
       "nivel": 2,
-      "titulo": "Wann durchführen?",
+      "titulo": "Wann es gemacht wird",
       "parrafos": [
-        "Ob im Rahmen einer Komplettrestaurierung, bei der die gesamte Karosserie zerlegt wird, oder als Einzelmaßnahme an einem Fahrzeug, das lediglich neu lackiert werden muss. Beide Verfahren werden in den folgenden Artikeln Schritt für Schritt beschrieben."
+        "Als Teil einer Komplettrestaurierung, wenn die ganze Karosserie zerlegt wird, oder als eigene Arbeit an einem Auto, das nur seinen Lack zurückbekommen soll. Beide Abläufe werden in den Artikeln unten Schritt für Schritt erzählt."
       ],
       "items": [],
       "imagenes": [
@@ -123,9 +123,9 @@
     },
     {
       "nivel": 2,
-      "titulo": "Der Lackiervorgang eines 911 G-Serie",
+      "titulo": "Die Lackierung eines 911 der G-Serie",
       "parrafos": [
-        "Das Magazin präsentiert die Arbeit und ihre Fotografien in <a href=\"/magazine/proceso-pintura-911-clase-g\">diesem dokumentierten Fall</a>."
+        "Das Magazine zeigt die Arbeit und ihre Fotos in <a href=\"/magazine/proceso-pintura-911-clase-g\">diesem dokumentierten Fall</a>."
       ],
       "items": [],
       "imagenes": [
@@ -137,15 +137,15 @@
     },
     {
       "nivel": 2,
-      "titulo": "Das Ergebnis der Karosserie",
+      "titulo": "Wie die Karosserie herauskommt",
       "parrafos": [
-        "Eine angepasste und lackierte Karosserie gemäß dem Leistungsumfang, mit Referenzfarben, katalogisiertem Zubehör und gegebenenfalls Korrosionsschutzbehandlungen."
+        "Eine Karosserie, eingestellt und lackiert nach vereinbartem Umfang, mit Referenzfarben, katalogisierten Anbauteilen und Korrosionsschutz, wo er nötig ist."
       ],
       "items": [],
       "imagenes": [
         {
           "url": "/img/paginas/madrid-cabina-pintura.jpg",
-          "alt": "911 in der Vorbereitung neben der Lackierkabine der Werkstatt Madrid"
+          "alt": "911 in der Vorbereitung neben der Lackierkabine der Werkstatt in Madrid"
         },
         {
           "url": "/img/paginas/taller-pintor-pistola.jpg",
@@ -157,7 +157,7 @@
       "nivel": 2,
       "titulo": "Zugehörige Dienstleistungen",
       "parrafos": [
-        "Je nach Zustand und Verwendungszweck des Fahrzeugs können die Arbeiten mit folgenden Abteilungen abgestimmt werden: <a href=\"/restauraciones/integrales\">Umfassende Restaurierung</a>, <a href=\"/taller-porsche/inspeccion-pre-compra\">Gebrauchtwagenprüfung</a>, <a href=\"/taller-porsche\">Porsche Werkstatt</a>."
+        "Je nach Zustand und Ziel des Fahrzeugs lässt sich die Arbeit abstimmen mit <a href=\"/restauraciones/integrales\">Komplettrestaurierung</a>, <a href=\"/taller-porsche/inspeccion-pre-compra\">Ankaufsuntersuchung</a> und <a href=\"/taller-porsche\">Porsche-Werkstatt</a>."
       ],
       "items": [],
       "imagenes": []
@@ -171,9 +171,9 @@
     },
     {
       "nivel": 3,
-      "titulo": "Kann nur ein Bereich farblich angepasst werden?",
+      "titulo": "Lässt sich nur ein Bereich angleichen?",
       "parrafos": [
-        "Es hängt von Farbe, Alter und früheren Reparaturen ab. Die erste Begutachtung klärt, ob eine lokale Reparatur integriert werden kann oder ob der Arbeitsbereich erweitert werden muss."
+        "Das hängt von Farbe, Alterung und früheren Reparaturen ab. Die erste Begutachtung entscheidet, ob sich eine örtliche Reparatur einfügen lässt oder ob der Arbeitsbereich erweitert werden muss."
       ],
       "items": [],
       "imagenes": []
@@ -182,7 +182,7 @@
       "nivel": 3,
       "titulo": "Warum werden Spaltmaße gemessen?",
       "parrafos": [
-        "Weil sie die Geometrie und Passgenauigkeit aufzeigen. Eine Korrektur nach dem Lackieren würde die Lackierung beschädigen und die Ursache einer Fehlausrichtung verdecken."
+        "Weil sie Geometrie und Qualität der Passung zeigen. Sie nach dem Lackieren zu korrigieren, würde die Oberfläche beschädigen und die Ursache einer Fehlstellung verdecken."
       ],
       "items": [],
       "imagenes": []

@@ -3,11 +3,11 @@
   "tipo": "servicio",
   "ficheroOriginal": "_redactado",
   "meta": {
-    "titulo": "Porsche Projektplanung Valentín Motors",
+    "titulo": "Porsche-Projektplanung · Valentín Motors",
     "descripcion": "Planung und Definition von Porsche-Projekten nach Verwendungszweck, Basis, Budget und Homologation vor Beginn der Werkstattarbeiten.",
     "ogImagen": ""
   },
-  "h1": "Porsche-Projekte vor der Demontage definiert",
+  "h1": "Porsche-Projekte, definiert vor der Demontage",
   "menu": "Projekte und Design",
   "acordeones": [],
   "secciones": [
@@ -15,8 +15,8 @@
       "nivel": 2,
       "titulo": "Wie ein Projekt beginnt",
       "parrafos": [
-        "Ein 911 Für die Verwendung auf der Straße, in Sammlerfahrzeugen oder auf der Rennstrecke sind drei separate Projekte ab der ersten Skizze erforderlich.",
-        "Mit einem Gespräch und einem Auto, in dieser Reihenfolge. Der erste Schritt ist zu verstehen, wie das fertige Auto aussehen soll: ob für den Alltag, zur Lagerung oder für den Rennsport. Alles Weitere ergibt sich daraus, einschließlich des heiklen Teils: die Kosten und den Zeitaufwand zu ermitteln."
+        "Ein 911 für die Straße, für die Sammlung oder für die Rennstrecke verlangt ab der ersten Skizze drei verschiedene Projekte.",
+        "Mit einem Gespräch und mit einem Auto, in dieser Reihenfolge. Zuerst geht es darum zu verstehen, was man vom fertigen Auto will: ob es gefahren, aufbewahrt oder im Rennsport eingesetzt werden soll. Alles andere ergibt sich daraus, auch der unbequeme Teil: was es kosten und wie lange es dauern wird."
       ],
       "items": [],
       "imagenes": [
@@ -30,8 +30,8 @@
       "nivel": 2,
       "titulo": "Das Ideenlabor",
       "parrafos": [
-        "Bevor ein Projekt die Werkstatt erreicht, durchläuft es dieses Labor. Hier werden bestehende Projekte recherchiert, Lösungen mit denen anderer Fachleute verglichen und die Komponenten getestet, bevor sie in das Auto eines Kunden eingebaut werden.",
-        "Diese Abteilung fertigt die Sonderanfertigungen für Rennwagen und liefert die Grundlage für die Designentscheidungen bei Restomods."
+        "Bevor ein Projekt in die Werkstatt kommt, geht es hier durch. Hier recherchieren wir, was anderswo gemacht wird, gleichen Lösungen mit anderen Fachleuten ab und testen, was eingebaut werden soll, bevor es in das Auto eines Kunden kommt.",
+        "Aus dieser Abteilung kommen die eigenen Teile, die in unseren Rennwagen landen, und die Designentscheidungen der Restomods."
       ],
       "items": [],
       "imagenes": [
@@ -45,16 +45,16 @@
       "nivel": 2,
       "titulo": "Von der Idee zur Spezifikation",
       "parrafos": [
-        "Die Projektabteilung wandelt eine allgemeine Absicht in eine Spezifikation um, die die Werkstatt umsetzen und der Kunde vor Beginn prüfen kann."
+        "Die Projektabteilung macht aus einer allgemeinen Absicht eine Spezifikation, die die Werkstatt umsetzen und der Kunde vor Beginn beurteilen kann."
       ],
       "items": [
-        "Der vorgesehene Verwendungszweck.",
+        "Die vorgesehene Nutzung.",
         "Die verfügbare Basis.",
         "Der Zustand des Fahrzeugs.",
-        "Ästhetische Vorgaben.",
-        "Gewünschte Leistung.",
+        "Die optischen Vorbilder.",
+        "Die gewünschten Fahrleistungen.",
         "Das Budget.",
-        "Homologation."
+        "Die Zulassung."
       ],
       "imagenes": [
         {
@@ -65,26 +65,26 @@
     },
     {
       "nivel": 2,
-      "titulo": "Designprozess beinhaltet Ausschlussverfahren.",
+      "titulo": "Gestalten heißt verwerfen",
       "parrafos": [
-        "Alternativen, Kompatibilitäten, Bauteile, Fertigung und Arbeitsablauf werden geprüft. Bei komplexen Projekten wird außerdem entschieden, was vor der endgültigen Installation getestet werden muss.",
-        "Design beinhaltet das Verwerfen von Unbrauchbarem. Sinnvolle Lösungen werden priorisiert, um zu verhindern, dass aus einer Ansammlung guter Teile ein unzusammenhängendes Auto entsteht."
+        "Geprüft werden Alternativen, Kompatibilitäten, Teile, Fertigung und Arbeitsfolge. Bei komplexen Projekten wird außerdem entschieden, was erprobt werden muss, bevor es endgültig eingebaut wird.",
+        "Gestalten heißt verwerfen. Begründbare Lösungen haben Vorrang, damit aus einer Summe guter Teile am Ende kein unstimmiges Auto wird."
       ],
       "items": [],
       "imagenes": []
     },
     {
       "nivel": 2,
-      "titulo": "Was wird definiert, bevor mit dem Bau begonnen wird?",
+      "titulo": "Was feststeht, bevor das Auto angefasst wird",
       "parrafos": [
-        "Das Projekt endet auf dem Papier und beginnt in der Werkstatt, nicht umgekehrt."
+        "Das Projekt endet auf dem Papier und beginnt dann in der Werkstatt, nicht umgekehrt."
       ],
       "items": [
-        "Der beabsichtigte Verwendungszweck und die dafür erforderliche Leistung.",
-        "Die verfügbare Basis und ihr aktueller Zustand.",
-        "Die ästhetischen Vorgaben und ihre Grenzen.",
-        "Die Arbeitsabfolge und Abhängigkeiten.",
-        "Das gestaffelte Budget und offene Entscheidungen."
+        "Die geplante Nutzung und die Fahrleistungen, die sie rechtfertigen.",
+        "Die verfügbare Basis und ihr tatsächlicher Zustand.",
+        "Die optischen Vorbilder und wie weit sie reichen.",
+        "Die Arbeitsfolge und was wovon abhängt.",
+        "Das Budget nach Phasen und welche Entscheidungen offen bleiben."
       ],
       "imagenes": []
     },
@@ -92,7 +92,7 @@
       "nivel": 2,
       "titulo": "Die Präsentation des PA10/01",
       "parrafos": [
-        "Das Magazin präsentiert die Arbeit und ihre Fotografien in <a href=\"/magazine/presentacion-pa10-01-madrid\">diesem dokumentierten Fall</a>."
+        "Das Magazine zeigt die Arbeit und ihre Fotos in <a href=\"/magazine/presentacion-pa10-01-madrid\">diesem dokumentierten Fall</a>."
       ],
       "items": [],
       "imagenes": [
@@ -106,7 +106,7 @@
       "nivel": 2,
       "titulo": "Ein in Phasen unterteilter Umfang",
       "parrafos": [
-        "Ein klarer Umfang, unterteilt in Phasen und verknüpft mit technischen, ästhetischen und nutzerbezogenen Entscheidungen, die nicht von Improvisation während der Montage abhängen."
+        "Ein verständlicher Umfang, in Phasen gegliedert und verbunden mit technischen, optischen und nutzungsbezogenen Entscheidungen, die nicht von Improvisation bei der Montage abhängen."
       ],
       "items": [],
       "imagenes": []
@@ -115,7 +115,7 @@
       "nivel": 2,
       "titulo": "Zugehörige Dienstleistungen",
       "parrafos": [
-        "Je nach Zustand und Verwendungszweck des Fahrzeugs können die Arbeiten mit folgenden Abteilungen abgestimmt werden: <a href=\"/restauraciones\">Restaurierungen</a>, <a href=\"/restauraciones/personalizacion\">Individualisierung</a>, <a href=\"/builds\">Umbauten</a>."
+        "Je nach Zustand und Ziel des Fahrzeugs lässt sich die Arbeit abstimmen mit <a href=\"/restauraciones\">Restaurierungen</a>, <a href=\"/restauraciones/personalizacion\">Individualisierung</a> und <a href=\"/builds\">Builds</a>."
       ],
       "items": [],
       "imagenes": []
@@ -129,18 +129,18 @@
     },
     {
       "nivel": 3,
-      "titulo": "Ist eine vollständig ausgearbeitete Idee notwendig?",
+      "titulo": "Braucht man eine fertig ausgearbeitete Idee?",
       "parrafos": [
-        "Nein. Es genügt zu erklären, wie Sie das Auto nutzen möchten und worauf Sie nicht verzichten wollen. Die Vorarbeit besteht genau darin, Präferenzen in vergleichbare Entscheidungen umzusetzen."
+        "Nein. Es genügt zu erklären, wie Sie das Auto nutzen möchten und was Sie nicht verlieren wollen. Die erste Arbeit besteht gerade darin, Vorlieben in vergleichbare Entscheidungen zu übersetzen."
       ],
       "items": [],
       "imagenes": []
     },
     {
       "nivel": 3,
-      "titulo": "Ist das Budget Teil des Designs?",
+      "titulo": "Gehört das Budget zur Planung?",
       "parrafos": [
-        "Ja. Es bestimmt Materialien, Umfang und Phasen. Die frühzeitige Besprechung des Budgets verhindert, dass ein Projekt entworfen wird, das später für die Umsetzung verworfen werden muss."
+        "Ja. Es bestimmt Materialien, Umfang und Phasen. Wer früh darüber spricht, vermeidet ein Projekt, das später wieder aufgeschnürt werden muss, damit es sich umsetzen lässt."
       ],
       "items": [],
       "imagenes": []

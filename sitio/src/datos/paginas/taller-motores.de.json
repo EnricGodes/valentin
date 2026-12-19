@@ -3,11 +3,11 @@
   "tipo": "servicio",
   "ficheroOriginal": "_redactado",
   "meta": {
-    "titulo": "Porsche-Motoren: Überholung Valentín Motors",
-    "descripcion": "Diagnose und Überholung von Porsche-Motoren in unserer spezialisierten Werkstatt, inklusive Messungen, Kostenvoranschlägen und Abholung in ganz Spanien.",
+    "titulo": "Porsche-Motoren: Überholung · Valentín Motors",
+    "descripcion": "Diagnose und Überholung von Porsche-Motoren im eigenen Motorenraum, mit Messungen, Kostenvoranschlag nach Umfang und Abholung in ganz Spanien.",
     "ogImagen": ""
   },
-  "h1": "Überholung von Porsche-Motoren in unserer spezialisierten Werkstatt",
+  "h1": "Überholung von Porsche-Motoren im eigenen Motorenraum",
   "menu": "Porsche-Motoren",
   "acordeones": [],
   "articulos": [
@@ -19,10 +19,10 @@
   "secciones": [
     {
       "nivel": 2,
-      "titulo": "Von den Boxermotoren von 356 bis heute, in unserer spezialisierten Werkstatt",
+      "titulo": "Vom Boxer des 356 bis zu den aktuellen Motoren, im eigenen Motorenraum",
       "parrafos": [
-        "Wir restaurieren, überholen und reparieren jeden Motor der Marke, von den Vierzylinder-Boxermotoren von 356 bis heute, in unserer spezialisierten Motorenwerkstatt. Dies ist der Teil des Unternehmens, der ihm seinen Namen gibt und den selbst offizielle Vertragshändler nicht anbieten.",
-        "Wir holen Motoren in ganz Spanien ab."
+        "Wir restaurieren, erneuern und reparieren jeden Motor der Marke, vom Vierzylinder-Boxer des 356 bis zu den aktuellen, in unserem eigenen Motorenraum. Er ist der Teil des Hauses, der ihm seinen Namen gibt, und den nicht einmal die Vertragshändler haben.",
+        "Wir holen Motoren in ganz Spanien ab. Das Auto muss nicht mitkommen: Ist der Motor schon ausgebaut, reist er allein."
       ],
       "items": [],
       "imagenes": [
@@ -36,20 +36,20 @@
       "nivel": 2,
       "titulo": "Von den Symptomen zu den Messwerten",
       "parrafos": [
-        "Die Überholung eines Porsche-Motors erfordert die Umwandlung von Symptomen und Anzeigen in Messwerte, bevor Teile ausgewählt oder ein Umfang festgelegt werden kann."
+        "Wer einen Porsche-Motor überholt, muss Symptome und Hinweise in Messwerte verwandeln, bevor er Teile auswählt oder einen Umfang verspricht."
       ],
       "items": [
-        "Öl- und Filterzustand",
-        "Kompression (falls zutreffend).",
-        "Leckagen.",
+        "Zustand von Öl und Filter.",
+        "Kompression, wenn sinnvoll.",
+        "Undichtigkeiten.",
         "Geräusche.",
-        "Drücke",
-        "Toleranzen",
-        "Ovalität",
-        "Zylinderköpfe",
-        "Zylinderlaufbuchsen",
-        "Kurbelwelle",
-        "Steuerzeiten"
+        "Drücke.",
+        "Toleranzen.",
+        "Unrundheit.",
+        "Zylinderköpfe.",
+        "Laufbuchsen.",
+        "Kurbelwelle.",
+        "Steuerung."
       ],
       "imagenes": [
         {
@@ -60,10 +60,10 @@
     },
     {
       "nivel": 2,
-      "titulo": "Welche Motoren werden angenommen und wie wird nach der Vermessung entschieden?",
+      "titulo": "Welche Motoren kommen herein, und was nach dem Messen entschieden wird",
       "parrafos": [
-        "Im speziellen Raum werden luftgekühlte Boxermotoren, M96 und M97Rennmotoren, Motorenfamilien transaxle und aktuelle Motoren, die in der Werkstatterfahrung dokumentiert sind, bearbeitet.",
-        "Nach Demontage, Reinigung und Vermessung werden die Alternativen vorgestellt. Die alleinige Behebung des sichtbaren Fehlers kann unzureichend sein, aber der Austausch aller Teile ohne Klassifizierung ist auch kein technisches Kriterium."
+        "Unser Motorenraum nimmt luftgekühlte Boxer, M96 und M97, Rennmotoren, die Transaxle-Familien und aktuelle Motoren an, mit denen die Werkstatt dokumentierte Erfahrung hat.",
+        "Nach Zerlegen, Reinigen und Messen werden die Alternativen vorgestellt. Nur den sichtbaren Fehler zu beheben kann zu wenig sein, aber alles ohne Einstufung zu ersetzen, ist auch kein technischer Maßstab."
       ],
       "items": [],
       "imagenes": [
@@ -75,14 +75,14 @@
     },
     {
       "nivel": 2,
-      "titulo": "Welche Motoren werden hier gewartet?",
+      "titulo": "Welche Motoren durch unsere Hände gehen",
       "parrafos": [],
       "items": [
-        "Luftgekühlte Boxermotoren, ab 356 bis 993.",
-        "M96 und M97, mit den Eingriffen von IMS und bore scoring.",
-        "Rennmotoren und spezifischen Vorbereitungen.",
+        "Luftgekühlte Boxer, vom 356 bis zum 993.",
+        "M96 und M97, mit den Eingriffen an IMS und Bore Scoring.",
+        "Rennmotoren und besondere Präparationen.",
         "Transaxle: 924, 944, 968 und 928.",
-        "Klassische Motoren anderer Marken, die ebenfalls importiert werden."
+        "Klassische Motoren anderer Marken, die ebenfalls in den Motorenraum kommen."
       ],
       "imagenes": [
         {
@@ -93,10 +93,10 @@
     },
     {
       "nivel": 2,
-      "titulo": "Unsere Arbeitsweise",
+      "titulo": "Wie wir arbeiten",
       "parrafos": [
-        "Ein Motor wird nicht nur zum Austausch eines Teils geöffnet. Er wird vollständig zerlegt, vermessen und anhand der Messwerte – Spiel, Ovalität, Planheit des Zylinderkopfs, Zustand der Zylinderlaufbuchsen und der Kurbelwelle – wird eine Entscheidung getroffen. Der Kostenvoranschlag basiert ausschließlich auf diesen Messungen.",
-        "Wir verfügen über eigene Maschinen und Werkzeuge sowie eine Teilebeschaffungsabteilung. Bei einem vierzig Jahre alten Motor ist dies die halbe Arbeit."
+        "Ein Motor wird nicht geöffnet, um ein Teil zu tauschen. Er wird geöffnet, alles wird gemessen, und entschieden wird mit den Zahlen vor Augen: Spiele, Unrundheit, Planheit der Zylinderköpfe, Zustand von Laufbuchsen und Kurbelwelle. Daraus entsteht der Kostenvoranschlag, nicht vorher.",
+        "Wir haben eigene Maschinen und eigenes Werkzeug und eine Abteilung für Teilesuche, die bei einem vierzig Jahre alten Motor die halbe Arbeit ist."
       ],
       "items": [],
       "imagenes": [
@@ -108,23 +108,23 @@
     },
     {
       "nivel": 2,
-      "titulo": "Motorüberholung 3.2Schritt für Schritt",
+      "titulo": "Die Überholung eines 3.2, Schritt für Schritt",
       "parrafos": [
-        "Das Magazin präsentiert die Arbeit und ihre Fotografien in <a href=\"/magazine/rehabilitacion-motor-32-serie-g-1985\">diesem dokumentierten Fall</a>."
+        "Das Magazine zeigt die Arbeit und ihre Fotos in <a href=\"/magazine/rehabilitacion-motor-32-serie-g-1985\">diesem dokumentierten Fall</a>."
       ],
       "items": [],
       "imagenes": [
         {
           "url": "/img/paginas/cc5c39cd-taller_motores.jpg",
-          "alt": "Mechaniker über den Motorraum eines roten 964 mit geöffnetem Deckel gebeugt"
+          "alt": "Mechaniker über den Motorraum eines roten 964 gebeugt, mit geöffnetem Deckel"
         }
       ]
     },
     {
       "nivel": 2,
-      "titulo": "Was ist im Motor enthalten?",
+      "titulo": "Was Sie mit dem Motor bekommen",
       "parrafos": [
-        "Ein Kostenvoranschlag, eine Teileliste und ein gemäß den genehmigten Spezifikationen montierter, eingestellter und geprüfter Motor."
+        "Einen Kostenvoranschlag nach Umfang, eine Aufstellung der Bauteile und einen Motor, montiert, eingestellt und geprüft nach den freigegebenen Entscheidungen."
       ],
       "items": [],
       "imagenes": []
@@ -133,7 +133,7 @@
       "nivel": 2,
       "titulo": "Zugehörige Dienstleistungen",
       "parrafos": [
-        "Je nach Zustand und Verwendungszweck des Fahrzeugs können die Arbeiten mit folgenden Abteilungen abgestimmt werden: <a href=\"/sala-motores\">Motorenraum</a>, <a href=\"/taller-porsche/bore-scoring\">bore scoring</a>, <a href=\"/taller-porsche/cajas-de-cambio\">Getriebe</a>."
+        "Je nach Zustand und Ziel des Fahrzeugs lässt sich die Arbeit abstimmen mit <a href=\"/sala-motores\">Motorenraum</a>, <a href=\"/taller-porsche/bore-scoring\">Bore Scoring</a> und <a href=\"/taller-porsche/cajas-de-cambio\">Getriebe</a>."
       ],
       "items": [],
       "imagenes": []
@@ -149,7 +149,7 @@
       "nivel": 3,
       "titulo": "Können Sie einen Motor außerhalb von Barcelona oder Madrid abholen?",
       "parrafos": [
-        "Ja. Der angebotene Service umfasst die Abholung des Motors in ganz Spanien und die Rückgabe nach Fertigstellung. Der Motor kann auch ohne Fahrzeug transportiert werden, sofern dieses bereits ausgebaut ist."
+        "Ja. Der Service umfasst die Abholung von Motoren in ganz Spanien und die Rückgabe nach Abschluss. Der Motor kann ohne das Auto reisen, wenn er bereits ausgebaut ist."
       ],
       "items": [],
       "imagenes": []
@@ -158,7 +158,7 @@
       "nivel": 3,
       "titulo": "Wann wird der Kostenvoranschlag bestätigt?",
       "parrafos": [
-        "Der endgültige Umfang wird nach dem Öffnen und Vermessen des Motors festgelegt, wenn der Schaden im Inneren liegt. Vorab werden die Annahmen und die zur Überprüfung erforderlichen Arbeiten erläutert."
+        "Der verbindliche Umfang wird bei einem inneren Schaden nach dem Öffnen und Messen festgelegt. Vorher erklären wir die Annahmen und die Arbeit, die nötig ist, um sie zu prüfen."
       ],
       "items": [],
       "imagenes": []

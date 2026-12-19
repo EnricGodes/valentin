@@ -3,12 +3,12 @@
   "tipo": "servicio",
   "ficheroOriginal": "_redactado",
   "meta": {
-    "titulo": "Porsche-Kaufvorprüfung Valentín Motors",
-    "descripcion": "Porsche-Kaufvorprüfung mit technischer Überprüfung, Historienprüfung, Karosserieprüfung und spezifischen Tests in der Werkstatt oder vor Ort.",
+    "titulo": "Porsche-Ankaufsuntersuchung · Valentín Motors",
+    "descripcion": "Porsche-Ankaufsuntersuchung mit technischer Prüfung, Historie, Karosserie und gezielten Tests, in der Werkstatt oder vor Ort.",
     "ogImagen": ""
   },
-  "h1": "Kaufvorprüfung für eine fundierte Entscheidung",
-  "menu": "Kaufvorprüfung",
+  "h1": "Ankaufsuntersuchung, um mit Fakten zu entscheiden",
+  "menu": "Ankaufsuntersuchung",
   "acordeones": [],
   "articulos": [
     "10-cosas-que-debes-saber-antes-de-comprar-un-porsche-911",
@@ -18,23 +18,23 @@
   "secciones": [
     {
       "nivel": 2,
-      "titulo": "Worauf zu achten ist",
+      "titulo": "Was geprüft wird",
       "parrafos": [
-        "Ein 911 996 oder 997 dass ein IMS Mangel verborgen sein könnte oder bore scoring selbst wenn die Anzeige und die Historie korrekt erscheinen."
+        "Ein 911 der Baureihe 996 oder 997 kann ein fälliges IMS oder Bore Scoring verbergen, auch wenn Anzeige und Historie korrekt aussehen."
       ],
       "items": [
-        "Dokumentation: Eigentumsnachweise, Pfandrechte, Abmeldehistorie und TÜV-/Fahrzeugprüfbescheinigung.",
+        "Papiere: Eigentum, Belastungen, Abmeldungen und Hauptuntersuchungen.",
         "Übereinstimmung des Kilometerstands mit dem Serviceheft und dem Steuergerät.",
         "Zustand von Motor und Getriebe mit Probefahrt.",
-        "Zylinderendoskopie bei gefährdeten Motoren bore scoring.",
-        "Zustand des IMS im M96 und M97 betroffenen Motors.",
+        "Zylinderendoskopie bei Motoren mit Risiko für Bore Scoring.",
+        "Zustand des IMS bei den betroffenen M96 und M97.",
         "Karosserie: Spaltmaße, Lackdicke und Anzeichen von Reparaturen.",
         "Schriftlicher Bericht mit Fotos und einer klaren Empfehlung."
       ],
       "imagenes": [
         {
           "url": "/img/magazine/2e4ded03-WhatsApp-Image-2025-06-10-at-14.17.43.jpeg",
-          "alt": "Prüfung mit der Messuhr am 3.2 G-Serie Motor"
+          "alt": "Prüfung mit der Messuhr am 3.2-Motor der G-Serie"
         }
       ]
     },
@@ -42,7 +42,7 @@
       "nivel": 2,
       "titulo": "Von der Anzeige zur Überprüfung",
       "parrafos": [
-        "Eine Kaufvorprüfung wandelt die Angaben in der Anzeige und der Fahrzeughistorie in Prüfungen des Fahrzeugs um, bevor ein Kaufpreis festgelegt wird."
+        "Eine Ankaufsuntersuchung macht aus den Angaben in Anzeige und Historie Prüfungen am Auto, bevor man sich auf einen Preis festlegt."
       ],
       "items": [
         "Dokumentation.",
@@ -54,7 +54,7 @@
         "Getriebe.",
         "Probefahrt.",
         "Karosserie.",
-        "Lackierung.",
+        "Lack.",
         "Modellspezifische Risiken."
       ],
       "imagenes": [
@@ -66,16 +66,16 @@
     },
     {
       "nivel": 2,
-      "titulo": "In der Werkstatt oder am jeweiligen Standort des Fahrzeugs.",
+      "titulo": "In der Werkstatt oder dort, wo das Auto steht",
       "parrafos": [
-        "Dies kann in der Werkstatt oder durch einen Besuch vor Ort, innerhalb oder außerhalb Spaniens, erfolgen, je nach Art der beschriebenen Leistung.",
+        "Sie kann in der Werkstatt stattfinden oder vor Ort, wo das Fahrzeug steht, in Spanien oder im Ausland, je nach beschriebener Leistung.",
         "Ein Mangel führt nicht automatisch zur Ablehnung. Der Bericht unterscheidet zwischen normaler Wartung, Risiken, anstehenden Reparaturen und Anzeichen, die die Identität oder Beschreibung des Fahrzeugs in Frage stellen."
       ],
       "items": [],
       "imagenes": [
         {
           "url": "/img/magazine/b8f9a25c-WhatsApp-Image-2025-06-10-at-15.38.11.jpeg",
-          "alt": "Vermessung eines Zylinders des 3.2 G-Serie vor der Montage"
+          "alt": "Vermessung eines Zylinders des 3.2 der G-Serie vor der Montage"
         }
       ]
     },
@@ -83,7 +83,7 @@
       "nivel": 2,
       "titulo": "Vor der Preisverhandlung, nicht danach",
       "parrafos": [
-        "Die Prüfung ist sinnvoll, bevor der Preis endgültig festgelegt wird, da die festgestellten Mängel in die Verhandlung einfließen. IMS"
+        "Die Untersuchung ist sinnvoll, bevor der Preis feststeht, denn was sie findet, ist Teil der Verhandlung. Ein IMS ohne Eingriff oder Riefen im sechsten Zylinder sind nicht immer ein Grund, nicht zu kaufen; fast immer aber ein Grund, weniger zu zahlen."
       ],
       "items": [],
       "imagenes": [
@@ -95,24 +95,24 @@
     },
     {
       "nivel": 2,
-      "titulo": "Vergleich der Anzeige mit dem Fahrzeug",
+      "titulo": "Die Anzeige mit dem Auto abgleichen",
       "parrafos": [
-        "Wir bewerten das Fahrzeug, das Sie kaufen möchten: Technischer Zustand, Karosseriezustand, dokumentierte Historie und ein Vergleich der Angaben in der Anzeige mit dem tatsächlichen Fahrzeug. Dies erfolgt in unserer Werkstatt oder durch einen Besuch vor Ort, in Spanien oder im Ausland.",
-        "Dies ist die kostengünstigste und am seltensten nachgefragte unserer Leistungen."
+        "Wir begutachten das Auto, das Sie kaufen möchten: technischer Zustand, Zustand der Karosserie, dokumentierte Historie und ein Abgleich dessen, was die Anzeige sagt, mit dem, was tatsächlich vor uns steht. In der Werkstatt oder vor Ort, wo das Auto steht, in Spanien oder im Ausland.",
+        "Von allem, was wir tun, ist es der Service, der am meisten Geld spart, und der am seltensten angefragt wird."
       ],
       "items": [],
       "imagenes": [
         {
           "url": "/img/paginas/madrid-revision-coche.jpg",
-          "alt": "Zwei Personen begutachten einen roten 911 in der Werkstatt Madrid"
+          "alt": "Zwei Personen begutachten einen roten 911 in der Werkstatthalle in Madrid"
         }
       ]
     },
     {
       "nivel": 2,
-      "titulo": "Verhandlungsbericht",
+      "titulo": "Ein Bericht für die Verhandlung",
       "parrafos": [
-        "Ein schriftlicher Bericht mit Fotos und einer klaren Empfehlung für die Verhandlung, weitere Prüfungen oder den Rücktritt vom Kauf."
+        "Ein schriftlicher Bericht mit Fotos und einer klaren Empfehlung: verhandeln, weitere Prüfungen machen oder vor dem Kauf zurücktreten."
       ],
       "items": [],
       "imagenes": []
@@ -121,7 +121,7 @@
       "nivel": 2,
       "titulo": "Zugehörige Dienstleistungen",
       "parrafos": [
-        "Je nach Zustand und Verwendungszweck des Fahrzeugs können die Arbeiten mit folgenden Abteilungen abgestimmt werden: <a href=\"/taller-porsche/bore-scoring\">Diagnose von bore scoring</a>, <a href=\"/herramientas/calculadora-ims-porsche\">Rechner IMS</a>, <a href=\"/porsche-en-venta\">Porsche zu verkaufen</a>.",
+        "Je nach Zustand und Ziel des Fahrzeugs lässt sich die Arbeit abstimmen mit <a href=\"/taller-porsche/bore-scoring\">Diagnose von Bore Scoring</a>, <a href=\"/herramientas/calculadora-ims-porsche\">IMS-Rechner</a> und <a href=\"/porsche-en-venta\">Porsche kaufen</a>.",
         "Für Besitzer mehrerer Porsche koordiniert <a href=\"/colecciones-porsche\">Sammlungen</a> all das für die gesamte Sammlung."
       ],
       "items": [],
@@ -136,18 +136,18 @@
     },
     {
       "nivel": 3,
-      "titulo": "Ersetzt dies die Wartungshistorie?",
+      "titulo": "Ersetzt sie die Wartungshistorie?",
       "parrafos": [
-        "Nein. Es wird lediglich verglichen. Eine vollständige Servicehistorie verbessert den Kontext, gibt aber allein keinen Aufschluss über den aktuellen Zustand oder die Qualität früherer Reparaturen."
+        "Nein. Sie gleicht sie ab. Eine vollständige Historie verbessert den Kontext, beweist aber allein weder den heutigen Zustand noch die Qualität früherer Reparaturen."
       ],
       "items": [],
       "imagenes": []
     },
     {
       "nivel": 3,
-      "titulo": "Welche spezifischen Tests könnten durchgeführt werden? M96 oder M97?",
+      "titulo": "Welche besonderen Prüfungen kann ein M96 oder M97 brauchen?",
       "parrafos": [
-        "Je nach Modell und Baujahr empfiehlt es sich, die IMS zu überprüfen und eine Zylinderendoskopie durchzuführen, um den Zustand zu beurteilen. bore scoring Vor dem Kaufabschluss."
+        "Je nach Modell und Baujahr sollte man das IMS prüfen und eine Zylinderendoskopie machen, um Bore Scoring zu bewerten, bevor der Kauf abgeschlossen wird."
       ],
       "items": [],
       "imagenes": []

@@ -3,8 +3,8 @@
   "tipo": "servicio",
   "ficheroOriginal": "_redactado",
   "meta": {
-    "titulo": "Porsche-Getriebe: Reparatur Valentín Motors",
-    "descripcion": "Diagnose, Reparatur und Überholung von manuellen und automatischen Porsche-Getrieben, von 356 bis zu den Generationen 991 und 992.",
+    "titulo": "Porsche-Getriebe: Reparatur · Valentín Motors",
+    "descripcion": "Diagnose, Reparatur und Überholung von Porsche-Schalt- und Automatikgetrieben, vom 356 bis zu den Generationen 991 und 992.",
     "ogImagen": ""
   },
   "h1": "Porsche-Getriebereparatur",
@@ -18,33 +18,33 @@
       "nivel": 2,
       "titulo": "Alle Getriebe der Marke, einschließlich Automatikgetriebe",
       "parrafos": [
-        "Wir reparieren und überholen alle Getriebe der Marke: von 356, 915, G50 und den späteren Generationen bis 991 und 992. Wir reparieren auch Automatikgetriebe, die oft als hoffnungslose Fälle gelten, es aber selten sind.",
-        "Die Überholung eines Getriebes ist fast immer besser als der Austausch. Bei Oldtimern ist dies zudem die einzige Möglichkeit, die korrekte Teilenummerierung beizubehalten."
+        "Wir reparieren und überholen alle Getriebe der Marke: das des 356, das 915, das G50 und die späteren bis 991 und 992. Wir betreuen auch Automatikgetriebe, die oft als verloren gelten und es selten sind.",
+        "Ein Getriebe zu überholen ist fast immer besser, als es zu ersetzen, und bei einem Klassiker außerdem die einzige Möglichkeit, die richtige Nummer zu behalten."
       ],
       "items": [],
       "imagenes": [
         {
           "url": "/img/magazine/eab5e4ae-f30.jpg",
-          "alt": "Die Zahnräder des 930 Turbo Getriebes, zerlegt"
+          "alt": "Die Zahnräder des 930-Turbo-Getriebes, zerlegt"
         }
       ]
     },
     {
       "nivel": 2,
-      "titulo": "Das Symptom ist wichtiger als das Fahrgefühl.",
+      "titulo": "Das Symptom sagt mehr als das Gefühl",
       "parrafos": [
-        "Ein Getriebe sollte anhand seiner Bauart und des genauen Zeitpunkts des Auftretens des Symptoms diagnostiziert werden, nicht nur anhand des allgemeinen Fahrgefühls."
+        "Ein Getriebe wird nach seiner Bauart und nach dem genauen Moment diagnostiziert, in dem das Symptom auftritt, nicht nur nach dem allgemeinen Eindruck beim Fahren."
       ],
       "items": [
-        "Geräusche.",
-        "Betroffenes Getriebe.",
+        "Geräusch.",
+        "Betroffener Gang.",
         "Temperatur.",
         "Last.",
         "Ölhistorie.",
-        "Leckagen.",
-        "Steuerung.",
+        "Undichtigkeiten.",
+        "Schaltung.",
         "Kupplung.",
-        "Kalt- und Warmverhalten."
+        "Verhalten kalt und warm."
       ],
       "imagenes": [
         {
@@ -55,10 +55,10 @@
     },
     {
       "nivel": 2,
-      "titulo": "Von 915 bis PDK",
+      "titulo": "Vom 915 bis zum PDK",
       "parrafos": [
-        "Porsche Schalt- und Automatikgetriebe werden ab 356, 915 und G50 bis zu den Generationen 991 und 992, einschließlich Tiptronic und PDK je nach Getriebetyp gewartet.",
-        "Synchronringe, Lager, Schaltgabeln, Dichtungen, Differential, Kupplung und Steuerung werden separat geprüft. Bei einem Automatikgetriebe müssen die Steuerungs-, Hydraulik- und mechanischen Komponenten ebenfalls separat geprüft werden."
+        "Wir arbeiten an Porsche-Schalt- und Automatikgetrieben, vom 356, 915 und G50 bis zu den Generationen 991 und 992, je nach Fahrzeug auch an Tiptronic und PDK.",
+        "Synchronringe, Lager, Schaltgabeln, Dichtringe, Differenzial, Kupplung und Schaltung werden einzeln bewertet. Bei einem Automatikgetriebe müssen außerdem Steuerung, Hydraulik und Mechanik getrennt betrachtet werden."
       ],
       "items": [],
       "imagenes": [
@@ -70,9 +70,9 @@
     },
     {
       "nivel": 2,
-      "titulo": "Vorgehensweise",
+      "titulo": "Wie wir arbeiten",
       "parrafos": [
-        "Das Getriebe wird geöffnet, vermessen und die einzelnen Teile katalogisiert. Synchronringe, Schaltgabeln, Lager und Dichtungen werden separat bewertet. Der Kostenvoranschlag wird anhand dieser Liste erstellt. Bei Fahrzeugen, bei denen Getriebe und Motor integriert sind, werden beide als Einheit demontiert und gleichzeitig bearbeitet."
+        "Das Getriebe wird geöffnet, vermessen und Teil für Teil katalogisiert. Synchronringe, Schaltgabeln, Lager und Dichtringe werden einzeln bewertet, und der Kostenvoranschlag entsteht mit dieser Liste vor Augen. Bei Autos, in denen Getriebe und Motor eine Einheit bilden, werden beide als Kapsel ausgebaut und gleichzeitig bearbeitet."
       ],
       "items": [],
       "imagenes": [
@@ -84,25 +84,25 @@
     },
     {
       "nivel": 2,
-      "titulo": "Geräusche stammen nicht immer vom Getriebe.",
+      "titulo": "Ein Geräusch ist nicht immer das Getriebe",
       "parrafos": [
-        "Ein einzelnes Symptom kann mehrere Ursachen haben. Ursachen außerhalb des Getriebes werden vor dessen Öffnung ausgeschlossen."
+        "Ein einzelnes Symptom kann mehrere Ursachen haben, und die außerhalb des Getriebes werden ausgeschlossen, bevor es geöffnet wird."
       ],
       "items": [
-        "Geräusche, die beim Treten der Kupplung verschwinden: Meist handelt es sich um das Ausrücklager, nicht um das Getriebe.",
-        "Ein Gang, der im kalten Zustand kratzt und sich im warmen Zustand bessert: verschlissener Synchronring oder falsches Öl.",
-        "Durchrutschen der Gänge unter Last: verschlissene Schaltgabel, Haltefeder oder Zahnräder.",
-        "Undichtigkeit am Getriebeglockengehäuse: Dies könnte die Getriebedichtung oder die hintere Kurbelwellendichtung sein. Die Ursache lässt sich ohne Demontage feststellen.",
-        "Vibrationen nur beim Beschleunigen: Diese sind fast immer auf das Getriebe oder die Motorlager zurückzuführen.",
-        "Bei einem Automatikgetriebe kann ein Schaltfehler vom Steuergerät, der Hydraulik oder den mechanischen Bauteilen verursacht werden. Diese Probleme werden nicht auf dieselbe Weise behoben."
+        "Geräusch, das beim Treten der Kupplung verschwindet: meist das Ausrücklager, nicht das Getriebe.",
+        "Gang, der kalt kratzt und warm besser geht: verschlissener Synchronring oder falsches Öl.",
+        "Gang springt unter Last heraus: Schaltgabel, Arretierfeder oder verschlissene Verzahnung.",
+        "Undichtigkeit an der Getriebeglocke: Das kann der Getriebedichtring oder der hintere Kurbelwellendichtring sein, und beides lässt sich ohne Ausbau unterscheiden.",
+        "Vibration nur beim Beschleunigen: fast immer Antriebsstrang oder Lager.",
+        "Bei einem Automatikgetriebe kann ein Schaltfehler von der Steuerung, der Hydraulik oder der Mechanik kommen, und jedes davon wird anders angegangen."
       ],
       "imagenes": []
     },
     {
       "nivel": 2,
-      "titulo": "Ein 965 Turbo 3.3, intern",
+      "titulo": "Ein 965 Turbo 3.3 von innen",
       "parrafos": [
-        "Das Magazin präsentiert die Arbeit und ihre Fotografien in <a href=\"/magazine/restauracion-motor-965-turbo-33\">diesem dokumentierten Fall</a>."
+        "Das Magazine zeigt die Arbeit und ihre Fotos in <a href=\"/magazine/restauracion-motor-965-turbo-33\">diesem dokumentierten Fall</a>."
       ],
       "items": [],
       "imagenes": [
@@ -114,9 +114,9 @@
     },
     {
       "nivel": 2,
-      "titulo": "Lieferumfang des Getriebes",
+      "titulo": "Was Sie mit dem Getriebe bekommen",
       "parrafos": [
-        "Eine Liste der Befunde und Teile, ein genehmigter Arbeitsumfang sowie ein montiertes und geprüftes Getriebe, ohne dass die gesamte Baugruppe ausgetauscht werden muss."
+        "Eine Aufstellung der Befunde und Teile, einen freigegebenen Arbeitsumfang und ein montiertes, geprüftes Getriebe, ohne standardmäßig die komplette Baugruppe zu ersetzen."
       ],
       "items": [],
       "imagenes": []
@@ -125,7 +125,7 @@
       "nivel": 2,
       "titulo": "Zugehörige Dienstleistungen",
       "parrafos": [
-        "Je nach Zustand und Verwendungszweck des Fahrzeugs können die Arbeiten mit folgenden Abteilungen abgestimmt werden: <a href=\"/sala-motores\">Motorenraum</a>, <a href=\"/taller-porsche/tarifas\">Wartung</a>, <a href=\"/taller-porsche/inspeccion-pre-compra\">Gebrauchtwagenprüfung</a>."
+        "Je nach Zustand und Ziel des Fahrzeugs lässt sich die Arbeit abstimmen mit <a href=\"/sala-motores\">Motorenraum</a>, <a href=\"/taller-porsche/tarifas\">Wartung</a> und <a href=\"/taller-porsche/inspeccion-pre-compra\">Ankaufsuntersuchung</a>."
       ],
       "items": [],
       "imagenes": []
@@ -139,9 +139,9 @@
     },
     {
       "nivel": 3,
-      "titulo": "Tritt jedes Problem beim Einlegen eines Ganges im Getriebe selbst auf?",
+      "titulo": "Liegt jedes Problem beim Gangeinlegen im Getriebe selbst?",
       "parrafos": [
-        "Nein. Steuergerät, Kupplung, Lager oder Einstellungen können ähnliche Symptome hervorrufen. Diese Punkte werden geprüft, bevor entschieden wird, dass das Getriebe geöffnet werden muss."
+        "Nein. Schaltgestänge, Kupplung, Lager oder Einstellung können ähnliche Symptome hervorrufen. Sie werden geprüft, bevor man entscheidet, dass das Getriebe geöffnet werden muss."
       ],
       "items": [],
       "imagenes": []
@@ -150,7 +150,7 @@
       "nivel": 3,
       "titulo": "Warum ein klassisches Getriebe überholen?",
       "parrafos": [
-        "Neben der Wiederherstellung der Funktionsfähigkeit ermöglicht es die Erhaltung einer mit dem Fahrzeug verbundenen Baugruppe, wenn Seriennummer und Konfiguration wichtig sind."
+        "Es stellt nicht nur die Funktion wieder her, sondern erhält auch eine Baugruppe, die zum Auto gehört, wenn Nummer und Konfiguration eine Rolle spielen."
       ],
       "items": [],
       "imagenes": []

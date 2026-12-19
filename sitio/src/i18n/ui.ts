@@ -69,7 +69,7 @@ export const UI = {
     en: 'This Porsche has been sold. We keep its page because it is part of the stock that has passed through our hands, and because anyone searching for this model deserves to find something better than an error.',
     fr: 'Cette Porsche a été vendue. Nous conservons sa page parce qu’elle fait partie des voitures passées entre nos mains, et parce que celui qui cherchait ce modèle mérite mieux qu’une page d’erreur.',
     it: 'Questa Porsche è stata venduta. Manteniamo la sua pagina perché fa parte delle vetture passate per le nostre mani, e perché chi cercava questo modello merita qualcosa di meglio di un errore.',
-    de: 'Dieser Porsche ist verkauft. Wir behalten seine Seite, weil er zu den Fahrzeugen gehört, die durch unsere Hände gegangen sind, und weil wer dieses Modell sucht Besseres verdient als eine Fehlerseite.',
+    de: 'Dieser Porsche ist verkauft. Wir behalten seine Seite, weil er zu den Fahrzeugen gehört, die durch unsere Hände gegangen sind, und weil, wer dieses Modell sucht, Besseres verdient als eine Fehlerseite.',
     ca: 'Aquest Porsche ja s’ha venut. Mantenim la seva pàgina perquè forma part de l’estoc que ha passat per les nostres mans, i perquè qui buscava aquest model mereix trobar alguna cosa millor que un error.' },
   'vendido.avisame': {
     es: 'Avísame si entra uno similar', en: 'Tell me if a similar one comes in',
@@ -294,7 +294,7 @@ export const UI = {
     it: 'Strumenti di consultazione per proprietari Porsche, realizzati dagli specialisti di Valentin Motors.',
     de: 'Nachschlagewerkzeuge für Porsche-Besitzer, entwickelt von den Spezialisten von Valentin Motors.',
     ca: 'Eines de consulta per a propietaris de Porsche, fetes pels especialistes de Valentin Motors.' },
-  'herr.ims.nombre':  { es: 'Calculadora IMS Porsche', en: 'Porsche IMS calculator', fr: 'Calculateur IMS Porsche', it: 'Calcolatore IMS Porsche', de: 'Porsche IMS-Rechner', ca: 'Calculadora IMS Porsche' },
+  'herr.ims.nombre':  { es: 'Calculadora IMS Porsche', en: 'Porsche IMS calculator', fr: 'Calculateur IMS Porsche', it: 'Calcolatore IMS Porsche', de: 'Porsche-IMS-Rechner', ca: 'Calculadora IMS Porsche' },
   'herr.ims.eyebrow': { es: 'Diagnóstico orientativo', en: 'Indicative diagnosis', fr: 'Diagnostic indicatif', it: 'Diagnosi orientativa', de: 'Orientierende Diagnose', ca: 'Diagnòstic orientatiu' },
   'herr.ims.descripcion': {
     es: 'Comprueba, a partir del modelo y el año, qué tipo de rodamiento del eje intermedio puede montar tu Porsche, cuál es su incidencia relativa y qué hace falta para confirmarlo.',
@@ -304,7 +304,7 @@ export const UI = {
     de: 'Prüfen Sie anhand von Modell und Baujahr, welches Zwischenwellenlager Ihr Porsche tragen kann, wie hoch seine relative Ausfallrate ist und was es zur Bestätigung braucht.',
     ca: 'Comprova, a partir del model i l’any, quin tipus de rodament de l’eix intermedi pot muntar el teu Porsche, quina és la seva incidència relativa i què cal per confirmar-ho.' },
   'herr.ims.para': { es: '911 996 y 997.1 · Boxster 986 y 987.1 · Cayman 987.1', en: '911 996 and 997.1 · Boxster 986 and 987.1 · Cayman 987.1', fr: '911 996 et 997.1 · Boxster 986 et 987.1 · Cayman 987.1', it: '911 996 e 997.1 · Boxster 986 e 987.1 · Cayman 987.1', de: '911 996 und 997.1 · Boxster 986 und 987.1 · Cayman 987.1', ca: '911 996 i 997.1 · Boxster 986 i 987.1 · Cayman 987.1' },
-  'herr.bs.nombre':  { es: 'Evaluador de bore scoring Porsche', en: 'Porsche bore scoring checker', fr: 'Évaluateur de bore scoring Porsche', it: 'Valutatore di bore scoring Porsche', de: 'Porsche Bore-scoring-Check', ca: 'Avaluador de bore scoring Porsche' },
+  'herr.bs.nombre':  { es: 'Evaluador de bore scoring Porsche', en: 'Porsche bore scoring checker', fr: 'Évaluateur de bore scoring Porsche', it: 'Valutatore di bore scoring Porsche', de: 'Porsche-Bore-Scoring-Check', ca: 'Avaluador de bore scoring Porsche' },
   'herr.bs.eyebrow': { es: 'Susceptibilidad e indicios', en: 'Susceptibility and signs', fr: 'Susceptibilité et indices', it: 'Suscettibilità e indizi', de: 'Anfälligkeit und Anzeichen', ca: 'Susceptibilitat i indicis' },
   'herr.bs.descripcion': {
     es: 'Comprueba la susceptibilidad de tu motor al rayado de cilindros y valora si sus síntomas o sus pruebas justifican una boroscopia. No diagnostica: separa lo que se sabe de esa familia de motores de lo que se sabe de tu unidad.',

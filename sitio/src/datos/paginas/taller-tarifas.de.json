@@ -7,17 +7,17 @@
     "descripcion": "Porsche-Wartung mit Originalteilen und Herstellervorgaben, und veröffentlichte Preise für 57 Modelle: kleine und große Inspektion, Bremsen, Achsvermessung und Ankaufsuntersuchung. Barcelona und Madrid.",
     "ogImagen": ""
   },
-  "h1": "Porsche Werkstattpreise nach Modell und Service",
+  "h1": "Porsche-Werkstattpreise nach Modell und Leistung",
   "menu": "Preise",
   "acordeones": [],
   "secciones": [
     {
       "nivel": 2,
-      "titulo": "Festpreise, modellabhängig",
+      "titulo": "Festpreise, Modell für Modell",
       "parrafos": [
         "Die Wartung kostet bei einem luftgekühlten 911 nicht dasselbe wie bei einem Macan, und innerhalb der 911-Reihe kostet ein SC nicht dasselbe wie ein 992. Deshalb sind die Preise nach Modell aufgeschlüsselt: Wählen Sie Ihr Modell, und Sie sehen, was jede Leistung bei genau diesem Fahrzeug kostet.",
-        "Dies sind feste Richtpreise. Der endgültige Kostenvoranschlag hängt vom Zustand des Fahrzeugs bei Ankunft ab und kann nur vor Ort ermittelt werden.",
-        "Sechs Baureihen und 57 Modelle mit veröffentlichten Preisen: <a href=\"/porsche-911-mantenimiento-taller\">911</a>, <a href=\"/porsche-turbo-mantenimiento-taller\">Turbo</a>, <a href=\"/porsche-cayman-boxster-mantenimiento-taller\">Cayman und Boxster</a>, <a href=\"/porsche-transaxle-mantenimiento-taller\">transaxle</a>, <a href=\"/porsche-gt-mantenimiento-taller\">GT</a> und <a href=\"/porsche-cayenne-macan-mantenimiento-taller-1\">Cayenne und Macan</a>."
+        "Es sind feste Richtpreise. Der verbindliche Kostenvoranschlag hängt vom Zustand ab, in dem das Auto ankommt, und den kennt man erst, wenn es vor einem steht.",
+        "Sechs Baureihen und 57 Modelle mit veröffentlichten Preisen: <a href=\"/porsche-911-mantenimiento-taller\">911</a>, <a href=\"/porsche-turbo-mantenimiento-taller\">Turbo</a>, <a href=\"/porsche-cayman-boxster-mantenimiento-taller\">Cayman und Boxster</a>, <a href=\"/porsche-transaxle-mantenimiento-taller\">Transaxle</a>, <a href=\"/porsche-gt-mantenimiento-taller\">GT</a> und <a href=\"/porsche-cayenne-macan-mantenimiento-taller-1\">Cayenne und Macan</a>."
       ],
       "items": [],
       "imagenes": [
@@ -29,16 +29,16 @@
     },
     {
       "nivel": 2,
-      "titulo": "Leistungen der kleinen und großen Inspektion",
+      "titulo": "Was zur kleinen und zur großen Inspektion gehört",
       "parrafos": [
-        "Die Tabellen listen die gleichen Leistungen für alle Baureihen mit dem jeweiligen Preis für jedes Modell auf."
+        "Die Tabellen nennen für alle Baureihen dieselben Arbeiten, jeweils mit dem Preis des Modells."
       ],
       "items": [
-        "Kleine Inspektion: Motoröl- und Ölfilterwechsel sowie 23-Punkte-Check.",
-        "Große Inspektion: Beinhaltet die kleine Inspektion und zusätzlich 30 weitere Punkte, inklusive Luft- und Innenraumfilter sowie Zündkerzenwechsel (falls erforderlich).",
+        "Kleine Inspektion: Motoröl und Ölfilter, dazu eine Prüfung mit 23 Punkten.",
+        "Große Inspektion: enthält die kleine und ergänzt dreißig weitere Punkte, mit Luft- und Innenraumfilter und, wenn fällig, Zündkerzen.",
         "Bremsflüssigkeitswechsel.",
         "Lenkgeometrie.",
-        "Vorabprüfung."
+        "Ankaufsuntersuchung."
       ],
       "imagenes": [
         {
@@ -49,10 +49,10 @@
     },
     {
       "nivel": 2,
-      "titulo": "Im Preis enthalten und nicht enthalten.",
+      "titulo": "Was im Preis enthalten ist und was nicht",
       "parrafos": [
-        "Die angegebenen Preise <strong>verstehen sich exkl. MwSt.</strong> und beinhalten Teile und Arbeitskosten. Ein Umwelt- und Nebenkostenzuschlag wird jeder Rechnung hinzugefügt, und das Fahrzeug wird vor der Auslieferung gereinigt.",
-        "Die Preise für Porsche-Ersatzteile können sich ohne Vorankündigung ändern. Die Preisliste dient daher als Vergleichsübersicht und ist kein Festpreisangebot. Ein Festpreis beschreibt eine Leistung und die darin enthaltenen Leistungen: Sollte die Inspektion Verschleiß, Beschädigungen oder Mängel in der vorherigen Ausführung aufdecken, wird Ihnen dies separat in Rechnung gestellt, bevor weitere Arbeiten durchgeführt werden."
+        "Die Preise verstehen sich <strong>ohne MwSt.</strong> und enthalten Teile und Arbeit. Auf jede Rechnung kommt eine Pauschale für Umwelt und Kleinmaterial, und das Auto wird vor der Übergabe gereinigt.",
+        "Porsche kann die Teilepreise ohne Vorankündigung ändern, deshalb ist ein Tarif ein vergleichbarer Richtwert und kein zeitlich unbegrenztes Angebot. Ein Festpreis beschreibt eine Arbeit und die dafür vorgesehenen Teile: Deckt die Inspektion Verschleiß, Schäden oder schlecht ausgeführte frühere Arbeiten auf, wird das separat kalkuliert, bevor etwas erweitert wird."
       ],
       "items": [],
       "imagenes": [
@@ -64,9 +64,9 @@
     },
     {
       "nivel": 2,
-      "titulo": "Was kann im Voraus angeboten werden?",
+      "titulo": "Was sich im Voraus kalkulieren lässt",
       "parrafos": [
-        "Preislisten nach Modell ermöglichen es Ihnen, die Preise für wiederkehrende Leistungen zu erfahren, ohne dass der Eindruck entsteht, dass jede Reparatur ohne Besichtigung des Fahrzeugs angeboten werden kann."
+        "Mit den Preisen nach Modell kennt man den Preis der wiederkehrenden Arbeiten, ohne so zu tun, als ließe sich jeder Schaden kalkulieren, ohne das Auto zu sehen."
       ],
       "items": [
         "Modell.",
@@ -74,48 +74,48 @@
         "Version.",
         "Getriebe.",
         "Gewünschte Leistung.",
-        "Aktuelle Wartungshistorie."
+        "Wartungshistorie der letzten Zeit."
       ],
       "imagenes": []
     },
     {
       "nivel": 2,
-      "titulo": "Bei Oldtimern entspricht das Wartungsintervall nicht dem im Handbuch angegebenen.",
+      "titulo": "Bei Klassikern gilt nicht das Intervall aus dem Handbuch",
       "parrafos": [
-        "Ein 911 Ein luftgekühlter Wagen mit einer Jahresfahrleistung von 3.000 Kilometern benötigt nicht denselben Wartungsplan wie ein täglich gefahrener Wagen. 992 Bei gelegentlich genutzten Fahrzeugen empfehlen wir einen jährlichen Ölwechsel, auch wenn die Kilometerzahl nicht erreicht wird: Öl altert mit der Zeit, nicht nur durch den Gebrauch, und bei einem 40 Jahre alten Motor macht sich das deutlich bemerkbar."
+        "Ein luftgekühlter 911, der dreitausend Kilometer im Jahr fährt, braucht nicht denselben Kalender wie ein 992 im Alltag. Bei Autos, die nur gelegentlich bewegt werden, empfehlen wir einen jährlichen Ölwechsel, auch wenn die Kilometer nicht erreicht sind: Öl altert mit der Zeit, nicht nur durch Gebrauch, und bei einem vierzig Jahre alten Motor wird das teuer."
       ],
       "items": [],
       "imagenes": []
     },
     {
       "nivel": 2,
-      "titulo": "Wann sollte die Wartung vorgezogen werden?",
+      "titulo": "Wann es sich lohnt, die Inspektion vorzuziehen",
       "parrafos": [
-        "Der Wartungsplan im Handbuch geht von einer Nutzung aus, die viele Porsche-Modelle hier nicht erreichen."
+        "Der Kalender im Handbuch setzt eine Nutzung voraus, die viele Porsche hierzulande nicht haben."
       ],
       "items": [
-        "Weniger als 3.000 Kilometer pro Jahr: Jährlicher Ölwechsel, auch wenn das empfohlene Intervall nicht erreicht wird.",
-        "Nach mehrmonatiger Standzeit: Öl-, Bremsflüssigkeits- und Reifendruckkontrolle vor Wiederinbetriebnahme.",
-        "Kurzstreckenfahrten und stets kaltes Wetter: Das Öl verunreinigt sich schneller als erwartet.",
-        "Trackdays: Bremsflüssigkeits- und Ölwechsel werden nun pro Session und nicht mehr pro Monat gemessen.",
-        "Neu gekauftes Fahrzeug ohne Servicehistorie: Eine große Inspektion wird standardmäßig durchgeführt."
+        "Weniger als dreitausend Kilometer im Jahr: jährlich Öl, auch wenn das Intervall nicht erreicht ist.",
+        "Nach Monaten Standzeit: Öl, Bremsflüssigkeit und Reifendruck, bevor es wieder gefahren wird.",
+        "Kurzstrecken und immer kalt: Das Öl verschmutzt schneller als vorgesehen.",
+        "Track Days: Bremsflüssigkeit und Öl zählt man dann nach Sessions, nicht nach Monaten.",
+        "Kürzlich gekauft ohne Historie: Man beginnt mit einer großen Inspektion, um einen Ausgangspunkt zu haben."
       ],
       "imagenes": []
     },
     {
       "nivel": 2,
-      "titulo": "Was hat Vorrang: Wartungsplan oder Nutzung?",
+      "titulo": "Was gilt, der Plan oder die Nutzung",
       "parrafos": [
-        "Die Porsche-Wartung muss dem Wartungsplan des Herstellers entsprechen und an Alter, Laufleistung, Nutzungsart und Fahrzeughistorie angepasst sein."
+        "Die Porsche-Wartung folgt dem Plan des Herstellers und richtet sich nach Alter, Kilometerstand, Art der Nutzung und Vorgeschichte des Fahrzeugs."
       ],
       "items": [
         "Historie.",
         "Datum und Kilometerstand der letzten Wartung.",
-        "Hinweise.",
+        "Warnmeldungen.",
         "Flüssigkeiten.",
         "Verschleiß.",
-        "Leckagen.",
-        "Hinweise des Eigentümers."
+        "Undichtigkeiten.",
+        "Beobachtungen des Besitzers."
       ],
       "imagenes": []
     },
@@ -128,18 +128,18 @@
     },
     {
       "nivel": 3,
-      "titulo": "Warum ändert sich der Tarif zwischen den Generationen?",
+      "titulo": "Warum ändert sich der Preis zwischen den Generationen?",
       "parrafos": [
-        "Kapazitäten, Zugang, Verbrauchsmaterialien und Arbeitszeiten ändern sich. Selbst innerhalb derselben 911Generation benötigen ein Service Center (SC) und eine 992 Generation nicht denselben Betrieb."
+        "Füllmengen, Zugänglichkeit, Verbrauchsmaterial und Arbeitszeiten ändern sich. Selbst beim 911 verlangen ein SC und ein 992 nicht dieselbe Arbeit."
       ],
       "items": [],
       "imagenes": []
     },
     {
       "nivel": 3,
-      "titulo": "Sind festgestellte Störungen im Festpreis enthalten?",
+      "titulo": "Enthält ein Festpreis gefundene Schäden?",
       "parrafos": [
-        "Nein, es sei denn, dies ist im Tarif ausdrücklich angegeben. Störungen außerhalb der planmäßigen Wartung werden separat abgerechnet."
+        "Nein, außer der Tarif sagt es selbst. Was außerhalb der vorgesehenen Wartung liegt, wird erklärt und separat kalkuliert."
       ],
       "items": [],
       "imagenes": []

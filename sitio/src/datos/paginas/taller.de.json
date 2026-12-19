@@ -3,22 +3,22 @@
   "tipo": "servicio",
   "ficheroOriginal": "taller-porsche",
   "meta": {
-    "titulo": "Porsche Werkstatt Barcelona und Madrid · Valentín Motors",
-    "descripcion": "Unabhängige Porsche Werkstatt seit 1979 in Barcelona und Madrid: Wartung, Motoren, Getriebe, IMS und bore scoring.",
+    "titulo": "Porsche-Werkstatt Barcelona und Madrid · Valentín Motors",
+    "descripcion": "Unabhängige Porsche-Werkstatt seit 1979 in Barcelona und Madrid: Wartung, Motoren, Getriebe, IMS und Bore Scoring.",
     "ogImagen": ""
   },
-  "h1": "Unabhängige Porsche Werkstatt in Barcelona und Madrid",
-  "menu": "Eine Porsche Werkstatt",
+  "h1": "Unabhängige Porsche-Werkstatt in Barcelona und Madrid",
+  "menu": "Porsche-Werkstatt",
   "acordeones": [],
   "secciones": [
     {
       "nivel": 2,
-      "titulo": "Spezialisten für Porsche-Fahrzeuge seit 1979",
+      "titulo": "Porsche-Spezialisten seit 1979",
       "parrafos": [
-        "Valentín Motors sind einer der führenden unabhängigen Porsche-Spezialisten des Landes.",
-        "Gegründet im Jahr 1979 als Spezialist für Service, Verkauf und Restaurierung, hat sich die Werkstatt zu einer Referenz entwickelt, mit Räumlichkeiten von über 1.300 m² im Zentrum von Barcelona und über 2.500 m² umfassende Servicefläche in Leganés (Madrid), ganz auf Kundenzufriedenheit ausgerichtet.",
-        "Neben Werkstatt- und Wartungsleistungen bieten wir spezialisierte Abteilungen für Projekte und Restaurationen, Motor- und Getriebeüberholungen, Motorsportvorbereitungen, Trackdays und vielfältige Individualisierungen der deutschen Marke. TECHART.",
-        "Unser Verkaufsteam hat sich in den letzten zwei Jahrzehnten stetig weiterentwickelt und ist vor allem auf den Verkauf der Porsche-Modellpalette spezialisiert. 911Unser Verkaufsteam besteht aus Branchenexperten mit großer Leidenschaft für Porsche.",
+        "Valentín Motors ist einer der führenden <strong>unabhängigen Porsche-Spezialisten</strong> in Spanien.",
+        "1979 als Spezialist für Service, Verkauf und Restaurierung gegründet, ist die Werkstatt zu einer Referenz gewachsen, mit mehr als <strong>1.300 m² im Zentrum von Barcelona</strong> und mehr als <strong>2.500 m² Komplettservice in Leganés (Madrid)</strong>, ganz auf die Betreuung der Kunden ausgelegt.",
+        "Neben Werkstatt und Wartung haben wir eigene Abteilungen für Projekte und Restaurierungen, Motor- und Getriebeüberholungen, Motorsport-Vorbereitung, Track Days und ein breites Individualisierungsprogramm mit dem deutschen Veredler TECHART.",
+        "Unser Verkauf hat sich in den letzten zwei Jahrzehnten weiterentwickelt und ist vor allem auf den 911 spezialisiert. Unser Verkaufsteam besteht aus Fachleuten der Branche, die alles rund um Porsche mit Leidenschaft verfolgen.",
         "Wir sind an die offizielle Plattform der Marke, das <strong>P.P.N. (Porsche Partner Network)</strong>, angeschlossen, die uns die Informationen des Herstellers liefert, um die Fahrzeuge unserer Kunden präzise und gezielt zu betreuen."
       ],
       "items": [],
@@ -31,7 +31,7 @@
     },
     {
       "nivel": 3,
-      "titulo": "„Es ist unerlässlich, eine zuverlässige Werkstatt wie Ihre zu haben, die Sie bei Ihren Entscheidungen unterstützt und über qualifizierte Fachkräfte und moderne Diagnosegeräte verfügt. Unnötige Risiken sollten Sie vermeiden. Sie sollten daher immer eine spezialisierte Werkstatt aufsuchen.“",
+      "titulo": "„Eine Werkstatt Ihres Vertrauens wie Ihre ist unerlässlich: eine, die einem bei der Entscheidung hilft und gute Fachleute und Diagnosegeräte hat. Unnötige Risiken lohnen sich nicht. Man sollte ernsthaft darüber nachdenken, immer in eine Fachwerkstatt zu gehen.“",
       "parrafos": [
         "Daniel A."
       ],
@@ -148,7 +148,7 @@
   "servicios": [
     {
       "rutaId": "taller-tarifas",
-      "titulo": "Wartungsplan zum Festpreis",
+      "titulo": "Fahrzeugwartung zum Festpreis",
       "parrafos": [
         "Wir halten uns an die <strong>vom Hersteller vorgegebenen Wartungspläne</strong> und verwenden <strong>Originalteile</strong> gemäß den Porsche-Richtlinien."
       ],
@@ -174,25 +174,25 @@
     },
     {
       "rutaId": "taller-bore-scoring",
-      "titulo": "Reparaturen bei bore scoring",
+      "titulo": "Reparaturen bei Bore Scoring",
       "parrafos": [
-        "Wir verfügen über umfangreiche Erfahrung in der vorbeugenden Wartung, <strong>Diagnose und Behebung von Problemen im Zusammenhang mit bore scoring</strong>."
+        "Wir haben umfangreiche Erfahrung mit vorbeugender Wartung und mit <strong>Diagnose und Behebung der Folgen von Bore Scoring</strong>."
       ],
       "foto": {
         "url": "/img/paginas/2644ddba-bore_scoring.jpg",
-        "alt": "Zylinderinneres mit den senkrechten Riefen des bore scoring an der Wand"
+        "alt": "Zylinderinneres mit den senkrechten Riefen des Bore Scoring an der Wand"
       },
       "enlace": {
-        "texto": "Was ist bore scoring?",
+        "texto": "Was ist Bore Scoring?",
         "href": "/magazine/porsche-bore-scoring"
       }
     },
     {
       "rutaId": "taller-motores",
-      "titulo": "Motorüberholung",
+      "titulo": "Restaurierung von Motoren",
       "parrafos": [
-        "<strong>Seit 40 Jahren sind wir auf Mechanik und insbesondere Motoren spezialisiert.</strong> Wir restaurieren, überholen und reparieren alle Arten von Porsche-Motoren. Wir bieten einen <strong>bundesweiten Abholservice für Motoren</strong> an und liefern diese nach der Fertigstellung zurück.",
-        "Wir verfügen über die notwendigen Maschinen und Werkzeuge für jede Art von Restaurierung und Bearbeitung sowie bei Bedarf über eine Teilebeschaffungsabteilung."
+        "<strong>Seit 40 Jahren ist unsere Spezialität die Mechanik, und genauer die Motoren.</strong> Wir restaurieren, erneuern und reparieren jeden Motor der Marke. Wir <strong>holen Motoren in ganz Spanien ab</strong> und bringen sie nach Abschluss zurück.",
+        "Wir haben die Maschinen und Werkzeuge für jede Art von Restaurierung und mechanischer Bearbeitung und, wenn nötig, eine Abteilung für die Teilesuche."
       ],
       "foto": {
         "url": "/img/paginas/cc5c39cd-taller_motores.jpg",
@@ -203,7 +203,7 @@
       "rutaId": "taller-cajas",
       "titulo": "Getriebe",
       "parrafos": [
-        "Wir restaurieren alle Arten von Porsche-Getrieben, <strong>von den frühen 356, 915 und G50 Modellen bis hin zu den modernsten 991 und 992-Generationen</strong>. Wir bieten auch Wartung und Reparatur von <strong>Automatikgetrieben</strong> an, ohne dass ein Neukauf erforderlich ist."
+        "Wir restaurieren alle Arten von Porsche-Getrieben, <strong>von den ersten des 356, dem 915 und dem G50 bis zu den modernsten der Generationen 991 und 992</strong>. Wir bieten auch Wartung und Reparatur von <strong>Automatikgetrieben</strong>, ohne dass ein neues gekauft werden muss."
       ],
       "foto": {
         "url": "/img/paginas/8c07e3b4-Cajas-de-cambio-Porsche.jpg",
@@ -212,9 +212,9 @@
     },
     {
       "rutaId": "taller-pintura",
-      "titulo": "Hochwertige Lackierung und Karosseriearbeiten",
+      "titulo": "Hochwertige Karosserie und Lackierung",
       "parrafos": [
-        "Karosseriereparatur und Lackierung <strong>nach Porsche-Vorgaben</strong>: Originalfarben gemäß dem neuen Lackcodesystem. Ästhetische Behandlungen zum <strong>Schutz der Karosserie vor Korrosion</strong> mit modernen Methoden. Fahrzeugvorbereitung inklusive Messung der Zwischenräume, Demontage von Zierleisten und Zubehörteilen, Katalogisierung und Verchromung von Zubehörteilen usw."
+        "Karosseriereparatur und Lackierung <strong>nach Porsche-Vorgaben</strong>: Originalfarben nach dem neuen System der Farbcodes. Behandlungen, die <strong>die Karosserie vor Korrosion schützen</strong>, mit heutigen Methoden. Vorbereitung des Fahrzeugs mit Messung der Spaltmaße, Abbau von Zierleisten und Anbauteilen, Katalogisierung und Verchromung von Anbauteilen und mehr."
       ],
       "foto": {
         "url": "/img/paginas/0d90cfe7-taller_chapa_pintura.jpg",
@@ -223,24 +223,24 @@
     },
     {
       "rutaId": "taller-pre-compra",
-      "titulo": "Gebrauchtwagen-Check",
+      "titulo": "Ankaufsuntersuchung",
       "parrafos": [
-        "Wenn Sie einen Porsche gefunden haben, den Sie kaufen möchten, führen wir gerne eine <strong>umfassende Kaufvorprüfung</strong> durch. Dabei prüfen wir den aktuellen Zustand des Fahrzeugs und seine Historie. So können wir sicherstellen, dass das Angebot des Verkäufers fair ist und keine Mängel verschwiegen werden. Die Prüfung kann in unserer Werkstatt in Barcelona oder – falls gewünscht – auch bei Ihnen vor Ort innerhalb Spaniens oder im Ausland durchgeführt werden. Die Gebühr für die Kaufvorprüfung beträgt: <strong>250 € zzgl. MwSt.</strong>"
+        "Wenn Sie einen Porsche gefunden haben, den Sie kaufen möchten, können wir eine <strong>vollständige Ankaufsuntersuchung</strong> durchführen: Wir prüfen den aktuellen Zustand des Fahrzeugs und seine Historie. So stellen wir fest, ob das Angebot des Verkäufers angemessen ist und keine Probleme verbirgt. Die Untersuchung kann in unserer Werkstatt in Barcelona stattfinden oder vor Ort, in Spanien oder im Ausland. Sie kostet <strong>250 € zzgl. MwSt.</strong>"
       ],
       "foto": {
         "url": "/img/paginas/0dd0d9f5-inspeccion_pre-compra.jpg",
         "alt": "Techniker mit Handschuhen am Steuer eines grauen 997 Cabriolet mit geschützten Türen bei einer Inspektion"
       },
       "enlace": {
-        "texto": "10 Dinge, die vor dem Kauf zu prüfen sind",
+        "texto": "10 Dinge, die man vor dem Kauf prüfen sollte",
         "href": "/magazine/10-cosas-que-debes-saber-antes-de-comprar-un-porsche-911"
       }
     },
     {
       "rutaId": "taller-servicio-tecnico",
-      "titulo": "Bundesweiter technischer Service",
+      "titulo": "Technischer Service in ganz Spanien",
       "parrafos": [
-        "Wir bieten <strong>landesweit technischen Service</strong> sowie Unterstützung für unser Werkstattnetzwerk durch <strong>technische Beratung</strong>."
+        "Wir bieten <strong>technischen Service in ganz Spanien</strong> und unterstützen andere Werkstätten mit <strong>technischer Beratung</strong>."
       ],
       "foto": {
         "url": "/img/paginas/2d305aba-taller_consultoria.jpg",

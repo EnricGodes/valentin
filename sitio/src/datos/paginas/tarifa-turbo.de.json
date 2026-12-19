@@ -3,11 +3,11 @@
   "tipo": "tarifa",
   "ficheroOriginal": "porsche-turbo-mantenimiento-taller",
   "meta": {
-    "titulo": "Porsche Turbo Wartung · Festpreise je Modell",
-    "descripcion": "Feste Preise vom 930 Turbo bis zum 992 Turbo. Kleine Inspektion ab 582 €, große ab 1.203 €. Barcelona und Madrid.",
+    "titulo": "Porsche-Turbo-Wartung · Festpreise nach Modell",
+    "descripcion": "Festpreise vom 930 Turbo bis zum 992 Turbo. Kleine Inspektion ab 582 €, große ab 1.203 €. Barcelona und Madrid.",
     "ogImagen": ""
   },
-  "h1": "Wartung für Turbo-Modelle",
+  "h1": "Wartungspreise für die Turbo-Modelle",
   "acordeones": [
     {
       "modelo": "930 Turbo",
@@ -93,7 +93,7 @@
   "secciones": [
     {
       "nivel": 1,
-      "titulo": "Wartung für Turbo-Modelle",
+      "titulo": "Wartungspreise für die Turbo-Modelle",
       "parrafos": [],
       "items": [],
       "imagenes": [

@@ -3,12 +3,12 @@
   "tipo": "servicio",
   "ficheroOriginal": "_redactado",
   "meta": {
-    "titulo": "IMS Porsche: Diagnose und Reparatur Valentín Motors",
-    "descripcion": "Vorbeugender Lagerwechsel IMS Porsche-Motoren M96 und M97, mit vorheriger Diagnose und modellbezogenen Preisen.",
+    "titulo": "Porsche IMS: Diagnose und Reparatur · Valentín Motors",
+    "descripcion": "Vorbeugender Austausch des Porsche-IMS-Lagers bei M96- und M97-Motoren, mit vorheriger Diagnose und veröffentlichten Preisen je Modell.",
     "ogImagen": ""
   },
-  "h1": "Präventive Reparatur des Porsche-IMS-Lagers",
-  "menu": "IMS Porsche",
+  "h1": "Vorbeugende Reparatur des Porsche-IMS",
+  "menu": "Porsche-IMS",
   "acordeones": [],
   "articulos": [
     "que-es-el-ims-de-porsche",
@@ -20,8 +20,8 @@
       "nivel": 2,
       "titulo": "Vorbeugender Austausch zum Festpreis",
       "parrafos": [
-        "Wir tauschen das Zwischenwellenlager in Motoren aus M96 und M97, zum Festpreis für die Modelle 1997 bis 2006, sowohl Schalt- als auch Automatikgetriebe. Wir haben dieses Verfahren dutzende Male bei den drei von Porsche verbauten Lagerrevisionen durchgeführt.",
-        "Für einen vorbeugenden Austausch muss der Motorblock nicht geöffnet werden: Getriebe und Schwungrad bzw. Flexplatte werden ausgebaut, und das Lager ist über den Flansch zugänglich. Der Motor wird nicht zerlegt, wodurch die Kosten im Vergleich zu den Kosten eines Ausfalls gering bleiben."
+        "Wir tauschen das Zwischenwellenlager bei M96- und M97-Motoren, zum Festpreis für die Modelle von 1997 bis 2006, mit Schalt- wie mit Automatikgetriebe. Wir haben den Eingriff Dutzende Male gemacht, an allen drei Lagerversionen, die Porsche verbaut hat.",
+        "Für den vorbeugenden Austausch muss der Block nicht geöffnet werden: Getriebe und Schwungrad bzw. Flexplate werden ausgebaut, und das Lager ist über den Flansch zugänglich. Der Motor wird nicht zerlegt, und so bleibt die Rechnung in einer vernünftigen Größenordnung, verglichen mit den Kosten eines Schadens."
       ],
       "items": [],
       "imagenes": [
@@ -33,16 +33,16 @@
     },
     {
       "nivel": 2,
-      "titulo": "Lager identifizieren, bevor Sie etwas berühren",
+      "titulo": "Das Lager identifizieren, bevor etwas angefasst wird",
       "parrafos": [
-        "Eingriffe am IMS beginnen mit der Identifizierung des Lagers, das dem Modell, dem Baujahr und, bei Übergangsjahren, der Motornummer entspricht."
+        "Der Eingriff am IMS beginnt damit, festzustellen, welches Lager zu Modell, Baujahr und, in Übergangsjahren, zur Motornummer gehört."
       ],
       "items": [
         "Fahrzeugkonfiguration.",
         "Historie.",
         "Öl und Ölfilter.",
         "Geräusche.",
-        "Prüfung des eingebauten Lagers, sofern zugänglich."
+        "Prüfung des eingebauten Lagers, sobald es zugänglich ist."
       ],
       "imagenes": [
         {
@@ -53,10 +53,10 @@
     },
     {
       "nivel": 2,
-      "titulo": "Umfang der vorbeugenden Wartung",
+      "titulo": "Wie weit der vorbeugende Service reicht",
       "parrafos": [
-        "Die veröffentlichten vorbeugenden Wartungsmaßnahmen gelten für Motoren M96 und M97 und Modelle, bei denen das Lager ohne Öffnen des Motorblocks ausgetauscht werden kann.",
-        "Nicht alle IMS bergen das gleiche Risiko oder erlauben den gleichen Eingriff. Wenn metallische Partikel oder Geräusche auftreten, wird die vorbeugende Maßnahme abgebrochen und der Schaden vor dem Neustart begutachtet."
+        "Der veröffentlichte vorbeugende Service gilt für M96- und M97-Motoren und für die Modelle, bei denen sich das Lager ohne Öffnen des Blocks tauschen lässt.",
+        "Nicht jedes IMS hat dasselbe Risiko oder erlaubt denselben Eingriff. Gibt es schon Metallpartikel oder Geräusche, wird der vorbeugende Ansatz gestoppt und der Schaden bewertet, bevor der Motor wieder gestartet wird."
       ],
       "items": [],
       "imagenes": [
@@ -68,10 +68,10 @@
     },
     {
       "nivel": 2,
-      "titulo": "Wann sich ein vorbeugender Austausch lohnt",
+      "titulo": "Wann es sich lohnt",
       "parrafos": [
         "Der Fehler betrifft den 911 der Baureihen 996 und 997.1, den Boxster 986 und 987 und den Cayman zwischen 1997 und 2008. Nicht alle haben dasselbe Lager, und genau da liegt der Unterschied: Das einreihige 6204, das zwischen 2000 und 2005 verbaut wurde, ist am häufigsten ausgefallen und lässt sich zugleich am einfachsten tauschen.",
-        "Gehört das Fahrzeug, an dem Sie interessiert sind, zu dieser Gruppe und liegen keine Wartungsnachweise vor, ist ein vorbeugender Austausch die kostengünstigste Option. Macht der Motor bereits Geräusche oder befinden sich metallische Partikel im Öl, ist die Frist für einen vorbeugenden Austausch abgelaufen, und eine Überprüfung ist vor der erneuten Inbetriebnahme erforderlich."
+        "Gehört das Auto, das Sie interessiert, zu dieser Gruppe und ist kein Eingriff nachgewiesen, ist der vorbeugende Austausch die günstige Entscheidung. Macht der Motor schon Geräusche oder finden sich Metallpartikel im Öl, ist der Moment für die Vorsorge vorbei, und vor dem nächsten Start ist eine Bewertung fällig."
       ],
       "items": [],
       "imagenes": [
@@ -83,10 +83,10 @@
     },
     {
       "nivel": 2,
-      "titulo": "Wie Sie feststellen, ob Ihr Fahrzeug betroffen ist",
+      "titulo": "Wie Sie erfahren, ob Ihr Auto betroffen ist",
       "parrafos": [
-        "Wir haben einen Rechner veröffentlicht, der anhand von Modell und Baujahr die benötigten Informationen liefert: Welches Lager Ihre Einheit verwendet, ob es ohne Öffnen des Motors ausgetauscht werden kann und welche Prüfungen erforderlich sind. In Übergangsjahren, 2000, 2001 und 2005, wird zusätzlich die Motornummer abgefragt, da zwei verschiedene Lager parallel verbaut werden und das Baujahr allein nicht ausreicht.",
-        "Der Rechner dient nicht der Diagnose des Fahrzeugzustands. Er zeigt die Werksangaben an; der aktuelle Zustand kann nur durch Öffnen des Fahrzeugs festgestellt werden."
+        "Wir haben einen Rechner veröffentlicht, der mit Modell und Baujahr antwortet: Er sagt, welches Lager in Ihrem Auto steckt, ob es sich ohne Öffnen des Motors tauschen lässt und welche Prüfungen nötig sind. In den Übergangsjahren 2000, 2001 und 2005 fragt er zusätzlich nach der Motornummer, weil dort zwei verschiedene Lager nebeneinander vorkommen und das Baujahr nicht reicht.",
+        "Der Rechner diagnostiziert nicht den Zustand des Autos. Er sagt, was ab Werk verbaut war; was heute drinsteckt, weiß man erst, wenn man öffnet."
       ],
       "items": [],
       "imagenes": [],
@@ -94,15 +94,15 @@
     },
     {
       "nivel": 2,
-      "titulo": "Leistungsumfang",
+      "titulo": "Was der Eingriff umfasst",
       "parrafos": [],
       "items": [
         "Vordiagnose: Öl- und Filteranalyse, Prüfung auf Partikel.",
-        "Ausbau von Getriebe, Schwungrad bzw. Flexplatte und Flansch. IMS.",
-        "Austausch des Lagers mit dem zu dieser Leistung gehörenden Satz.",
+        "Ausbau von Getriebe, Schwungrad bzw. Flexplate und IMS-Flansch.",
+        "Austausch des Lagers mit dem Kit, das zu dieser Lagerversion passt.",
         "Austausch des Zwischenwellendichtrings und der Kupplung, falls erforderlich.",
         "Montage, Einstellung und Probefahrt.",
-        "Mechanische Gewährleistung für die Leistung."
+        "Garantie auf den Eingriff."
       ],
       "imagenes": []
     },
@@ -120,7 +120,7 @@
         }
       ],
       "enlace": {
-        "texto": "Wie es entsteht und wie es behoben wird",
+        "texto": "Wie der Schaden entsteht und wie man ihn behebt",
         "href": "/magazine/que-es-el-ims-de-porsche"
       }
     },
@@ -128,7 +128,7 @@
       "nivel": 2,
       "titulo": "Wo es gemacht wird",
       "parrafos": [
-        "In Barcelona und Madrid. Die Arbeiten werden in der Werkstatt durchgeführt; wenn der Motor beschädigt ankommt, wird er in den Motorenraum gebracht, wo er geöffnet und Stück für Stück begutachtet wird."
+        "In Barcelona und in Madrid. Der Eingriff erfolgt in der Werkstatt; kommt der Motor mit Schaden, geht er in den Motorenraum, wo er geöffnet und Teil für Teil bewertet wird."
       ],
       "items": [],
       "imagenes": []
@@ -142,18 +142,18 @@
     },
     {
       "nivel": 3,
-      "titulo": "Reicht das Baujahr aus, um zu wissen, was IMS er hat?",
+      "titulo": "Reicht das Baujahr, um zu wissen, welches IMS verbaut ist?",
       "parrafos": [
-        "Nicht immer. In 2000, 2001 und 2005 können verschiedene Revisionen nebeneinander existieren, daher hilft die Motornummer, die Konfiguration zu identifizieren."
+        "Nicht immer. 2000, 2001 und 2005 kommen mehrere Versionen nebeneinander vor, deshalb hilft die Motornummer, die Konfiguration zu bestimmen."
       ],
       "items": [],
       "imagenes": []
     },
     {
       "nivel": 3,
-      "titulo": "Muss der Motor zum Wechseln des/der/des IMS geöffnet werden?",
+      "titulo": "Muss für den IMS-Austausch der Motor geöffnet werden?",
       "parrafos": [
-        "Bei Einheiten, die in die vorbeugende Wartung einbezogen sind, erfolgt der Zugang durch Ausbau des Getriebes und des Schwungrads oder der Flexplatte. Bei bereits vorhandenen inneren Schäden ändert sich die Vorgehensweise."
+        "Bei den Fahrzeugen, für die der vorbeugende Eingriff gilt, kommt man nach dem Ausbau von Getriebe und Schwungrad bzw. Flexplate an das Lager. Liegt schon ein innerer Schaden vor, ändert sich das Vorgehen."
       ],
       "items": [],
       "imagenes": []
@@ -216,7 +216,7 @@
       "nivel": 3,
       "titulo": "Kann das IMS bei einem Tiptronic ersetzt werden?",
       "parrafos": [
-        "Ja. Statt Schwungrad und Kupplung werden Getriebe und Flexplate ausgebaut. Der Preis unterscheidet sich vom Schaltgetriebe und ist ebenfalls ein Festpreis."
+        "Ja. Statt Schwungrad und Kupplung werden Getriebe und Flexplate ausgebaut. Der Preis ist ein anderer als beim Schaltgetriebe und ebenfalls ein Festpreis."
       ],
       "items": [],
       "imagenes": []

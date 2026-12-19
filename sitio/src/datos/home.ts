@@ -497,14 +497,14 @@ const it: TextosHome = {
 };
 
 const de: TextosHome = {
-  titulo: 'Porsche Werkstatt in Barcelona und Madrid · Valentín Motors',
+  titulo: 'Porsche-Werkstatt in Barcelona und Madrid · Valentín Motors',
   descripcion: 'Porsche-Spezialisten seit 1979. Wartung zum Festpreis, eigener Motorenraum, Restaurierung und Sammler-Porsche zu verkaufen, in Barcelona und Madrid.',
   hero: {
     titulo: 'Porsche-Spezialisten<br>seit 1979.',
     claim: 'Wir geben dem Erbe von Porsche neues Leben, mit Handwerk, Anspruch und Leidenschaft.',
   },
   nosotros: {
-    etiqueta: 'Über uns', titulo: 'Unabhängige Porsche Werkstatt', destacado: 'in Barcelona und Madrid.',
+    etiqueta: 'Über uns', titulo: 'Unabhängige Porsche-Werkstatt', destacado: 'in Barcelona und Madrid.',
     manifiesto: 'Seit 1979 arbeiten wir nur an Porsche. Wir warten, reparieren, restaurieren und bereiten alle Generationen vor, in zwei eigenen Werkstätten mit Motorenraum, Karosseriebau, Lackiererei und Sattlerei im Haus. Und wir wählen die besten 911 aus, die wir kennen und seit Jahren betreuen.',
   },
   marquesina: ['Werkstatt', 'Restaurierung', 'Vorbereitung', 'Individualisierung', 'Motorenraum', 'Porsche kaufen'],
@@ -520,7 +520,7 @@ const de: TextosHome = {
     restauracion: {
       titulo: 'Restaurierung',
       alt: 'Karosserie eines klassischen 911, vorbereitet in der Lackierkabine',
-      texto: 'Komplette Restaurierung, backdating und Restomod. Karosserie und Lack, Polsterung und Mechanik mit Gespür für die Epoche, jeder Schritt dokumentiert.',
+      texto: 'Komplettrestaurierung, Backdating und Restomod. Karosserie und Lack, Polsterung und Mechanik mit Gespür für die Epoche, jeder Schritt dokumentiert.',
     },
     preparacion: {
       titulo: 'Track day set ups',

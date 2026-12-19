@@ -3,20 +3,20 @@
   "tipo": "servicio",
   "ficheroOriginal": "_derivado_de_taller",
   "meta": {
-    "titulo": "Storage Porsche-Spezialist Valentín Motors",
-    "descripcion": "Porsche-Einlagerung in unserem Standort Madrid: bewachter Stellplatz, regelmäßige Inspektionen und vorbeugende Wartung zur Erhaltung des Fahrzeugs während Standzeiten.",
+    "titulo": "Porsche Storage mit Fachwerkstatt · Valentín Motors",
+    "descripcion": "Porsche-Einlagerung an unserem Standort Madrid: bewachter Stellplatz, regelmäßige Inspektionen und vorbeugende Wartung, damit das Auto in Standzeiten gut erhalten bleibt.",
     "ogImagen": ""
   },
-  "h1": "Storage Porsche mit spezialisiertem Werkstattservice",
+  "h1": "Porsche Storage mit Betreuung durch die Fachwerkstatt",
   "menu": "Storage",
   "acordeones": [],
   "secciones": [
     {
       "nivel": 2,
-      "titulo": "Was passiert mit einem Porsche, der nicht gefahren wird?",
+      "titulo": "Was mit einem Porsche passiert, der nicht bewegt wird",
       "parrafos": [
-        "Ein geparktes Auto erhält sich nicht von selbst. Die Reifen stehen immer an derselben Stelle und verformen sich, was erst beim erneuten Fahren sichtbar wird. Die Batterie entlädt sich und lässt sich unterhalb eines bestimmten Ladezustands nicht mehr aufladen. Die Bremsflüssigkeit zieht Feuchtigkeit, egal ob der Motor läuft oder nicht, und die Bremsscheiben rosten an der Kontaktfläche, sobald es warm genug ist.",
-        "Hinzu kommen Probleme, die von außen nicht sichtbar sind: Dichtungen trocknen aus, Kraftstoff altert im Tank und, in einer typischen Garage, Nagetiere. Fast nichts davon löst sich von selbst, wenn das Auto wieder gestartet wird."
+        "Ein stehendes Auto erhält sich nicht von allein. Die Reifen stehen immer auf derselben Stelle und verformen sich, was man beim Losfahren merkt. Die Batterie entlädt sich und erholt sich unter einem bestimmten Ladezustand nicht mehr. Die Bremsflüssigkeit zieht Feuchtigkeit, ob das Auto gefahren wird oder nicht, und die Bremsscheiben rosten an der Auflagefläche, sobald die Umgebung es zulässt.",
+        "Dazu kommt, was man von außen nicht sieht: Dichtungen und Dichtringe, die austrocknen, Kraftstoff, der im Tank altert, und in einer gewöhnlichen Garage Nagetiere. Fast nichts davon behebt sich von selbst, wenn das Auto wieder anspringt."
       ],
       "items": [],
       "imagenes": [
@@ -28,17 +28,17 @@
     },
     {
       "nivel": 2,
-      "titulo": "Leistungen Storage",
+      "titulo": "Was das Storage umfasst",
       "parrafos": [
         "Der Service wird ausschließlich am Standort Madrid (Leganés) angeboten und kombiniert den Stellplatz mit der Betreuung des Fahrzeugs während der Einlagerung. Die Anlage ist diskret und rund um die Uhr bewacht, und darauf baut ein Pflegeprotokoll mit auf jedes Fahrzeug abgestimmten Optionen auf."
       ],
       "items": [
         "Stellplatz am <a href=\"/madrid\">Standort Madrid</a>; in Barcelona wird keine Einlagerung angeboten.",
-        "Diskrete und rund um die Uhr überwachte Anlage. 24 Stunden.",
-        "Regelmäßige Überprüfung des Fahrzeugzustands.",
+        "Diskrete, rund um die Uhr bewachte Anlage.",
+        "Regelmäßige Inspektionen des allgemeinen Fahrzeugzustands.",
         "Vorbeugende Wartung gemäß vereinbartem Protokoll.",
-        "Optionale, auf das Fahrzeug und seinen Besitzer zugeschnittene Serviceleistungen.",
-        "250 € pro Monat als Alternative zum herkömmlichen Parken."
+        "Zusatzleistungen nach Maß für das Fahrzeug und seinen Besitzer.",
+        "250 € im Monat, als Alternative zu einem gewöhnlichen Stellplatz."
       ],
       "imagenes": [
         {
@@ -49,15 +49,15 @@
     },
     {
       "nivel": 2,
-      "titulo": "Was vor der Übergabe vereinbart wurde",
+      "titulo": "Was vor der Einlagerung vereinbart wird",
       "parrafos": [
-        "Der Storage Porsche bietet für längere Standzeiten mehr als nur einen Parkplatz: Zustandsüberwachung und Zugang zu spezialisierter Wartung."
+        "Das Porsche Storage löst lange Standzeiten mit mehr als einem Stellplatz: mit Zustandskontrolle und Zugang zu vorbeugender Wartung durch Fachleute."
       ],
       "items": [
         "Die voraussichtliche Dauer.",
-        "Die Häufigkeit, mit der der Besitzer das Fahrzeug zur Verfügung stellen möchte.",
-        "Ihre aktuelle Servicehistorie.",
-        "Alle noch offenen mechanischen oder kosmetischen Mängel."
+        "Wie oft der Besitzer über das Auto verfügen möchte.",
+        "Seine jüngste Historie.",
+        "Offene technische oder optische Arbeiten."
       ],
       "imagenes": [
         {
@@ -71,7 +71,7 @@
       "titulo": "Was nicht enthalten ist",
       "parrafos": [
         "Inspektionen und vorbeugende Wartung sind Teil des Service. Alle im Rahmen einer Inspektion festgestellten Reparaturen werden separat geprüft und genehmigt, bevor sie durchgeführt werden.",
-        "Es gilt die gleiche Regel wie in einer Werkstatt: Storage Eine Routineprüfung wird dadurch nicht zu einer unaufgeforderten Serviceleistung."
+        "Es gilt dieselbe Regel wie in der Werkstatt: Das Storage macht aus einer Routinekontrolle keinen Eingriff, den niemand bestellt hat."
       ],
       "items": [],
       "imagenes": [
@@ -83,10 +83,10 @@
     },
     {
       "nivel": 2,
-      "titulo": "Wann dieser Service nicht erforderlich ist",
+      "titulo": "Wann Sie es nicht brauchen",
       "parrafos": [
-        "Wenn das Fahrzeug alle zwei bis drei Wochen gefahren und in einer trockenen, temperierten Garage abgestellt wird, benötigen Sie diesen Service nicht: Sie benötigen ein Batterieladegerät und müssen das Fahrzeug regelmäßig nutzen.",
-        "Der Storage Dieser Service ist sinnvoll, wenn Ihr Fahrzeug mehrere Monate außer Betrieb ist, keine Werkstatt verfügbar ist oder Sie es vorziehen, wenn jemand ein Auge darauf hat und Sie informiert, bevor aus einem kleinen Problem eine Rechnung wird."
+        "Wenn das Auto alle zwei bis drei Wochen bewegt wird und in einer trockenen Garage mit gleichmäßiger Temperatur steht, brauchen Sie diesen Service nicht: Sie brauchen ein Batterieerhaltungsgerät und sollten das Auto fahren.",
+        "Das Storage lohnt sich, wenn die Standzeit Monate dauert, wenn die verfügbare Garage nicht geeignet ist oder wenn Sie möchten, dass in der Zwischenzeit jemand nach dem Auto sieht und Sie informiert, bevor aus einer Kleinigkeit eine Rechnung wird."
       ],
       "items": [],
       "imagenes": [
@@ -98,15 +98,15 @@
     },
     {
       "nivel": 2,
-      "titulo": "Rückgabe des Fahrzeugs",
+      "titulo": "Wie das Auto zurückkommt",
       "parrafos": [
-        "Ein Porsche, der sorgfältig überwacht und gemäß dem mit dem Besitzer vereinbarten Protokoll für die Wiederinbetriebnahme vorbereitet wird."
+        "Ein Porsche, der unter Aufsicht erhalten und nach dem mit seinem Besitzer vereinbarten Protokoll für die Rückkehr auf die Straße vorbereitet wurde."
       ],
       "items": [],
       "imagenes": [
         {
           "url": "/img/paginas/madrid-storage-993.jpg",
-          "alt": "Ein schwarzer 993 neben weiteren abgedeckten Fahrzeugen im Storage Madrid"
+          "alt": "Ein schwarzer 993 neben weiteren abgedeckten Autos im Storage in Madrid"
         }
       ]
     },
@@ -114,7 +114,7 @@
       "nivel": 2,
       "titulo": "Zugehörige Dienstleistungen",
       "parrafos": [
-        "Je nach Zustand und Verwendungszweck des Fahrzeugs können die Arbeiten mit folgenden Abteilungen abgestimmt werden: <a href=\"/taller-porsche/tarifas\">Porsche Wartung</a>, <a href=\"/madrid\">Servicezentrum Madrid</a>, <a href=\"/contacto\">Kontakt</a>.",
+        "Je nach Zustand und Ziel des Fahrzeugs lässt sich die Arbeit abstimmen mit <a href=\"/taller-porsche/tarifas\">Porsche-Wartung</a>, <a href=\"/madrid\">Standort Madrid</a> und <a href=\"/contacto\">Kontakt</a>.",
         "Für Besitzer mehrerer Porsche koordiniert <a href=\"/colecciones-porsche\">Sammlungen</a> all das für die gesamte Sammlung."
       ],
       "items": [],
@@ -129,18 +129,18 @@
     },
     {
       "nivel": 3,
-      "titulo": "Für wen ist dieser Service geeignet? Storage?",
+      "titulo": "Für wen lohnt sich das Storage?",
       "parrafos": [
-        "Für alle, die ihr Fahrzeug nur gelegentlich nutzen, viel unterwegs sind oder keinen geeigneten Platz haben und Wartung und Service zentralisieren möchten."
+        "Für alle, die ihr Auto nur gelegentlich nutzen, längere Zeit verreist sind oder keinen geeigneten Platz haben und Aufbewahrung und technische Betreuung an einem Ort bündeln möchten."
       ],
       "items": [],
       "imagenes": []
     },
     {
       "nivel": 3,
-      "titulo": "Sind notwendige Reparaturen enthalten?",
+      "titulo": "Sind alle nötigen Reparaturen enthalten?",
       "parrafos": [
-        "Nein. Inspektionen und vorbeugende Wartung sind Teil des beschriebenen Services. Zusätzliche Arbeiten werden separat geprüft und genehmigt."
+        "Nein. Inspektionen und vorbeugende Wartung gehören zum beschriebenen Service; jede zusätzliche Arbeit wird separat bewertet und freigegeben."
       ],
       "items": [],
       "imagenes": []

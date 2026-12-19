@@ -3,11 +3,11 @@
   "tipo": "tarifa",
   "ficheroOriginal": "porsche-911-mantenimiento-taller",
   "meta": {
-    "titulo": "Porsche 911 Wartung · Festpreise je Modell",
+    "titulo": "Porsche-911-Wartung · Festpreise nach Modell",
     "descripcion": "Feste Wartungspreise für den 911, vom Pre 74 bis zum 992. Kleine Inspektion ab 450 €, große ab 525 €. Barcelona und Madrid.",
     "ogImagen": ""
   },
-  "h1": "Wartung für Porsche 911 Modelle",
+  "h1": "Wartungspreise für die Porsche-911-Modelle",
   "acordeones": [
     {
       "modelo": "911 Vor 74",
@@ -131,7 +131,7 @@
   "secciones": [
     {
       "nivel": 1,
-      "titulo": "Wartung für Porsche 911 Modelle",
+      "titulo": "Wartungspreise für die Porsche-911-Modelle",
       "parrafos": [],
       "items": [],
       "imagenes": [
@@ -157,7 +157,7 @@
       "parrafos": [],
       "items": [
         "Luftgekühlte: Ventilspiel, Kettenspanner, Undichtigkeiten an Deckeln und Dichtringen sowie der Zustand der Zylinderkopfstehbolzen beim 2.7.",
-        "996 und 997.1: <a href=\"/taller-porsche/reparacion-ims\">IMS</a>, hinterer Kurbelwellendichtring, vordere Kühler und Ölverbrauch, mit Endoskopie bei Verdacht auf <a href=\"/taller-porsche/bore-scoring\">bore scoring</a>.",
+        "996 und 997.1: <a href=\"/taller-porsche/reparacion-ims\">IMS</a>, hinterer Kurbelwellendichtring, vordere Kühler und Ölverbrauch, mit Endoskopie bei Verdacht auf <a href=\"/taller-porsche/bore-scoring\">Bore Scoring</a>.",
         "997.2, 991 und 992: PDK-Service, gespeicherte Fehlercodes, Software-Updates und Zustand der Lader bei 991.2 und 992.",
         "Bei allen: Bremsen, Bremsflüssigkeit, Achsvermessung und Reifen, die an einem 911 vorn und hinten sehr unterschiedlich verschleißen.",
         "Historie: was gemacht wurde, wann und mit welchen Teilen. Wir schreiben es auf und geben es Ihnen mit."
