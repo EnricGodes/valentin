@@ -16,124 +16,124 @@ ctas: []
 
 *Porsche 991, Referenzprofil der Generation.*
 
-Der Porsche 991 vergrößerte seinen Radstand, verwendete mehr Aluminium und machte PDK zur Mehrheitsoption, ohne die 2+2-Architektur des 911 zu verlieren. Die erste Serie behält 3,4- und 3,8-Liter-Carrera-Saugmotoren; Der 991.2 verfügt über einen 3,0-Biturbomotor. Dieser Unterschied verändert den Charakter, das Ansprechverhalten und die Prüfpunkte, obwohl beide Elektronikteile und ein Chassis gemeinsam haben, die viel komplexer sind als ein 997.
+Der Porsche 991 bekam einen längeren Radstand, mehr Aluminium und machte PDK zur meistgewählten Option, ohne die 2+2-Architektur des 911 aufzugeben. Die erste Serie behält die Carrera-Saugmotoren mit 3,4 und 3,8 Litern; der 991.2 wechselt zum 3,0-Liter-Biturbo. Das verändert Charakter, Ansprechverhalten und Prüfpunkte, auch wenn beide eine Elektronik und ein Fahrwerk teilen, die deutlich komplexer sind als beim 997.
 
-Aus dem Shop wird ein 991 nicht allein nach Kilometerstand oder digitaler Historie bewertet. Es empfiehlt sich, Fehler, Betriebsstunden, Überdreher, PDK-Anpassungen, Bremsverschleiß und Status optionaler Systeme wie PASM, PDCC, PADM, Frontkraftheber oder Hinterradlenkung abzulesen. Je besser ausgestattet, desto wichtiger ist es, jede Funktion zu testen.
+Aus Sicht der Werkstatt beurteilt man einen 991 nicht nur nach Kilometerstand oder digitaler Historie. Auszulesen sind Fehler, Betriebsstunden, Überdrehzahlen, PDK-Adaptionswerte, Bremsenverschleiß und der Zustand optionaler Systeme wie PASM, PDCC, PADM, Frontlift oder Hinterachslenkung. Je besser ausgestattet, desto wichtiger ist es, jede Funktion zu testen.
 
-Die Inspektion muss auch offizielle Kampagnen von häufigen Pannen und Änderungen unterscheiden. Ein Leck, eine Neuprogrammierung oder eine Nutzung des Schaltkreises führt nicht zu einer Beschädigung des Geräts, wenn dies dokumentiert ist und die Wartung angepasst wurde; Ihr Verstecken verändert die Bewertung und Rückverfolgbarkeit.
+Die Prüfung muss außerdem offizielle Rückrufe von typischen Schäden und von Umbauten unterscheiden. Eine Abgasanlage, eine Software-Optimierung oder Rennstreckeneinsatz disqualifizieren ein Exemplar nicht, wenn sie dokumentiert sind und die Wartung angepasst wurde; wer sie verschweigt, verändert Bewertung und Nachvollziehbarkeit.
 
-## Datenblatt zum Porsche 991
+## Steckbrief Porsche 991
 
 :::ficha
 - **Baujahre** · 2011-2019
-- **Karosserievarianten** · Coupé, Cabriolet und Targa
+- **Karosserien** · Coupé, Cabriolet und Targa
 - **Motor** · Sechszylinder-Boxer, 3,4-4,0 l; Carrera 991.2 Biturbo 3,0 l
-- **Leistung** · 350-700 CV je nach europäischer Version
+- **Leistung** · 350-700 PS je nach europäischer Version
 - **Getriebe** · 7-Gang-Schaltgetriebe oder 7-Gang-PDK
-- **Produktion** · 233.540 Einheiten
+- **Produktion** · 233.540 Exemplare
 :::
 
-## Welche Version des Porsche 991 sollten Sie wählen?
+## Welcher Porsche 991 soll es sein?
 
 ### Carrera 991.1
 
-3,4 Liter und 350 CV; der Carrera S leistet 3,8 Liter Hubraum und 400 CV. Es handelt sich um die letzten Carrera mit Saugmotor in Großserie, bei denen Kühlung, Einspritzung, Spulen und Verbrauch ohne M97-Diagnose überprüft werden müssen.
+3,4 Liter und 350 PS; der Carrera S hat 3,8 Liter und 400 PS. Es sind die letzten Carrera-Saugmotoren aus großer Serie; zu prüfen sind Kühlung, Einspritzung, Zündspulen und Ölverbrauch, ohne Diagnosen des M97 zu übertragen.
 
 ### Carrera 991.2
 
-Seit 2015 3,0-Biturbomotor mit 370 CV im Carrera und 420 CV im Carrera S. Druck, Aktuatoren, Ladeschaltung und Modifikationen zusätzlich zur gemeinsamen Basis prüfen.
+Ab 2015 mit 3,0-Liter-Biturbo, 370 PS im Carrera und 420 PS im Carrera S. Zusätzlich zur gemeinsamen Basis sind Ladedruck, Steller, Ladeluftstrecke und Umbauten zu prüfen.
 
 ### Carrera GTS
 
-430 CV im 991.1 und 450 CV im 991.2, je nach Konfiguration mit spezifischem Fahrgestell und Ausstattung. Bestätigen Sie Optionen und Teile, da viele Carrera später GTS-Elemente integrieren.
+430 PS beim 991.1 und 450 PS beim 991.2, mit eigenem Fahrwerk und eigener Ausstattung je nach Konfiguration. Bestätigen Sie Optionen und Teile, denn viele Carrera wurden nachträglich mit GTS-Teilen ausgestattet.
 
 ### Targa und Carrera 4
 
-Allradantrieb und Breitbau; Der Targa bringt den Bogen zurück und fügt einen komplexen Dachmechanismus hinzu. Testen Sie den gesamten Zyklus, die Abläufe, die Glaseinstellung und das Fehlen von Warnungen.
+Allradantrieb und breite Karosserie; der Targa bringt den Bügel zurück und dazu einen aufwendigen Dachmechanismus. Testen Sie den vollständigen Ablauf, die Abläufe, den Sitz der Scheiben und ob Warnmeldungen ausbleiben.
 
 ### Turbo und Turbo S
 
-3,8-Liter-Biturbo, Allradantrieb und PDK, von 520 bis 580 CV in regulären Versionen. Aktive Aerodynamik, Bremsen und Kühlung erfordern eine Diagnose und entsprechende Verbrauchsmaterialien.
+3,8-Liter-Biturbo, Allradantrieb und PDK, 520 bis 580 PS in den regulären Versionen. Aktive Aerodynamik, Bremsen und Kühlung verlangen Diagnose und Verschleißteile in passender Größenordnung.
 
 ### GT3, GT3 RS und GT2 RS
 
-3,8- oder 4,0-Liter-Saugmotoren im GT3/RS und 700-CV-Biturbo im GT2 RS. Überprüfen Sie Kampagnen, eingebauten Motor, Streckennutzung, Überdreher, Zentralverschlussräder und Carbonteile.
+Saugmotoren mit 3,8 oder 4,0 Litern bei GT3 und RS, Biturbo mit 700 PS beim GT2 RS. Prüfen Sie Rückrufe, den verbauten Motor, Rennstreckeneinsatz, Überdrehzahlen, Zentralverschluss und Carbonteile.
 
 ![Porsche 911 der Generation 991](/img/magazine/guia-porsche-991-01.jpg)
 
 *Porsche 911 der Generation 991. Foto: Jeremy from Sydney, Australia, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2012_Porsche_911_Carrera_(991)_S_coupe_(16109784015).jpg).*
 
-## Was sollten Sie vor dem Kauf eines Porsche 991 prüfen?
+## Was vor dem Kauf eines Porsche 991 zu prüfen ist
 
-Trennen Sie 991.1 und 991.2 nach VIN und Motor und laden Sie die Werksausrüstung herunter. Überprüfen Sie PASM, PDCC, PADM, Hinterachslenkung, Sport Chrono, Auspuff, PCCB und Lift. Jede Option bietet nur dann einen Mehrwert, wenn sie funktioniert und über eine nachweisbare Wartung verfügt.
+Unterscheiden Sie 991.1 und 991.2 anhand von FIN und Motor und lesen Sie die Werksausstattung aus. Prüfen Sie PASM, PDCC, PADM, Hinterachslenkung, Sport Chrono, Abgasanlage, PCCB und Frontlift. Jede Option bringt nur dann Wert, wenn sie funktioniert und ihre Wartung belegbar ist.
 
-Lesen Sie die vollständige Diagnose, bevor Sie Fehler löschen: Stunden, Kilometerstand in Einheiten, manuelle Überdrehzahl, Verbrennungsfehler, Kraftstoffdruck, Aktuatoren, Temperaturen und PDK-Werte. Vergleichen Sie die Stunden mit dem Verschleiß von Lenkrad, Pedalen, Sitz, Scheiben und Reifen.
+Lesen Sie die Diagnose vollständig aus, bevor Fehler gelöscht werden: Betriebsstunden, Kilometerstand in den Steuergeräten, Überdrehzahlen beim Schaltgetriebe, Zündaussetzer, Kraftstoffdruck, Steller, Temperaturen und PDK-Werte. Vergleichen Sie die Betriebsstunden mit dem Verschleiß von Lenkrad, Pedalen, Sitz, Bremsscheiben und Reifen.
 
-Kaltstart, Ketten und Stößel abhören, Rauch beobachten und Druck und Temperatur prüfen, bis sie stabil sind. In 991.2 zeichnet es den Ladedruck auf und sucht nach Pfeifen, fehlender Reaktion oder Reparaturen am Stellantrieb. Eine Neuprogrammierung erfordert konservativere Wartungsrechnungen und Tests.
+Starten Sie kalt, hören Sie auf Ketten und Hydrostößel, achten Sie auf Rauch und prüfen Sie Öldruck und Temperatur, bis sie stabil sind. Beim 991.2 notieren Sie den Ladedruck und achten auf Pfeifen, schwaches Ansprechen oder reparierte Steller. Eine Software-Optimierung verlangt Rechnungen und Belege für eine vorsichtigere Wartung.
 
 ![Porsche 911 der Generation 991](/img/magazine/guia-porsche-991-02.jpg)
 
 *Porsche 911 der Generation 991. Foto: Charles from Port Chester, New York, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_(991.2,_2017)_(52228778997).jpg).*
 
-Entfernen Sie die erforderlichen Schutzvorrichtungen, um Kühler, Kondensatoren, Pumpen, Schaltventile, Schläuche und Abfälle zu überprüfen. Süßer Geruch oder wiederholtes Aufblasen werden durch das Aufladen der Klimaanlage nicht behoben. Überprüfen Sie den Druck im Kreislauf, falls Spuren vorhanden sind.
+Bauen Sie die nötigen Abdeckungen ab, um Kühler, Kondensatoren, Pumpen, Umschaltventile, Schläuche und Rückstände zu prüfen. Süßlicher Geruch oder immer wieder laufende Lüfter löst man nicht, indem man die Klimaanlage nachfüllt. Bei Spuren gehört eine Druckprüfung des Kreislaufs dazu.
 
-Im PDK werden Manöver, sanftes Ausfahren, Wechsel bei geringer Last, Reduzierungen und Arbeitstemperatur getestet. Im manuellen Modus werden die Kupplungs-, Wähl- und Überdrehzahlbereiche überprüft. Überprüfen Sie die PADM-Halterungen, die elektrisch ausfallen können, selbst wenn das Auto scheinbar einwandfrei fährt.
+Testen Sie beim PDK Rangieren, sanftes Anfahren, Schaltvorgänge bei geringer Last, Rückschaltungen und Betriebstemperatur. Beim Schaltgetriebe prüfen Sie Kupplung, Schaltung und Überdrehzahl-Bereiche. Kontrollieren Sie die PADM-Lager, die elektrisch ausfallen können, auch wenn das Auto scheinbar gut fährt.
 
-Messen Sie Lack und Unterboden, insbesondere bei GT-, Unterboden- oder Liftfahrzeugen. Felgen, PCCB-Scheiben, Zentralverschlussräder, Reifen und Geometrie prüfen. Ein Bordsteinschlag kann den Reifen, den Arm und die Lenkung beeinträchtigen, ohne dass eine sichtbare Reparatur am Kotflügel zurückbleibt.
+Messen Sie Lack und prüfen Sie den Unterboden, besonders bei GT, tiefergelegten Autos oder Autos mit Frontlift. Prüfen Sie Felgen, PCCB-Scheiben, Zentralverschluss, Reifen und Achsgeometrie. Ein Bordsteinkontakt kann Felge, Querlenker und Lenkung beschädigen, ohne eine sichtbare Reparatur am Kotflügel zu hinterlassen.
 
 ## Bekannte Schwachstellen des Porsche 991
 
-### Wasserpumpe und Kühlmittelventile
+### Wasserpumpe und Kühlventile
 
-Kühlmittelgeruch, schwankende Temperatur, aktive Lüfter oder intermittierende Warnungen erfordern eine Druckprüfung und Aktivierung mit Diagnose. Ein verstopftes Vakuumventil, eine verstopfte Pumpe oder ein verstopfter Kühler können das gleiche allgemeine Symptom hervorrufen; Der Austausch des am besten zugänglichen Teils ohne Messung verzögert die Lösung.
+Kühlmittelgeruch, schwankende Temperatur, laufende Lüfter oder sporadische Warnungen verlangen eine Druckprüfung und eine Ansteuerung per Diagnose. Ein Unterdruckventil, eine Pumpe oder ein verstopfter Kühler können dasselbe Symptom erzeugen; wer ohne Messung das am leichtesten erreichbare Teil tauscht, verzögert die Lösung.
 
-### Dynamische PADM-Motorlager
+### Dynamische Motorlager PADM
 
-Eine Warnung der dynamischen Motorlager kann vom Lager selbst, der Verkabelung oder dem Steuergerät ausgehen. Das Auto fährt weiter, doch die Kontrolle der Antriebsbewegungen und die Sport-Funktion verändern sich. Lesen Sie die Fehlercodes aus und prüfen Sie beide Seiten, bevor Sie grundsätzlich beide Lager ersetzen.
+Eine Warnung zu den dynamischen Motorlagern kann vom Lager selbst, von der Verkabelung oder vom Steuergerät kommen. Das Auto fährt weiter, aber die Kontrolle der Aggregatbewegung und die Sport-Funktion ändern sich. Lesen Sie die Codes aus und prüfen Sie beide Seiten, bevor Sie standardmäßig paarweise tauschen.
 
 ### PDK und Zweimassenschwungrad
 
-Zittern beim Starten, Klopfen, Geräusche beim Abschalten oder langsames Schalten können Kupplungen, Schwungrad, Unterstützung, Software oder Hydraulik betreffen. Verschleiß- und Adaptionswerte helfen bei der Ursachentrennung. Das Ignorieren des Symptoms bis zum Notfallmodus reduziert die Alternativen.
+Rupfen beim Anfahren, Schläge, Geräusche beim Abstellen oder träge Schaltvorgänge können Kupplungen, Schwungrad, Lager, Software oder Hydraulik betreffen. Verschleiß- und Adaptionswerte helfen, die Ursachen zu trennen. Wer das Symptom ignoriert, bis das Notprogramm kommt, hat weniger Möglichkeiten.
 
 ### PASM, Querlenker und Hinterachslenkung
 
-Bounce, Drift, Warnungen oder unregelmäßiger Verschleiß sollten nicht allein durch die Ausrichtung korrigiert werden. Untersuchen Sie Stoßdämpfer, Arme, Kugelgelenke, Höhensensoren und Hinterachsaktuatoren. Die korrekte Geometrie an Teilen mit Spiel ist nur von kurzer Dauer.
+Nachwippen, Spurversatz, Warnungen oder ungleicher Verschleiß lassen sich nicht allein mit einer Achsvermessung beheben. Prüfen Sie Stoßdämpfer, Querlenker, Kugelgelenke, Höhensensoren und die Steller der Hinterachse. Eine korrekte Geometrie auf Teilen mit Spiel hält nicht lange.
 
 ### 991.2: Aufladung und Ansaugung
 
-Schubverlust, Pfeifen, ungleichmäßiger Druck oder Gemischversagen erfordern Dichtheitsprüfungen, Aktuatoren, Sensoren und Turbos. Eine lockere Klemme und ein verschlissener Turbo rechtfertigen nicht die gleiche Reparatur. Eine fortgesetzte Beladung kann die Temperatur erhöhen und die Katalysatoren beschädigen.
+Schubverlust, Pfeifen, unplausibler Ladedruck oder Gemischfehler verlangen eine Dichtheitsprüfung, die Kontrolle der Steller, Sensoren und Turbolader. Eine lose Schelle und ein verschlissener Turbolader rechtfertigen nicht dieselbe Reparatur. Wer weiter Last abruft, kann die Temperatur erhöhen und die Katalysatoren schädigen.
 
-### Verkleidungen, Wasserabläufe und Batterie
+### Verarbeitung, Abläufe und Batterie
 
-Verzogene Türverkleidungen, abblätternder Dachhimmel, Feuchtigkeit oder mehrfache Warnungen nach Leerlaufphasen sind alters- und gebrauchsbedingt häufig. Reinigen Sie die Abflüsse und testen Sie Batterie und Last, bevor Sie Module austauschen. Unterspannung führt zu Sekundärfehlern, die die Diagnose erschweren.
+Verzogene Türverkleidungen, ein abgelöster Dachhimmel, Feuchtigkeit oder viele Warnungen nach längeren Standzeiten sind alters- und nutzungsbedingt häufig. Reinigen Sie die Abläufe und prüfen Sie Batterie und Ladung, bevor Steuergeräte getauscht werden; Unterspannung erzeugt Folgefehler, die die Diagnose verwirren.
 
-Das sind die Werkstattbereiche, die eingreifen, sobald die Diagnose es bestätigt: [Getriebe](/de/porsche-werkstatt/getriebe).
+Das ist der Bereich der Werkstatt, der eingreift, wenn die Diagnose es bestätigt: [Getriebe](/de/porsche-werkstatt/getriebe).
 
 ## Wie wird ein Porsche 991 gewartet?
 
-Auch wenn der Plan längere Zeitintervalle vorsieht, ist bei Kurz-, Stadt- oder Sporteinsatz ein jährlicher Check von Öl und Filter sinnvoll. Erfassen Sie den Verbrauch und öffnen Sie bei Verdacht den Filter. Beachten Sie vor einer anspruchsvollen Belastung die zulässigen Öl- und Temperaturanforderungen.
+Auch wenn der Wartungsplan längere Intervalle zulässt, ist bei Kurzstrecken, Stadtverkehr oder sportlicher Nutzung eine jährliche Kontrolle mit Öl und Filter sinnvoll. Notieren Sie den Ölverbrauch und öffnen Sie bei Verdacht den Filter. Verwenden Sie freigegebenes Öl und fahren Sie den Motor warm, bevor Sie Last abrufen.
 
-Der komplette Wartungsservice umfasst Zündkerzen, Filter, Riemen, Spulen, Kühlung, Bremsen und Unterboden. In 991.2 kommt eine Superladeschaltung hinzu; Untersuchen Sie bei der Direkteinspritzung Einspritzdüsenausfälle oder Ablagerungen nur dann, wenn Symptome und Messungen dies belegen.
+Die große Inspektion umfasst Zündkerzen, Filter, Riemen, Zündspulen, Kühlung, Bremsen und Unterboden. Beim 991.2 kommt die Ladeluftstrecke hinzu; bei Direkteinspritzung untersuchen Sie Einspritzfehler oder Ablagerungen nur, wenn Symptome und Messungen dafür sprechen.
 
-Die Wartung von PDK, Differenzial und Allradantrieb sollte nach Zeit, Kilometerstand und Nutzung erfolgen. Bremsflüssigkeit erneuern, PCCB mit entsprechender Messung prüfen und Zentralverschlussräder durchführen. Im Kreislauf verkürzt es die Intervalle und erfasst Temperaturen und Drehmomente.
+Der Service von PDK, Differenzialen und Allradantrieb richtet sich nach Zeit, Kilometerstand und Nutzung. Erneuern Sie die Bremsflüssigkeit, prüfen Sie PCCB mit der passenden Messung und halten Sie das Verfahren für den Zentralverschluss ein. Für die Rennstrecke verkürzen Sie die Intervalle und notieren Temperaturen und Anzugsmomente.
 
-Halten Sie Kühler und Abflüsse sauber, testen Sie Batterien und aktualisieren Sie Software oder Kampagnen über die VIN. Führen Sie nach der Federung, der Hinterradlenkung oder den Reifen Kalibrierungen und Geometrie durch. Eine Aktualisierung der technischen Wartung bietet mehr als nur Zubehör auf einer Basis ohne Historie.
+Halten Sie Kühler und Abläufe sauber, prüfen Sie die Batterie und lassen Sie Software und Rückrufe über die FIN aktualisieren. Nach Arbeiten an Fahrwerk, Hinterachslenkung oder Reifen folgen Kalibrierungen und Achsvermessung. Eine technische Bestandsaufnahme bringt mehr als Zubehör auf einer Basis ohne Historie.
 
-Überprüfen Sie vor längerer Standzeit den Reifendruck, den Kraftstoffverbrauch und die Batterie. Lassen Sie die Bremse jedoch nicht bei nassen Scheiben laufen. Wenn Sie das Auto bergen, überprüfen Sie es auf Undichtigkeiten und den Zustand der Bremsen, bevor Sie den Motor und das PDK in Anspruch nehmen.
+Prüfen Sie vor einer längeren Standzeit Reifendruck, Kraftstoff und Batterie, vermeiden Sie aber, die Bremse auf feuchten Scheiben angezogen zu lassen. Wenn das Auto wieder in Betrieb geht, kontrollieren Sie Undichtigkeiten und Bremsen, bevor Sie Motor und PDK fordern.
 
-Die [Wartungspreise für den 911](/de/porsche-911-wartung) geben den Umfang jeder Inspektion vor. Der endgültige Kostenvoranschlag hängt davon ab, was sich am Fahrzeug zeigt.
+Die [Wartungspreise für den 911](/de/porsche-911-wartung) zeigen den Umfang jeder Inspektion. Der endgültige Kostenvoranschlag hängt davon ab, was am Auto zum Vorschein kommt.
 
 ## Was wir bei Valentín Motors gemacht haben
 
-Die im Magazin veröffentlichten wesentlichen Inspektionen und Bremsarbeiten spiegeln den nützlichen Ansatz für einen 991 wider: vollständige Diagnose, Messung der Verbrauchsmaterialien und Schätzung nach der Untersuchung.
+Die im Magazine veröffentlichten Grundinspektionen und Bremsenarbeiten zeigen den sinnvollen Ansatz für einen 991: vollständige Diagnose, Vermessung der Verschleißteile und ein Kostenvoranschlag erst nach der Prüfung.
 
-Wenn es keinen veröffentlichten Fall dieser Generation gibt, ordnen wir die 991 Werke keinem anderen Modell zu. Die Links dienen als Beispiel für einen Prozess und ersetzen nicht eine spezifische Inspektion.
+Wo es keinen veröffentlichten Fall dieser Generation gibt, schreiben wir dem 991 keine Arbeiten an anderen Modellen zu. Die Links zeigen das Vorgehen beispielhaft und ersetzen keine eigene Prüfung.
 
 ## Für wen eignet sich ein Porsche 991?
 
-Es ist für diejenigen geeignet, die reisen, das Auto häufig nutzen und das 911-Fahrgefühl mit viel mehr Stabilität und Komfort beibehalten möchten. Der 991.1 bietet stimmungsvolles Carrera; der 991.2 sorgt für mehr Drehmoment und Effizienz; GT und Turbo benötigen entsprechend ein Budget für Reifen, Bremsen und Aktivoptionen.
+Für alle, die reisen, das Auto oft fahren und das 911-Gefühl mit deutlich mehr Stabilität und Komfort behalten wollen. Der 991.1 bietet den Carrera mit Saugmotor, der 991.2 mehr Drehmoment und Effizienz; GT und Turbo brauchen ein passendes Budget für Reifen, Bremsen und aktive Systeme.
 
-Es ist nicht für diejenigen geeignet, die sichtbare Mechanik und wenig Elektronik wünschen. Ein 997 ist kompakter und einfacher; ein 992 bietet eine modernere Benutzeroberfläche und Hilfsmittel, erhöht jedoch die Komplexität. Entscheiden Sie sich für den Einsatz und die erforderliche Ausrüstung, nicht für die Anhäufung von Optionen, die Sie nicht warten werden.
+Nicht für alle, die sichtbare Mechanik und wenig Elektronik suchen. Ein 997 ist kompakter und einfacher; ein 992 hat eine modernere Bedienung und mehr Assistenz, aber auch mehr Komplexität. Wählen Sie nach Nutzung und benötigter Ausstattung, nicht nach einer Sammlung von Optionen, die Sie nicht warten werden.
 
 ## Verwandte Arbeiten
 

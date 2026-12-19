@@ -16,124 +16,124 @@ ctas: []
 
 *Porsche 992, Referenzprofil der Generation.*
 
-Der Porsche 992 behält die Architektur des 911 bei und erweitert seine Alltagstauglichkeit durch eine breitere Karosserie, mehr Assistenz und eine tiefere elektronische Vernetzung. Die erste Phase bietet Carrera-Biturbo-, Turbo- und Saugmotoren im GT3; Mit dem Update 992.2 wird unter anderem das T-Hybrid-System im Carrera GTS eingeführt. Deshalb ist bei jeder Inspektion der genaue Name und das Modelljahr ausschlaggebend.
+Der Porsche 992 behält die Architektur des 911 und erweitert seine Alltagstauglichkeit durch die breite Karosserie, mehr Assistenz und eine tiefere elektronische Vernetzung. Die erste Phase bietet den Carrera mit Biturbo, den Turbo und Saugmotoren im GT3; mit dem 992.2 kommt unter anderem das T-Hybrid-System im Carrera GTS. Deshalb bestimmen die genaue Bezeichnung und das Modelljahr jede Prüfung.
 
-Da es sich um eine junge Generation handelt, umfasst der Kauf in der Regel Garantie, Kampagnen, Software und digitale Aufzeichnungen. Dies ist kein Ersatz für die Überprüfung auf Verschleiß und Beschädigungen. Bei einem Auto mit wenigen Kilometern kann es zu Kettenabnutzung, Dellen am Unterboden, beschädigten Keramikbremsen oder längerem Batteriestand kommen. Das elektronische Lesen sollte einer physischen Überprüfung gegenübergestellt werden.
+Weil die Generation noch jung ist, gehören zum Kauf meist Garantie, Rückrufe, Software und digitale Einträge. Das ersetzt nicht die Prüfung auf Verschleiß und Schäden. Ein Auto mit wenigen Kilometern kann Rennstreckeneinsätze, Aufsetzer, misshandelte Keramikbremsen oder lange Standzeiten mit schwacher Batterie hinter sich haben. Die elektronische Auswertung muss mit einer körperlichen Prüfung abgeglichen werden.
 
-Dieses Blatt konzentriert sich auf gebrauchte Geräte und vermeidet die Darstellung eines allgemeinen Fehlers, der noch kein ausreichendes Muster aufweist. Hinweise müssen anhand von VIN, Version und Code diagnostiziert werden; Produktaktualisierungen werden fortgesetzt. Überprüfen Sie vor dem Kauf offene Kampagnen und die aktuelle Spezifikation des jeweiligen Fahrzeugs im offiziellen Netzwerk.
+Diese Kaufberatung konzentriert sich auf Gebrauchtwagen und stellt nichts als typischen Schaden dar, wofür es noch kein ausreichendes Muster gibt. Warnungen werden nach FIN, Version und Code diagnostiziert; die Produktpflege geht weiter. Lassen Sie vor dem Kauf beim offiziellen Porsche-Partner offene Rückrufe und den aktuellen Stand des konkreten Autos bestätigen.
 
-## Datenblatt zum Porsche 992
+## Steckbrief Porsche 992
 
 :::ficha
-- **Baujahre** · 2019-heute
-- **Karosserievarianten** · Coupé, Cabriolet und Targa
+- **Baujahre** · Seit 2019
+- **Karosserien** · Coupé, Cabriolet und Targa
 - **Motor** · Sechszylinder-Boxer, 3,0-4,0 l; Turbo, Saugmotor oder T-Hybrid
-- **Leistung** · Ab 385 CV; abhängig von Version und Modelljahr
+- **Leistung** · Ab 385 PS; je nach Version und Modelljahr
 - **Getriebe** · 6- oder 7-Gang-Schaltgetriebe und 8-Gang-PDK
-- **Produktion** · In Bearbeitung
+- **Produktion** · Laufend
 :::
 
-## Welche Version des Porsche 992 sollten Sie wählen?
+## Welcher Porsche 992 soll es sein?
 
 ### Carrera 992.1
 
-3,0-Biturbomotor, 385 CV im Carrera und 450 CV im Carrera S zur Markteinführung. Erhältlich mit Antrieb oder Allradantrieb, Coupé und Cabriolet sowie je nach Ausführung PDK oder Schaltgetriebe.
+3,0-Liter-Biturbo, bei der Einführung 385 PS im Carrera und 450 PS im Carrera S. Mit Hinterrad- oder Allradantrieb, als Coupé und Cabriolet, mit PDK oder Schaltgetriebe je nach Version.
 
 ### Carrera 992.2
 
-Das Update begann im Jahr 2024 mit Änderungen an Motor, Aerodynamik, Rahmen und Infotainment. Die Kräfte und Kombinationen entwickeln sich von Jahr zu Jahr; Bestätigen Sie die Werksangaben immer anhand der VIN.
+Die Modellpflege ab 2024 bringt Änderungen an Motor, Aerodynamik, Kombiinstrument und Infotainment. Leistungen und Kombinationen ändern sich je nach Jahr; prüfen Sie die Werksspezifikation immer über die FIN.
 
 ### Carrera GTS T-Hybrid
 
-Der 992.2 GTS kombiniert einen 3,6-Sechszylinder mit elektrischem Turbolader und einem Hochleistungs-Hybridsystem und verfügt zum Start über eine Systemleistung von 541 CV. Seine Diagnose und Sicherheit erfordern eine spezielle Schulung.
+Der GTS des 992.2 verbindet einen 3,6-Liter-Sechszylinder mit elektrischem Turbolader und einem Hochleistungs-Hybridsystem, bei der Einführung mit 541 PS Systemleistung. Diagnose und Sicherheit verlangen eine eigene Schulung.
 
 ### Targa
 
-Allradantrieb, charakteristischer Bogen und automatisiertes Dach. Der komplette Zyklus, die Glaseinstellung, die Abläufe, die Sensoren und eventuelle Geräusche müssen mehrmals getestet werden, ohne Hindernisse oder Unterspannung.
+Allradantrieb, der typische Bügel und ein automatisches Dach. Der vollständige Ablauf, der Sitz der Scheiben, die Abläufe, die Sensoren und mögliche Geräusche sollten mehrmals getestet werden, ohne Hindernisse und ohne Unterspannung.
 
 ### Turbo und Turbo S
 
-Allradantrieb, PDK, aktive Aerodynamik und enorme thermische Belastung. Leistung und Technologie variieren mit der Entwicklung des 992; Überprüfen Sie die Spezifikation, Kühlung, Bremsen und eventuelle Änderungen.
+Allradantrieb, PDK, aktive Aerodynamik und eine enorme thermische Belastung. Leistung und Technik ändern sich mit der Entwicklung des 992; prüfen Sie Spezifikation, Kühlung, Bremsen und jeden Umbau.
 
 ### GT3, GT3 RS, S/T und Dakar
 
-Varianten mit sehr unterschiedlichen Einsatzmöglichkeiten, von der Schaltung über die limitierte Serie bis hin zur hohen Bauhöhe. Authentizität, Kampagnen, Zentralverschlussräder, Unterboden, Bremsen, Stunden und Konfiguration überwiegen allein beim Vergleich der Leistung.
+Varianten für sehr unterschiedliche Einsätze, von der Rennstrecke über die Kleinserie bis zur Höherlegung. Echtheit, Rückrufe, Zentralverschluss, Unterboden, Bremsen, Betriebsstunden und Konfiguration wiegen schwerer als der bloße Leistungsvergleich.
 
 ![Porsche 911 der Generation 992](/img/magazine/guia-porsche-992-01.jpg)
 
 *Porsche 911 der Generation 992. Foto: Alexander Migl, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_992_Carrera_S_coupe_IMG_5843.jpg).*
 
-## Was sollten Sie vor dem Kauf eines Porsche 992 prüfen?
+## Was vor dem Kauf eines Porsche 992 zu prüfen ist
 
-Die Liste der Optionen und das Modelljahr können Sie der VIN entnehmen. Überprüfen Sie Kampagnen, Updates und verbleibende Garantie anhand der Dokumentation. Unterscheiden Sie eine Software-behobene Mitteilung von einem ersetzten Teil; Bitten Sie um einen Reparaturauftrag und nicht nur um eine mündliche Bestätigung.
+Lassen Sie Ausstattungsliste und Modelljahr über die FIN auslesen. Prüfen Sie Rückrufe, Updates und Restgarantie anhand von Unterlagen. Unterscheiden Sie eine per Software behobene Warnung von einem getauschten Teil; verlangen Sie den Reparaturauftrag und nicht nur eine mündliche Bestätigung.
 
-Führen Sie eine vollständige Diagnose durch, ohne den Speicher zu löschen: aktuelle und historische Fehler, Stunden, Betriebszähler, Temperaturen, Aussetzer, Druck, PDK und Fahrwerkssysteme. Überprüfen Sie im Schaltgetriebe die Überdreherbereiche. In GT werden Daten mit der Leitungsnutzung in Beziehung gesetzt.
+Machen Sie eine vollständige Diagnose, ohne den Speicher zu löschen: aktuelle und gespeicherte Fehler, Betriebsstunden, Laufzähler, Temperaturen, Zündaussetzer, Druckwerte, PDK und Fahrwerkssysteme. Beim Schaltgetriebe lesen Sie die Überdrehzahl-Bereiche aus; beim GT setzen Sie die Daten in Bezug zum Rennstreckeneinsatz.
 
-Prüfen Sie Frontpartie, Kühler, Kondensatoren, Unterboden-Aerodynamik, Schweller und Hebepunkte. Bei Fahrzeugen mit nose lift kontrollieren Sie Dichtheit, gleichmäßige Höhe und mehrere Betätigungszyklen. Aufsetzschäden können Aktuatoren oder Leitungen betreffen, auch wenn der Stoßfänger außen unbeschädigt ist.
+Prüfen Sie Front, Kühler, Kondensatoren, Unterbodenverkleidung, Radhäuser und Wagenheberaufnahmen. Bei Autos mit Nose Lift kontrollieren Sie Undichtigkeiten, gleichmäßige Höhe und wiederholte Zyklen. Ein Aufsetzer kann Steller oder Luftführungen beschädigen, auch wenn der Stoßfänger außen unversehrt ist.
 
 ![Porsche 911 der Generation 992](/img/magazine/guia-porsche-992-02.jpg)
 
 *Porsche 911 der Generation 992. Foto: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), über [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2024_Porsche_911_992_Carrera_S.jpg).*
 
-Probieren Sie PDK im kalten Zustand aus: Auswahl, langsames Manöver, Ausstieg, sanftes Schalten und Reaktion auf das Aufwärmen. Für jedes Klopfen oder jede Warnung sind Anpassungs- und Diagnosewerte erforderlich, nicht die Annahme eines Softwareverhaltens. Überprüfen Sie im Schaltgetriebe Kupplung, Wählhebel und Konsistenz der aufgezeichneten Nutzung.
+Testen Sie das PDK aus dem kalten Zustand: Wählen, langsames Rangieren, Anfahren, sanfte Schaltvorgänge und das Verhalten, wenn es warm wird. Jeder Schlag und jede Warnung verlangt Adaptionswerte und eine Diagnose, statt es als Eigenheit der Software abzutun. Beim Schaltgetriebe prüfen Sie Kupplung, Schaltung und ob die erfasste Nutzung schlüssig ist.
 
-Überprüfen Sie PASM, PDCC, Hinterradlenkung, aktive Aerodynamik, Auspuff, Kameras, Klimaanlage, PCM, Konnektivität, Schloss und Targa oder Cabriolet. Die Batterie sollte unter realer Belastung getestet werden: Eine entladene Einheit kann eine Kaskade von Codes erzeugen und den ursprünglichen Fehler verbergen.
+Prüfen Sie PASM, PDCC, Hinterachslenkung, aktive Aerodynamik, Abgasanlage, Kameras, Klimaanlage, PCM, Konnektivität, Schlösser sowie Targa oder Cabriolet. Die Batterie muss unter echter Last getestet werden: Eine entladene Batterie kann eine Kaskade von Fehlercodes auslösen und den ursprünglichen Fehler verdecken.
 
-Messen Sie Scheiben, Beläge, Reifen und Felgen. Suchen Sie bei PCCB nach Auswirkungen und nutzen Sie geeignete Messungen; im Zentralverschluss bestätigt Werkzeug, Vorgehensweise und Drehmomente. Ein Satz Turbo- oder GT-Verbrauchsmaterialien verändert die Anschaffungskosten, selbst wenn das Auto innerhalb der Toleranz liegt.
+Messen Sie Bremsscheiben, Beläge, Reifen und Felgen. Bei PCCB suchen Sie nach Einschlägen und messen mit der passenden Methode; beim Zentralverschluss bestätigen Sie Werkzeug, Verfahren und Anzugsmomente. Ein Satz Verschleißteile für Turbo oder GT verändert die Anfangskosten, auch wenn das Auto noch innerhalb der Toleranz liegt.
 
 ## Bekannte Schwachstellen des Porsche 992
 
-### Unterspannung und mehrere Warnmeldungen
+### Unterspannung und viele Warnungen
 
-Gleichzeitige Meldungen nach wochenlanger Abschaltung erfordern in der Regel eine Prüfung von Batterie, Last und Verbrauch, bevor Geräte verurteilt werden. Durch das Löschen von Codes ohne Stabilisierung der Spannung wird der Kontext entfernt. Eine entladene Batterie kann sich auf Dächer, Feststellbremse, Fahrwerk und Kommunikation zwischen Modulen auswirken.
+Gleichzeitige Meldungen nach wochenlanger Standzeit verlangen meist, Batterie, Ladung und Ruhestrom zu prüfen, bevor Steuergeräte verurteilt werden. Wer Codes löscht, ohne die Spannung zu stabilisieren, verliert den Zusammenhang. Eine gealterte Batterie kann Dach, Parkbremse, Fahrwerk und die Kommunikation zwischen den Steuergeräten stören.
 
-### Kühlsystem und Regelventile
+### Kühlung und Steuerventile
 
-Geruch, Rückstände, häufige Lüfter oder ungleichmäßige Temperaturen erfordern eine Druckprüfung und eine gesteuerte Aktivierung von Pumpen und Ventilen. Die Vorderseite sammelt Schmutz und kann an Effizienz verlieren. Bei Hochlastversionen wird eine kleine Anomalie schnell relevant.
+Geruch, Rückstände, häufig laufende Lüfter oder unplausible Temperaturen verlangen eine Druckprüfung und eine geführte Ansteuerung von Pumpen und Ventilen. In der Front sammelt sich Schmutz, der den Wirkungsgrad senkt. Bei Versionen mit hoher Belastung wird eine kleine Unregelmäßigkeit schnell relevant.
 
-### PDK und Antriebsstrang
+### PDK und Antrieb
 
-Erschütterungen beim Auswählen, Zittern beim Rangieren oder ein eingeschränkter Modus können von der Software, der Anpassung, dem Schwungrad, den Kupplungen, der Hydraulik oder der Unterstützung herrühren. Die Diagnose muss Codes und Erscheinungsbedingungen enthalten. Wiederholtes Fahren im Notfall kann den Schaden und die Temperatur erhöhen.
+Ein Schlag beim Einlegen, Rupfen beim Rangieren oder ein Notprogramm können von Software, Adaption, Schwungrad, Kupplungen, Hydraulik oder Lager kommen. Die Diagnose muss Codes und Auftrittsbedingungen festhalten. Wer immer wieder im Notprogramm fährt, kann Schaden und Temperatur erhöhen.
 
 ### Aktive Systeme und Sensoren
 
-PASM, PDCC, Hecklenkung, Aerodynamik und Höhenruder teilen sich Sensoren und Kommunikation. Durch einen Fehler können mehrere Funktionen deaktiviert werden, ohne dass alle davon beschädigt werden. Durch die Überprüfung von Stromversorgung, Netzwerk und Kalibrierung wird der Austausch von Modulen aufgrund von Korrelationen vermieden.
+PASM, PDCC, Hinterachslenkung, Aerodynamik und Frontlift teilen sich Sensoren und Kommunikation. Ein Fehler kann mehrere Funktionen abschalten, ohne dass alle defekt sind. Wer Versorgung, Bordnetz und Kalibrierung prüft, tauscht keine Steuergeräte auf Verdacht.
 
-### Targa- oder Cabrioletdach und Wasserabläufe
+### Targa- oder Cabriolet-Dach und Abläufe
 
-Die Warnung vor asymmetrischer Bewegung, Geräuschen, Feuchtigkeit oder Position zwingt Sie dazu, den Zyklus zu stoppen und die Einstellung, den Sensor, das Kabel oder den Abfluss zu lokalisieren. Wenn der Mechanismus gewaltsam betätigt wird, können Panels und Aktuatoren beschädigt werden. Durch die vorbeugende Reinigung wird das Eindringen von Wasser in die Module verringert.
+Ungleichmäßige Bewegung, Geräusche, Feuchtigkeit oder eine Positionswarnung verlangen, den Ablauf zu stoppen und Einstellung, Sensor, Seilzug oder Ablauf zu lokalisieren. Wer den Mechanismus zwingt, kann Verkleidungen und Steller beschädigen. Vorbeugendes Reinigen verringert Wassereintritt in Richtung der Steuergeräte.
 
-### T-Hybrid und Hochspannung
+### T-Hybrid und Hochvolt
 
-Der Carrera GTS 992.2 verfügt über Hochspannungskomponenten und einen elektrischen Turbolader. Eine Warnung sollte nicht wie ein herkömmliches 12-Volt-System behandelt werden. Immobilisierung, Diagnose und Reparatur erfordern Verfahren und qualifiziertes Personal, um Schäden und Risiken zu vermeiden.
+Der Carrera GTS des 992.2 hat Hochvolt-Komponenten und einen elektrischen Turbolader. Eine Warnung darf nicht wie bei einem herkömmlichen 12-Volt-System behandelt werden. Stilllegung, Diagnose und Reparatur verlangen Verfahren und qualifiziertes Personal, um Schäden und Gefahren zu vermeiden.
 
-Das sind die Werkstattbereiche, die eingreifen, sobald die Diagnose es bestätigt: [Getriebe](/de/porsche-werkstatt/getriebe).
+Das ist der Bereich der Werkstatt, der eingreift, wenn die Diagnose es bestätigt: [Getriebe](/de/porsche-werkstatt/getriebe).
 
 ## Wie wird ein Porsche 992 gewartet?
 
-Befolgen Sie den der VIN entsprechenden Plan und erfassen Sie die Arbeiten nach Datum und Kilometerstand. Bei Kurztrips oder sportlichen Einsätzen bietet eine jährliche Öl-, Filter-, Bremsen-, Reifen-, Kühlungs- und Unterbodeninspektion eine Grundlage, auch wenn das offizielle Intervall länger ist.
+Folgen Sie dem Wartungsplan zur FIN und dokumentieren Sie die Arbeiten mit Datum und Kilometerstand. Bei Kurzstrecken oder sportlicher Nutzung schafft eine jährliche Kontrolle von Öl, Filter, Bremsen, Reifen, Kühlung und Unterboden eine Ausgangsbasis, auch wenn das offizielle Intervall länger ist.
 
-Der Full-Service umfasst Zündkerzen, Filter und versionenspezifische Prüfungen. PDK, Allradantrieb und Differentiale haben ihre eigenen Flüssigkeiten und Verfahren. Verlängern Sie das Intervall nicht, nur weil das Auto nur wenige Kilometer anzeigt, wenn die Zeit abgelaufen ist oder es auf der Rennstrecke funktioniert hat.
+Die große Inspektion umfasst Zündkerzen, Filter und versionsspezifische Prüfungen. PDK, Allradantrieb und Differenziale haben eigene Flüssigkeiten und Verfahren. Verlängern Sie kein Intervall, nur weil das Auto wenige Kilometer zeigt, wenn Zeit vergangen ist oder es auf der Rennstrecke war.
 
-Dokumentieren Sie Softwarestände und Serviceaktionen und stützen Sie die Batterie während Standzeiten mit geeigneter Technik. Reinigen Sie Kühler und Wasserabläufe, kalibrieren Sie Assistenzsysteme nach der Achsvermessung und prüfen Sie Kameras oder Sensoren nach dem Ausbau von Stoßfängern. Arbeiten am T-Hybrid erfordern die entsprechende Hochvolt-Qualifikation und sichere Freischaltverfahren.
+Halten Sie Software und Rückrufe dokumentiert und die Batterie in Standzeiten mit einem passenden Ladegerät. Reinigen Sie Kühler und Abläufe, kalibrieren Sie die Assistenzsysteme nach einer Achsvermessung und prüfen Sie Kameras und Sensoren nach dem Ausbau von Stoßfängern. Beim T-Hybrid gelten Schulung und Freischaltung des Hochvoltsystems.
 
-Überprüfen Sie die Reifen auf Alters-, Spezifikations- und Verschleißunterschiede, insbesondere bei Allradantrieb. PCCB oder Eisenscheiben mit der richtigen Methode messen. Bei GT und Turbo erfasst es die Drehmomente der Zentralverschlussräder und verkürzt die Intervalle je nach Temperatur und Nutzung.
+Prüfen Sie Reifen nach Alter, Spezifikation und Verschleißunterschieden, besonders bei Allradantrieb. Messen Sie PCCB oder Graugussscheiben mit der richtigen Methode. Bei GT und Turbo notieren Sie die Anzugsmomente des Zentralverschlusses und verkürzen die Intervalle je nach Temperatur und Nutzung.
 
-Führen Sie vor und nach jedem größeren Eingriff einen Diagnosebericht. In einer noch aktuellen Generation hilft diese Rückverfolgbarkeit, ein Software-Update, eine Kampagne und eine mechanische Reparatur zu unterscheiden und verhindert, dass der folgende Hinweis ohne Kontext interpretiert wird.
+Bewahren Sie vor und nach jedem größeren Eingriff ein Diagnoseprotokoll auf. Bei einer noch aktuellen Generation hilft diese Nachvollziehbarkeit, ein Software-Update, einen Rückruf und eine mechanische Reparatur auseinanderzuhalten, und verhindert, die nächste Warnung ohne Zusammenhang zu deuten.
 
-Die [Wartungspreise für den 911](/de/porsche-911-wartung) geben den Umfang jeder Inspektion vor. Der endgültige Kostenvoranschlag hängt davon ab, was sich am Fahrzeug zeigt.
+Die [Wartungspreise für den 911](/de/porsche-911-wartung) zeigen den Umfang jeder Inspektion. Der endgültige Kostenvoranschlag hängt davon ab, was am Auto zum Vorschein kommt.
 
 ## Was wir bei Valentín Motors gemacht haben
 
-Die von Valentín Motors veröffentlichte Inspektion wesentlicher Elemente stellt den Ausgangspunkt dar: Erkennen von Verschleiß und Warnungen, bevor aus einer Routineinspektion ein wahlloser Austausch wird.
+Die von Valentín Motors veröffentlichte Grundinspektion ist der Ausgangspunkt: Verschleiß und Warnungen erkennen, bevor aus einer Routineprüfung ein wahlloser Teiletausch wird.
 
-Da es sich um eine sich weiterentwickelnde Generation handelt, muss jeder Fall mit VIN, Modelljahr und Kampagne verknüpft werden. Wir vermeiden es, einen isolierten Fehler auf alle 992 zu extrapolieren.
+Da sich die Generation noch weiterentwickelt, muss jeder Fall mit FIN, Modelljahr und Rückruf verknüpft werden. Wir übertragen keinen Einzelfehler auf alle 992.
 
 ## Für wen eignet sich ein Porsche 992?
 
-Es eignet sich für alle, die einen 911 für häufige Nutzung, Reisen und hohe Leistung mit aktuellen Hilfsmitteln wünschen, und übernimmt die Wartung von Software, Batterie, aktiven Systemen und Verbrauchsmaterialien. Carrera deckt in der Regel mehr Einsatzmöglichkeiten ab; Turbo und GT rechtfertigen ihren Preis nur dann, wenn sie auch als solche genutzt und gepflegt werden.
+Für alle, die einen 911 für häufige Nutzung, Reisen und hohe Leistung mit aktueller Assistenz suchen und bereit sind, Software, Batterie, aktive Systeme und Verschleißteile zu pflegen. Der Carrera deckt die meisten Einsätze ab; Turbo und GT rechtfertigen ihre Kosten nur, wenn sie entsprechend genutzt und gepflegt werden.
 
-Es ist nicht für diejenigen geeignet, die analoge Einfachheit suchen oder das Auto ohne Batterieunterstützung und langfristige Wartung behalten möchten. Ein 991 bietet ein etwas weniger komplexes modernes Erlebnis; ein 997 reduziert Größe und Elektronik; eine 718 kann mehr Platz und Ausgewogenheit für ein anderes Budget bieten.
+Nicht für alle, die analoge Einfachheit suchen oder das Auto ohne Batterieerhaltung und zeitbasierte Wartung abstellen wollen. Ein 991 bietet ein modernes, etwas weniger komplexes Erlebnis; ein 997 ist kleiner und hat weniger Elektronik; ein 718 kann bei anderem Budget mehr Platz und Ausgewogenheit bieten.
 
 ## Verwandte Arbeiten
 
