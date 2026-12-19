@@ -1,5 +1,5 @@
 ---
-title: "Guide Porsche 991 : versions, défauts fréquents et achat"
+title: "Guide Porsche 991 : versions, pannes connues et achat"
 metaTitulo: "Porsche 991 : guide d'achat, pannes et entretien"
 metaDescripcion: "Guide de la Porsche 991 de 2011 à 2019 : 991.1 atmosphérique, 991.2 turbo, PDK, PADM, refroidissement et contrôles avant achat."
 slugSquarespace: "porsche-991"
@@ -8,7 +8,7 @@ slugOriginal: "porsche-991"
 date: 2026-09-05T09:52:00.000Z
 lang: fr
 categories: ["iconos"]
-excerpt: "Comment choisir entre Porsche 991.1 et 991.2 et ce qu'il faut vérifier au niveau de la PDK, du refroidissement, des supports moteur dynamiques, du châssis, des freins et de l'électronique."
+excerpt: "Choisir entre une 991.1 et une 991.2, et que vérifier sur la PDK, le refroidissement, les supports moteur dynamiques, le châssis, les freins et l'électronique."
 author: "Enric Godes"
 ctas: []
 ---
@@ -16,126 +16,126 @@ ctas: []
 
 *Porsche 991, profil de référence de la génération.*
 
-La Porsche 991 a augmenté son empattement, adopté plus d'aluminium et fait de la PDK l'option majoritaire, sans perdre l'architecture 2+2 de la 911. La première série conserve les moteurs atmosphériques Carrera de 3,4 et 3,8 litres ; le 991.2 passe à un 3,0 biturbo. Cette différence modifie le caractère, la réponse et les points d'inspection, bien que les deux partagent une électronique et un châssis beaucoup plus complexes qu'une 997.
+La Porsche 991 a gagné en empattement, utilisé davantage d'aluminium et fait de la PDK le choix majoritaire, sans perdre l'architecture 2+2 de la 911. La première série conserve des moteurs Carrera atmosphériques de 3,4 et 3,8 litres ; la 991.2 passe à un 3,0 biturbo. Cette différence change le caractère, la réponse et les points d'inspection, même si les deux partagent une électronique et un châssis bien plus complexes que ceux d'une 997.
 
-Depuis le atelier, une 991 n’est pas évaluée uniquement par le kilométrage ou l’historique numérique. Il est conseillé de lire les défauts, les heures, les survitesses, les adaptations PDK, l'usure des freins et l'état des systèmes optionnels tels que PASM, PDCC, PADM, relevage avant ou direction arrière. Plus on est équipé, plus il est important de tester chaque fonction.
+À l'atelier, une 991 ne s'évalue pas seulement sur son kilométrage ou son historique numérique. Il faut lire les défauts, les heures, les surrégimes, les adaptations de la PDK, l'usure des freins et l'état des systèmes optionnels comme le PASM, le PDCC, le PADM, le relevage avant ou les roues arrière directrices. Plus la voiture est équipée, plus il est important d'essayer chaque fonction.
 
-L'inspection doit également distinguer les campagnes officielles de pannes et de modifications courantes. Une fuite, une reprogrammation ou une utilisation du circuit ne condamne pas une unité si elle est documentée et que la maintenance a été adaptée ; les cacher altère la valorisation et la traçabilité.
+L'inspection doit aussi distinguer les campagnes officielles des pannes courantes et des modifications. Un échappement, une reprogrammation ou un usage sur circuit ne condamnent pas une voiture s'ils sont documentés et si l'entretien a été adapté ; les cacher change en revanche l'évaluation et la traçabilité.
 
-## Fiche de la Porsche 991
+## La Porsche 991 en bref
 
 :::ficha
 - **Années** · 2011-2019
 - **Carrosseries** · Coupé, Cabriolet et Targa
-- **Moteur** · Boxer six cylindres, 3,4-4,0 l ; Carrera 991.2 biturbo 3,0 l
-- **Puissance** · 350-700 CV selon version européenne
-- **Boîte de vitesses** · Manuelle à 7 rapports ou PDK à 7 rapports
-- **Production** · 233.540 unités
+- **Moteur** · Six-cylindres à plat, 3,4-4,0 l ; Carrera 991.2 biturbo 3,0 l
+- **Puissance** · 350-700 ch selon la version européenne
+- **Boîte** · Manuelle à 7 rapports ou PDK à 7
+- **Production** · 233 540 exemplaires
 :::
 
-## Quelle version de la Porsche 991 choisir ?
+## Quelle Porsche 991 choisir ?
 
 ### Carrera 991.1
 
-3,4 litres et 350 CV ; la Carrera S utilise 3,8 litres et 400 CV. Ce sont les dernières Carrera à aspiration naturelle de grande série et nécessitent de vérifier le refroidissement, l'injection, les bobines et la consommation sans appliquer le diagnostic M97.
+3,4 litres et 350 ch ; la Carrera S utilise un 3,8 litres de 400 ch. Ce sont les dernières Carrera atmosphériques de grande série ; il faut contrôler refroidissement, injection, bobines et consommation sans plaquer les diagnostics du M97.
 
 ### Carrera 991.2
 
-Depuis 2015, moteur 3,0 biturbo de 370 CV en Carrera et 420 CV en Carrera S. Contrôlez pression, actionneurs, circuit de charge et modifications en plus de la base commune.
+À partir de 2015, moteur 3,0 biturbo de 370 ch sur la Carrera et 420 ch sur la Carrera S. Contrôlez pression, actionneurs, circuit de suralimentation et modifications, en plus de la base commune.
 
 ### Carrera GTS
 
-430 CV en 991.1 et 450 CV en 991.2, avec châssis et équipements spécifiques selon configuration. Confirmez les options et les pièces, car de nombreuses Carrera intègrent des éléments GTS plus tard.
+430 ch sur la 991.1 et 450 ch sur la 991.2, avec un châssis et un équipement spécifiques selon la configuration. Confirmez options et pièces, car beaucoup de Carrera ont reçu des éléments GTS après coup.
 
 ### Targa et Carrera 4
 
-Transmission intégrale et carrosserie large ; le Targa ramène l'arc et ajoute un mécanisme de toit complexe. Testez le cycle complet, les évacuations d’eau, le réglage des verres et l'absence d'avertissements.
+Transmission intégrale et caisse large ; la Targa retrouve l'arceau et ajoute un mécanisme de toit complexe. Essayez le cycle complet, les drains, le réglage des vitres et l'absence d'alertes.
 
 ### Turbo et Turbo S
 
-3,8 litres biturbo, transmission intégrale et PDK, de 520 à 580 CV en versions standards. L'aérodynamique active, les freins et le refroidissement nécessitent un diagnostic et des consommables correspondants.
+Biturbo de 3,8 litres, transmission intégrale et PDK, de 520 à 580 ch dans les versions courantes. Aérodynamique active, freins et refroidissement demandent un diagnostic et des consommables à la hauteur.
 
 ### GT3, GT3 RS et GT2 RS
 
-Moteurs atmosphériques de 3,8 ou 4,0 litres en GT3/RS et biturbo de 700 CV en GT2 RS. Campagnes de contrôle, moteur installé, utilisation sur piste, survitesse, roues à écrou central et pièces en carbone.
+Moteurs atmosphériques de 3,8 ou 4,0 litres sur les GT3/RS et biturbo de 700 ch sur la GT2 RS. Vérifiez campagnes, moteur monté, usage sur circuit, surrégimes, écrou central et pièces en carbone.
 
 ![Porsche 911 de la génération 991](/img/magazine/guia-porsche-991-01.jpg)
 
 *Porsche 911 de la génération 991. Photo : Jeremy from Sydney, Australia, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2012_Porsche_911_Carrera_(991)_S_coupe_(16109784015).jpg).*
 
-## Que vérifier avant d'acheter une Porsche 991 ?
+## Que contrôler avant d'acheter une Porsche 991 ?
 
-Séparez 991.1 et 991.2 par VIN et moteur, et téléchargez l'équipement d'usine. Vérifiez PASM, PDCC, PADM, direction de l'essieu arrière, Sport Chrono, échappement, PCCB et levage. Chaque option ajoute de la valeur uniquement si elle fonctionne et dispose d'une maintenance vérifiable.
+Distinguez la 991.1 de la 991.2 par le VIN et le moteur, et récupérez la liste d'équipement d'usine. Contrôlez PASM, PDCC, PADM, roues arrière directrices, Sport Chrono, échappement, PCCB et relevage. Chaque option n'ajoute de la valeur que si elle fonctionne et a un entretien vérifiable.
 
-Lire le diagnostic complet avant de supprimer les défauts : heures, kilométrage en unités, survitesse manuelle, défauts de combustion, pression carburant, actionneurs, températures et valeurs PDK. Comparez les heures avec le volant, les pédales, le siège, les disques et l'usure des pneus.
+Faites un diagnostic complet avant d'effacer les défauts : heures, kilométrage dans les calculateurs, surrégimes sur les manuelles, ratés d'allumage, pression d'essence, actionneurs, températures et valeurs de la PDK. Comparez les heures avec l'usure du volant, des pédales, du siège, des disques et des pneus.
 
-Démarrage à froid, écoutez les chaînes et les poussoirs, observez la fumée et vérifiez la pression et la température jusqu'à ce qu'elles soient stables. En 991.2, il enregistre la pression de suralimentation et recherche les sifflements, les absences de réponse ou les réparations de l'actionneur. Une reprogrammation nécessite des factures de maintenance et des tests plus conservateurs.
+Démarrez à froid, écoutez chaînes et poussoirs, observez la fumée et contrôlez pression et température jusqu'à stabilisation. Sur une 991.2, relevez la pression de suralimentation et cherchez sifflements, manque de réponse ou réparations d'actionneurs. Une reprogrammation exige des factures et la preuve d'un entretien plus prudent.
 
 ![Porsche 911 de la génération 991](/img/magazine/guia-porsche-991-02.jpg)
 
 *Porsche 911 de la génération 991. Photo : Charles from Port Chester, New York, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_911_Carrera_(991.2,_2017)_(52228778997).jpg).*
 
-Retirer les protections nécessaires pour vérifier les radiateurs, les condenseurs, les pompes, les soupapes de commutation, les tuyaux et les déchets. Les odeurs douces ou les ventilateurs répétés ne sont pas résolus en rechargeant la climatisation. Testez la pression du circuit s’il y a des traces.
+Déposez les protections nécessaires pour contrôler radiateurs, condenseurs, pompes, vannes de commutation, durites et résidus. Une odeur sucrée ou des ventilateurs qui tournent sans cesse ne se règlent pas en rechargeant la climatisation. Faites un test de pression du circuit s'il y a des traces.
 
-En PDK, il teste les manœuvres, la sortie en douceur, les changements à faible charge, les réductions et la température de travail. En manuel, il vérifie les plages d'embrayage, de sélecteur et de survitesse. Vérifiez les supports PADM, qui peuvent tomber en panne électriquement même si la voiture semble rouler correctement.
+Sur la PDK, essayez manœuvres, départ en douceur, passages à faible charge, rétrogradages et température de fonctionnement. Sur une manuelle, contrôlez embrayage, sélection et plages de surrégime. Contrôlez les supports PADM, qui peuvent tomber en panne électriquement même si la voiture semble bien se conduire.
 
-Mesurez la peinture et le soubassement, en particulier sur les voitures GT, les soubassements ou les pont élévateurs. Vérifiez les jantes, les disques PCCB, les roues à écrou central, les pneus et la géométrie. Un choc contre un trottoir peut affecter le pneu, le bras et la direction sans laisser de réparation visible sur l'aile.
+Mesurez la peinture et le dessous de caisse, en particulier sur les GT, les voitures basses ou équipées du relevage. Contrôlez jantes, disques PCCB, écrous centraux, pneus et géométrie. Un choc contre un trottoir peut toucher jante, bras et direction sans laisser de réparation visible sur l'aile.
 
 ## Pannes connues de la Porsche 991
 
 ### Pompe à eau et vannes de refroidissement
 
-L'odeur du liquide de refroidissement, la température variable, les ventilateurs actifs ou les avertissements intermittents nécessitent un test de pression et une activation avec diagnostic. Une soupape à dépression, une pompe ou un radiateur bouché peut produire le même symptôme général ; Changer la pièce la plus accessible sans mesurer retarde la solution.
+Une odeur de liquide, une température variable, des ventilateurs actifs ou des alertes intermittentes imposent un test de pression et une activation par diagnostic. Une vanne à dépression, une pompe ou un radiateur obstrué peuvent produire le même symptôme général ; changer la pièce la plus accessible sans mesurer retarde la solution.
 
 ### Supports moteur dynamiques PADM
 
-Une alerte de support moteur dynamique peut venir du support, du câblage ou du calculateur. La voiture roule encore, mais le contrôle des mouvements du groupe motopropulseur et la fonction Sport changent. Lisez les codes et vérifiez les deux côtés avant de remplacer systématiquement la paire.
+Une alerte de support dynamique peut venir du support lui-même, du câblage ou du calculateur. La voiture roule encore, mais le contrôle des mouvements du groupe motopropulseur et la fonction Sport changent. Lisez les codes et contrôlez les deux côtés avant de remplacer par paires par défaut.
 
-### PDK et volant moteur bi-masse
+### PDK et volant bimasse
 
-Les tremblements au démarrage, les cognements, le bruit lors de l'arrêt ou les changements de vitesse lents peuvent impliquer les embrayages, le volant moteur, l'assistance, les logiciels ou le système hydraulique. Les valeurs d'usure et d'adaptation permettent de séparer les causes. Ignorer le symptôme jusqu'à ce que le mode d'urgence réduise les alternatives.
+Des à-coups au démarrage, des chocs, un bruit à l'arrêt ou des passages lents peuvent impliquer embrayages, volant, support, logiciel ou hydraulique. Les valeurs d'usure et d'adaptation aident à séparer les causes. Ignorer le symptôme jusqu'au mode dégradé réduit les solutions.
 
-### PASM, bras et direction arrière
+### PASM, bras et roues arrière directrices
 
-Les rebonds, les dérives, les avertissements ou l'usure irrégulière ne doivent pas être corrigés uniquement par l'alignement. Examinez les amortisseurs, les bras, les rotules, les capteurs de hauteur et les actionneurs de l'essieu arrière. Une géométrie correcte sur les pièces avec jeu est de courte durée.
+Rebonds, dérive, alertes ou usure irrégulière ne se corrigent pas avec une simple géométrie. Examinez amortisseurs, bras, rotules, capteurs de hauteur et actionneurs de l'essieu arrière. Une géométrie juste sur des pièces avec du jeu ne dure pas.
 
 ### 991.2 : suralimentation et admission
 
-La perte de poussée, le sifflement, la pression incohérente ou la défaillance du mélange nécessitent des tests de fuite, des actionneurs, des capteurs et des turbos. Un collier desserré et un turbo usé ne justifient pas la même réparation. Continuer à charger peut augmenter la température et endommager les catalyseurs.
+Une perte de poussée, un sifflement, une pression incohérente ou un défaut de mélange imposent un test d'étanchéité et le contrôle des actionneurs, capteurs et turbos. Un collier desserré et un turbo usé ne justifient pas la même réparation. Continuer à solliciter le moteur peut élever la température et abîmer les catalyseurs.
 
-### Finitions, évacuations d'eau et batterie
+### Garnitures, drains et batterie
 
-Des panneaux de porte déformés, une garniture de toit qui s'écaille, de l'humidité ou de multiples avertissements après des périodes de marche au ralenti sont courants en raison de l'âge et de l'utilisation. Nettoyer les drains et tester la batterie et la charge avant de remplacer les modules ; la basse tension génère des pannes secondaires qui brouillent le diagnostic.
+Des contre-portes déformées, un ciel de toit décollé, de l'humidité ou de multiples alertes après une immobilisation sont fréquents avec l'âge et l'usage. Nettoyez les drains et testez batterie et charge avant de remplacer des modules ; une tension basse provoque des défauts secondaires qui brouillent le diagnostic.
 
-Voici les secteurs de l'atelier qui interviennent lorsque le diagnostic le confirme : [boîtes de vitesses](/fr/atelier-porsche/boites-de-vitesses).
+Voici les services de l'atelier qui interviennent quand le diagnostic le confirme : [boîtes de vitesses](/fr/atelier-porsche/boites-de-vitesses).
 
 ## Comment entretenir une Porsche 991 ?
 
-Même si le plan autorise des intervalles plus longs, un contrôle annuel avec huile et filtre est judicieux en utilisation courte, urbaine ou sportive. Enregistrez la consommation et ouvrez le filtre en cas de suspicion. Respectez l’huile et la température approuvées avant d’exiger une charge.
+Même si le plan d'entretien autorise des intervalles plus longs, un contrôle annuel avec huile et filtre est raisonnable pour un usage court, urbain ou sportif. Notez la consommation et ouvrez le filtre en cas de doute. Utilisez une huile homologuée et laissez-la chauffer avant de solliciter le moteur.
 
-Le service d'entretien complet comprend les bougies d'allumage, les filtres, la courroie, les bobines, le refroidissement, les freins et le soubassement. En 991.2, il ajoute un circuit de suralimentation ; En injection directe, enquêtez sur les défaillances ou les dépôts des injecteurs uniquement lorsque les symptômes et les mesures le confirment.
+La grande révision inclut bougies, filtres, courroie, bobines, refroidissement, freins et dessous de caisse. Sur la 991.2, ajoutez le circuit de suralimentation ; avec l'injection directe, n'enquêtez sur les injecteurs ou les dépôts que si symptômes et mesures le justifient.
 
-L’entretien de la PDK, du différentiel et de la transmission intégrale doit suivre le temps, le kilométrage et l’utilisation. Renouvelez le liquide de frein, vérifiez le PCCB avec une mesure appropriée et appliquez la procédure de roues à écrou central. Pour les circuits, il réduit les intervalles et enregistre les températures et les couples.
+L'entretien de la PDK, des différentiels et de la transmission intégrale doit suivre le temps, le kilométrage et l'usage. Renouvelez le liquide de frein, contrôlez les PCCB avec la mesure adaptée et appliquez la procédure de l'écrou central. Pour le circuit, réduisez les intervalles et notez températures et couples.
 
-Gardez les radiateurs et les canalisations propres, testez les batteries et mettez à jour les logiciels ou les campagnes via VIN. Après la suspension, la direction arrière ou les pneus, effectuez les calibrages et la géométrie. Une mise à jour de la maintenance technique apporte plus que des accessoires sur une base sans historique.
+Gardez radiateurs et drains propres, testez la batterie et appliquez logiciels et campagnes selon le VIN. Après une intervention sur la suspension, les roues arrière directrices ou les pneus, faites les calibrages et la géométrie. Une remise à zéro technique apporte plus que des accessoires sur une base sans historique.
 
-Avant une immobilisation prolongée, vérifier la pression des pneus, le carburant et la batterie, mais éviter de laisser fonctionner le frein sur des disques mouillés. Lorsque vous récupérez la voiture, inspectez les fuites et l'état des freins avant de demander le moteur et la PDK.
+Avant une longue immobilisation, contrôlez pression des pneus, carburant et batterie, mais évitez de laisser le frein serré sur des disques humides. À la remise en route, cherchez les fuites et contrôlez les freins avant de solliciter moteur et PDK.
 
-Les [tarifs d'entretien de la 911](/fr/entretien-porsche-911) donnent la mesure de chaque révision. Le devis final dépend de ce qui apparaît sur la voiture.
+Nos [tarifs d'entretien de la 911](/fr/entretien-porsche-911) donnent une idée de l'étendue de chaque révision. Le devis final dépend de ce que révèle la voiture.
 
 ## Ce que nous avons fait chez Valentín Motors
 
-Les inspections et travaux de freinage essentiels publiés dans le Magazine reflètent la démarche utile pour un 991 : diagnostic complet, mesure des consommables et devis après examen.
+Les contrôles essentiels et les travaux de freinage publiés dans le Magazine reflètent l'approche utile pour une 991 : diagnostic complet, mesure des consommables et devis après l'examen.
 
-Lorsqu'il n'existe aucun cas publié de cette génération, on n'attribue pas aux 991 œuvres d'un autre modèle. Les liens servent d’exemple de processus et ne remplacent pas une inspection spécifique.
+Quand il n'existe pas de cas publié pour cette génération, nous n'attribuons pas à la 991 des travaux faits sur un autre modèle. Les liens servent d'exemple de méthode, pas de substitut à une inspection spécifique.
 
-## À qui convient une Porsche 991 ?
+## À qui s'adresse une Porsche 991 ?
 
-Ce modèle convient à ceux qui souhaitent voyager, utiliser fréquemment la voiture et conserver les sensations de conduite 911 avec beaucoup plus de stabilité et de confort. La 991.1 offre une Carrera atmosphérique ; le 991.2 ajoute du couple et de l'efficacité ; les GT et Turbo ont besoin d’un budget pour les pneus, les freins et les options actives en conséquence.
+Elle convient à qui veut voyager, utiliser souvent la voiture et garder le toucher d'une 911 avec bien plus de stabilité et de confort. La 991.1 offre la Carrera atmosphérique ; la 991.2 ajoute couple et efficience ; les GT et Turbo demandent un budget pneus, freins et options actives à la hauteur.
 
-Ce modèle ne convient pas à ceux qui souhaitent une mécanique visible et peu d’électronique. Un 997 est plus compact et plus simple ; un 992 offre une interface et des aides plus modernes, mais ajoute de la complexité. Choisissez pour l'utilisation et l'équipement nécessaire, et non pour accumuler des options que vous n'allez pas entretenir.
+Elle ne convient pas à qui veut une mécanique visible et peu d'électronique. Une 997 est plus compacte et plus simple ; une 992 offre une interface et des aides plus actuelles, mais ajoute de la complexité. Choisissez selon l'usage et l'équipement nécessaire, pas en accumulant des options que vous n'entretiendrez pas.
 
-## Travaux associés
+## Travaux liés
 
 :::articulos{ids="restauracion-pinzas-freno,10-cosas-que-debes-saber-antes-de-comprar-un-porsche-911,nose-lift-997-1"}
 :::
