@@ -1,14 +1,14 @@
 ---
 title: "Guia Porsche 930 Turbo: versions, avaries i compra"
 metaTitulo: "Porsche 930 Turbo: guia de compra i avaries"
-metaDescripcion: "Guia del Porsche 930 Turbo de 1975 a 1989: 3.0 i 3.3, CIS, turbo, fuites, corrosió i les comprovacions essencials abans de comprar."
+metaDescripcion: "Guia del Porsche 930 Turbo del 1975 al 1989: 3.0 i 3.3, CIS, turbo, fuites, corrosió i les comprovacions essencials abans de comprar-ne un."
 slugSquarespace: "porsche-930"
 slugFinal: "porsche-930"
 slugOriginal: "porsche-930"
 date: 2026-09-05T09:55:00.000Z
 lang: ca
 categories: ["iconos"]
-excerpt: "Què mirar en un Porsche 930 abans de comprar: identitat, carrosseria, combustible, turbo, motor, caixa de canvis de quatre marxes i el singular G50 del 1989."
+excerpt: "Què cal mirar en un Porsche 930 abans de comprar-lo: identitat, carrosseria, combustible, turbo, motor, canvi de quatre marxes i el singular G50 del 1989."
 author: "Enric Godes"
 ctas: []
 ---
@@ -16,48 +16,48 @@ ctas: []
 
 *Porsche 930 Turbo, perfil de referència de la generació.*
 
-El Porsche 930 va convertir el 911 Turbo en un model de producció i va conservar durant anys una mecànica molt particular: fort retard de resposta, motor refrigerat per aire, injecció CIS i, fins al 1988, caixa de canvis de quatre marxes. No és un Carrera amb aletes amples. La càrrega tèrmica, els conductes de combustible, el turbocompressor i el lliurament de parell obliguen a revisar i conduir d'una altra manera.
+El Porsche 930 va convertir el 911 Turbo en un model de sèrie i va mantenir durant anys una mecànica molt particular: un retard de resposta del turbo considerable, un motor refrigerat per aire, la injecció CIS i, fins al 1988, un canvi de quatre marxes. No és un Carrera amb les aletes eixamplades. La càrrega tèrmica, els tubs de gasolina, el turbocompressor i el lliurament del parell obliguen a revisar-lo i conduir-lo d'una altra manera.
 
-El seu valor actual ha afavorit restauracions excel·lents i també reconstruccions fetes per semblar correctes en fotografies. La compra exigeix autenticar xassís, motor, caixa de canvis, color, equipament i país, mesurar la carrosseria i documentar qualsevol canvi d'especificació. Un 911 G transformat visualment no adquireix la identitat d'un 930.
+El seu valor actual ha afavorit restauracions excel·lents, però també reconstruccions fetes per semblar correctes en una fotografia. La compra exigeix autenticar xassís, motor, canvi, color, equipament i país, mesurar la carrosseria i documentar qualsevol canvi d'especificació. Un 911 sèrie G transformat per fora no adquireix per això la identitat d'un 930.
 
-Des del taller, la prioritat és seguretat abans que potència: estanquitat de combustible i oli, encesa, barreja, pressió de control, frens, pneumàtics i estructura. Només després té sentit valorar pressió de sobrealimentació o millores. Un ajustament pobre de CIS pot fer que un cotxe arrenqui i tot i així treballi perillosament sota càrrega.
+Des del punt de vista del taller, la seguretat va abans que la potència: estanquitat de gasolina i oli, encesa, mescla, pressió de control, frens, pneumàtics i estructura. Només després té sentit valorar la pressió del turbo o les millores. Una CIS reglada massa pobra pot deixar arrencar el cotxe i, tot i així, fer-lo treballar de manera perillosa en càrrega.
 
-## Fitxa del Porsche 930 Turbo
+## El Porsche 930 Turbo en breu
 
 :::ficha
 - **Anys** · 1975-1989
-- **Carrosseries** · Coupé; Targa, Cabriolet i Slantnose en anys posteriors
-- **Motor** · Bòxer de sis cilindres turbo refrigerat per aire, 3,0 i 3,3 l
-- **Potència** · 260-330 CV en versions europees de producció
+- **Carrosseries** · Coupé; Targa, Cabriolet i Slantnose els últims anys
+- **Motor** · Sis cilindres bòxer turbo refrigerat per aire, 3,0 i 3,3 l
+- **Potència** · 260-330 CV en les versions europees de sèrie
 - **Canvi** · Manual de 4 marxes; G50 de 5 marxes el 1989
-- **Producció** · Aproximadament 21.500 unitats
+- **Producció** · Unes 21.500 unitats
 :::
 
-## Quina versió del Porsche 930 Turbo triar?
+## Quin Porsche 930 Turbo triar?
 
 ### Turbo 3.0
 
-Del 1975 al 1977, amb 260 CV a Europa, aleró posterior i frens inicials específics. La producció baixa fa essencials l'autenticitat i el respecte a components d'època.
+Del 1975 al 1977, 260 CV a Europa, aleró posterior i frens específics dels inicis. La seva producció reduïda fa imprescindibles l'autenticitat i el respecte pels components d'època.
 
 ### Turbo 3.3
 
-Des de 1978, 300 CV, intercooler i aleró redissenyat. Evoluciona durant més d'una dècada, per això frens, climatització, rodes i detalls s'han de contrastar amb l'any exacte.
+Des del 1978, 300 CV, intercooler i aleró redissenyat. Va evolucionar durant més d'una dècada: frens, climatització, llantes i detalls s'han de comparar amb l'any exacte.
 
-### Turbo 3.3 amb catalitzador
+### Turbo 3.3 catalitzat
 
-Alguns mercats van rebre potències i sistemes anticontaminació diferents. Importació, relació de compressió, escapament i CIS s'han d'identificar abans de comparar xifres o demanar peces.
+Alguns mercats van rebre potències i sistemes anticontaminació diferents. Importació, relació de compressió, escapament i CIS s'han d'identificar abans de comparar xifres o demanar recanvis.
 
 ### Targa i Cabriolet
 
-Les carrosseries obertes van arribar a l'etapa final. Revisa reforços, ajustament de portes, sostre de lona, drenatges i corrosió; un mal comportament estructural no es resol amb nous amortidors.
+Les carrosseries obertes van arribar al final de la carrera del model. Reviseu reforços, ajust de les portes, capota, desguassos i corrosió; un mal comportament estructural no es resol amb amortidors nous.
 
 ### Slantnose
 
-Les variants Flachbau de fàbrica són escasses i molt copiades. Fars, aletes, entrades, codis d'opció i documentació d'origen han de ser verificats per algú familiaritzat amb aquestes sèries.
+Les versions Flachbau de fàbrica són rares i molt copiades. Fars, aletes, preses d'aire, codis d'opció i documentació original els ha de verificar algú que conegui aquestes sèries.
 
-### Model 1989 amb G50
+### Any model 1989 amb G50
 
-Any passat, caixa de canvis de cinc marxes i embragatge hidràulic. La prima de mercat exigeix confirmar que el conjunt és original; la conducció canvia, però no elimina les revisions de motor i carrosseria.
+L'últim any, amb canvi de cinc marxes i embragatge hidràulic. El sobrepreu del mercat obliga a confirmar que el conjunt és original; la conducció canvia, però les revisions de motor i carrosseria continuen sent necessàries.
 
 ![Porsche 911 Turbo de la generació 930](/img/magazine/guia-porsche-930-01.jpg)
 
@@ -65,73 +65,73 @@ Any passat, caixa de canvis de cinc marxes i embragatge hidràulic. La prima de 
 
 ## Què cal revisar abans de comprar un Porsche 930 Turbo?
 
-Comença per identitat. Contrasta VIN, número de motor, caixa de canvis, placa de pintura, opcions i documentació d'importació. Comprova que alerons, aletes, frens, interior i rodes corresponguin a l'any. Fotografia estampacions i cerca signes de regrabat o substitució no documentada.
+Comenceu per la identitat. Compareu el VIN, els números de motor i canvi, la placa de pintura, les opcions i els documents d'importació. Comproveu que alerons, aletes, frens, interior i llantes corresponen a l'any. Fotografieu els marcatges i busqueu senyals de remarcatge o de substitucions no documentades.
 
-Mesura gruixos i geometria, inspecciona panell frontal, allotjament de la bateria, torretes, passos, taloneres, base de pilars, safata del darrere i punts d'elevació. Un cop antic pot haver desplaçat ancoratges encara que les folgures exteriors semblin uniformes.
+Mesureu gruixos i geometria, i inspeccioneu el frontal, la caixa de la bateria, les torretes, els passos de roda, els estreps, els peus dels pilars, la safata posterior i els punts d'elevació. Un cop antic pot haver desplaçat ancoratges encara que les juntes exteriors semblin regulars.
 
-Examina conductes de combustible des de dipòsit a motor, acumulador, bomba, connexions del CIS i injectors. Olor, humitat o mànegues sense data impedeixen una prova exigent. En una va calenta i sobrealimentada, una fuita petita té conseqüències desproporcionades.
+Examineu els tubs de gasolina des del dipòsit fins al motor, l'acumulador, la bomba, els racords de la CIS i els injectors. Una olor, humitat o tubs sense data descarten una prova exigent. En un compartiment calent i sobrealimentat, una fuita petita té conseqüències desproporcionades.
 
 ![Porsche 911 Turbo de la generació 930](/img/magazine/guia-porsche-930-02.jpg)
 
 *Porsche 911 Turbo de la generació 930. Foto: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1988_Porsche_911_930_Turbo.jpg).*
 
-Engega en fred i repeteix en calent. Mesura pressions de combustible i control, barreja sota càrrega, compressió i fuites. Observa fum abans i després de retenció, pressió d'oli i tornada del turbo. No ajusta barreja per ocultar un problema de pressió, buit o encesa.
+Arrenqueu en fred i després en calent. Mesureu les pressions de gasolina i de control, la mescla en càrrega, la compressió i l'estanquitat. Observeu el fum abans i després d'una retenció, la pressió d'oli i el retorn d'oli del turbo. No regleu mai la mescla per amagar un problema de pressió, depressió o encesa.
 
-Comprova turbo per joc, fuites, resposta i pressió, a més d'intercooler, vàlvula de descàrrega, fuita i modificacions. Un cotxe que lliura un pic de potència alt no necessàriament està sa; pot treballar pobre, detonar o superar la pressió prevista.
+Reviseu el joc del turbo, les fuites, la resposta i la pressió, a més de l'intercooler, la wastegate, l'escapament i les modificacions. Un cotxe que dona molta potència màxima no és necessàriament sa; pot funcionar massa pobre, picar o superar la pressió prevista.
 
-Prova caixa de canvis i embragatge ja calents. En quatre marxes, valora sincronitzadors sense forçar; a G50, pedal, cilindres i selecció. Revisa frens, tubs flexibles, rodaments, esmorteïdors i edat de pneumàtics abans d'explorar prestacions.
+Proveu canvi i embragatge en calent. En el de quatre marxes, valoreu els sincronitzadors sense forçar; en el G50, el pedal, els bombins i la selecció. Reviseu frens, flexibles, rodaments, amortidors i l'edat dels pneumàtics abans d'explorar les prestacions.
 
 ## Avaries conegudes del Porsche 930 Turbo
 
-### Fuites i envelliment del sistema de combustible
+### Fuites i envelliment del circuit de combustible
 
-Olor, arrencada difícil, humitat en ràcords o maneguets esquarterats exigeixen immobilitzar i provar pressió. La conseqüència no és només pèrdua de rendiment: el combustible pot assolir encesa, fuita o turbo. Substitueix línies amb material i ruta correctes, no amb una solució improvisada.
+Una olor, una arrencada difícil, humitat als racords o tubs esquerdats obliguen a immobilitzar el cotxe i provar la pressió. La conseqüència no és només una pèrdua de rendiment: la gasolina pot arribar a l'encesa, l'escapament o el turbo. Substituïu els tubs amb el material i el recorregut correctes, no amb una solució improvisada.
 
-### CIS desajustat o amb pressió incorrecta
+### CIS desajustada o amb una pressió incorrecta
 
-Arrencada en calent prolongat, ralentí que oscil·la, estrebades i manca de combustible sota càrrega poden procedir d'acumulador, regulador, entrades d'aire, bombes o injectors. Girar el cargol de barreja sense mesurar pot amagar el símptoma en ralentí i empitjorar la seguretat a plena càrrega.
+Arrencades en calent llargues, un ralentí inestable, estrebades i falta de gasolina en càrrega poden venir de l'acumulador, el regulador, entrades d'aire, bombes o injectors. Girar el cargol de la mescla sense mesurar pot amagar el símptoma al ralentí i empitjorar la seguretat a plena càrrega.
 
-### Turbo, retens i retorn d'oli
+### Turbo, juntes i retorn d'oli
 
-Fum blau persistent, oli en admissió o escapament i resposta anòmala requereixen revisar turbo, tornada, pressió del càrter i estat del motor. Canviar el turbocompressor sense corregir el drenatge o la causa de sobrepressió pot repetir l'avaria.
+Un fum blau persistent, oli a l'admissió o a l'escapament i una resposta anòmala obliguen a revisar el turbo, el retorn d'oli, la pressió del càrter i l'estat del motor. Canviar el turbocompressor sense corregir el retorn o la causa de la sobrepressió pot fer tornar l'avaria.
 
 ### Espàrrecs, culates i fuites d'oli
 
-Colpeig, fuita a base de cilindre, pèrdua de compressió o espàrrecs trencats demanen una avaluació completa. Seguir augmentant pressió de turbo accelera el mal. Si s'obre cal mesurar càrter, cilindres, culates, distribució i lubricació abans de definir abast.
+Un cop, una fuita a la base del cilindre, una pèrdua de compressió o espàrrecs trencats demanen una valoració completa. Continuar pujant la pressió del turbo accelera els danys. Si s'obre el motor, cal mesurar càrter, cilindres, culates, distribució i lubricació abans de definir l'abast de la feina.
 
 ### Sincronitzadors i embragatge
 
-Rascat en reduir, marxa que no roman engranada o embragatge que patina sota sobrealimentació no són part del caràcter del 930. Forçar canvis perjudica dents i selectors. Un diagnòstic primerenc separa ajustament, embragatge, varillatge i reconstrucció de caixa de canvis.
+Un grinyol en reduir, una marxa que no es manté o un embragatge que patina amb l'empenta del turbo no formen part del caràcter del 930. Forçar els canvis malmet dentats i forquilles. Un diagnòstic precoç distingeix reglatge, embragatge, varetes i rehabilitació del canvi.
 
-### Corrosió i reparacions després d'un accident
+### Corrosió i reparacions després d'accidents
 
-L'amplada d'aletes i el valor del model fan freqüents les reparacions i les conversions. Soldadures, segellador, simetria de punts i gruixos expliquen la història. La nova pintura sense documentació ha de provocar més inspecció, no més confiança.
+L'amplada de les aletes i el valor del model fan freqüents les reparacions i les transformacions. Soldadures, massilla, simetria dels punts i gruixos expliquen la història. Una pintura nova sense documentació ha de demanar més inspecció, no més confiança.
 
-Aquestes són les àrees del taller que intervenen quan el diagnòstic ho confirma: [motors](/ca/taller-porsche/motors), [caixes de canvis](/ca/taller-porsche/caixes-de-canvi) i [pintura i carrosseria](/ca/taller-porsche/pintura-carrosseria).
+Aquests són els serveis del taller que hi intervenen quan el diagnòstic ho confirma: [motors](/ca/taller-porsche/motors), [canvis de marxes](/ca/taller-porsche/caixes-de-canvi) i [pintura i carrosseria](/ca/taller-porsche/pintura-carrosseria).
 
-## Com es manté un Porsche 930 Turbo?
+## Com mantenir un Porsche 930 Turbo?
 
-Revisa oli i filtre almenys cada any i controla consum, pressió i temperatura en condicions comparables. Inspecciona malles o taps quan correspongui, conductes cap a radiador, retorn del turbo i fuites sobre fuita. Deixa estabilitzar temperatures abans d'exigir càrrega i permet que baixi la temperatura després d'un ús intens.
+Canvieu oli i filtre almenys un cop l'any i vigileu consum, pressió i temperatura en condicions comparables. Inspeccioneu reixetes o taps on n'hi hagi, els tubs cap al radiador d'oli, el retorn del turbo i les fuites a l'escapament. Deixeu que les temperatures s'estabilitzin abans d'exigir el motor, i que baixin després d'un ús intens.
 
-El servei de manteniment complet ha de cobrir reglatge de vàlvules, bugies, encesa, filtres, pressions CIS, injectors, corretges, turbo i escapament. El combustible modern i els llargs períodes aturat justifiquen vigilar dipòsits, bombes i acumulador amb més freqüència.
+La revisió gran ha de cobrir joc de vàlvules, bugies, encesa, filtres, pressions CIS, injectors, corretges, turbo i escapament. El combustible modern i les aturades llargues justifiquen revisar més sovint el dipòsit, les bombes i l'acumulador.
 
-Renova líquid de frens per temps i revisa pinces, discos, tubs flexibles i rodaments. La potència no compensa pneumàtics antics ni amortidors esgotats. Ajusta geometria i alçades després d'eliminar folgures, respectant l'especificació i l'ús.
+Renoveu el líquid de frens segons el temps i reviseu pinces, discos, flexibles i rodaments. La potència no compensa ni uns pneumàtics vells ni uns amortidors cansats. Regleu geometria i alçades després d'eliminar jocs, respectant l'especificació i l'ús.
 
-Caixa de canvis, diferencial i embragatge necessiten inspecció de fuites i lubricant correcte. El 1989 afegeix hidràulic d'embragatge. Si hi ha preparació de potència, redueix intervals i documenta mescla, pressió, temperatura i components; una modificació no documentada complica tant el diagnòstic com la revenda.
+Canvi, diferencial i embragatge demanen un control de fuites i el lubricant correcte. El 1989, afegiu-hi l'hidràulica de l'embragatge. Si el motor està preparat, reduïu els intervals i documenteu mescla, pressió, temperatura i components; una modificació no documentada complica tant el diagnòstic com la revenda.
 
-Les [tarifes de manteniment del Turbo](/ca/manteniment-porsche-turbo) orienten l'abast de cada revisió. El pressupost final depèn del que aparegui sobre el cotxe.
+Les nostres [tarifes de manteniment del Turbo](/ca/manteniment-porsche-turbo) donen una idea de l'abast de cada revisió. El pressupost final depèn del que reveli el cotxe.
 
-## El que hem fet a Valentín Motors
+## Què hem fet a Valentín Motors
 
-Valentín Motors ha publicat restauracions de motors 930 Turbo 3.0 i 3.3, una restauració completa de 930 i la recuperació d'una unitat afectada per incendi.
+Valentín Motors ha publicat restauracions de motors de 930 Turbo 3.0 i 3.3, una restauració completa de 930 i la recuperació d'un cotxe afectat per un incendi.
 
-Aquests casos il·lustren dues prioritats d'aquesta guia: revisar combustible i calor abans de cercar prestacions i mesurar la carrosseria fins a trobar el límit real del dany.
+Aquests casos il·lustren dues prioritats d'aquesta guia: controlar combustible i calor abans de buscar prestacions, i mesurar la carrosseria fins a trobar el límit real dels danys.
 
-## A qui li convé un Porsche 930 Turbo?
+## Per a qui és un Porsche 930 Turbo?
 
-Convé un conductor que comprèn el lliurament d'un turbo clàssic, escalfarà la mecànica, mantindrà frens i pneumàtics al màxim nivell i accepta una inspecció tècnica abans de perseguir originalitat estètica. El 3.3 ofereix més disponibilitat; un 3.0 o Flachbau exigeix peritatge més estricte.
+És per a un conductor que entén el lliurament d'un turbo clàssic, escalfarà la mecànica, mantindrà frens i pneumàtics al millor nivell i accepta una inspecció tècnica abans de buscar l'originalitat estètica. El 3.3 és més fàcil de trobar; un 3.0 o un Flachbau demanen un peritatge més estricte.
 
-No convé com a primer clàssic si busques reaccions progressives, costos previsibles o ús urbà freqüent. Un 911 G atmosfèric és més lineal; un 964 Turbo afegeix ajudes i cinc marxes, encara que segueix sent especialitzat; un 996 Turbo ofereix molta més facilitat d'ús amb una arquitectura diferent.
+No és un primer clàssic per a qui busca reaccions progressives, costos previsibles o un ús urbà freqüent. Un 911 G atmosfèric és més lineal; un 964 Turbo hi afegeix ajudes i cinc marxes, tot i que continua sent un cotxe d'especialistes; un 996 Turbo és molt més fàcil de viure, amb una arquitectura diferent.
 
 ## Treballs relacionats
 

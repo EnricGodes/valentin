@@ -1,14 +1,14 @@
 ---
 title: "Guia Porsche 996: versions, IMS i compra"
 metaTitulo: "Porsche 996: guia de compra, IMS i avaries"
-metaDescripcion: "Guia del Porsche 996 de 1997 a 2005: diferències entre Carrera i Turbo, inspecció de l'IMS, bore scoring i manteniment abans de comprar."
+metaDescripcion: "Guia del Porsche 996 del 1997 al 2005: diferències entre Carrera i Turbo, inspecció de l'IMS, Bore Scoring i manteniment abans de comprar-ne un."
 slugSquarespace: "porsche-996"
 slugFinal: "porsche-996"
 slugOriginal: "porsche-996"
 date: 2026-09-05T09:58:00.000Z
 lang: ca
 categories: ["iconos"]
-excerpt: "Com comprar un Porsche 996 sense reduir tota la decisió a l'IMS: motors, versions, senyals de bore scoring, refrigeració, xassís i historial."
+excerpt: "Com comprar un Porsche 996 sense reduir tota la decisió a l'IMS: motors, versions, senyals de Bore Scoring, refrigeració, xassís i historial."
 author: "Enric Godes"
 ctas: []
 ---
@@ -16,48 +16,48 @@ ctas: []
 
 *Porsche 996, perfil de referència de la generació.*
 
-El Porsche 996 va ser el primer 911 produït en gran sèrie amb motor refrigerat per aigua. Comparteix plantejament industrial amb el primer Boxster, però conserva motor del darrere, places posteriors i una gamma que va des del Carrera de 300 CV fins a Turbo, GT3 i GT2. Avui ofereix prestacions plenament utilitzables i una mida continguda, encara que el preu d'entrada pot amagar manteniment ajornat.
+El Porsche 996 va ser el primer 911 fabricat en gran sèrie amb un motor refrigerat per aigua. Comparteix el plantejament industrial amb el primer Boxster, però manté el motor posterior, les places posteriors i una gamma que va del Carrera de 300 CV als Turbo, GT3 i GT2. Avui ofereix unes prestacions plenament aprofitables en unes dimensions contingudes, tot i que el preu d'entrada pot amagar un manteniment ajornat.
 
-Al taller convé dividir la família en dos. Carrera, Carrera 4 i Targa empren motors M96 subjectes a una conversa específica sobre IMS, bore scoring i sistema de refrigeració. Turbo, GT2 i GT3 usen una altra arquitectura derivada del motor de competició, coneguda com Mezger; no comparteixen el mateix rodament IMS segellat, però sí que tenen necessitats costoses pròpies. Dir que tots els 996 pateixen el mateix condueix a compres i reparacions mal plantejades.
+Al taller convé dividir la família en dues. Carrera, Carrera 4 i Targa fan servir motors M96, que demanen un tractament específic de l'IMS, el Bore Scoring i el circuit de refrigeració. Turbo, GT2 i GT3 fan servir una altra arquitectura derivada del motor de competició, l'anomenat Mezger; no comparteixen el mateix rodament IMS segellat, però tenen exigències cares pròpies. Dir que tots els 996 pateixen els mateixos mals porta a compres i reparacions mal plantejades.
 
-Una bona unitat no es defineix per portar una solució anunciada, sinó pel conjunt: dades de funcionament, oli analitzat, cilindres inspeccionats quan escau, refrigeració neta, suspensió sense folgures i factures consistents. La precompra ha d'identificar el risc concret i posar-hi context, no prometre risc zero.
+Un bon cotxe no es defineix per una solució declarada, sinó pel conjunt: dades de funcionament, anàlisi de l'oli, cilindres inspeccionats quan cal, refrigeració neta, suspensió sense jocs i factures coherents. La inspecció abans de la compra ha d'identificar el risc concret i posar-lo en context, no prometre un risc zero.
 
-## Fitxa del Porsche 996
+## El Porsche 996 en breu
 
 :::ficha
 - **Anys** · 1997-2005
 - **Carrosseries** · Coupé, Cabriolet i Targa
-- **Motor** · Bòxer de sis cilindres refrigerat per aigua, 3,4-3,6 l; Turbo 3,6 l
-- **Potència** · 300-483 CV segons versió europea
+- **Motor** · Sis cilindres bòxer refrigerat per aigua, 3,4-3,6 l; Turbo 3,6 l
+- **Potència** · 300-483 CV segons la versió europea
 - **Canvi** · Manual de 6 marxes o Tiptronic de 5
-- **Producció** · Aproximadament 175.000 unitats
+- **Producció** · Unes 175.000 unitats
 :::
 
-## Quina versió del Porsche 996 triar?
+## Quin Porsche 996 triar?
 
 ### Carrera 3.4
 
-La primera sèrie, del 1997 al 2001, lliura 300 CV i es va oferir amb propulsió o tracció total. La seva antiguitat no és suficient per identificar el tipus d'IMS: cal comprovar el motor i la configuració real.
+La primera sèrie, del 1997 al 2001, dona 300 CV i es va oferir amb propulsió o tracció integral. L'edat no n'hi ha prou per identificar el tipus d'IMS: cal verificar el motor i la seva configuració real.
 
 ### Carrera 3.6
 
-L'actualització 996.2, des del 2001, va pujar a 320 CV i va adoptar el frontal dels Turbo. Inclou Carrera 2, Carrera 4, Cabriolet i Targa, amb diferències de pes i complexitat.
+El 996.2, des del 2001, passa a 320 CV i adopta el frontal dels Turbo. Inclou Carrera 2, Carrera 4, Cabriolet i Targa, amb diferències de pes i de complexitat.
 
 ### Carrera 4S
 
-Combina carrosseria ampla, frens i aspecte proper al Turbo amb motor atmosfèric de 320 CV. El seu atractiu no elimina els riscos del M96 i afegeix més elements de transmissió i pneumàtics de més cost.
+Combina la carrosseria ampla, els frens i l'aspecte propers al Turbo amb un motor atmosfèric de 320 CV. El seu atractiu no esborra els riscos del M96 i hi afegeix més components de transmissió i pneumàtics més cars.
 
 ### Turbo i Turbo S
 
-El Turbo desenvolupa 420 CV, o 450 CV amb X50 i al Turbo S final. El seu motor no utilitza l'IMS segellat dels Carrera; s'han de revisar canonades de refrigerant, turbos, embragatge, spoiler i transmissió integral.
+El Turbo dona 420 CV, o 450 CV amb el paquet X50 i en el Turbo S final. El seu motor no fa servir l'IMS segellat dels Carrera; cal revisar els tubs del líquid refrigerant, els turbos, l'embragatge, l'aleró i la tracció integral.
 
 ### GT3
 
-360 CV a la primera sèrie i 381 CV a la segona, amb motor Mezger, canvi manual i xassís enfocat. És imprescindible llegir hores i rangs de sobrerègim i comprovar si l'ús en circuit va tenir el manteniment corresponent.
+360 CV la primera sèrie i 381 CV la segona, motor Mezger, canvi manual i xassís afinat. És imprescindible llegir les hores i les franges de sobrerègim i verificar que l'ús en circuit ha tingut el manteniment corresponent.
 
 ### GT2
 
-Propulsió del darrere, motor biturbo i 462 CV, fins a 483 CV en l'evolució final. L'autenticitat, l'estat estructural il'historial d'ús pesen més que una inspecció visual superficial.
+Propulsió, motor biturbo i 462 CV, fins a 483 CV en l'evolució final. L'autenticitat, l'estat estructural i l'historial d'ús compten més que una inspecció visual superficial.
 
 ![Porsche 911 de la generació 996](/img/magazine/guia-porsche-996-01.jpg)
 
@@ -65,73 +65,73 @@ Propulsió del darrere, motor biturbo i 462 CV, fins a 483 CV en l'evolució fin
 
 ## Què cal revisar abans de comprar un Porsche 996?
 
-Identifica versió, any model, codi de motor i caixa de canvis mitjançant VIN i etiquetes, i contrasta'ls amb factures. No dedueixis el rodament IMS per la data de matriculació: un motor pot haver-se substituït, obert o intercanviat, i l'única dada útil és la configuració present i documentada.
+Identifiqueu la versió, l'any model, el codi de motor i el codi de canvi a partir del VIN i de les etiquetes, i compareu-los amb les factures. No dedueixeu el rodament IMS a partir de la data de matriculació: un motor pot haver estat substituït, obert o canviat, i l'única dada útil és la configuració present i documentada.
 
-A Carrera atmosfèrics, combina lectura de diagnosi, inspecció del filtre d'oli, anàlisi d'oli i boroscòpia quan hi hagi consum, fum, soroll o sospita de bore scoring. Examina tots els cilindres amb tècnica consistent i relaciona les marques amb compressió, fuites i comportament.
+En els Carrera atmosfèrics, combineu la lectura de la diagnosi, la inspecció del filtre d'oli, l'anàlisi de l'oli i l'endoscòpia quan hi ha consum, fum, soroll o sospita de Bore Scoring. Examineu tots els cilindres amb una tècnica constant i relacioneu les marques amb la compressió, l'estanquitat i el comportament.
 
-Comprova en fred arrencada, pressió, sotragueigs, fum i estabilització del ralentí. En calent, observa pressió d'oli, temperatura i fum després de retenció. Barreja d'oli i refrigerant, partícules metàl·liques o un cop que canvia amb càrrega mereixen aturar l'operació fins a diagnosticar.
+En fred, comproveu arrencada, pressió, repics, fum i estabilització del ralentí. En calent, observeu la pressió d'oli, la temperatura i el fum després d'una retenció. Una barreja d'oli i líquid refrigerant, partícules metàl·liques o un cop que canvia amb la càrrega justifiquen suspendre la compra fins al diagnòstic.
 
 ![Porsche 911 de la generació 996](/img/magazine/guia-porsche-996-02.jpg)
 
 *Porsche 911 de la generació 996. Foto: Ghost2112376, [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_911_996_Turbo_Coupe_Black.jpg).*
 
-Revisa radiadors i condensadors darrere dels para-xocs, bomba d'aigua, dipòsit d'expansió, tap i restes de refrigerant. Fulles acumulades afavoreixen corrosió i pèrdua deficiència; una bomba amb comoditat pot desprendre material i provocar un escalfament.
+Reviseu radiadors i condensadors darrere dels para-xocs, la bomba d'aigua, el vas d'expansió, el tap i els rastres de líquid. Les fulles acumulades afavoreixen la corrosió i la pèrdua d'eficàcia; una bomba amb joc pot perdre fragments i provocar un sobreescalfament.
 
-Llegeix hores de funcionament i rangs de sobrerègim en cotxes manuals, i comprova que quilometratge, desgast interior i historial siguin coherents. A Turbo i GT revisa a més canonades enganxades o fixades, turbos, intercoolers, embragatge i possibles preparacions de potència.
+Llegiu les hores de funcionament i les franges de sobrerègim en els cotxes manuals i comproveu la coherència entre quilometratge, desgast de l'interior i historial. En un Turbo o un GT, reviseu també els tubs encolats o passadorats, els turbos, els intercoolers, l'embragatge i qualsevol augment de potència.
 
-Prova suspensió sobre ferm irregular, frens des de velocitat, climatització, elevallunes, tancaments, sostre i spoiler. Els braços, suports de motor, amortidors i copel·les envellits alteren l'estabilitat; a Tiptronic exigeix canvis nets, sense demores ni cops.
+Proveu la suspensió en un ferm irregular, els frens des de velocitat alta, la climatització, els elevavidres, el tancament centralitzat, el sostre i l'aleró. Braços, suports del motor, amortidors i torretes cansats empitjoren l'estabilitat; en un Tiptronic, exigiu canvis nets, sense retards ni cops.
 
 ## Avaries conegudes del Porsche 996
 
-### Rodament IMS en motors M96
+### Rodament IMS dels motors M96
 
-Partícules en filtre, fuites a la zona de l'eix, sincronització anòmala o soroll no han d'esperar a la revisió següent. El risc i la solució depenen del rodament muntat, de l'estat del motor i de si la caixa de canvis es desmuntarà. Substituir una peça sense inspeccionar la resta no converteix el motor en nou.
+Partícules al filtre, fuites al voltant de l'arbre, una distribució desfasada o un soroll no han d'esperar a la propera revisió. El risc i la solució depenen del rodament muntat, de l'estat del motor i de si es desmunta o no el canvi. Substituir una peça sense inspeccionar la resta no fa nou el motor.
 
-### Bore scoring
+### Bore Scoring
 
-Consum d'oli creixent, fum per una bancada, sutge desigual en escapaments i cops calents poden acompanyar ratllat de cilindres. La boroscòpia confirma i localitza, però la seva interpretació s'ha d'unir a mesuraments. Seguir usant el cotxe agreuja pistó, camisa i contaminació de l'oli.
+Un consum d'oli creixent, fum d'un costat, sutge desigual a les sortides d'escapament i un cop en calent poden acompanyar uns cilindres ratllats. L'endoscòpia confirma i localitza, però la seva lectura s'ha de creuar amb les mesures. Continuar conduint agreuja els danys al pistó i a la camisa i contamina l'oli.
 
-### RMS, AOS i fuites de buit
+### RMS, AOS i entrades d'aire
 
-Una gota entre motor i caixa de canvis pot procedir de la retenció del darrere, però fum intens després de ralentí, xiulet i buit excessiu orienten el separador d'oli. Canviar el RMS per reflex sense localitzar la font pot obligar a desmuntar dues vegades. Un AOS fallant també contamina admissió i catalitzadors.
+Una gota entre motor i canvi pot venir del retén posterior del cigonyal, però un fum abundant després d'un ralentí, un xiulet i una depressió excessiva fan pensar en el separador d'oli. Canviar el RMS per reflex sense localitzar l'origen pot obligar a desmuntar dues vegades. Un AOS defectuós també contamina l'admissió i els catalitzadors.
 
 ### Bomba d'aigua i circuit de refrigeració
 
-Temperatura inestable, olor dolça, ventiladors freqüents o residu rosat exigeixen prova de pressió. Rodet, termòstat, dipòsit d'expansió, maneguets i radiadors treballen com a sistema; ignorar una pèrdua petita pot acabar en sobretemperatura i deformació de culates.
+Una temperatura inestable, una olor dolçosa, ventiladors freqüents o residus rosats obliguen a fer una prova de pressió. Rodet, termòstat, vas, tubs i radiadors funcionen com un sistema; ignorar una fuita petita pot acabar en un sobreescalfament i en culates deformades.
 
 ### Suspensió, suports i frens
 
-Cops secs, direcció flotant, desgast interior del pneumàtic o moviments del motor en accelerar indiquen folgures diferents. Abans d'alinear, revisa braços, bieletes, copel·les, amortidors, suports i rodaments. Un xassís sa ajuda a més a detectar una carrosseria mal reparada.
+Cops secs, una direcció que flota, un desgast interior dels pneumàtics o moviments del motor en accelerar indiquen jocs diferents. Abans de l'alineació, reviseu braços, bieletes, torretes, amortidors, suports i rodaments. Un xassís sa també ajuda a detectar una carrosseria mal reparada.
 
-### Conductes i elements auxiliars de Turbo i GT
+### Tubs i perifèrics del Turbo i els GT
 
-En motors Mezger s'han d'inspeccionar unions de refrigerant, tubs d'oli, actuadors, turbos i embragatge. Pèrdua sota càrrega, olor de refrigerant o fum no són trets normals d'una versió potent; una fuita en ús exigent pot buidar el circuit amb rapidesa.
+En els motors Mezger cal inspeccionar els racords del líquid refrigerant, els tubs d'oli, els actuadors, els turbos i l'embragatge. Una pèrdua de potència en càrrega, olor de líquid o fum no són normals en una versió potent; una fuita en un ús intens pot buidar el circuit molt de pressa.
 
-Aquestes són les àrees del taller que intervenen quan el diagnòstic ho confirma: [reparació de l'IMS](/ca/taller-porsche/reparacio-ims), [bore scoring](/ca/taller-porsche/bore-scoring) i [motors](/ca/taller-porsche/motors).
+Aquests són els serveis del taller que hi intervenen quan el diagnòstic ho confirma: [reparació de l'IMS](/ca/taller-porsche/reparacio-ims), [Bore Scoring](/ca/taller-porsche/bore-scoring) i [motors](/ca/taller-porsche/motors).
 
-## Com es manté un Porsche 996?
+## Com mantenir un Porsche 996?
 
-Una inspecció anual amb oli i filtre permet obrir el filtre, controlar partícules i establir una tendència de consum i fuites. El quilometratge per si mateix no protegeix un cotxe parat: líquid de frens, refrigerant, corretges, pneumàtics, juntes i combustible també envelleixen.
+Una revisió anual amb oli i filtre permet obrir el filtre, buscar-hi partícules i establir una tendència de consum i de fuites. El quilometratge sol no protegeix un cotxe aturat: el líquid de frens, el refrigerant, les corretges, els pneumàtics, les juntes i la gasolina envelleixen igualment.
 
-El servei de manteniment complet ha d'incorporar bugies, filtres, corretges auxiliars, bobines, part inferior de la carrosseria, frens i circuit de refrigeració. Ajusta l'interval a ús urbà, circuit o trajectes curts. Si falta historial, crea una línia base abans d'invertir en millores estètiques.
+La revisió gran ha d'incloure bugies, filtres, corretges d'accessoris, bobines, baixos, frens i circuit de refrigeració. Adapteu l'interval a un ús urbà, en circuit o en trajectes curts. Si falta l'historial, establiu una base de referència abans d'invertir en l'estètica.
 
-A Tiptronic, caixa de canvis manual i diferencials, comprova nivell, fuites i data del lubricant. A Turbo i GT afegeix pressió de sobrealimentació, estanquitat d'admissió i fixació de canonades. Un canvi d'oli no corregeix sincronitzadors gastats ni convertidors defectuosos, però ajuda a descobrir el problema aviat.
+En els canvis Tiptronic i manuals i en els diferencials, controleu nivell, fuites i data del lubricant. En un Turbo o un GT, afegiu-hi la pressió del turbo, l'estanquitat de l'admissió i la fixació dels tubs. Un canvi d'oli no repara uns sincronitzadors gastats ni un convertidor defectuós, però ajuda a detectar el problema aviat.
 
-Neteja periòdicament radiadors i drenatges sense fer malbé aletes, i comprova l'espai entre radiador i condensador. Mantingues pressions i edat de pneumàtics homogènies per eix. Després d'intervenir suspensió, realitza geometria amb alçades i càrregues correctes.
+Netegeu regularment radiadors i desguassos sense malmetre les aletes, i reviseu l'espai entre el radiador i el condensador. Mantingueu pressions i edat dels pneumàtics homogènies per eix. Després d'una intervenció a la suspensió, feu l'alineació amb les alçades i les càrregues correctes.
 
-Les [tarifes de manteniment del 911](/ca/manteniment-porsche-911) orienten l'abast de cada revisió. El pressupost final depèn del que aparegui sobre el cotxe.
+Les nostres [tarifes de manteniment del 911](/ca/manteniment-porsche-911) donen una idea de l'abast de cada revisió. El pressupost final depèn del que reveli el cotxe.
 
-## El que hem fet a Valentín Motors
+## Què hem fet a Valentín Motors
 
-Hem documentat el trencament de l'arbre intermedi en un M96 3.4 i el procés de reconstrucció posterior. El cas permet veure danys, mesuraments i decisions que no mostra una descripció genèrica de l’IMS.
+Hem documentat el trencament de l'arbre intermedi d'un M96 3.4 i la reconstrucció que en va resultar. El cas mostra danys, mesures i decisions que una descripció genèrica de l'IMS no mostra.
 
-També revisem refrigeració, bore scoring i transmissió abans de recomanar una intervenció. La prioritat és saber si el motor està sa, reparable de manera localitzada o necessita reconstrucció.
+També revisem refrigeració, Bore Scoring i transmissió abans de recomanar una intervenció. La prioritat és saber si el motor està sa, es pot reparar localment o s'ha de rehabilitar.
 
-## A qui li convé un Porsche 996?
+## Per a qui és un Porsche 996?
 
-Convé a qui vol entrar en un 911 modern de mida raonable, el farà servir i reserva pressupost per a una posada al dia del manteniment basada en diagnòstic. Un Carrera manual senzill ofereix l'experiència essencial; un 4S prioritza aspecte i tracció; un Turbo és una altra arquitectura i una altra escala de consumibles.
+És per a qui vol entrar al món del 911 modern amb unes dimensions raonables, el vol fer servir i reserva un pressupost per a una posada a zero basada en el diagnòstic. Un Carrera manual senzill ofereix l'experiència essencial; un 4S prioritza l'aspecte i la motricitat; un Turbo és una altra arquitectura i una altra escala de consumibles.
 
-No convé a qui espera que instal·lar un IMS elimini tot risc o compra la unitat més barata sense inspecció. Si busques caràcter refrigerat per aire, el 964 o 993 són alternatives més costoses; si prefereixes interior més actual i fars rodons, compara amb un 997, sense oblidar que també requereix una revisió de motor específica.
+No és per a qui espera que un IMS reforçat elimini tot risc, ni per a qui compra el cotxe més barat sense inspecció. Si busqueu el caràcter de la refrigeració per aire, el 964 o el 993 són alternatives més cares; si preferiu un interior més modern i fars rodons, compareu-lo amb un 997, recordant que també demana una revisió específica del motor.
 
 ## Treballs relacionats
 

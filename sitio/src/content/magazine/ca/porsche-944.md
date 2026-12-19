@@ -1,14 +1,14 @@
 ---
 title: "Guia Porsche 944: versions, corretges i compra"
 metaTitulo: "Porsche 944: guia de compra, corretges i avaries"
-metaDescripcion: "Guia del Porsche 944 de 1982 a 1991: versions atmosfèriques i Turbo, corretges, bomba d'aigua, embragatge, transaxle i punts d'òxid."
+metaDescripcion: "Guia del Porsche 944 del 1982 al 1991: versions atmosfèriques i Turbo, corretges, bomba d'aigua, embragatge, transaxle i punts de rovell."
 slugSquarespace: "porsche-944"
 slugFinal: "porsche-944"
 slugOriginal: "porsche-944"
 date: 2026-09-05T09:50:00.000Z
 lang: ca
 categories: ["iconos"]
-excerpt: "Què cal revisar abans de comprar un Porsche 944: historial de corretges, bomba d'aigua, embragatge, combustible, transaxle, carrosseria i sistema elèctric."
+excerpt: "Què cal revisar abans de comprar un Porsche 944: historial de corretges, bomba d'aigua, embragatge, combustible, transaxle, carrosseria i instal·lació elèctrica."
 author: "Enric Godes"
 ctas: []
 ---
@@ -16,48 +16,48 @@ ctas: []
 
 *Porsche 944, perfil de referència de la generació.*
 
-El Porsche 944 combina motor davanter i canvi posterior en una arquitectura transaxle que reparteix bé el pes i ofereix una conducció molt diferent de la del 911. La gamma va evolucionar del 2,5 atmosfèric al Turbo i al S2 de tres litres, amb frens, suspensió, electrònica i interiors que canvien segons la fase.
+El Porsche 944 combina motor davanter i canvi posterior en una arquitectura transaxle que reparteix bé les masses i ofereix una conducció molt diferent de la del 911. La gamma va evolucionar del 2,5 atmosfèric als Turbo i S2 de tres litres, amb frens, suspensió, electrònica i interior que canvien segons les fases.
 
-El seu preu de compra pot semblar accessible, però una unitat amb corretges sense data, embragatge original, fuites de direcció i sistema elèctric intervinguda consumeix aviat la diferència. En aquests cotxes, el manteniment preventiu no és una frase genèrica: perdre la distribució pot doblegar vàlvules i transformar una revisió pendent en una reparació de culata.
+El preu de compra pot semblar assequible, però un cotxe amb corretges sense data, embragatge original, fuites de direcció i una instal·lació elèctrica apedaçada absorbeix de pressa la diferència. En aquests cotxes el manteniment preventiu no és una frase feta: perdre la distribució pot doblegar les vàlvules i convertir una revisió endarrerida en una reparació de la culata.
 
-La inspecció ha de començar per evidències de corretja, rodets i bomba, continuar amb combustible i refrigeració i acabar a l'eix del darrere, embragatge i carrosseria. Un 944 ben posat a punt és estable i precís; un amb silentblocks, pneumàtics o geometria esgotats pot semblar maldestre sense que el disseny sigui la causa.
+La inspecció ha de començar per les proves de la corretja, els rodets i la bomba, continuar amb l'alimentació i la refrigeració i acabar amb l'eix posterior, l'embragatge i la carrosseria. Un 944 ben posat a punt és estable i precís; un altre amb silentblocs, pneumàtics o geometria cansats pot semblar maldestre sense que sigui culpa del disseny.
 
-## Fitxa del Porsche 944
+## El Porsche 944 en breu
 
 :::ficha
 - **Anys** · 1982-1991
 - **Carrosseries** · Coupé i Cabriolet
 - **Motor** · Quatre cilindres davanter, 2,5-3,0 l; atmosfèric o turbo
-- **Potència** · 150-250 CV en versions europees principals
+- **Potència** · 150-250 CV en les principals versions europees
 - **Canvi** · Manual de 5 marxes o automàtic de 3
 - **Producció** · Més de 163.000 unitats
 :::
 
-## Quina versió del Porsche 944 triar?
+## Quin Porsche 944 triar?
 
 ### 944 2.5
 
-Primera sèrie des del 1982, normalment 163 CV a Europa, amb interior inicial. La fase posterior adopta tauler de control ovalat i canvis mecànics; identifica any per demanar distribució i components.
+La primera sèrie, des del 1982, normalment de 163 CV a Europa, amb l'interior inicial. La fase següent adopta el quadre oval i evolucions mecàniques; identifiqueu l'any per demanar la distribució i els components.
 
 ### 944 S
 
-Motor 2,5 de 16 vàlvules i 190 CV, del 1987 al 1988. Afegeix cadena i patí entre arbres que s'han de revisar a més de la corretja principal.
+Motor 2,5 de 16 vàlvules i 190 CV, del 1987 al 1988. Hi afegeix una cadena i un patí entre els arbres de lleves, que cal revisar a més de la corretja principal.
 
 ### 944 2.7
 
-Versió atmosfèrica del 1989 amb 165 CV i producció curta. Comparteix moltes necessitats de la fase tardana, però cilindrada i algunes peces específiques s'han de confirmar.
+Versió atmosfèrica del 1989, 165 CV i producció curta. Comparteix moltes exigències amb la fase final, però la cilindrada i alguns components específics s'han de confirmar.
 
 ### 944 S2
 
-Motor 3,0 de 16 vàlvules i 211 CV des de 1989, disponible Coupé i Cabriolet. Parell, frens i ús diari ho fan atractiu, amb especial atenció a distribució i cadena de lleves.
+Motor 3,0 de 16 vàlvules i 211 CV des del 1989, en Coupé i Cabriolet. El parell, els frens i l'ús diari el fan interessant, amb una atenció especial a la distribució i la cadena dels arbres de lleves.
 
 ### 944 Turbo
 
-Des del 1985, 220 CV; Turbo S i versions tardanes arriben a 250 CV. Revisa turbo, wastegate, maneguets, refrigeració, embragatge i modificacions de pressió o unitat electrònica de control.
+Des del 1985, 220 CV; el Turbo S i les versions finals arriben als 250 CV. Reviseu turbo, wastegate, tubs, refrigeració, embragatge i modificacions de pressió o de centraleta.
 
-### Edicions especials
+### Sèries especials
 
-Turbo S, Celebration i sèries de mercat poden aportar suspensió, diferencial, color o equipament específics. Confirma codis i factures abans de pagar una prima per peces afegides després.
+El Turbo S, el Celebration i les sèries de mercat poden portar suspensió, diferencial, color o equipament específics. Confirmeu codis i factures abans de pagar un sobrepreu per components afegits més endavant.
 
 ![Porsche 944 de motor davanter](/img/magazine/guia-porsche-944-01.jpg)
 
@@ -65,77 +65,77 @@ Turbo S, Celebration i sèries de mercat poden aportar suspensió, diferencial, 
 
 ## Què cal revisar abans de comprar un Porsche 944?
 
-Exigeix factura amb data i quilometratge de corretja de distribució, corretja dequilibrat, rodets, tensors i bomba d'aigua. Una marca a retolador no demostra peces ni tensió. Si no hi ha evidència fiable, pressuposteu el servei abans d'utilitzar el cotxe.
+Exigiu una factura datada, amb quilometratge, de la corretja de distribució, la corretja d'equilibrat, els rodets, els tensors i la bomba d'aigua. Una inscripció amb retolador no demostra ni les peces ni la tensió. Sense una prova fiable, pressuposteu el manteniment abans de fer servir el cotxe.
 
-A motors de 16 vàlvules retira la tapa necessària per valorar cadena, patins, tensor i dents d'arbres. Un patí trencat o cadena fora de tolerància pot fer malbé culata. No assumeixis que canviar la corretja atén aquest conjunt.
+En els motors de 16 vàlvules, desmunteu la tapa necessària per valorar la cadena, els patins, el tensor i els dentats dels arbres. Un patí trencat o una cadena fora de tolerància poden malmetre la culata. No doneu per fet que el canvi de corretja cobreix aquest conjunt.
 
-Engega fred i revisa pressió d'oli, fum, vibració i sorolls. Una corretja de mal calada o tensada altera el sensacions de conducció. Comprova oli en refrigerant i viceversa, fuites en carcassa del refredador i estabilitat tèrmica.
+Arrenqueu en fred i comproveu la pressió d'oli, el fum, les vibracions i els sorolls. Una corretja d'equilibrat desfasada o mal tensada en canvia la sensació. Busqueu oli al líquid refrigerant i a l'inrevés, fuites a la caixa del radiador d'oli i estabilitat tèrmica.
 
 ![Porsche 944 de motor davanter](/img/magazine/guia-porsche-944-02.jpg)
 
 *Porsche 944 de motor davanter. Foto: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1986_Porsche_944_(46751).jpg).*
 
-Inspecciona línies de combustible, amortidor i regulador a la va, injectors i maneguets posteriors. Olor o humitat requereixen immobilitzar. A Turbo afegeix pressió, fuites d'admissió, turbo, wastegate i modificacions documentades.
+Inspeccioneu els tubs de gasolina, l'amortidor i el regulador del compartiment del motor, els injectors i els tubs posteriors. Una olor o humitat obliguen a immobilitzar el cotxe. En un Turbo, afegiu-hi la pressió, les fuites de l'admissió, el turbo, la wastegate i les modificacions documentades.
 
-Prova embragatge en càrrega i maniobra, i escolta el tub de parell i transaxle en acceleració i retenció. Un nucli de goma deteriorat provoca joc i cops. Separa rodaments, juntes homocinètiques, diferencial i varillatge abans de pressupostar.
+Proveu l'embragatge en càrrega i en maniobra, i escolteu l'arbre de transmissió i el transaxle en acceleració i en retenció. Un botó de goma degradat provoca joc i estrebades. Distingiu rodaments, semieixos, diferencial i comandaments abans de pressupostar.
 
-Revisa taloneres, punts d'elevació, passos, zona de bateria, sostre, desguassos i marc de la porta. La lluna posterior pot enlairar-se del marc i causar sorolls o entrades. Comprova fars escamotejables, elevallunes, quadre, ventiladors i aire condicionat.
+Reviseu estreps, punts d'elevació, passos de roda, zona de la bateria, sostre, desguassos i marc del portó. La lluneta es pot desenganxar del marc i provocar sorolls o entrades d'aigua. Comproveu els fars escamotejables, els elevavidres, els instruments, els ventiladors i la climatització.
 
 ## Avaries conegudes del Porsche 944
 
 ### Distribució, equilibrat i bomba d'aigua
 
-Xiulet, cop de corretja, pèrdua per bomba o absència d'historial justifiquen aturar l'ús. Un distribució trencada causa contacte de vàlvules. La tensió s'ha de comprovar amb procediment i ferramenta adequats després de l'assentament, no només en muntar.
+Un xiulet, una corretja que bat, una fuita a la bomba o l'absència d'historial justifiquen deixar de conduir. Una distribució trencada provoca un contacte de les vàlvules. La tensió s'ha de revisar segons el procediment, amb l'eina adequada, després del rodatge i no només en el muntatge.
 
-### Cadena i patins en motors de 16 vàlvules
+### Cadena i patins dels 16 vàlvules
 
-Soroll a la part alta, encenalls plàstics o patí fi són senyals per obrir i inspeccionar. Si la cadena salta o fa malbé dents de l'arbre, la reparació creix de forma ràpida. Substitueix per condició i especificació, no per soroll exclusivament.
+Un soroll a la part alta del motor, fragments de plàstic o un patí aprimat són senyals per obrir i inspeccionar. Si la cadena salta o malmet els dentats de l'arbre, la reparació es complica de pressa. Substituïu segons l'estat i l'especificació, no només pel soroll.
 
-### Refredador d'oli i juntes
+### Radiador d'oli i juntes
 
-Oli en dipòsit d'expansió, emulsió o pèrdua externa pot venir de l'allotjament del refredador, però també de culata o altra font. Prova pressió i neteja el circuit després de reparar-lo. Circular amb fluids barrejats deteriora coixinets, maneguets i capacitat tèrmica.
+Oli al vas, una emulsió o una fuita exterior poden venir de la caixa del radiador d'oli, però també de la culata o d'un altre lloc. Feu una prova de pressió i netegeu el circuit després de la reparació. Conduir amb els fluids barrejats fa malbé els coixinets, els tubs i la capacitat tèrmica.
 
-### Embragatge amb nucli de goma
+### Embragatge amb botó de goma
 
-Cop en obrir o tancar gas i joc de transmissió solen aparèixer quan el centre es degrada. Continuar castiga tub de parell i transaxle. El treball és laboriós, per la qual cosa convé revisar retingues, coixinet, forquilla i estat del conjunt durant el desmuntatge.
+Una estrebada en deixar anar i en tornar a accelerar i un joc a la transmissió apareixen sovint quan el botó es degrada. Continuar maltracta l'arbre de transmissió i el transaxle. La intervenció és llarga; més val revisar retens, coixinet de desembragatge, forquilla i estat del conjunt durant el desmuntatge.
 
 ### Direcció assistida i combustible
 
-Maneguets de direcció humits embruten casquets i alternador; línies de combustible envellides poden provocar incendi. No normalitzis olor ni emplenat diari. Localitza pressió, material i ruta correctes i neta per comprovar que la reparació roman seca.
+Tubs de direcció humits embruten silentblocs i alternador; uns tubs de gasolina envellits poden provocar un incendi. No banalitzeu ni una olor ni unes reposicions regulars. Recupereu la pressió, el material i el recorregut correctes i netegeu per comprovar que la reparació es manté seca.
 
-### Portó, sostre i sistema elèctric
+### Portó, sostre i instal·lació elèctrica
 
-Enlairament de lluna, engranatges de sostre, fars o quadre intermitent solen compartir edat, aigua i masses deficients. Forçar el sostre trenca mecanismes. Revisa drenatges, connectors i alimentació abans de comprar motors o unitats de segona mà.
+Una lluneta desenganxada, engranatges del sostre, fars o instruments intermitents tenen sovint en comú l'edat, l'aigua i unes masses defectuoses. Forçar el sostre trenca els mecanismes. Reviseu desguassos, connectors i alimentació abans de comprar motors o mòduls de segona mà.
 
-Aquestes són les àrees del taller que intervenen quan el diagnòstic ho confirma: [motors](/ca/taller-porsche/motors) i [caixes de canvis](/ca/taller-porsche/caixes-de-canvi).
+Aquests són els serveis del taller que hi intervenen quan el diagnòstic ho confirma: [motors](/ca/taller-porsche/motors) i [canvis de marxes](/ca/taller-porsche/caixes-de-canvi).
 
-## Com es manté un Porsche 944?
+## Com mantenir un Porsche 944?
 
-El distribució es gestiona per data i quilometratge, amb revisió de tensió segons el procediment. Canvia bomba, rodets o retens quan la seva condició i l'abast ho aconsellin. Anota peces i mesuraments perquè el propietari següent no hagi d'endevinar.
+La distribució es gestiona per data i quilometratge, amb revisió de la tensió segons el procediment. Canvieu bomba, rodets o retens quan l'estat i l'abast de la feina ho justifiquin. Anoteu peces i mesures perquè el propietari següent no hagi d'endevinar-les.
 
-Oli i filtre anual, refrigerant correcte i líquid de frens per temps formen la base. Revisa refredador, maneguets, ventiladors i termocontacte. A Turbo deixa estabilitzar temperatura i atén oli, admissió i escapament amb intervals acords a càrrega.
+Oli i filtre cada any, el líquid refrigerant correcte i el líquid de frens segons el temps en són la base. Reviseu el radiador d'oli, els tubs, els ventiladors i el termocontacte. En un Turbo, deixeu que la temperatura s'estabilitzi i cuideu l'oli, l'admissió i l'escapament amb intervals adaptats a la càrrega.
 
-Servei de transaxle i diferencial, juntes homocinètiques, rodaments i varillatge evita atribuir tots els sorolls a la caixa de canvis. Revisa embragatge i tub de parell. En automàtic confirma fluid, fuites i canvis a temperatura.
+El manteniment del transaxle i el diferencial, els semieixos, els rodaments i els comandaments evita atribuir tots els sorolls al canvi. Reviseu l'embragatge i l'arbre de transmissió. En un automàtic, comproveu el fluid, les fuites i els canvis en calent.
 
-Mantingues frens, suspensió i geometria com a sistema. Protegeix taloneres i punts d'elevació, neteja drenatges i conserva portó i sostre ajustats. Una revisió elèctrica de masses i càrrega evita moltes substitucions innecessàries.
+Mantingueu frens, suspensió i geometria com un sistema. Protegiu estreps i punts d'elevació, netegeu els desguassos i mantingueu ben ajustats el portó i el sostre. Una revisió elèctrica de masses i càrrega evita moltes substitucions inútils.
 
-Cada dues revisions compara compressió, consum, pressió i residus amb les dades anteriors si el cotxe té quilometratge alt o ús esportiu. Una tendència estable permet continuar utilitzant peces sanes; una variació primerenca dóna marge per intervenir abans de fer malbé culata o transaxle.
+Cada dues revisions, compareu compressió, consum, pressió i residus amb les lectures anteriors si el cotxe té un quilometratge alt o un ús esportiu. Una tendència estable permet continuar amb components sans; una variació precoç dona temps per intervenir abans de malmetre la culata o el transaxle.
 
-Després de qualsevol treball de distribució, comprova novament tensió i fuites després del període indicat. Conserva referències i valors, perquè una factura amb bomba, rodets i corretges identificats permet planificar el servei següent sense desmuntar per esbrinar què es va instal·lar.
+Després de qualsevol intervenció a la distribució, torneu a revisar la tensió i les fuites passat el període indicat. Conserveu referències i valors, perquè una factura que identifica bomba, rodets i corretges permet planificar el manteniment següent sense desmuntar per saber què s'hi va muntar.
 
-Les [tarifes de manteniment dels transaxle](/ca/manteniment-porsche-transaxle) orienten l'abast de cada revisió. El pressupost final depèn del que aparegui sobre el cotxe.
+Les nostres [tarifes de manteniment dels transaxle](/ca/manteniment-porsche-transaxle) donen una idea de l'abast de cada revisió. El pressupost final depèn del que reveli el cotxe.
 
-## El que hem fet a Valentín Motors
+## Què hem fet a Valentín Motors
 
-Els treballs de restauració de frens i les inspeccions dels elements essencials publicats per Valentín Motors ensenyen el mètode adequat per a un transaxle: mesurar abans de substituir i revisar seguretat abans que estètica.
+Les restauracions de frens i les revisions essencials publicades per Valentín Motors mostren el mètode adequat per a un transaxle: mesurar abans de substituir i verificar la seguretat abans de l'estètica.
 
-No enllacem una restauració d'un altre model com si fos 944. Quan es publiqui un cas específic, es podrà incorporar sense canviar l'estructura de la guia.
+No presentem una restauració d'un altre model com si fos un 944. Quan es publiqui un cas específic, s'hi podrà afegir sense canviar l'estructura de la guia.
 
-## A qui li convé un Porsche 944?
+## Per a qui és un Porsche 944?
 
-Convé a qui busca equilibri de xassís, practicitat de porta i una conducció clàssica sense pagar la prima d'un 911. Un senzill 2.5 redueix complexitat; S2 suma parell; Turbo ofereix prestacions altes a canvi de temperatura i més sistemes.
+És per a qui busca l'equilibri del xassís, la practicitat d'un portó i una conducció clàssica sense pagar el sobrepreu d'un 911. Un 2.5 senzill redueix la complexitat; l'S2 hi afegeix parell; el Turbo ofereix altes prestacions a canvi de calor i de sistemes addicionals.
 
-No convé a qui compra per preu i ajorna distribució o combustible. Un 924 és més simple i lent; un 968 refina la mateixa idea amb més cost de peces; un Boxster 986 ofereix motor central i descapotable, amb una altra llista de riscs.
+No és per a qui compra pel preu i ajorna la distribució o el circuit d'alimentació. Un 924 és més senzill i més lent; un 968 afina la mateixa idea amb recanvis més cars; un Boxster 986 ofereix motor central i descapotable, amb una altra llista de riscos.
 
 ## Treballs relacionats
 

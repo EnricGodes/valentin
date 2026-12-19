@@ -1,14 +1,14 @@
 ---
 title: "Guia Porsche 986: versions, IMS i compra"
 metaTitulo: "Porsche 986: guia de compra, IMS i avaries"
-metaDescripcion: "Guia del Porsche Boxster 986 de 1996 a 2004: versions 2.5, 2.7 i S, IMS, refrigeració, capota, bore scoring i inspecció precompra."
+metaDescripcion: "Guia del Porsche Boxster 986 del 1996 al 2004: versions 2.5, 2.7 i S, IMS, refrigeració, capota, Bore Scoring i inspecció abans de comprar-ne un."
 slugSquarespace: "porsche-986"
 slugFinal: "porsche-986"
 slugOriginal: "porsche-986"
 date: 2026-09-05T09:43:00.000Z
 lang: ca
 categories: ["iconos"]
-excerpt: "Com comprar un Porsche Boxster 986 amb criteri: motor M96, IMS, cilindres, refrigeració, sostre de lona, drenatges, caixa de canvis i suspensió."
+excerpt: "Com comprar un Porsche Boxster 986 amb criteri: motor M96, IMS, cilindres, refrigeració, capota, desguassos, canvi i suspensió."
 author: "Enric Godes"
 ctas: []
 ---
@@ -16,48 +16,48 @@ ctas: []
 
 *Porsche 986, perfil de referència de la generació.*
 
-El Porsche Boxster 986 va inaugurar la família de motor central refrigerat per aigua i va permetre a Porsche compartir nombrosos components amb el 996. La gamma evoluciona del 2.5 de 204 CV al 2.7 i al Boxster S 3.2. El seu equilibri continua sent actual, però moltes unitats han passat anys de baix valor, ús urbà i manteniment mínim.
+El Porsche Boxster 986 va inaugurar la família de motor central refrigerat per aigua i va permetre a Porsche compartir molts components amb el 996. La gamma evoluciona del 2.5 de 204 CV al 2.7 i al Boxster S 3.2. El seu equilibri continua sent actual, però molts exemplars han passat anys de valor baix, ús urbà i manteniment mínim.
 
-La conversa sobre IMS és necessària i alhora insuficient. També cal revisar cilindres, separador d'oli, refrigeració, dipòsit d'expansió, bomba, radiadors, sostre de lona, drenatges, transmissió i suspensió. Un rodament canviat no corregeix un motor amb pressió baixa ni una centraleta inundada sota el seient.
+La qüestió de l'IMS és necessària, però no suficient. També cal revisar els cilindres, el separador d'oli, la refrigeració, el vas d'expansió, la bomba, els radiadors, la capota, els desguassos, la transmissió i la suspensió. Un rodament substituït no corregeix ni un motor amb poca pressió d'oli ni un cotxe inundat sota el seient.
 
-La millor compra sol ser el cotxe amb historial llegible i problemes quantificats, no pas el de pintura més brillant. Una precompra útil obre filtre, llegeix diagnosi, inspecciona cilindres quan procedeix i aixeca moquetes. El pressupost de posada al dia del manteniment ha de formar part de la decisió abans de comparar els accessoris.
+La millor compra sol ser el cotxe amb l'historial llegible i els problemes ja quantificats, no el de la pintura més lluent. Una inspecció útil abans de la compra obre el filtre, llegeix la diagnosi, inspecciona els cilindres si cal i aixeca la moqueta. El pressupost de posada a zero ha d'entrar en la decisió abans de comparar els accessoris.
 
-## Fitxa del Porsche 986
+## El Porsche 986 en breu
 
 :::ficha
 - **Anys** · 1996-2004
-- **Carrosseries** · Roadster biplaça
-- **Motor** · Bòxer central de sis cilindres refrigerat per aigua, 2,5-3,2 l
-- **Potència** · 204-266 CV segons versió europea
+- **Carrosseries** · Roadster de dues places
+- **Motor** · Sis cilindres bòxer central refrigerat per aigua, 2,5-3,2 l
+- **Potència** · 204-266 CV segons la versió europea
 - **Canvi** · Manual de 5/6 marxes o Tiptronic de 5
 - **Producció** · 164.874 unitats
 :::
 
-## Quina versió del Porsche 986 triar?
+## Quin Porsche 986 triar?
 
 ### Boxster 2.5
 
-Del 1996 al 1999, 204 CV i cable d'accelerador a les primeres unitats. Els primers motors requereixen revisar historial de bloc, porositat i possibles substitucions a més de l’IMS.
+Del 1996 al 1999, 204 CV i accelerador de cable en els primers exemplars. Els primers motors obliguen a verificar l'historial del bloc, la porositat i les possibles substitucions, a més de l'IMS.
 
 ### Boxster 2.7
 
-Des de 1999/2000, primer 220 i després 228 CV. Més parell i evolució electrònica; el tipus IMS es confirma per motor real, no per una data aproximada.
+Des del 1999/2000, primer 220 i després 228 CV. Més parell i una electrònica que evoluciona; el tipus d'IMS es confirma en el motor real, no per una data aproximada.
 
 ### Boxster S 3.2
 
-Des del 1999/2000, 252 CV i després 260 CV, canvi manual de sis marxes i frens majors. Revisa consum, cilindres, embragatge i ús de circuit amb més atenció.
+Des del 1999/2000, 252 CV i després 260 CV, canvi manual de sis marxes i frens més grans. Reviseu amb més atenció el consum, els cilindres, l'embragatge i l'ús en circuit.
 
-### Actualització de 2003
+### Restyling del 2003
 
-Canvis de para-xocs, luneta de vidre i potències revisades. Un sostre de lona posterior instal·lada en un cotxe primerenc pot ser una millora, però no canvia l'any model.
+Para-xocs modificats, lluneta de vidre i potències revisades. Una capota recent muntada en un cotxe més antic pot ser una millora, però no canvia l'any model.
 
 ### 50 Years of the 550 Spyder
 
-Edició final sobre Boxster S amb 266 CV, color i equipament específics. Verifica placa, codi d'opció, interior, rodes i documentació abans de pagar la prima.
+L'edició final, sobre la base del Boxster S, amb 266 CV, color i equipament específics. Verifiqueu la placa, el codi d'opció, l'interior, les llantes i la documentació abans de pagar el sobrepreu.
 
 ### Manual o Tiptronic
 
-El manual prioritza connexió i exigeix revisar embragatge i sobrerègim; Tiptronic facilita ús urbà, però necessita prova en fred/calent i servei documentat.
+El manual prioritza el contacte i obliga a revisar l'embragatge i els sobrerègims; el Tiptronic facilita l'ús a la ciutat, però demana una prova en fred i en calent i un manteniment documentat.
 
 ![Porsche Boxster de la generació 986](/img/magazine/guia-porsche-986-01.jpg)
 
@@ -65,79 +65,79 @@ El manual prioritza connexió i exigeix revisar embragatge i sobrerègim; Tiptro
 
 ## Què cal revisar abans de comprar un Porsche 986?
 
-Identifica motor instal·lat, no només el lliurat originalment. Demana factures de substitució o reconstrucció, IMS, embragatge i RMS. El número de motor ajuda a conèixer configuració, però una intervenció interna només es demostra amb documentació detallada.
+Identifiqueu el motor muntat, no només l'original. Demaneu les factures de substitució o rehabilitació, IMS, embragatge i RMS. El número de motor ajuda a conèixer la configuració, però una intervenció interna només es demostra amb una documentació detallada.
 
-Arrenca completament fred i observa fum, taquès, ralentí i pressió. Repeteix-ho calent després de retenció. Inspecciona filtre i oli per partícules i contaminació; mesura compressió i fuites o usa boroscopi quan símptomes i historial ho aconsellin.
+Arrenqueu completament en fred i observeu fum, taquets, ralentí i pressió. Repetiu-ho en calent després d'una retenció. Inspeccioneu el filtre i l'oli buscant partícules i contaminació; mesureu compressió i estanquitat, o feu servir un endoscopi quan els símptomes i l'historial ho aconsellin.
 
-Valora IMS segons rodament present, accés i ús. No acceptis afirmacions de solucionat sense marca, data, quilometratge i factura. Si es desmunta caixa de canvis, revisa a més embragatge, volant, RMS, fuita d'eix i condició general.
+Valoreu l'IMS segons el rodament present, l'accés i l'ús. No accepteu l'afirmació «ja està fet» sense marca, data, quilometratge i factura. Si es desmunta el canvi, reviseu també l'embragatge, el volant, el RMS, la fuita de l'arbre i l'estat general.
 
 ![Porsche Boxster de la generació 986](/img/magazine/guia-porsche-986-02.jpg)
 
 *Porsche Boxster de la generació 986. Foto: Ethan Llamas, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_986.1_Boxster_roadster_green_(2).jpg).*
 
-Comprova dipòsit d'expansió del darrere, tap, bomba, termòstat, radiadors i condensadors. Fulles entre superfícies afavoreixen corrosió. Olor de refrigerant, residu o temperatura inestable justifiquen prova de pressió i purgat correcte.
+Reviseu el vas d'expansió posterior, el tap, la bomba, el termòstat, els radiadors i els condensadors. Les fulles encallades entre les superfícies afavoreixen la corrosió. Olor de líquid, residus o una temperatura inestable justifiquen una prova de pressió i una purga correcta.
 
-Acciona sostre de lona diverses vegades, revisa cables, transmissions, elàstics, microinterruptors i drenatges. Aixeca moqueta darrere i sota seients. Una safata seca no demostra avui absència d'inundació anterior; cerca sulfat, mòduls substituïts i olor.
+Accioneu la capota diverses vegades i reviseu cables, comandaments, cintes, interruptors i desguassos. Aixequeu la moqueta del darrere i de sota els seients. Un compartiment sec avui no demostra l'absència d'inundacions passades; busqueu sulfatació, mòduls substituïts i olor.
 
-Prova embragatge, les sis o cinc marxes, Tiptronic, frens i suspensió. Llegeix hores i sobrerègim en manual. Revisa braços, suports, pneumàtics i alineació, a més de la part inferior de la carrosseria i punts d'elevació per cops.
+Proveu l'embragatge, totes les marxes, el Tiptronic, els frens i la suspensió. Llegiu les hores i els sobrerègims en un manual. Reviseu braços, suports, pneumàtics i alineació, a més dels baixos i els punts d'elevació, per buscar cops.
 
 ## Avaries conegudes del Porsche 986
 
 ### IMS
 
-Partícules metàl·liques, fuita, soroll o desviació de distribució requereixen aturar i diagnosticar. La solució depèn del rodament i l'estat del motor. Substituir-lo preventivament pot tenir sentit en configuracions concretes, però no elimina altres modes de fallada del M96.
+Partícules metàl·liques, una fuita, un soroll o una distribució desfasada obliguen a aturar-se i fer un diagnòstic. La solució depèn del rodament i de l'estat del motor. Substituir-lo de manera preventiva pot tenir sentit en certes configuracions, però no elimina els altres modes d'avaria del M96.
 
-### Cilindres i blocs de les primeres sèries
+### Cilindres i primers blocs
 
-Fum, consum, barreja de fluids o baixa compressió poden indicar problemes diferents, des de AOS fins a camisa desplaçada, porositat o ratllat. Boroscòpia i proves de pressió separen causes. Comprar sense mesurar després d'un sobreescalfament és assumir-ne una reconstrucció possible.
+Fum, consum, barreja de fluids o una compressió baixa poden indicar problemes diferents, de l'AOS a una camisa desplaçada, una porositat o un ratllat. L'endoscòpia i les proves de pressió separen les causes. Comprar sense mesurar després d'un sobreescalfament vol dir acceptar una possible rehabilitació.
 
 ### AOS i RMS
 
-Fum abundant després de ralentí, xiulet i buit fort apunten al separador; una gota entre motor i caixa de canvis pot procedir de RMS o una altra junta. Localitzar evita desmuntar la caixa de canvis per a una fuita que ve de dalt. Oli aspirat perjudica catalitzadors.
+Un fum abundant després d'un ralentí, un xiulet i una depressió forta indiquen el separador; una gota entre motor i canvi pot venir del RMS o d'una altra junta. Localitzar-la evita desmuntar el canvi per una fuita que ve de dalt. L'oli aspirat malmet els catalitzadors.
 
-### Bomba, dipòsit d'expansió i radiadors
+### Bomba, vas i radiadors
 
-Fuita en maleter, residu frontal, rodament de bomba o ventiladors freqüents són parts del mateix circuit. Un dipòsit d'expansió esquerdat pot humitejar equipatge; una bomba deteriorada redueix cabal. Ignorar temperatura acaba afectant culates i camises.
+Una fuita al maleter, residus a la part davantera, un rodament de la bomba cansat o ventiladors freqüents formen part del mateix circuit. Un vas esquerdat pot mullar l'equipatge; una bomba deteriorada redueix el cabal. Ignorar la temperatura acaba afectant les culates i les camises.
 
-### Capota, cables i drenatges
+### Capota, cables i desguassos
 
-Moviment asimètric o tapa que no tanca exigeix parar per sincronitzar. Els drenatges obstruïts envien aigua a l'electrònica. Substituir un mòdul sense eliminar entrada i assecar connectors repeteix la fallada a la següent pluja.
+Un moviment asimètric o una tapa que no tanca obliguen a aturar-se i a tornar a sincronitzar. Els desguassos obstruïts envien l'aigua cap a l'electrònica. Substituir un mòdul sense eliminar l'entrada d'aigua ni assecar els connectors fa tornar l'avaria amb la pluja següent.
 
 ### Canvi, embragatge i suports
 
-Rascat, patinament, cop de transmissió o Tiptronic lent s'han de separar mitjançant prova tèrmica. Suports de motor enfonsats alteren canvi i escapament. Corregir-los pot millorar sensacions de conducció, però no repara sincronitzadors o embragatges desgastats.
+Grinyols, patinatge, estrebades de la transmissió o un Tiptronic mandrós s'han de distingir amb una prova a temperatura. Uns suports del motor cedits pertorben els canvis i l'escapament. Corregir-los pot millorar la sensació, però no repara uns sincronitzadors o un embragatge gastats.
 
-Aquestes són les àrees del taller que intervenen quan el diagnòstic ho confirma: [reparació de l'IMS](/ca/taller-porsche/reparacio-ims), [bore scoring](/ca/taller-porsche/bore-scoring), [motors](/ca/taller-porsche/motors) i [caixes de canvis](/ca/taller-porsche/caixes-de-canvi).
+Aquests són els serveis del taller que hi intervenen quan el diagnòstic ho confirma: [reparació de l'IMS](/ca/taller-porsche/reparacio-ims), [Bore Scoring](/ca/taller-porsche/bore-scoring), [motors](/ca/taller-porsche/motors) i [canvis de marxes](/ca/taller-porsche/caixes-de-canvi).
 
-## Com es manté un Porsche 986?
+## Com mantenir un Porsche 986?
 
-Oli i filtre anual en ús estacional aporta una inspecció recurrent del filtre. Registra consum i fuites. No facis servir oli més dens per ocultar soroll sense mesurar pressió i estat intern.
+Oli i filtre cada any en cas d'ús estacional ofereixen una inspecció regular del filtre. Anoteu el consum i les fuites. No feu servir un oli més dens per amagar un soroll sense mesurar la pressió i l'estat intern.
 
-El servei de manteniment complet inclou bugies, filtres, corretja, bobines, AOS, refrigeració i part inferior de la carrosseria. Neteja entre radiador i condensador i prova drenatges. Renova líquid de frens per temps i refrigerant amb procediment de purgat.
+La revisió gran inclou bugies, filtres, corretja, bobines, AOS, refrigeració i baixos. Netegeu entre el radiador i el condensador i proveu els desguassos. Renoveu el líquid de frens segons el temps, i el refrigerant amb el procediment de purga correcte.
 
-Mantingues manual o Tiptronic, diferencial, embragatge i suports segons ús i condició. Després de braços o amortidors, munta pneumàtics equivalents i alinea. Un cotxe de motor central sensible a pressions mereix mesuraments regulars.
+Mantingueu el canvi manual o Tiptronic, el diferencial, l'embragatge i els suports segons l'ús i l'estat. Després d'una intervenció als braços o als amortidors, munteu pneumàtics equivalents i feu l'alineació. Un cotxe de motor central sensible a les pressions mereix mesures regulars.
 
-Acciona sostre de lona, climatització i tancaments durant períodes de poc ús i conserva bateria amb equip compatible. Evita arrencades breus. Després de circuit escurça revisió d'oli, frens, pneumàtics i part inferior de la carrosseria.
+Accioneu la capota, la climatització i els panys en els períodes de poc ús i mantingueu la bateria amb un carregador compatible. Eviteu les arrencades curtes. Després d'una jornada en circuit, avanceu la revisió de l'oli, els frens, els pneumàtics i els baixos.
 
-Després de comprar una unitat sense historial, crea una referència amb pressió, estat del filtre, refrigeració, bobines, embragatge o Tiptronic, suports i pneumàtics. Decideix primer seguretat i risc de motor, després confort i al final canvis estètics.
+Després de comprar un cotxe sense historial, establiu una base: pressió, estat del filtre, refrigeració, bobines, embragatge o Tiptronic, suports i pneumàtics. Decidiu primer sobre la seguretat i el risc per al motor, després sobre el confort i finalment sobre les modificacions estètiques.
 
-Guarda marca, tipus i data de qualsevol solució IMS i el número del motor. També documenta purgat, bomba i depòsit d'expansió. Aquestes dades eviten que el següent taller repeteixi desmuntatges o pressuposi una configuració que el cotxe ja no conserva.
+Conserveu la marca, el tipus i la data de qualsevol solució IMS i el número del motor. Documenteu també la purga, la bomba i el vas d'expansió. Aquestes dades eviten que el taller següent hagi de repetir desmuntatges o presumir una configuració que el cotxe ja no té.
 
-Revisa escapament i catalitzadors després d'una fallada d'AOS o misfire. Que el motor torni a alentir bé no demostra que l'oli o el combustible acumulats no hagin elevat temperatura i degradat el catalitzador. La diagnosi posterior ha de confirmar mescla i eficiència.
+Reviseu l'escapament i els catalitzadors després d'una avaria de l'AOS o de fallades d'encesa. Que un motor recuperi un bon ralentí no demostra que l'oli o la gasolina acumulats no hagin pujat la temperatura i degradat el catalitzador. El diagnòstic posterior ha de confirmar la mescla i l'eficàcia.
 
-Les [tarifes de manteniment de Cayman i Boxster](/ca/manteniment-porsche-cayman-boxster) orienten l'abast de cada revisió. El pressupost final depèn del que aparegui sobre el cotxe.
+Les nostres [tarifes de manteniment del Cayman i el Boxster](/ca/manteniment-porsche-cayman-boxster) donen una idea de l'abast de cada revisió. El pressupost final depèn del que reveli el cotxe.
 
-## El que hem fet a Valentín Motors
+## Què hem fet a Valentín Motors
 
-Els articles de Valentín Motors sobre IMS i bore scoring ajuden a entendre com s'inspecciona un M96 sense convertir una possibilitat en diagnòstic automàtic.
+Els articles de Valentín Motors sobre l'IMS i el Bore Scoring ajuden a entendre com s'inspecciona un M96 sense convertir una possibilitat en un diagnòstic automàtic.
 
-La restauració de pinces i inspecció dels elements essencials completen la compra: un motor sa no compensa frens, pneumàtics o suspensió ajornats.
+La restauració de pinces i la revisió dels elements essencials completen el quadre: un motor sa no compensa uns frens, uns pneumàtics o una suspensió descuidats.
 
-## A qui li convé un Porsche 986?
+## Per a qui és un Porsche 986?
 
-Convé a qui vol un Porsche de motor central, descapotable i relativament senzill, reservarà pressupost de posada al dia del manteniment i no comprarà només per IMS canviat. El 2.7 equilibra ús; el S afegeix parell i frens; el 2.5 primerenc interessa per caràcter i preu si està sa.
+És per a qui vol un Porsche de motor central, descapotable i relativament senzill, preveu un pressupost de posada a zero i no compra només perquè s'ha canviat l'IMS. El 2.7 equilibra l'ús; l'S hi afegeix parell i frens; el primer 2.5 convenç pel caràcter i el preu si està sa.
 
-No convé qui deixa el cotxe a la intempèrie amb drenatges sense atendre o no accepta una boroscòpia quan hi ha símptomes. Un 987 millora interior i rigidesa; un 981 elimina la preocupació de l’IMS segellat; un 996 afegeix places posteriors amb riscos mecànics relacionats.
+No és per a qui deixa el cotxe al ras amb els desguassos descuidats o refusa una endoscòpia quan hi ha símptomes. Un 987 millora l'interior i la rigidesa; un 981 elimina la qüestió de l'IMS segellat; un 996 hi afegeix places posteriors, amb riscos mecànics semblants.
 
 ## Treballs relacionats
 

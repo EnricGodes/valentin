@@ -1,14 +1,14 @@
 ---
 title: "Guia Porsche 997: versions, avaries i compra"
-metaTitulo: "Porsche 997: guia de compra, bore scoring i manteniment"
-metaDescripcion: "Guia del Porsche 997 de 2004 a 2012: diferències entre 997.1 i 997.2, bore scoring, IMS, PDK i comprovacions abans de comprar-ne un."
+metaTitulo: "Porsche 997: guia de compra, Bore Scoring i manteniment"
+metaDescripcion: "Guia del Porsche 997 del 2004 al 2012: diferències entre 997.1 i 997.2, Bore Scoring, IMS, PDK i comprovacions abans de comprar-ne un."
 slugSquarespace: "porsche-997"
 slugFinal: "porsche-997"
 slugOriginal: "porsche-997"
 date: 2026-09-05T09:57:00.000Z
 lang: ca
 categories: ["iconos"]
-excerpt: "Les diferències que canvien una compra de Porsche 997: motors M96/M97 i MA1, Carrera davant de Turbo/GT, diagnosi i costos ajornats."
+excerpt: "Les diferències que canvien la compra d'un Porsche 997: motors M96/M97 i MA1, Carrera o Turbo/GT, diagnosi i costos ajornats."
 author: "Enric Godes"
 ctas: []
 ---
@@ -16,48 +16,48 @@ ctas: []
 
 *Porsche 997, perfil de referència de la generació.*
 
-El Porsche 997 va recuperar els fars rodons i va refinar la base del 996, però no és una sola proposta mecànica. La primera sèrie empra motors M96/M97 a Carrera i l'arquitectura Mezger a Turbo i GT; l'actualització 997.2 incorpora injecció directa, motors MA1 i PDK a les versions de carrer. Aquesta frontera importa més al taller que un canvi de para-xocs.
+El Porsche 997 va recuperar els fars rodons i va afinar la base del 996, però no és una proposta mecànica única. La primera sèrie fa servir motors M96/M97 en el Carrera i l'arquitectura Mezger en el Turbo i els GT; el 997.2 hi porta la injecció directa, els motors MA1 i el PDK en les versions de carrer. Al taller aquesta frontera compta més que un canvi de para-xocs.
 
-Una cotxe ben cuidat segueix sent ràpida, compacta i fàcil dusar. També pot acumular una factura gran si s'ha normalitzat consum d'oli, s'ha omès el servei de la caixa de canvis o s'ha preparat per a circuit sense documentar-lo. La inspecció ha de llegir el cotxe com a sistema: motor, refrigeració, transmissió, frens, suspensió, carrosseria i dades de funcionament.
+Un cotxe ben mantingut continua sent ràpid, compacte i fàcil de fer servir. Però també pot concentrar una factura alta si s'ha banalitzat el consum d'oli, s'ha saltat el manteniment del canvi o s'ha preparat per al circuit sense documentar-ho. La inspecció ha de llegir el cotxe com un sistema: motor, refrigeració, transmissió, frens, suspensió, carrosseria i dades de funcionament.
 
-L'objectiu de la guia és decidir quina versió respon al teu ús i què mesurar abans de negociar. IMS i bore scoring mereixen atenció, però no substitueixen revisar cops, corrosió localitzada, radiadors, embragatge, PDK, PASM o els elements específics de Turbo i GT.
+Aquesta guia serveix per decidir quina versió correspon al vostre ús i què cal mesurar abans de negociar. L'IMS i el Bore Scoring mereixen atenció, però no substitueixen la revisió de cops, corrosió localitzada, radiadors, embragatge, PDK, PASM o components propis del Turbo i dels GT.
 
-## Fitxa del Porsche 997
+## El Porsche 997 en breu
 
 :::ficha
 - **Anys** · 2004-2012
 - **Carrosseries** · Coupé, Cabriolet i Targa
-- **Motor** · Bòxer de sis cilindres, 3,6-4,0 l; atmosfèric o biturbo
-- **Potència** · 325-620 CV segons versió europea
-- **Canvi** · Manual, Tiptronic al 997.1 o PDK al 997.2
-- **Producció** · Aproximadament 213.000 unitats
+- **Motor** · Sis cilindres bòxer, 3,6-4,0 l; atmosfèric o biturbo
+- **Potència** · 325-620 CV segons la versió europea
+- **Canvi** · Manual, Tiptronic en el 997.1 o PDK en el 997.2
+- **Producció** · Unes 213.000 unitats
 :::
 
-## Quina versió del Porsche 997 triar?
+## Quin Porsche 997 triar?
 
 ### Carrera 997.1
 
-Des del 2004, amb 3,6 litres i 325 CV; el Carrera S utilitza 3,8 litres i 355 CV. El 3,8 mereix una comprovació especialment curosa de cilindres i consum d'oli.
+Des del 2004, 3,6 litres i 325 CV; el Carrera S fa servir un 3,8 litres de 355 CV. El 3.8 mereix una revisió especialment atenta dels cilindres i del consum d'oli.
 
 ### Carrera 997.2
 
-Des del 2008, motors d'injecció directa amb 345 CV a Carrera i 385 CV a Carrera S. Desapareix l'IMS segellat del disseny anterior i arriben PDK i una electrònica revisada.
+Des del 2008, motors d'injecció directa de 345 CV en el Carrera i 385 CV en el Carrera S. Desapareix l'IMS segellat del disseny anterior i arriben el PDK i una electrònica revisada.
 
 ### Carrera 4, 4S i Targa
 
-Afegeixen tracció total; Targa incorpora sostre de vidre i porta. La compra ha d'incloure pneumàtics equivalents, transmissió silenciosa i funcionament complet de sostre, drenatges i cortineta.
+Hi afegeixen la tracció integral; el Targa té un sostre de vidre i un portó. La compra ha d'incloure pneumàtics equivalents, una transmissió silenciosa i el bon funcionament del sostre, els desguassos i la cortineta.
 
 ### Turbo
 
-El 997.1 Turbo ofereix 480 CV amb motor Mezger; el 997.2 passa a injecció directa i 500 CV, amb Turbo S de 530 CV. Canonades, geometria de turbos, frens i transmissió requereixen pressupost propi.
+El 997.1 Turbo ofereix 480 CV amb el motor Mezger; el 997.2 passa a la injecció directa i a 500 CV, i el Turbo S a 530 CV. Tubs, turbos de geometria variable, frens i transmissió demanen un pressupost a part.
 
 ### GT3 i GT3 RS
 
-De 415 CV al GT3 3.6 a 450 CV al RS 4.0. Hores, sobrerègim, ús de circuit, frens, gàbia i peces específiques han de concordar amb l'historial i la configuració de fàbrica.
+Dels 415 CV del GT3 3.6 als 450 CV del RS 4.0. Hores, sobrerègims, ús en circuit, frens, arc de seguretat i components específics han de ser coherents amb l'historial i la configuració de fàbrica.
 
 ### GT2 i GT2 RS
 
-Propulsió posterior i motor biturbo, amb 530 CV a GT2 i 620 CV a GT2 RS. En aquestes unitats, l'autenticació i un mesurament estructural professional no són opcionals.
+Propulsió i motor biturbo, 530 CV el GT2 i 620 CV el GT2 RS. En aquests cotxes, l'autenticació i la mesura estructural professional no són opcionals.
 
 ![Porsche 911 de la generació 997](/img/magazine/guia-porsche-997-01.jpg)
 
@@ -65,73 +65,73 @@ Propulsió posterior i motor biturbo, amb 530 CV a GT2 i 620 CV a GT2 RS. En aqu
 
 ## Què cal revisar abans de comprar un Porsche 997?
 
-Confirma si és 997.1 o 997.2 per any model, VIN i codi de motor, no per peces exteriors. Un cotxe pot portar pilots o PCM actualitzats sense canviar d'arquitectura. Comprova a més opcions rellevants com ara PASM, diferencial, frens ceràmics, Sport Chrono i seients.
+Confirmeu si es tracta d'un 997.1 o d'un 997.2 per l'any model, el VIN i el codi de motor, no pels components exteriors. Un cotxe pot haver rebut pilots o un PCM actualitzats sense haver canviat d'arquitectura. Verifiqueu també opcions importants com el PASM, el diferencial, els frens carboceràmics, el Sport Chrono i els seients.
 
-A Carrera 997.1 inspecciona filtre i oli, registra consum i realitza boroscòpia si la història, els símptomes o el motor ho aconsellen. Sutge marcat en una escapament, colpeig en calent i fum unilateral eleven la sospita de bore scoring, especialment al 3.8.
+En un Carrera 997.1, inspeccioneu filtre i oli, anoteu el consum i feu una endoscòpia si l'historial, els símptomes o el motor ho aconsellen. Un sutge marcat en una sortida d'escapament, un cop en calent i fum d'un sol costat reforcen la sospita de Bore Scoring, sobretot en el 3.8.
 
-Aclareix l'IMS instal·lat als primers motors, però evita comprar només una factura de substitució. Verifica quina peça es va muntar, qui la va instal·lar i què es va inspeccionar. Molts 997.1 posteriors porten un rodament de més diàmetre que no s'extreu igual amb el motor tancat.
+Aclariu quin IMS porten els primers motors, però eviteu comprar una simple factura de substitució. Verifiqueu quina peça s'hi va muntar, qui ho va fer i què es va inspeccionar. Molts 997.1 més recents porten un rodament de diàmetre més gran que no es desmunta de la mateixa manera amb el motor tancat.
 
 ![Porsche 911 de la generació 997](/img/magazine/guia-porsche-997-02.jpg)
 
 *Porsche 911 de la generació 997. Foto: MercurySable99, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2011_Porsche_911_Carrera_S_coupe,_front_right,_06-07-2025.jpg).*
 
-Llegeix hores i rangs de sobrerègim, errors emmagatzemats, comptadors d'encesa i adaptacions. Relaciona'ls amb quilometratge, embragatge i desgast. Un esdeveniment recent en rang alt, o dades esborrades sense explicació, justifiquen ampliar proves abans de decidir.
+Llegiu hores, franges de sobrerègim, errors memoritzats, comptadors de fallades d'encesa i adaptacions. Relacioneu-los amb el quilometratge, l'embragatge i el desgast. Un esdeveniment recent en una franja alta, o unes dades esborrades sense explicació, justifiquen proves més a fons abans de decidir.
 
-Revisa frontal per sota, radiadors, condensadors, bomba, termòstat i empremtes de refrigerant. A Turbo/GT examina unions de tubs de refrigeració i oli, sobrealimentació, escapaments i qualsevol augment de potència. Una reprogramació canvia la càrrega tèrmica i la lectura de l'historial.
+Reviseu la part baixa del frontal, els radiadors, els condensadors, la bomba, el termòstat i els rastres de líquid. En un Turbo o un GT, examineu els racords dels tubs de refrigeració i d'oli, la sobrealimentació, els escapaments i qualsevol augment de potència. Una reprogramació canvia la càrrega tèrmica i la lectura de l'historial.
 
-Prova PDK o Tiptronic amb el motor fred i calent, maniobres lentes i plena càrrega moderada. En manual, observa embragatge, sincronitzadors i volant. Avalua PASM, suports dinàmics, elevador davanter, PCCB i rodes amb femella central amb eines i procediments apropiats.
+Proveu el PDK o el Tiptronic en fred i en calent, en maniobra lenta i amb càrrega moderada. En un manual, observeu embragatge, sincronitzadors i volant. Valoreu el PASM, els suports dinàmics, l'elevació davantera, els PCCB i el tancament centralitzat amb les eines i els procediments adequats.
 
 ## Avaries conegudes del Porsche 997
 
-### Bore scoring en Carrera 997.1
+### Bore Scoring en el Carrera 997.1
 
-El ratllat no es diagnostica per reputació ni es descarta perquè el cotxe corri bé. Consum d'oli, soroll tipus tic en calent, sutge desigual i marques vistes des de l'angle correcte formen el conjunt de símptomes. Si progressa, augmenta joc, contaminació i cost de la reconstrucció.
+El ratllat no es diagnostica per fama ni es descarta perquè el cotxe va bé. El consum d'oli, un lleuger repic en calent, el sutge desigual i les marques vistes amb l'angle adequat componen el quadre. Si avança, augmenten el joc, la contaminació i el cost de la reconstrucció.
 
-### IMS i fuites en M96/M97
+### IMS i fuites en els M96/M97
 
-Els primers Carrera conserven rodament IMS i poden presentar fuites de RMS o d'altres juntes properes. Cada configuració exigeix un procediment diferent. Una taca entre motor i caixa de canvis s'ha de netejar i localitzar abans d'atribuir-la a la retén o decidir desmuntatge.
+Els primers Carrera conserven un rodament IMS i poden presentar fuites al RMS o a altres juntes properes. Cada configuració demana un procediment diferent. Una taca entre motor i canvi s'ha de netejar i localitzar abans d'atribuir-la al retén o de decidir un desmuntatge.
 
 ### Refrigeració i bomba d'aigua
 
-Ventiladors actius amb freqüència, temperatura que oscil·la, olor dolça o residu sec requereixen prova de pressió i neteja frontal. Un circuit que perd capacitat tèrmica eleva el risc del motor, la caixa de canvis i l'aire condicionat, encara que l'indicador encara no marqui alarma.
+Ventiladors sovint en marxa, una temperatura que oscil·la, una olor dolçosa o residus secs obliguen a fer una prova de pressió i a netejar el frontal. Un circuit que perd capacitat tèrmica augmenta el risc per al motor, el canvi i la climatització, fins i tot abans que l'indicador doni l'alarma.
 
 ### PDK, Tiptronic i canvi manual
 
-Cop en seleccionar, embragatges que tremolen, marxa que salta o sincronitzat lent són símptomes diferents. La diagnosi ha d'incloure valors de desgast i temperatura quan estiguin disponibles. Circular fins que la caixa de canvis entri en emergència limita opcions de reparació.
+Un cop en engranar, embragatges que estrebeguen, una marxa que salta o una sincronització lenta són símptomes diferents. El diagnòstic ha d'incloure els valors de desgast i de temperatura quan n'hi ha. Conduir fins al mode d'emergència redueix les opcions de reparació.
 
-### PASM, suports i trens de rodatge
+### PASM, suports i geometria
 
-Amortidor humit, avís de PASM, rebots o canvis de suport imprecisos indiquen que no n'hi ha prou amb una geometria. Braços, copel·les, suports de motor i pneumàtics s'avaluen junts. En suports dinàmics, la fallada pot quedar registrada abans de ser evident en conduir.
+Un amortidor humit, un avís del PASM, rebots o recolzaments imprecisos mostren que una alineació no n'hi ha prou. Braços, torretes, suports del motor i pneumàtics s'han de valorar junts. En els suports dinàmics, el defecte pot quedar memoritzat abans de notar-se al volant.
 
-### Turbo i GT: conductes i ús intens
+### Turbo i GT: tubs i ús intens
 
-Pèrdues en unions de refrigerant, actuadors fatigats, fissures d'escapament o frens sobreescalfats tenen conseqüències ràpides sota càrrega. Revisa també part inferior de la carrosseria, punts de suport i sobre-règim. Un cotxe de circuit ben mantingut pot ser millor que un de carretera amb historial incomplet, però cal demostrar-ho.
+Fuites als racords de refrigeració, actuadors cansats, escapaments esquerdats o frens sobreescalfats tenen conseqüències ràpides en càrrega. Reviseu també els baixos, els punts de recolzament i els sobrerègims. Un cotxe de circuit ben mantingut pot valer més que un de carrer amb un historial incomplet, però cal demostrar-ho.
 
-Aquestes són les àrees del taller que intervenen quan el diagnòstic ho confirma: [bore scoring](/ca/taller-porsche/bore-scoring), [reparació de l'IMS](/ca/taller-porsche/reparacio-ims), [caixes de canvis](/ca/taller-porsche/caixes-de-canvi) i [motors](/ca/taller-porsche/motors).
+Aquests són els serveis del taller que hi intervenen quan el diagnòstic ho confirma: [Bore Scoring](/ca/taller-porsche/bore-scoring), [reparació de l'IMS](/ca/taller-porsche/reparacio-ims), [canvis de marxes](/ca/taller-porsche/caixes-de-canvi) i [motors](/ca/taller-porsche/motors).
 
-## Com es manté un Porsche 997?
+## Com mantenir un Porsche 997?
 
-Mantingues una inspecció anual amb oli i filtre, fins i tot per sota del quilometratge oficial, si predomina ús curt o estacional. Obrir el filtre i registrar consums aporta informació històrica. No canviïs de viscositat per amagar soroll o consum sense diagnosticar la causa.
+Feu una revisió anual amb oli i filtre, fins i tot per sota del quilometratge oficial, si el cotxe fa sobretot trajectes curts o de temporada. Obrir el filtre i anotar el consum enriqueix l'historial. No canvieu de viscositat per amagar un soroll o un consum sense diagnosticar-ne la causa.
 
-El servei de manteniment complet inclou bugies, filtres, corretja, bobines, refrigeració, frens i part inferior de la carrosseria. En motors d'injecció directa afegeix atenció a injectors, pressió de combustible i dipòsits en admissió quan hi hagi errors o pèrdua de rendiment.
+La revisió gran inclou bugies, filtres, corretja, bobines, refrigeració, frens i baixos. En els motors d'injecció directa, vigileu també injectors, pressió de gasolina i dipòsits a l'admissió si hi ha fallades d'encesa o una pèrdua de prestacions.
 
-Respecta el servei per temps de PDK, Tiptronic, diferencials i sistema de tracció total. En manual revisa embragatge i varillatge. Després de renovar suspensió o pneumàtics, ajusta geometria segons la versió i l'ús, no amb un valor genèric per a tots els 997.
+Respecteu el manteniment periòdic del PDK, el Tiptronic, els diferencials i la tracció integral. En un manual, reviseu embragatge i comandaments. Després de renovar suspensió o pneumàtics, feu l'alineació segons la versió i l'ús, no amb un valor genèric per a tots els 997.
 
-Neteja el paquet radiador-condensador, renova líquid de frens i controla edat de pneumàtics. A PCCB mesura estat amb el mètode adequat i evita jutjar només per aparença. Per a circuit redueix intervals i registra temperatures, pastilles i parells de serratge.
+Netegeu el conjunt de radiador i condensador, renoveu el líquid de frens i vigileu l'edat dels pneumàtics. En els PCCB, mesureu l'estat amb el mètode adequat i no el jutgeu mai només per l'aspecte. Per al circuit, reduïu els intervals i anoteu temperatures, pastilles i parells de serratge.
 
-Les [tarifes de manteniment del 911](/ca/manteniment-porsche-911) orienten l'abast de cada revisió. El pressupost final depèn del que aparegui sobre el cotxe.
+Les nostres [tarifes de manteniment del 911](/ca/manteniment-porsche-911) donen una idea de l'abast de cada revisió. El pressupost final depèn del que reveli el cotxe.
 
-## El que hem fet a Valentín Motors
+## Què hem fet a Valentín Motors
 
-Al Magazine es documenten un motor M97 portat de 3,8 a 4,0 litres amb solucions de cilindre específiques, una rehabilitació de 997.1 Turbo i la instal·lació de nose lift en un 997.1.
+El Magazine presenta un motor M97 passat de 3,8 a 4,0 litres amb solucions específiques per als cilindres, la rehabilitació d'un 997.1 Turbo i el muntatge d'un nose lift en un 997.1.
 
-Són tres exemples de necessitats diferents: corregir una avaria interna, reconstruir una mecànica sobrealimentada i adaptar-ne l'ús sense comprometre el conjunt.
+Són tres exemples de necessitats diferents: corregir una avaria interna, reconstruir una mecànica sobrealimentada i adaptar l'ús sense comprometre el conjunt.
 
-## A qui li convé un Porsche 997?
+## Per a qui és un Porsche 997?
 
-Convé a qui vol un 911 de sensacions de conducció encara compacte amb equipament modern i està disposat a escollir per motor i historial. Un 997.2 Carrera redueix algunes preocupacions del 997.1, però no elimina refrigeració, injecció, PDK o xassís. El 997.1 pot ser una excel·lent compra si els seus mesuraments són bons i el preu reflecteix el manteniment.
+És per a qui vol un 911 encara compacte al tacte, amb un equipament modern, i accepta triar segons el motor i l'historial. Un Carrera 997.2 treu algunes preocupacions del 997.1, però no les que afecten la refrigeració, la injecció, el PDK o el xassís. Un 997.1 pot ser una compra excel·lent si les mesures són bones i el preu reflecteix el manteniment.
 
-No convé a qui només accepta respostes binàries sobre IMS o bore scoring. Si busques un cost d'accés menor, compara un 996 inspeccionat; si prioritzes habitacle i assistència més actuals, un 991. Turbo i GT no són simplement Carrera més ràpids: exigeixen consumibles, diagnosi i pressupost acords.
+No és per a qui només accepta respostes taxatives sobre l'IMS o el Bore Scoring. Per a un cost d'entrada més baix, compareu-lo amb un 996 inspeccionat; si prioritzeu un habitacle i unes ajudes més actuals, amb un 991. El Turbo i els GT no són simples Carrera més ràpids: demanen consumibles, diagnòstic i pressupost a la seva altura.
 
 ## Treballs relacionats
 

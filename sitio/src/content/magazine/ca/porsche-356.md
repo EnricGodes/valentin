@@ -1,14 +1,14 @@
 ---
-title: "Guia Porsche 356: versions, òxid i compra"
-metaTitulo: "Porsche 356: guia de compra, òxid i manteniment"
-metaDescripcion: "Guia del Porsche 356 de 1948 a 1965: Pre-A, A, B i C, autenticitat, corrosió estructural, motor, frens i inspecció abans de comprar."
+title: "Guia Porsche 356: versions, rovell i compra"
+metaTitulo: "Porsche 356: guia de compra, rovell i manteniment"
+metaDescripcion: "Guia del Porsche 356 del 1948 al 1965: Pre-A, A, B i C, autenticitat, corrosió estructural, motor, frens i inspecció abans de comprar-ne un."
 slugSquarespace: "porsche-356"
 slugFinal: "porsche-356"
 slugOriginal: "porsche-356"
 date: 2026-09-05T09:54:00.000Z
 lang: ca
 categories: ["iconos"]
-excerpt: "La compra d'un Porsche 356 comença per l'estructura: com revisar òxid, números, motor, caixa de canvis, frens i qualitat d'una restauració antiga."
+excerpt: "La compra d'un Porsche 356 comença per l'estructura: com revisar el rovell, els números, el motor, el canvi, els frens i la qualitat d'una restauració antiga."
 author: "Enric Godes"
 ctas: []
 ---
@@ -16,48 +16,48 @@ ctas: []
 
 *Porsche 356, perfil de referència de la generació.*
 
-El Porsche 356 sembla mecànicament senzill, però comprar-ne un exigeix més disciplina que comprar un clàssic modern. La seva carrosseria monocasc depèn de travessers, terres, travessers i punts de suspensió que poden haver patit corrosió i diverses restauracions. Un motor que arrenca bé no compensa una estructura reparada sense geometria.
+El Porsche 356 sembla senzill pel que fa a la mecànica, però comprar-ne un demana més rigor que comprar un clàssic modern. La seva carrosseria autoportant es recolza en llarguers, terres, travessers i punts d'ancoratge de la suspensió que poden haver patit la corrosió i més d'una restauració. Un motor que arrenca bé no compensa una estructura reparada sense respectar-ne la geometria.
 
-La denominació abasta Pre-A, A, B i C, a més de coupé, Cabriolet, Speedster, Roadster i les escasses versions Carrera de quatre arbres de lleves. Durant la producció van canviar frens, caixes de canvis, motors, parabrises i centenars de detalls. L'autenticitat s'ha de jutjar contra xassís i data concrets, no pas contra una imatge genèrica d'un 356.
+El nom inclou els Pre-A, A, B i C, a més de coupés, Cabriolet, Speedster, Roadster i els rars Carrera de quatre arbres de lleves. Frens, canvis, motors, parabrises i centenars de detalls van canviar al llarg de la producció. L'autenticitat es jutja respecte a un xassís i una data concrets, no respecte a una imatge genèrica de 356.
 
-Des del taller, la millor compra és una unitat que permeti veure què es va fer: fotografies del metall nu, mesuraments, factures, números i peces retirades. Una restauració envellida però honesta pot ser preferible a pintura recent sobre soldadures desconegudes. La guia ordena la revisió, però una unitat valuosa necessita elevador i especialista.
+Des del punt de vista del taller, la millor compra és un cotxe que permet veure què s'hi ha fet: fotos de la xapa nua, mesures, factures, números i peces desmuntades. Una restauració antiga però honesta pot ser preferible a una pintura recent sobre soldadures desconegudes. Aquesta guia ordena la inspecció, però un cotxe de valor exigeix un elevador i un especialista.
 
-## Fitxa del Porsche 356
+## El Porsche 356 en breu
 
 :::ficha
 - **Anys** · 1948-1965
 - **Carrosseries** · Coupé, Cabriolet, Speedster, Convertible D i Roadster
-- **Motor** · Bòxer de quatre cilindres refrigerat per aire, 1,1-2,0 l
-- **Potència** · 40-130 CV segons versió de carrer
+- **Motor** · Quatre cilindres bòxer refrigerat per aire, 1,1-2,0 l
+- **Potència** · 40-130 CV segons la versió de carrer
 - **Canvi** · Manual de 4 marxes
-- **Producció** · Aproximadament 76.000 unitats
+- **Producció** · Unes 76.000 unitats
 :::
 
-## Quina versió del Porsche 356 triar?
+## Quin Porsche 356 triar?
 
 ### 356 i Pre-A
 
-Del 1948 al 1955, amb parabrises partit o corbat segons etapa i motors de baixa cilindrada. L'escassetat i les variacions artesanals fan essencial confirmar números i detalls amb documentació experta.
+Del 1948 al 1955, amb parabrises partit o corbat segons l'època i motors de poca cilindrada. La seva raresa i les variacions artesanals fan imprescindible verificar números i detalls amb documentació experta.
 
 ### 356 A
 
-Del 1955 al 1959, ja amb carrosseria T1 i T2, motors 1300 i 1600 i diverses potències. Inclou Speedster i Convertible D, molt reproduïts i transformats.
+Del 1955 al 1959, ja amb les carrosseries T1 i T2, motors 1300 i 1600 i diversos nivells de potència. Inclou l'Speedster i el Convertible D, molt sovint replicats i transformats.
 
 ### 356 B
 
-Del 1959 al 1963, carrosseries T5 i T6 amb canvis visibles en para-xocs, capós i vidres. Ofereix Normal, Super i Super 90, a més de Roadster i Carrera.
+Del 1959 al 1963, carrosseries T5 i T6 amb canvis visibles en para-xocs, capós i vidres. N'hi ha versions Normal, Super i Super 90, a més de Roadster i Carrera.
 
 ### 356 C
 
-De 1963 a 1965, incorpora frens de disc a les quatre rodes i motors 1600 C de 75 CV o SC de 95 CV. Sol ser el més senzill d'integrar en trànsit actual.
+Del 1963 al 1965, amb frens de disc a les quatre rodes i motors 1600 C de 75 CV o SC de 95 CV. Sol ser el més fàcil d'integrar en el trànsit actual.
 
 ### Speedster i Roadster
 
-Carrosseries obertes lleugeres amb gran prima de valor. Comprova bastidor, reforços, parabrises, seients, sostre de lona i documentació per descartar una conversió de coupé o una rèplica.
+Carrosseries obertes i lleugeres, amb un sobrepreu important. Verifiqueu xassís, reforços, parabrises, seients, capota i documentació per descartar un coupé transformat o una rèplica.
 
 ### Carrera
 
-Motors Fuhrmann de quatre arbres, des de 1,5-2,0 litres i potències molt superiors. La seva complexitat, peces i valor exigeixen especialistes específics; no s'ha de pressupostar com un 1600 varetes.
+Motors Fuhrmann de quatre arbres de lleves, d'1,5 a 2,0 litres, molt més potents. La complexitat, els recanvis i el valor exigeixen un especialista dedicat; no els pressuposteu mai com un 1600 de varetes i balancins.
 
 ![Porsche 356 clàssic](/img/magazine/guia-porsche-356-01.jpg)
 
@@ -65,73 +65,73 @@ Motors Fuhrmann de quatre arbres, des de 1,5-2,0 litres i potències molt superi
 
 ## Què cal revisar abans de comprar un Porsche 356?
 
-Autentica xassís, placa, número de motor i caixa de canvis, i compara'ls amb certificats i registres disponibles. Distingeix matching numbers, motor correcte d'època i motor simplement funcional. A Speedster, Carrera i sèries primerenques, una diferència documental canvia de forma substancial el valor.
+Autentiqueu el xassís, la placa i els números de motor i canvi, i compareu-los amb els certificats i registres disponibles. Distingiu entre números coincidents, motor d'època correcte i motor que simplement funciona. En un Speedster, un Carrera o una sèrie antiga, una discrepància documental canvia molt el valor.
 
-Inspecciona amb elevador i mesurador: safata de bateria, frontal, travessers, terres, travessers, llindars, bases de pilars, passos, suport d'eix davanter i ancoratges del darrere. Busca solapaments, cordons, xapa nova sense imprimació interior i drenatges tancats.
+Inspeccioneu-lo a l'elevador amb un mesurador de gruix: caixa de la bateria, frontal, llarguers, terres, travessers, estreps, peus dels pilars, passos de roda, suport de l'eix davanter i ancoratges posteriors. Busqueu sobreposicions de xapa, cordons de soldadura, xapa nova sense imprimació per dins i desguassos obstruïts.
 
-Mesura diagonals i observa jocs de portes amb el cotxe recolzat i elevat. Una porta que canvia d'ajust en aixecar revela flexió. Comprova caiguda de rodes, posició d'eixos i simetria; una carrosseria bonica pot estar fora de geometria per corrosió o accident.
+Mesureu les diagonals i observeu les juntes de les portes amb el cotxe a terra i aixecat. Una porta que canvia d'ajust quan el cotxe és a l'elevador revela una flexió. Reviseu la caiguda, la posició dels eixos i la simetria; una carrosseria bonica pot estar fora de geometria per rovell o per un accident.
 
 ![Porsche 356 clàssic](/img/magazine/guia-porsche-356-02.jpg)
 
 *Porsche 356 clàssic. Foto: Alexander Migl, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_356-2_Coupe_in_the_Porsche-Museum_(2009)_1X7A0322.jpg).*
 
-Arrenca en fred, verifica pressió, fum i sorolls, i mesura compressió, fuites i joc axial. Examina pèrdues en politja, tubs, tapes i unió de càrter. Comprova carburadors, varillatge, escalfadors i avenç de l'encesa sense compensar desgast amb una barreja excessiva.
+Arrenqueu en fred, comproveu la pressió d'oli, el fum i els sorolls, i mesureu la compressió, l'estanquitat i el joc axial del cigonyal. Busqueu fuites a la politja, als tubs, a les tapes i al pla d'unió del càrter. Reviseu carburadors, varetes, bescanviadors de calor i avançament, sense amagar el desgast amb una mescla massa rica.
 
-Prova les quatre marxes i reduccions. El rascat pot venir de sincronitzadors, embragatge o ajustament, però no s'ha d'acceptar com a normal. Revisa tubs de l'eix, suports i fuites. Confirma que la relació i la carcassa corresponen a la versió si importa originalitat.
+Proveu les quatre marxes i les reduccions. Un grinyol pot venir dels sincronitzadors, de l'embragatge o del reglatge, però no s'ha d'acceptar com a normal. Comproveu les trompetes del pont, els suports i les fuites. Si l'originalitat compta, confirmeu que les relacions i el càrter corresponen a la versió.
 
-En frens de tambor, observa estrebades, ovalització i ajustament; en C, fuites i pinces. Revisa sistema de 6 volts, càrrega, arrencada, llums i masses. Pneumàtics de mesura correcta i amortidors sans importen més que muntar components moderns sense coherència.
+En els frens de tambor busqueu desviacions, ovalitzacions i reglatge; en el C, fuites i pinces. Reviseu la instal·lació de 6 volts, la càrrega, l'arrencada, els llums i les masses. Uns pneumàtics de les mides correctes i uns amortidors sans compten més que components moderns muntats sense coherència.
 
 ## Avaries conegudes del Porsche 356
 
 ### Corrosió estructural
 
-Òxid en sòls poques vegades acaba a la zona visible. Si afecta travessers, suport davanter o bases de pilars, canvien rigidesa i geometria. Abans de pressupostar, retira segellador en punts representatius i mesura. Substituir plafons sense bancada ni referències pot deixar un cotxe brillant que no circula recte.
+El rovell dels terres rarament s'atura a la zona visible. Si afecta llarguers, suport davanter o peus dels pilars, la rigidesa i la geometria canvien. Abans de pressupostar, traieu el segellador en punts representatius i mesureu. Substituir panells sense bancada ni referències pot donar un cotxe lluent que no va recte.
 
 ### Joc axial i desgast del motor
 
-Politja que es desplaça, pressió baixa calenta, fum i ventilació excessiva del càrter requereixen mesurar abans d'ajustar. Continuar pot fer malbé càrter, cigonyal i suports. Una reconstrucció correcta inclou cotes, equilibrat i avaluació de culates, no només segments i juntes.
+Una politja que es desplaça, poca pressió en calent, fum i massa vapors pel respirador obliguen a mesurar abans de reglar. Continuar pot malmetre càrter, cigonyal i coixinets de bancada. Una rehabilitació correcta inclou mesures, equilibrat i valoració de les culates, no només segments i juntes.
 
 ### Culates, vàlvules i espàrrecs
 
-Pèrdua de compressió, bufat, reglatges que canvien o bugies desiguals poden assenyalar seient, guia, fissura o fixació. El reglatge freqüent no corregeix una vàlvula que s'enfonsa. Diagnosticar aviat evita que una peça solta faci malbé pistó i càmera.
+Pèrdua de compressió, fuites de gasos, jocs que canvien o bugies desiguals poden indicar un seient, una guia, una esquerda o una fixació. Reglar sovint no corregeix una vàlvula que s'enfonsa. Un diagnòstic precoç evita que una peça afluixada malmeti pistó i cambra.
 
 ### Carburació i encesa
 
-Arrencada difícil, petardeig, bugies negres o temperatura alta poden venir de sincronització, flotadors, sortidors, preses d'aire o avenç. Ajustar carburadors sobre un encesa o motor desgastat produeix resultats temporals i consum elevat.
+Arrencada difícil, petardejos, bugies negres o temperatura alta poden venir de la sincronització, els flotadors, els gicleurs, entrades d'aire o l'avançament. Reglar els carburadors sobre una encesa o un motor gastats dona resultats passatgers i un consum alt.
 
-### Canvi i mecanisme de comandament
+### Canvi i varetes
 
-Rascat en segona, palanca imprecisa o soroll en retenció han de separar casquets, embragatge, suports i sincronitzadors. Forçar una caixa de canvis freda accelera desgast. L'oli correcte i un varillatge ajustat ajuden, però no reconstrueixen superfícies gastades.
+Un grinyol en segona, una palanca imprecisa o una marxa que salta en retenció obliguen a distingir casquets, embragatge, suports i sincronitzadors. Forçar un canvi fred n'accelera el desgast. L'oli correcte i unes varetes ben reglades ajuden, però no reconstrueixen superfícies gastades.
 
-### Frens i circuit de 6 volts
+### Frens i instal·lació de 6 volts
 
-Un tambor mal centrat o un bombí humit provoca desviació; una massa deficient redueix llum i velocitat d'arrencada. Tots dos sistemes requereixen mètode i components correctes. Convertir 12 volts o discos pot ser pràctic, però s'ha de documentar i valorar davant d'originalitat.
+Un tambor descentrat o un bombí humit fan que el cotxe tibi cap a un costat; una massa defectuosa redueix la llum i la velocitat del motor d'arrencada. Tots dos sistemes demanen mètode i components correctes. Passar a 12 volts o a discos pot ser pràctic, però s'ha de documentar i valorar davant de l'originalitat.
 
-Aquestes són les àrees del taller que intervenen quan el diagnòstic ho confirma: [pintura i carrosseria](/ca/taller-porsche/pintura-carrosseria), [motors](/ca/taller-porsche/motors) i [caixes de canvis](/ca/taller-porsche/caixes-de-canvi).
+Aquests són els serveis del taller que hi intervenen quan el diagnòstic ho confirma: [pintura i carrosseria](/ca/taller-porsche/pintura-carrosseria), [motors](/ca/taller-porsche/motors) i [canvis de marxes](/ca/taller-porsche/caixes-de-canvi).
 
-## Com es manté un Porsche 356?
+## Com mantenir un Porsche 356?
 
-En un 356 importa la freqüència: oli, greixatge de punts previstos, vàlvules, encesa, carburadors i fuites s'han de revisar amb intervals curts i també per temps. Registra el reglatge de cada vàlvula; una tendència val més que un full que només diu revisió feta.
+En un 356 compta la freqüència: oli, punts de greixatge previstos, vàlvules, encesa, carburadors i fuites s'han de revisar a intervals curts, i també segons el temps que passa. Anoteu el joc de cada vàlvula; una tendència val més que una fitxa que només diu «revisió feta». Comproveu també que els components muntats corresponguin a l'any i al tipus de motor documentat.
 
-Neteja malles, revisa corretja del ventilador i els seus calços, conductes d'aire i segellat del compartiment. Un motor refrigerat per aire depèn que xapes, goma perimetral i termòstat estiguin presents i muntats. Peces cromades o pintura no compensen aire calent recirculat.
+Netegeu les reixes, reviseu la corretja del ventilador i els seus suplements, els conductes d'aire i l'estanquitat del compartiment del motor. Un motor refrigerat per aire depèn que les xapes, la junta perimetral i el termòstat hi siguin i estiguin ben muntats. Els cromats o la pintura no compensen l'aire calent que recircula.
 
-Renova líquid de frens per temps, ajusta tambors quan correspongui i revisa rodaments, pivots, amortidors i direcció. Lubrica frontisses, tancaments i cables. En sistema de 6 volts mantingues bateries, masses i seccions de cable en estat original de funcionament.
+Renoveu el líquid de frens segons el temps, regleu els tambors quan calgui i reviseu rodaments, fusells, amortidors i direcció. Greixeu frontisses, panys i cables. En la instal·lació de 6 volts mantingueu bateries, masses i seccions de cable en el seu estat de funcionament original.
 
-Utilitza el cotxe amb regularitat i deixa que arribi a temperatura sense exigir-li en fred. Abans de períodes llargs sense ús, protegeix combustible i bateria i evita la humitat. Una inspecció anual de cavitats i drenatges permet tractar la corrosió abans que calgui obrir la carrosseria.
+Feu servir el cotxe amb regularitat i deixeu que agafi temperatura abans d'exigir-li. Abans d'una aturada llarga protegiu el combustible i la bateria i eviteu la humitat. Una inspecció anual dels buits i dels desguassos permet tractar la corrosió abans d'haver d'obrir la carrosseria.
 
-Les [tarifes de manteniment del 911](/ca/manteniment-porsche-911) orienten l'abast de cada revisió. El pressupost final depèn del que aparegui sobre el cotxe.
+Les nostres [tarifes de manteniment del 911](/ca/manteniment-porsche-911) donen una idea de l'abast de cada revisió. El pressupost final depèn del que reveli el cotxe.
 
-## El que hem fet a Valentín Motors
+## Què hem fet a Valentín Motors
 
-Els processos de restauració publicats per Valentín Motors mostren el criteri aplicable al 356: documentar desmuntatge, eliminar corrosió en lloc de cobrir-la i comprovar cotes abans de tancar i pintar.
+Les restauracions publicades per Valentín Motors mostren el mètode que s'aplica al 356: documentar el desmuntatge, eliminar la corrosió en lloc d'amagar-la i verificar les cotes abans de tancar i pintar.
 
-Per a una unitat concreta, cal decidir l'abast després d'inspeccionar metall, números i mecànica. No traslladem automàticament el pressupost d'un altre clàssic a un 356.
+En un cotxe concret, l'abast de la feina s'ha de decidir després d'inspeccionar xapa, números i mecànica. No traslladem mai el pressupost d'un altre clàssic a un 356.
 
-## A qui li convé un Porsche 356?
+## Per a qui és un Porsche 356?
 
-Convé a qui gaudeix d'una conducció lleugera i participativa a velocitats moderades, accepta manteniment freqüent i valora documentació i qualitat de restauració per sobre de potència. Un 356 C sol facilitar-ne l'ús; un A, Speedster o Carrera afegeix raresa i una investigació més exigent.
+És per a qui estima una conducció lleugera i viva a velocitats moderades, accepta un manteniment freqüent i posa la documentació i la qualitat de la restauració per davant de la potència. Un 356 C sol ser més fàcil de fer servir; un A, un Speedster o un Carrera hi afegeixen raresa i demanen una recerca més a fons.
 
-No convé a qui necessita protecció, climatització i frenada d'un cotxe modern o el vol deixar mesos sense atenció. Un 911 F ofereix més prestacions mantenint llenguatge clàssic; un 912 pot donar sensacions properes amb una altra valoració; una rèplica s'ha de comprar i assegurar com el que és.
+No és per a qui necessita la protecció, la climatització i la frenada d'un cotxe modern, o el vol deixar mesos sense atencions. Un 911 sèrie F ofereix més prestacions en un llenguatge clàssic; un 912 pot donar sensacions semblants amb un altre valor; una rèplica s'ha de comprar i assegurar pel que és.
 
 ## Treballs relacionats
 

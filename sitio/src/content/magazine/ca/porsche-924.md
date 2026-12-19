@@ -1,14 +1,14 @@
 ---
 title: "Guia Porsche 924: versions, avaries i compra"
 metaTitulo: "Porsche 924: guia de compra, avaries i manteniment"
-metaDescripcion: "Guia del Porsche 924 de 1976 a 1988: 2.0, Turbo, Carrera GT i 924 S, CIS, corretges, combustible, transaxle i inspecció precompra."
+metaDescripcion: "Guia del Porsche 924 del 1976 al 1988: 2.0, Turbo, Carrera GT i 924 S, CIS, corretges, combustible, transaxle i inspecció abans de comprar-ne un."
 slugSquarespace: "porsche-924"
 slugFinal: "porsche-924"
 slugOriginal: "porsche-924"
 date: 2026-09-05T09:48:00.000Z
 lang: ca
 categories: ["iconos"]
-excerpt: "Com triar un Porsche 924 sense confondre les mecàniques: què revisar en CIS, combustible, distribució del 924 S, embragatge, carrosseria i sistema elèctric."
+excerpt: "Com triar un Porsche 924 sense confondre les mecàniques: què revisar en la CIS, el combustible, la distribució del 924 S, l'embragatge, la carrosseria i la instal·lació elèctrica."
 author: "Enric Godes"
 ctas: []
 ---
@@ -16,48 +16,48 @@ ctas: []
 
 *Porsche 924, perfil de referència de la generació.*
 
-El Porsche 924 va inaugurar la família transaxle de motor davanter i caixa de canvis posterior. El seu equilibri i la seva practicitat segueixen tenint sentit, però la gamma conté dues famílies mecàniques diferents: el 2.0 d'origen compartit i el 924 S amb motor Porsche 2.5 relacionat amb el 944. El pla de compra i el distribució no són intercanviables.
+El Porsche 924 va inaugurar la família transaxle, amb motor davanter i canvi posterior. El seu equilibri i la seva practicitat continuen tenint tot el sentit, però la gamma inclou dues famílies mecàniques diferents: el 2.0 d'origen compartit i el 924 S amb un motor Porsche 2.5 emparentat amb el del 944. El pla de compra i la distribució no són intercanviables.
 
-El baix valor que va tenir durant anys va afavorir manteniment ajornat, modificacions i reparacions elèctriques econòmiques. Una unitat completa, seca i ben ajustada sol costar menys a mitjà termini que una altra de recent pintada sense factures. A Turbo i Carrera GT, identitat i originalitat canvien a més el valor de forma radical.
+El seu valor baix durant anys va afavorir el manteniment ajornat, les modificacions i les reparacions elèctriques barates. Un cotxe complet, sec i ben reglat sol costar menys a mitjà termini que un altre acabat de repintar sense factures. En el Turbo i el Carrera GT, a més, la identitat i l'originalitat canvien radicalment el valor.
 
-La revisió ha de prioritzar seguretat de combustible, arrencada freda i calenta, embragatge i transmissió, corrosió i aigua. En un 924 sa, la direcció és lleugera i el cotxe conserva velocitat per equilibri; manca de potència, vibració o calor excessiva requereixen diagnòstic, no resignació per l'edat.
+La inspecció ha de prioritzar la seguretat del circuit d'alimentació, després les arrencades en fred i en calent, l'embragatge i la transmissió, la corrosió i l'aigua. En un 924 sa, la direcció és lleugera i el cotxe manté la velocitat gràcies al seu equilibri; la falta de potència, les vibracions o una calor excessiva demanen un diagnòstic, no resignació a l'edat.
 
-## Fitxa del Porsche 924
+## El Porsche 924 en breu
 
 :::ficha
 - **Anys** · 1976-1988
-- **Carrosseries** · Coupé 2+2 amb porta
+- **Carrosseries** · Coupé 2+2 amb portó
 - **Motor** · Quatre cilindres davanter, 2,0 o 2,5 l; atmosfèric o turbo
-- **Potència** · 125-210 CV en versions europees principals
+- **Potència** · 125-210 CV en les principals versions europees
 - **Canvi** · Manual de 4/5 marxes o automàtic de 3
 - **Producció** · Més de 150.000 unitats
 :::
 
-## Quina versió del Porsche 924 triar?
+## Quin Porsche 924 triar?
 
 ### 924 2.0
 
-Des del 1976, injecció CIS i 125 CV a Europa en la seva configuració més coneguda. Senzill però sensible a pressió de combustible, preses d'aire i reparacions acumulades.
+Des del 1976, injecció CIS i 125 CV a Europa en la configuració més coneguda. Senzill, però sensible a la pressió de gasolina, a les entrades d'aire i a les reparacions acumulades.
 
 ### 924 Turbo
 
-Llançat el 1978/1979, amb 170 CV i després 177 CV. Turb, lubricació, temperatura, combustible i encesa s'han de revisar sota càrrega, no només al ralentí.
+Llançat el 1978/1979, amb 170 CV i després 177 CV. Turbo, lubricació, temperatura, alimentació i encesa s'han de revisar en càrrega, no només al ralentí.
 
 ### Carrera GT
 
-Homologació del 1980 amb 210 CV, aletes i nombrosos components específics. La seva raresa exigeix autenticar xassís, motor, intercooler, carrosseria, interior i documentació.
+L'homologació del 1980, 210 CV, aletes eixamplades i molts components específics. La seva raresa obliga a autenticar xassís, motor, intercooler, carrosseria, interior i documentació.
 
 ### Carrera GTS i GTR
 
-Evolucions de competició o carretera extremadament escasses i potents. Requereixen peritatge històric i tècnic dedicat; aquesta guia general no és suficient per valorar una unitat.
+Evolucions de competició o de carrer extremadament rares i potents. Demanen un peritatge històric i tècnic dedicat; aquesta guia general no n'hi ha prou per valorar un exemplar.
 
 ### 924 S
 
-Des de 1985/1986, motor Porsche 2.5 amb 150 CV i més tard 160 CV. Canvia el pla de distribució: corretja, equilibrat, rodets i bomba han de tenir evidència recent.
+Des del 1985/1986, motor Porsche 2.5 de 150 CV i després de 160 CV. El pla de distribució canvia: corretja, equilibrat, rodets i bomba han de tenir una prova recent.
 
-### Edicions segons el mercat
+### Sèries de mercat
 
-Le Mans i altres sèries combinen colors i equipaments concrets, no sempre més potència. Verifica codis i acabats originals abans d'assumir que una decoració afegida identifica l'edició.
+El Le Mans i altres sèries combinen colors i equipament concrets, no sempre més potència. Verifiqueu els codis i l'acabat original abans de donar per fet que una decoració afegida identifica la sèrie.
 
 ![Porsche 924 de motor davanter](/img/magazine/guia-porsche-924-01.jpg)
 
@@ -65,79 +65,79 @@ Le Mans i altres sèries combinen colors i equipaments concrets, no sempre més 
 
 ## Què cal revisar abans de comprar un Porsche 924?
 
-Confirma si és 2.0, Turbo o 924 S mitjançant VIN i motor. No compris recanvi per any de matriculació únicament. A Carrera GT o edició limitada, contrasta números, soldadures, aletes, vidres, interior i documentació amb una referència específica.
+Confirmeu si es tracta d'un 2.0, d'un Turbo o d'un 924 S pel VIN i el motor. No compreu recanvis només per l'any de matriculació. En un Carrera GT o una sèrie limitada, creueu números, soldadures, aletes, vidres, interior i documentació amb una referència precisa.
 
-A 2.0 mesura pressions CIS amb el motor fred i calent, prova acumulador, bombes, injectors, entrades d'aire i encesa. Una arrencada llarga en calenta no és inevitable. Olor de combustible o mànegues endurides s'han de resoldre abans de la prova.
+En el 2.0, mesureu les pressions CIS en fred i en calent, i proveu acumulador, bombes, injectors, entrades d'aire i encesa. Una arrencada llarga en calent no és inevitable. Una olor de gasolina o uns tubs endurits s'han de resoldre abans de la prova.
 
-El 924 S exigeix factura de corretja de distribució, equilibrat, rodets i bomba d'aigua amb data i quilòmetres. Si no existeix, pressupostar-ho com a immediat. A Turbo revisa oli, pressió, maneguets, wastegate, escapament i qualsevol modificació.
+En un 924 S, exigiu la factura de la corretja de distribució, l'equilibrat, els rodets i la bomba d'aigua amb data i quilometratge. Si no n'hi ha, pressuposteu-la com a immediata. En un Turbo, reviseu oli, pressió, tubs, wastegate, escapament i qualsevol modificació.
 
 ![Porsche 924 de motor davanter](/img/magazine/guia-porsche-924-02.jpg)
 
 *Porsche 924 de motor davanter. Foto: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1982_Porsche_924_(16992).jpg).*
 
-Prova embragatge, tub de parell, transaxle i juntes en acceleració i retenció. La vibració pot venir de suports, embragatge, rodaments o rodes. Escolta en calent i revisa oli de caixa de canvis per nivell, fuita i partícules.
+Proveu l'embragatge, l'arbre de transmissió, el transaxle i les juntes en acceleració i en retenció. Una vibració pot venir dels suports, l'embragatge, els rodaments o les rodes. Escolteu en calent i reviseu l'oli del canvi: nivell, fuites i partícules.
 
-Inspecciona safata de bateria, taloneres, punts d'elevació, passos, terres, marc de lluna i porta. El segellat del vidre posterior es pot separar. Humitat interior fa malbé quadre, fusibles, connectors i tapisseria encara que l'òxid exterior sembli limitat.
+Inspeccioneu la caixa de la bateria, els estreps, els punts d'elevació, els passos de roda, els terres, el marc del parabrises i el portó. La junta de la lluneta es pot desenganxar. La humitat a l'interior fa malbé instruments, fusibles, connectors i tapisseria, encara que el rovell exterior sembli limitat.
 
-Comprova fars escamotejables, ventilador, calefacció, eixugaparabrises, quadre, elevallunes i sostre. Busca empalmaments i fusibles sobredimensionats. Pneumàtics, frens i amortidors s'han d'avaluar abans de concloure que el xassís té un defecte.
+Reviseu els fars escamotejables, el ventilador, la calefacció, els eixugaparabrises, els instruments, els elevavidres i el sostre. Busqueu empalmaments i fusibles sobredimensionats. Pneumàtics, frens i amortidors s'han de valorar abans de concloure que el defecte és del xassís.
 
 ## Avaries conegudes del Porsche 924
 
 ### CIS i arrencada en calent
 
-Pressió residual insuficient, acumulador, bomba, injector o entrada d'aire poden allargar l'arrencada. Ajustar barreja sense manòmetres només desplaça el símptoma i pot empobrir a càrrega. Mesurar pressió de sistema, control i retenció ordena el diagnòstic.
+Una pressió residual insuficient, l'acumulador, la bomba, un injector o una entrada d'aire poden allargar l'arrencada. Reglar la mescla sense manòmetres només desplaça el símptoma i pot empobrir-la en càrrega. Mesurar les pressions de sistema, de control i residual posa ordre en el diagnòstic.
 
-### Conductes de combustible
+### Tubs de gasolina
 
-Olor, taques o mànegues sense data en dipòsit, part inferior de la carrosseria o va exigeixen immobilitzar. Substitueix trams amb material compatible i conserva la ruta lluny de calor i moviment. Una fuita sobre fuita o turbo pot provocar incendi.
+Una olor, taques o tubs sense data al dipòsit, sota la carrosseria o al compartiment del motor obliguen a immobilitzar el cotxe. Substituïu els trams amb un material compatible i un recorregut allunyat de la calor i dels moviments. Una fuita sobre l'escapament o el turbo pot provocar un incendi.
 
 ### 924 S: distribució i bomba
 
-Soroll de corró, pèrdua o historial desconegut requereixen servei immediat. El trencament de corretja causa contacte intern. La tensió i l'equilibrat s'han de comprovar amb procediment, i la bomba no es descarta només perquè encara no perdi.
+Un soroll del rodet, una fuita o un historial desconegut obliguen a un manteniment immediat. El trencament de la corretja provoca un contacte intern. La tensió i l'equilibrat s'han de revisar segons el procediment, i la bomba no es descarta només perquè encara no perd.
 
 ### Turbo: lubricació i sobrealimentació
 
-Fum, manca de pressió, xiulet o oli en admissió requereixen revisar turbo, tornada, fuites i motor. Augmentar pressió per compensar resposta empitjora temperatura i mescla. Primer recupera l'especificació base i mesura sota càrrega.
+Fum, poca pressió, un xiulet o oli a l'admissió obliguen a revisar el turbo, el retorn d'oli, les fuites i el motor. Pujar la pressió per compensar la resposta empitjora la temperatura i la mescla. Recupereu primer l'especificació de base i mesureu en càrrega.
 
-### Embragatge, tub de parell i transaxle
+### Embragatge, arbre de transmissió i transaxle
 
-Cop en canviar càrrega, patinament, vibració o brunzit s'han de localitzar per component. Continuar pot traslladar desgast a rodaments i juntes. Un ajustament de varillatge millora selecció, però no corregeix sincronitzadors danyats.
+Un cop en els canvis de càrrega, un patinatge, una vibració o un brunzit s'han de localitzar component per component. Continuar pot traslladar el desgast als rodaments i a les juntes. Reglar els comandaments millora la selecció, però no corregeix uns sincronitzadors malmesos.
 
-### Aigua, portó i sistema elèctric
+### Aigua, portó i instal·lació elèctrica
 
-Drenatges obstruïts i vidre enlairat introdueixen humitat a prop de connectors i tapisseria. Fallades intermitents i olor a humitat justifiquen retirar revestiments. Segellar per fora sense netejar drenatges pot desviar l'aigua cap a una altra cavitat.
+Desguassos obstruïts i un vidre desenganxat fan entrar humitat a prop de connectors i tapisseria. Les avaries intermitents i l'olor d'humitat justifiquen desmuntar els revestiments. Segellar des de fora sense netejar els desguassos pot desviar l'aigua cap a una altra cavitat.
 
-Aquestes són les àrees del taller que intervenen quan el diagnòstic ho confirma: [motors](/ca/taller-porsche/motors) i [caixes de canvis](/ca/taller-porsche/caixes-de-canvi).
+Aquests són els serveis del taller que hi intervenen quan el diagnòstic ho confirma: [motors](/ca/taller-porsche/motors) i [canvis de marxes](/ca/taller-porsche/caixes-de-canvi).
 
-## Com es manté un Porsche 924?
+## Com mantenir un Porsche 924?
 
-Oli i filtre anual, refrigerant i líquid de frens per temps són el punt de partida. A 2.0 afegeix mesurament CIS i encesa; a Turbo controla oli i pressió; el 924 S gestiona corretges per data i quilometratge.
+Oli i filtre cada any, líquid refrigerant i líquid de frens segons el temps: és el punt de partida. En el 2.0, afegiu-hi les mesures de la CIS i l'encesa; en el Turbo, vigileu l'oli i la pressió; en el 924 S, gestioneu les corretges per data i quilometratge.
 
-Revisa combustible a cada servei rellevant i substitueix línies per edat i condició. Mantingues radiador, ventiladors i termòstat capaços de controlar trànsit i calor. Una agulla estable no demostra que el sistema conservi marge tèrmic.
+Reviseu el circuit d'alimentació a cada revisió important i substituïu els tubs segons l'edat i l'estat. Mantingueu el radiador, els ventiladors i el termòstat en condicions de suportar el trànsit i la calor. Una agulla estable no demostra que el sistema conservi un marge tèrmic.
 
-Caixa de canvis, diferencial, tub de parell i juntes requereixen oli, suports i revisió de fuites. Ajusta embragatge o hidràulic segons versió. Mantingues frens i suspensió com a conjunt i realitza geometria només després d'eliminar folgures.
+El canvi, el diferencial, l'arbre de transmissió i les juntes demanen oli, suports i control de fuites. Regleu l'embragatge o la seva hidràulica segons la versió. Mantingueu frens i suspensió com un conjunt i feu l'alineació només després d'eliminar els jocs.
 
-Neteja drenatges de sostre i porta, protegeix bateria i masses i prova càrrega. Amb ús esporàdic evita arrencades breus. Els recorreguts complets conserven injecció, frens i transmissió millor que deixar el cotxe immòbil amb una bateria nova.
+Netegeu els desguassos del sostre i del portó, protegiu la bateria i les masses i proveu la càrrega. Si el cotxe es fa servir poc, eviteu les arrencades curtes. Uns trajectes complets mantenen la injecció, els frens i la transmissió molt millor que un cotxe aturat amb una bateria nova.
 
-Conserva referències de filtres, corretges, bombes i components CIS muntats. En una gamma amb canvis de proveïdor i mercat, documentar quina peça funciona evita adaptar el cotxe a cada revisió. Si es modifica encesa o bomba, desa també el component original.
+Conserveu les referències dels filtres, les corretges, les bombes i els components CIS muntats. En una gamma amb canvis de proveïdor i de mercat, documentar quina peça funciona evita tornar a adaptar el cotxe a cada revisió. Si es modifica l'encesa o la bomba, conserveu també el component original.
 
-Després de comprar una unitat sense historial, estableix una línia base amb fluids, pressió de combustible, encesa, compressió orientativa, frens, pneumàtics i estat elèctric. Així pots separar necessitats immediates, feines del següent any i millores opcionals.
+Després de comprar un cotxe sense historial, establiu una base de referència: fluids, pressió de gasolina, encesa, compressió orientativa, frens, pneumàtics i estat elèctric. Així podreu separar les necessitats immediates, les feines de l'any següent i les millores opcionals.
 
-Revisa també data de fabricació de pneumàtics, roda de recanvi, gat i punts de suport. Un transaxle que ha estat elevat per la talonera equivocada pot amagar deformació sota revestiment; documentar-ho abans de reparar ajuda a recuperar forma i protecció anticorrosiva.
+Reviseu també la data de fabricació dels pneumàtics, la roda de recanvi, el gat i els punts de recolzament. Un cotxe aixecat pel punt equivocat de l'estrep pot amagar una deformació sota el revestiment; documentar-la abans de la reparació ajuda a recuperar la forma i la protecció anticorrosió.
 
-Les [tarifes de manteniment dels transaxle](/ca/manteniment-porsche-transaxle) orienten l'abast de cada revisió. El pressupost final depèn del que aparegui sobre el cotxe.
+Les nostres [tarifes de manteniment dels transaxle](/ca/manteniment-porsche-transaxle) donen una idea de l'abast de cada revisió. El pressupost final depèn del que reveli el cotxe.
 
-## El que hem fet a Valentín Motors
+## Què hem fet a Valentín Motors
 
-Les inspeccions dels elements essencials i les restauracions de fre del Magazine mostren la prioritat aplicable al 924: seguretat de fluids, direcció i frenada abans d'acabats.
+Les revisions essencials i les restauracions de frens del Magazine mostren la prioritat que val per al 924: seguretat dels fluids, direcció i frenada abans dels acabats.
 
-La guia no atribueix al 924 treballs publicats sobre altres transaxle. Quan hi hagi un projecte específic, el slug es pot afegir sense alterar el contingut tècnic.
+Aquesta guia no atribueix al 924 feines publicades sobre altres transaxle. Quan hi hagi un projecte específic, s'hi podrà afegir sense modificar el contingut tècnic.
 
-## A qui li convé un Porsche 924?
+## Per a qui és un Porsche 924?
 
-Convé a qui busca un clàssic lleuger, pràctic i amb bon equilibri, i accepta dedicar temps a tornar CIS i sistema elèctric a especificació. El 2.0 és l'entrada simple; el 924 S ofereix més rendiment; Turbo i Carrera GT requereixen coneixement i pressupost superiors.
+És per a qui busca un clàssic lleuger, pràctic i ben equilibrat, i accepta dedicar temps a tornar la CIS i la instal·lació elèctrica a l'especificació. El 2.0 és l'entrada senzilla; el 924 S ofereix més prestacions; el Turbo i el Carrera GT demanen més coneixements i pressupost.
 
-No convé qui espera prestacions d'un 944 Turbo o no està disposat a revisar el sistema de combustible antic. Un 944 ofereix més potència i amplada; un 968 refina la fórmula a més cost; un 986 canvia a motor central i descapotable amb manteniment diferent.
+No és per a qui espera les prestacions d'un 944 Turbo o no vol ocupar-se d'un circuit d'alimentació antic. Un 944 ofereix més potència i amplada; un 968 afina la fórmula a un cost més alt; un Boxster 986 passa al motor central i al descapotable, amb un altre manteniment.
 
 ## Treballs relacionats
 

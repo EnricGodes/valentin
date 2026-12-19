@@ -1,14 +1,14 @@
 ---
 title: "Guia Porsche 993: versions, avaries i compra"
 metaTitulo: "Porsche 993: guia de compra, avaries i manteniment"
-metaDescripcion: "Guia del Porsche 993 de 1994 a 1998: Carrera, Turbo i RS, punts d'òxid, fuites, encesa, suspensió i inspecció abans de comprar-ne un."
+metaDescripcion: "Guia del Porsche 993 del 1994 al 1998: Carrera, Turbo i RS, punts de rovell, fuites, encesa, suspensió i inspecció abans de comprar-ne un."
 slugSquarespace: "porsche-993"
 slugFinal: "porsche-993"
 slugOriginal: "porsche-993"
 date: 2026-09-05T09:56:00.000Z
 lang: ca
 categories: ["iconos"]
-excerpt: "Què revisar a l'últim 911 refrigerat per aire: carrosseria, motor, Varioram, doble sistema d’encesa, xassís multibraç i historial real."
+excerpt: "Què cal revisar en l'últim 911 refrigerat per aire: carrosseria, motor, Varioram, doble encesa, xassís multibraç i historial real."
 author: "Enric Godes"
 ctas: []
 ---
@@ -16,48 +16,48 @@ ctas: []
 
 *Porsche 993, perfil de referència de la generació.*
 
-El Porsche 993 és l'últim 911 de sèrie refrigerat per aire i el primer amb un eix del darrere multibraç que va canviar de forma clara el seu comportament. Conserva dimensions compactes, però la carrosseria, climatització, electrònica i suspensió són més complexes que en un 964. Aquesta barreja explica que una unitat amb pintura brillant pugui necessitar una inversió important sota gomes, tapes i passos de roda.
+El Porsche 993 és l'últim 911 de sèrie refrigerat per aire i el primer amb un eix posterior multibraç, que en va canviar clarament el comportament. Manté unes dimensions compactes, però la carrosseria, la climatització, l'electrònica i la suspensió són més complexes que les d'un 964. Aquesta barreja explica per què un cotxe amb la pintura lluent pot demanar una inversió important sota les juntes, les proteccions i els passos de roda.
 
-La compra es decideix menys per la fama de robustesa que no pas per l'execució del manteniment. Fuites, guies de vàlvula, encesa doble, volant d'inèrcia bimassa, evaporador i silentblocks envelleixen de maneres diferents. En cotxes d'alt valor, també cal autenticar opcions, color, números i reparacions estructurals abans de discutir si un quilometratge és baix.
+La compra es decideix menys per la seva fama de robustesa que per la qualitat del manteniment. Fuites, guies de vàlvula, doble encesa, volant bimassa, evaporador i silentblocs envelleixen de maneres diferents. En els cotxes de molt valor també cal autenticar opcions, color, números i reparacions estructurals abans de parlar d'un quilometratge baix.
 
-La inspecció abans de la compra ha de començar en fred, continuar en elevador i acabar amb diagnosi i prova a la carretera. Un 993 pot tolerar petites empremtes; no convé normalitzar fum persistent, òxid en estructura, jocs de direcció ni una climatització anul·lada perquè la seva reparació sigui laboriosa.
+La inspecció abans de la compra ha de començar en fred, continuar a l'elevador i acabar amb un diagnòstic i una prova en carretera. Un 993 pot suportar petits senyals d'ús; no s'han de banalitzar un fum persistent, el rovell estructural, el joc a la direcció o una climatització inservible perquè la reparació és laboriosa.
 
-## Fitxa del Porsche 993
+## El Porsche 993 en breu
 
 :::ficha
 - **Anys** · 1994-1998
 - **Carrosseries** · Coupé, Cabriolet i Targa
-- **Motor** · Bòxer de sis cilindres refrigerat per aire, 3,6-3,8 l
-- **Potència** · 272-450 CV segons versió europea
+- **Motor** · Sis cilindres bòxer refrigerat per aire, 3,6-3,8 l
+- **Potència** · 272-450 CV segons la versió europea
 - **Canvi** · Manual de 6 marxes o Tiptronic S de 4
 - **Producció** · 68.881 unitats
 :::
 
-## Quina versió del Porsche 993 triar?
+## Quin Porsche 993 triar?
 
 ### Carrera
 
-3,6 litres, 272 CV a l'inici i 285 CV amb Varioram des del 1995/1996 segons mercat i any model. Propulsió del darrere, canvi manual o Tiptronic i carrosseria estreta.
+3,6 litres, 272 CV al principi i 285 CV amb el Varioram des del 1995/1996, segons el mercat i l'any model. Propulsió, canvi manual o Tiptronic i carrosseria estreta.
 
 ### Carrera 4
 
-Tracció total més lleugera i senzilla que la del 964 Carrera 4, amb la mateixa potència atmosfèrica. Revisa manxa, transmissió davantera, pneumàtics equivalents i absència de tensions o sorolls.
+Una tracció integral més lleugera i senzilla que la del 964 Carrera 4, amb la mateixa potència atmosfèrica. Reviseu manxa, transmissió davantera, pneumàtics equivalents i que no hi hagi estrebades ni sorolls.
 
 ### Carrera S i 4S
 
-Carrosseria ampla d'aspecte Turbo. El 4S incorpora tracció total i equip proper al Turbo; el Carrera S manté propulsió. La prima exigeix verificar que no sigui una conversió estètica.
+La carrosseria ampla d'estil Turbo. El 4S té tracció integral i un equipament proper al Turbo; el Carrera S manté la propulsió. El sobrepreu obliga a verificar que no és una transformació estètica.
 
 ### Targa
 
-Fes servir un sostre de vidre lliscant específic, no el panell desmuntable clàssic. El seu funcionament, guies, cortineta, segellat i disponibilitat de peces mereixen una prova completa.
+Fa servir un sostre de vidre corredís específic, no el panell desmuntable clàssic. Funcionament, guies, cortineta, estanquitat i disponibilitat de recanvis mereixen una prova completa.
 
 ### Turbo
 
-Des del 1995, biturbo, tracció total i 408 CV; el Turbo S va aconseguir 450 CV. Comprova turbos, fuites, transmissió, frens, conductes i autenticitat de qualsevol preparació.
+Des del 1995, biturbo, tracció integral i 408 CV; el Turbo S arriba als 450 CV. Reviseu turbos, fuites, transmissió, frens, tubs i l'autenticitat de cada preparació.
 
 ### Carrera RS i GT2
 
-El RS 3.8 lliura 300 CV; el GT2 parteix de 430 CV i evoluciona a 450 CV. Són cotxes escassos on historial esportiu, carrosseria, peces lleugeres i números requereixen peritatge especialitzat.
+El RS 3.8 dona 300 CV; el GT2 parteix de 430 CV fins a arribar als 450. Són cotxes rars, l'historial de competició, la carrosseria, els components alleugerits i els números dels quals demanen un peritatge especialitzat.
 
 ![Porsche 911 de la generació 993](/img/magazine/guia-porsche-993-01.jpg)
 
@@ -65,73 +65,73 @@ El RS 3.8 lliura 300 CV; el GT2 parteix de 430 CV i evoluciona a 450 CV. Són co
 
 ## Què cal revisar abans de comprar un Porsche 993?
 
-Verifica VIN, etiquetes d'opcions, color d'origen i números de motor i caixa de canvis quan el valor depengui d'autenticitat. Busca factures de feines, lectures de quilometratge i fotografies anteriors. Un llibre segellat sense detall no prova quines juntes, guies, embragatge o suspensió s'han renovat.
+Verifiqueu el VIN, les etiquetes d'opcions, el color original i els números de motor i canvi quan el valor depèn de l'autenticitat. Busqueu factures, lectures del quilometratge i fotos antigues. Un llibre segellat sense detalls no demostra quines juntes, guies, embragatge o components de suspensió s'han renovat.
 
-Arrenca completament en fred i observa fum, taquès, ralentí i pressió. En calent prova retenció i acceleració, mesura fuites i compressió si hi ha dubtes i revisa consum documentat. Fum després d'una llarga retenció pot orientar guies de vàlvula, però cal separar oli extern, retens i desgast intern.
+Arrenqueu completament en fred i observeu fum, taquets, ralentí i pressió. En calent, proveu retenció i acceleració, mesureu estanquitat i compressió si hi ha dubtes i comproveu el consum documentat. Un fum després d'una retenció llarga pot fer pensar en les guies de vàlvula, però cal distingir oli exterior, juntes i desgast intern.
 
-Inspecciona tapes de distribució, tapes de balancins, retorns i unió motor-caixa de canvis. Revisa el doble distribuïdor, la corretja i ventilació. Comprovar espurna a les dotze bugies i estat de cables evita acceptar com a normal un motor que treballa parcialment.
+Inspeccioneu les tapes de la distribució, les tapes de balancins, els retorns i la unió entre motor i canvi. Reviseu el doble distribuïdor, la seva corretja i la ventilació. Comprovar l'espurna a les dotze bugies i l'estat dels cables evita acceptar com a normal un motor que només funciona en part.
 
 ![Porsche 911 de la generació 993](/img/magazine/guia-porsche-993-02.jpg)
 
 *Porsche 911 de la generació 993. Foto: OSX, [Public domain](https://creativecommons.org/publicdomain/mark/1.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1997_Porsche_911_Carrera_(993)_convertible_(2011-11-18)_02.jpg).*
 
-Aixeca gomes de parabrises i vidre amb cura, revisa marcs, canalons, bases d'aleta, passos del darrere, suports de para-xocs, terres i punts d'elevació. A les portes, comprova l'ancoratge del limitador: una esquerda mal reparada al pilar torna a obrir-se.
+Aixequeu amb cura les juntes del parabrises i de la lluneta i reviseu marcs, canaleres, bases de les aletes, passos de roda posteriors, suports dels para-xocs, terres i punts d'elevació. A les portes, comproveu la fixació del tirant: una esquerda del pilar mal reparada es torna a obrir.
 
-Prova climatització durant prou temps. L'evaporador pot perdre sense deixar un toll evident i substituir-lo implica moltes hores. Comprova també ventiladors, calefacció, aleró, elevallunes, tancament, sostre i consum paràsit de bateria.
+Feu funcionar la climatització prou estona. L'evaporador pot perdre sense deixar taques visibles, i substituir-lo demana moltes hores. Comproveu també ventiladors, calefacció, aleró, elevavidres, tancament centralitzat, sostre i consum parasitari de la bateria.
 
-A la carretera busca estabilitat en frenada, direcció centrada i suports progressius. Cops secs o deriva assenyalen braços, ròtules, amortidors o geometria; pneumàtics vells poden disfressar o amplificar el problema. A Tiptronic exigeix funcionament suau amb el motor fred i calent.
+A la carretera, busqueu estabilitat en frenada, una direcció centrada i transferències de càrrega progressives. Cops secs o una desviació indiquen braços, ròtules, amortidors o geometria; uns pneumàtics vells poden amagar o amplificar el problema. En un Tiptronic, exigiu un funcionament suau tant en fred com en calent.
 
 ## Avaries conegudes del Porsche 993
 
 ### Fuites d'oli
 
-Olor en calefacció, fum en aturar-se o gotes sobre intercanviadors requereixen localitzar la fuita. Tapes i retens es poden reparar sense obrir el motor, mentre que altres pèrdues coincideixen amb desgast intern. Netejar, aplicar traçador si escau i revisar després evita pressupostos basats en brutícia antiga.
+Una olor a la calefacció, fum amb el cotxe aturat o gotes als bescanviadors obliguen a localitzar la fuita. Tapes i retens es poden reparar sense obrir el motor, mentre que altres fuites acompanyen un desgast intern. Netejar, fer servir un traçador si cal i tornar a revisar evita pressupostos basats en brutícia antiga.
 
-### Guies de vàlvula i consum d'oli
+### Guies de vàlvula i consum
 
-Fum blavós en retenció o en tornar a accelerar, consum creixent i dipòsits en bugies justifiquen mesuraments. Deixar avançar el desgast augmenta consum, embruta càmeres i catalitzadors i pot acabar exigint una revisió de culates més àmplia.
+Un fum blavós en retenció o en tornar a accelerar, un consum creixent i dipòsits a les bugies justifiquen prendre mesures. Deixar avançar el desgast augmenta el consum, embruta cambres i catalitzadors i pot acabar obligant a una intervenció més àmplia a les culates.
 
 ### Doble distribuïdor i encesa
 
-Una corretja interna o un cable defectuós pot deixar part del doble sistema d’encesa fora de servei. El motor encara funciona, però empitjoren combustió i temperatura. La ventilació correcta i la inspecció periòdica són més econòmiques que no pas reparar danys per detonació.
+Una corretja interna o un cable defectuós poden deixar fora de servei una part de la doble encesa. El motor continua girant, però la combustió i la temperatura empitjoren. Una bona ventilació i una inspecció regular costen menys que reparar els danys del picat.
 
-### Òxid en marcs i suports
+### Rovell als marcs i als suports
 
-Bombolles al costat de llunes, humitat, segellador recent o suports de para-xocs debilitats demanen desmuntatge parcial abans de valorar. Pintar per sobre reté corrosió i pot amagar una reparació estructural. La factura depèn de l'extensió real, no de la mida visible.
+Bombolles prop dels vidres, humitat, massilla recent o suports dels para-xocs afeblits obliguen a un desmuntatge parcial abans de cap estimació. Pintar-hi a sobre tanca la corrosió a dins i pot amagar una reparació estructural. La factura depèn de l'extensió real, no de la visible.
 
 ### Suspensió multibraç i direcció
 
-Silentblocks endurits, ròtules i amortidors gastats redueixen la precisió que distingeix el 993. Si el cotxe segueix roderes, colpeja o gasta pneumàtics de forma irregular, corregeix jocs abans d'alinear. Barrejar components nous i esgotats produeix un resultat incoherent.
+Silentblocs endurits i ròtules i amortidors gastats fan perdre la precisió que distingeix el 993. Si el cotxe segueix els solcs, pica o desgasta els pneumàtics de manera irregular, elimineu els jocs abans de fer l'alineació. Barrejar peces noves i cansades dona un resultat incoherent.
 
 ### Evaporador i climatització
 
-Recarregar gas cada temporada no repara una fuita. Pressió que cau, olor, ventiladors irregulars o manca de calor s'han de diagnosticar per circuit. Posposar l'evaporador no sol trencar el motor, però afecta l'ús, l'desentelament i el valor, i convé incloure'l en el preu de compra.
+Recarregar el gas cada temporada no repara una fuita. Una pressió que baixa, una olor, ventiladors irregulars o poca calor s'han de diagnosticar circuit per circuit. Ajornar l'evaporador no sol malmetre el motor, però afecta l'ús, el desentelament i el valor, i s'ha de tenir en compte en el preu de compra.
 
-Aquestes són les àrees del taller que intervenen quan el diagnòstic ho confirma: [motors](/ca/taller-porsche/motors) i [pintura i carrosseria](/ca/taller-porsche/pintura-carrosseria).
+Aquests són els serveis del taller que hi intervenen quan el diagnòstic ho confirma: [motors](/ca/taller-porsche/motors) i [pintura i carrosseria](/ca/taller-porsche/pintura-carrosseria).
 
-## Com es manté un Porsche 993?
+## Com mantenir un Porsche 993?
 
-Programa oli i filtre almenys una vegada a l'any en ús ocasional i registra pressió, fuites i consum. Una revisió visual repetida permet saber si una sudoració roman estable. Controla conductes de combustible i oli, corretges i elements d'encesa per edat.
+Preveieu oli i filtre almenys un cop l'any si el cotxe es fa servir poc, i anoteu pressió, fuites i consum. Una revisió visual repetida diu si una suor es manté estable. Reviseu els tubs de gasolina i d'oli, les corretges i els components de l'encesa segons l'edat.
 
-Al servei de manteniment complet inclou bugies, filtres, reglatge de vàlvules quan correspongui, doble distribuïdor i anàlisi de fuites. Varioram ha d'accionar sense pèrdues ni errors. No atribueixis una manca de potència a l'edat fins a comprovar encesa, admissió i compressió.
+La revisió gran ha d'incloure bugies, filtres, reglatge de vàlvules on calgui, doble distribuïdor i anàlisi de les fuites. El Varioram ha de funcionar sense fuites ni defectes. No atribuïu a l'edat una falta de potència abans d'haver comprovat encesa, admissió i compressió.
 
-Renova líquid de frens per temps i revisa pinces, discos, flexibles i fre de mà. Canvis i diferencials necessiten lubrificant correcte i control de fuites; a Carrera 4, afegeix transmissió davantera. A Tiptronic documenta servei, temperatura i estat del fluid.
+Renoveu el líquid de frens segons el temps i reviseu pinces, discos, flexibles i fre de mà. Canvis i diferencials demanen el lubricant correcte i un control de fuites; en un Carrera 4, afegiu-hi la transmissió davantera. En un Tiptronic, documenteu manteniment, temperatura i estat del fluid.
 
-La suspensió es manté com a conjunt: braços, amortidors, copel·les, ròtules, alçades i geometria. Després de qualsevol intervenció munta pneumàtics d'edat i especificació coherents. Un mantenidor de bateria hi ajuda, però no substitueix recorreguts complets i regulars.
+La suspensió es manté com un conjunt: braços, amortidors, suports, ròtules, alçades i geometria. Després de cada intervenció, munteu pneumàtics d'edat i especificació coherents. Un mantenidor de càrrega ajuda, però no substitueix trajectes complets i regulars.
 
-Les [tarifes de manteniment del 911](/ca/manteniment-porsche-911) orienten l'abast de cada revisió. El pressupost final depèn del que aparegui sobre el cotxe.
+Les nostres [tarifes de manteniment del 911](/ca/manteniment-porsche-911) donen una idea de l'abast de cada revisió. El pressupost final depèn del que reveli el cotxe.
 
-## El que hem fet a Valentín Motors
+## Què hem fet a Valentín Motors
 
-Els treballs de motor i carrosseria publicats per Valentín Motors sobre generacions refrigerades per aire ensenyen el mateix mètode aplicable al 993: desmuntar només després de diagnosticar, mesurar abans de demanar peces i documentar cada fase.
+Les feines de motor i carrosseria publicades per Valentín Motors sobre les generacions refrigerades per aire mostren el mateix mètode que val per al 993: desmuntar només després del diagnòstic, mesurar abans de demanar recanvis i documentar cada fase.
 
-Quan no hi ha un article específic del model, evitem presentar un altre projecte com si ho fos. La inspecció del 993 es recolza en la seva pròpia arquitectura i l'estat del cotxe concret.
+Quan no hi ha cap article específic del model, no presentem un altre projecte com si ho fos. La inspecció d'un 993 es basa en la seva arquitectura i en l'estat del cotxe concret.
 
-## A qui li convé un Porsche 993?
+## Per a qui és un Porsche 993?
 
-Convé a qui vol el darrer 911 refrigerat per aire amb un xassís més estable i una ergonomia raonable per viatjar. Carrera i Carrera 4 són utilitzables; S, 4S i Turbo afegeixen valor, amplada, consumibles i necessitat d'autenticar. Estat i traçabilitat justifiquen més la prima que un odòmetre baix.
+És per a qui vol l'últim 911 refrigerat per aire, amb un xassís més estable i una ergonomia raonable per viatjar. El Carrera i el Carrera 4 es poden fer servir; l'S, el 4S i el Turbo hi afegeixen valor, amplada, consumibles i necessitat d'autenticació. L'estat i la traçabilitat justifiquen el sobrepreu més que un comptaquilòmetres baix.
 
-No convé a qui evita feines de carrosseria ocultes o pretén mantenir-lo sense especialista. Un 964 ofereix una experiència anterior i direcció més clàssica; un 996 costa menys i climatitza millor, però canvia a aigua i obre una altra llista d'inspecció.
+No és per a qui vol evitar feines de carrosseria amagades o pretén mantenir-lo sense un especialista. Un 964 ofereix una experiència més antiga i una direcció més clàssica; un 996 costa menys i climatitza millor, però passa a la refrigeració per aigua i obre una altra llista de comprovacions.
 
 ## Treballs relacionats
 

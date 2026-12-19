@@ -1,7 +1,7 @@
 ---
 title: "Guia Porsche 968: versions, avaries i compra"
 metaTitulo: "Porsche 968: guia de compra, Variocam i manteniment"
-metaDescripcion: "Guia del Porsche 968 de 1991 a 1995: Coupé, Cabriolet i Club Sport, Variocam, corretges, transaxle i inspecció abans de comprar-ne un."
+metaDescripcion: "Guia del Porsche 968 del 1991 al 1995: Coupé, Cabriolet i Club Sport, Variocam, corretges, transaxle i inspecció abans de comprar-ne un."
 slugSquarespace: "porsche-968"
 slugFinal: "porsche-968"
 slugOriginal: "porsche-968"
@@ -16,48 +16,48 @@ ctas: []
 
 *Porsche 968, perfil de referència de la generació.*
 
-El Porsche 968 és l'evolució final de la família transaxle de quatre cilindres. El seu motor de tres litres lliura 240 CV i combina distribució per corretja amb un sistema Variocam accionat mitjançant cadena entre arbres. També ofereix canvi manual de sis marxes o Tiptronic i carrosseries Coupé, Cabriolet i Club Sport. Aquesta concentració de solucions específiques exigeix una inspecció diferent de la d'un 944 bàsic.
+El Porsche 968 és l'evolució final de la família transaxle de quatre cilindres. El seu motor de tres litres dona 240 CV i combina una distribució per corretja amb un sistema Variocam de cadena entre els arbres de lleves. També ofereix un canvi manual de sis marxes o Tiptronic i carrosseries Coupé, Cabriolet i Club Sport. Aquesta concentració de solucions específiques demana una inspecció diferent de la d'un 944 de base.
 
-La producció curta i el valor creixent han afavorit conversions estètiques al Club Sport i reparacions amb peces d'altres variants. Abans de pagar una prima cal verificar codis d'opció, seients, elevallunes, aïllament, llantes, suspensió i color. Una unitat alleugerida després pot ser bona per conduir, però no té la mateixa identitat.
+La producció curta i el valor creixent han afavorit transformacions estètiques en Club Sport i reparacions amb components d'altres versions. Abans de pagar un sobrepreu, verifiqueu codis d'opcions, seients, elevavidres, insonorització, llantes, suspensió i color. Un cotxe alleugerit més endavant pot ser agradable de conduir, però no té la mateixa identitat.
 
-Des del taller, distribució i Variocam precedeixen la prova llarga si no hi ha factures fiables. Després es valoren oli, refrigeració, volant d'inèrcia bimassa, embragatge, tub de parell i transaxle. Un 968 sa ha de lliurar parell de forma neta; vibració, cops superior o brunzit posterior necessiten diagnòstic, no explicació per quilometratge.
+Al taller, la distribució i el Variocam van abans d'una prova llarga si no hi ha factures fiables. Després es valoren l'oli, la refrigeració, el volant bimassa, l'embragatge, l'arbre de transmissió i el transaxle. Un 968 sa ha de lliurar el parell de manera neta; les vibracions, un cop a la part alta del motor o un brunzit al darrere demanen un diagnòstic, no una explicació lligada al quilometratge.
 
-## Fitxa del Porsche 968
+## El Porsche 968 en breu
 
 :::ficha
 - **Anys** · 1991-1995
 - **Carrosseries** · Coupé i Cabriolet
 - **Motor** · Quatre cilindres davanter, 3,0 l, 16 vàlvules i Variocam
-- **Potència** · 240-305 CV en versions de producció
+- **Potència** · 240-305 CV en les versions de sèrie
 - **Canvi** · Manual de 6 marxes o Tiptronic de 4
 - **Producció** · 12.776 unitats
 :::
 
-## Quina versió del Porsche 968 triar?
+## Quin Porsche 968 triar?
 
 ### 968 Coupé
 
-La versió principal, 240 CV, porta i configuració 2+2. Manual i Tiptronic ofereixen caràcters diferents; historial de distribució, Variocam i transmissió importa més que la caixa de canvis escollida.
+La versió principal, 240 CV, portó i configuració 2+2. El manual i el Tiptronic ofereixen caràcters diferents; l'historial de la distribució, el Variocam i la transmissió compta més que el canvi escollit.
 
 ### 968 Cabriolet
 
-Mateix motor de 240 CV amb carrosseria oberta. Revisa sostre de lona, motors, microinterruptors, drenatges, reforços, ajustament de portes i humitat en mòduls o catifes.
+El mateix motor de 240 CV amb una carrosseria oberta. Reviseu capota, motors, interruptors, desguassos, reforços, ajust de les portes i humitat als mòduls o a la moqueta.
 
 ### 968 Club Sport
 
-240 CV i alleugerament mitjançant seients, menor aïllament i equipament simplificat segons mercat. Opcions podien tornar confort, per la qual cosa l'autenticitat es comprova per codis, no per absència de seients del darrere.
+240 CV i un alleugeriment gràcies als seients, a menys insonorització i a un equipament simplificat segons el mercat. Algunes opcions podien recuperar confort; l'autenticitat es verifica, doncs, pels codis, no per l'absència de places posteriors.
 
 ### 968 Sport
 
-Versió oferta en alguns mercats amb elements del Club Sport i més equipament. No s'ha de confondre amb una denominació informal aplicada a un Coupé modificat.
+Versió oferta en alguns mercats, amb elements del Club Sport i més equipament. No s'ha de confondre amb un nom informal donat a un Coupé modificat.
 
 ### 968 Turbo S
 
-Producció molt escassa, motor sobrealimentat de 305 CV i components específics. Qualsevol unitat exigeix peritatge d'identitat, carrosseria, motor, transmissió i procedència.
+Producció molt limitada, motor sobrealimentat de 305 CV i components específics. Cada exemplar demana un peritatge d'identitat, carrosseria, motor, transmissió i procedència.
 
 ### 968 Turbo RS
 
-Variant de competició fabricada en números mínims. La seva valoració correspon a especialistes en cotxes de carrera i documentació històrica, no a una precompra convencional de carretera.
+Versió de competició construïda en un nombre mínim. La seva valoració correspon a especialistes en cotxes de competició i documentació històrica, no a una inspecció normal abans de la compra d'un cotxe de carrer.
 
 ![Porsche 968 Coupé](/img/magazine/guia-porsche-968-01.jpg)
 
@@ -65,77 +65,77 @@ Variant de competició fabricada en números mínims. La seva valoració corresp
 
 ## Què cal revisar abans de comprar un Porsche 968?
 
-Demana factures de la corretja de distribució, la corretja d'equilibrat, els rodets, els tensors i la bomba d'aigua. Han d'incloure data i quilometratge. Si falten, preveu una intervenció immediata i evita una prova llarga, perquè una ruptura pot provocar contacte amb les vàlvules.
+Exigiu les factures de la corretja de distribució, la corretja d'equilibrat, els rodets, els tensors i la bomba d'aigua, amb data i quilometratge. Si no n'hi ha, considereu la intervenció immediata i eviteu una prova llarga, perquè un trencament pot provocar un contacte de les vàlvules.
 
-Obre la tapa superior necessària per inspeccionar cadena Variocam, patins, tensor i dents dels arbres. L'espessor del patí i la condició de les dents importen encara que no hi hagi soroll. Encenalls plàstics o marques irregulars eleven la urgència.
+Desmunteu la tapa superior necessària per inspeccionar la cadena del Variocam, els patins, el tensor i els dentats dels arbres. El gruix del patí i l'estat dels dentats compten fins i tot sense soroll. Fragments de plàstic o marques irregulars fan més urgent la intervenció.
 
-Arrenca en fred, comprova pressió, fum, fuites i vibració. Revisa oli en refrigerant, carcassa del refredador, retens i part frontal. Un eix de mal calat equilibrat o una corretja incorrecta poden fer que un motor sa sembli aspre.
+Arrenqueu en fred i comproveu pressió, fum, fuites i vibracions. Busqueu oli al líquid refrigerant, reviseu la caixa del radiador d'oli, els retens i la part davantera del motor. Un arbre d'equilibrat desfasat o una corretja incorrecta poden fer semblar aspre un motor sa.
 
 ![Porsche 968 Coupé](/img/magazine/guia-porsche-968-02.jpg)
 
 *Porsche 968 Coupé. Foto: Calreyn88, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Porsche_968_(11994).jpg).*
 
-Prova embragatge, volant d'inèrcia bimassa i manual de sis marxes amb el motor fred i calent. Escolta tub de parell i transaxle a càrrega constant i retenció. A Tiptronic comprova selecció, canvis, fuites i servei documentat, sense tractar el fluid com a permanent.
+Proveu l'embragatge, el volant bimassa i el canvi manual de sis marxes en fred i en calent. Escolteu l'arbre de transmissió i el transaxle amb càrrega constant i en retenció. En un Tiptronic, reviseu selecció, canvis, fuites i manteniment documentat, sense considerar el fluid permanent.
 
-Inspecciona taloneres, punts d'elevació, bateria, terres, passos, porta i segellat de la lluna. Revisa alineació de fars, capós i aletes per detectar cops. A Cabriolet hi afegeix reforços, sostre de lona, drenatges i funcionament de microinterruptors.
+Inspeccioneu estreps, punts d'elevació, zona de la bateria, terres, passos de roda, portó i junta de la lluneta. Reviseu l'alineació de fars, capó i aletes per detectar cops. En un Cabriolet, afegiu-hi els reforços, la capota, els desguassos i el funcionament dels interruptors.
 
-Per a Club Sport contrasta VIN i codis d'opció amb seients, llantes, suspensió, elevallunes, coixí de seguretat, aïllament i color. Una recreació pot conduir bé, però el preu i l'assegurança han de reflectir la identitat real i les modificacions declarades.
+En un Club Sport, creueu el VIN i els codis d'opcions amb seients, llantes, suspensió, elevavidres, airbag, insonorització i color. Una recreació pot anar bé, però el preu i l'assegurança han de reflectir la seva identitat real i les modificacions declarades.
 
 ## Avaries conegudes del Porsche 968
 
 ### Corretges, rodets i bomba d'aigua
 
-Xiulet, copejament, pèrdua o historial vençut obliguen a revisar abans de circular. El muntatge requereix tensió i calat precisos, inclosos els eixos d'equilibrat. Una bomba bloquejada o rodet gripat pot destruir una corretja recent instal·lada.
+Un xiulet, una corretja que bat, una fuita o un historial caducat obliguen a revisar abans de conduir. El muntatge demana una tensió i una posada a punt precises, arbres d'equilibrat inclosos. Una bomba bloquejada o un rodet gripat poden destruir una corretja acabada de muntar.
 
-### Patins i cadena Variocam
+### Patins i cadena del Variocam
 
-Soroll superior, plàstic en oli o patí prim anticipen danys de cadena i dents d'arbre. Si salta, la culata pot patir contacte intern. Substituir només el patí sense mesurar tensor, cadena i rodes dentades pot deixar la causa activa.
+Un soroll a la part alta del motor, plàstic a l'oli o un patí aprimat anuncien danys a la cadena i als dentats dels arbres. Si salta, la culata pot patir un contacte intern. Substituir només el patí sense mesurar tensor, cadena i pinyons pot deixar la causa al seu lloc.
 
-### Refredador d'oli i juntes
+### Radiador d'oli i juntes
 
-Emulsió, oli en dipòsit d'expansió o fuita exterior exigeix prova per distingir carcassa, culata i altres fonts. Després de reparar cal netejar tots dos circuits i confirmar estabilitat. Fluids barrejats fan malbé maneguets, coixinets i capacitat de refrigeració.
+Una emulsió, oli al vas o una fuita exterior obliguen a fer una prova per distingir la caixa, la culata i altres orígens. Després de la reparació cal netejar tots dos circuits i confirmar l'estabilitat. Els fluids barrejats fan malbé tubs, coixinets i capacitat de refrigeració.
 
 ### Volant bimassa i embragatge
 
-Traqueteig en apagar, vibració, pedal irregular o patinament sota par assenyalen components diferents. L'accés és laboriós; durant el desmuntatge cal mesurar volant, disc, premsa, coixinet, forquilla i retens per evitar repetir mà d'obra.
+Cops en aturar el motor, vibracions, un pedal irregular o un patinatge amb parell indiquen components diferents. L'accés és llarg; durant el desmuntatge convé mesurar volant, disc, plat de pressió, coixinet de desembragatge, forquilla i retens per no pagar dues vegades la mà d'obra.
 
 ### Transaxle i rodament del pinyó
 
-Brunzit que varia amb càrrega, joc o partícules en oli requereixen localitzar diferencial, pinyó, tub de parell o rodaments. Seguir circulant pot fer malbé engranatges reutilitzables. El soroll de pneumàtic s'ha de descartar mitjançant prova i elevador.
+Un brunzit que canvia amb la càrrega, joc o partícules a l'oli obliguen a localitzar el diferencial, el pinyó, l'arbre de transmissió o els rodaments. Continuar conduint pot malmetre engranatges aprofitables. El soroll dels pneumàtics s'ha de descartar amb una prova en carretera i a l'elevador.
 
-### Portó, fars i sistema elèctric
+### Portó, fars i instal·lació elèctrica
 
-Lluna desenganxada, humitat, fars que no completen cicle o quadre intermitent solen relacionar-se amb drenatges, masses i mecanismes envellits. Segellar la porta sense ajustar marc i desguassos desplaça l'aigua i no elimina torsió ni soroll.
+Una lluneta desenganxada, humitat, fars que no completen el cicle o instruments intermitents depenen sovint de desguassos, masses i mecanismes envellits. Segellar el portó sense arreglar el marc i els desguassos desplaça l'aigua i no elimina ni la torsió ni el soroll.
 
-Aquestes són les àrees del taller que intervenen quan el diagnòstic ho confirma: [motors](/ca/taller-porsche/motors) i [caixes de canvis](/ca/taller-porsche/caixes-de-canvi).
+Aquests són els serveis del taller que hi intervenen quan el diagnòstic ho confirma: [motors](/ca/taller-porsche/motors) i [canvis de marxes](/ca/taller-porsche/caixes-de-canvi).
 
-## Com es manté un Porsche 968?
+## Com mantenir un Porsche 968?
 
-Gestiona corretges per temps i quilometratge amb comprovació de tensió posterior. Inspecciona Variocam a cada intervenció rellevant i registra gruix de patins, cadena i dents. Una factura detallada protegeix el motor i el valor del cotxe.
+Gestioneu les corretges segons el temps i el quilometratge, amb una revisió posterior de la tensió. Inspeccioneu el Variocam a cada intervenció important i anoteu el gruix dels patins, la cadena i els dentats. Una factura detallada protegeix el motor i el valor del cotxe.
 
-Oli i filtre anual, refrigerant correcte i líquid de frens per temps creen una base. Revisa refredador, línies de combustible, bomba, ventiladors i termòstat. Mantingues net el frontal per conservar marge tèrmic.
+Oli i filtre cada any, el líquid refrigerant correcte i el líquid de frens segons el temps en són la base. Reviseu el radiador d'oli, els tubs de gasolina, la bomba, els ventiladors i el termòstat. Mantingueu net el frontal per preservar el marge tèrmic.
 
-Canvia lubricant de manual o Tiptronic i diferencial segons pla i ús, controlant partícules i fuites. Revisa embragatge, volant, tub de parell i juntes. Després de suspensió o pneumàtics, alinea només amb braços i alçades verificats.
+Canvieu el lubricant del canvi manual o Tiptronic i del diferencial segons el pla i l'ús, vigilant partícules i fuites. Reviseu embragatge, volant, arbre de transmissió i retens. Després d'una intervenció a la suspensió o als pneumàtics, feu l'alineació només amb braços i alçades verificats.
 
-Neteja drenatges de sostre, porta i Cabriolet, prova bateria i masses i utilitza el cotxe amb recorreguts complets. Abans de restaurar acabats, resol aigua, combustible i distribució; són les àrees que converteixen una unitat emmagatzemada en una reparació més gran.
+Netegeu els desguassos del sostre, del portó i del Cabriolet, proveu la bateria i les masses i feu servir el cotxe en trajectes de veritat. Abans de restaurar els acabats, resoleu l'aigua, la gasolina i la distribució: són els àmbits que converteixen un cotxe aturat en una gran reparació.
 
-En una unitat acabada d'adquirir sense historial, crea un full de referència amb pressió d'oli, compressió o fuites si escau, tensió de corretges, estat Variocam, temperatura, residus en fluids i soroll del transaxle. Repetir aquestes observacions permet detectar canvi abans que aparegui una avaria oberta.
+En un cotxe acabat de comprar sense historial, establiu una fitxa de referència: pressió d'oli, compressió o estanquitat si cal, tensió de les corretges, estat del Variocam, temperatura, residus als fluids i soroll del transaxle. Repetir aquestes observacions permet detectar un canvi abans que aparegui una avaria de debò.
 
-Després d'aixecar el cotxe, revisa que els quatre punts de suport conserven la forma i la protecció. El dany d'elevació obre la pintura i comença la corrosió on no es veu des de dalt. Corregeix i segella abans de tornar revestiments.
+Després d'aixecar el cotxe, comproveu que els quatre punts de recolzament conserven la forma i la protecció. Els danys per elevació obren la pintura i inicien una corrosió invisible des de dalt. Corregiu-los i protegiu-los abans de tornar a muntar els revestiments.
 
-Les [tarifes de manteniment dels transaxle](/ca/manteniment-porsche-transaxle) orienten l'abast de cada revisió. El pressupost final depèn del que aparegui sobre el cotxe.
+Les nostres [tarifes de manteniment dels transaxle](/ca/manteniment-porsche-transaxle) donen una idea de l'abast de cada revisió. El pressupost final depèn del que reveli el cotxe.
 
-## El que hem fet a Valentín Motors
+## Què hem fet a Valentín Motors
 
-Valentín Motors ha documentat la reconstrucció d'un motor 968 i altres feines sobre unitats d'aquesta família, mostrant mesurament, mecanitzat i muntatge en lloc de limitar-se al resultat exterior.
+Valentín Motors ha documentat la rehabilitació d'un motor de 968 i altres feines en cotxes d'aquesta família, mostrant mesures, mecanitzats i muntatge en lloc del simple resultat exterior.
 
-Aquest procés és especialment rellevant per a Variocam i cilindres: l'abast es decideix després de desmuntar i de mesurar, no per una llista tancada de peces.
+Aquest procés és especialment important per al Variocam i els cilindres: l'abast de la feina es decideix després del desmuntatge i la mesura, no segons una llista tancada de recanvis.
 
-## A qui li convé un Porsche 968?
+## Per a qui és un Porsche 968?
 
-Convé a qui vol el transaxle de quatre cilindres més desenvolupat, amb parell, practicitat i una producció continguda. Coupé manual ofereix l'experiència més directa; Tiptronic facilita ús relaxat; Club Sport interessa si autenticitat i menor confort encaixen de debò.
+És per a qui vol el transaxle de quatre cilindres més reeixit, amb parell, practicitat i producció limitada. El Coupé manual ofereix l'experiència més directa; el Tiptronic facilita un ús relaxat; el Club Sport té sentit si l'autenticitat i un confort menor us convenen de debò.
 
-No convé a qui pretén estalviar ajornant corretges o Variocam, ni a qui paga una prima Club Sport sense veure codis. Un 944 S2 s'aproxima per arquitectura i costa diferent; un 928 afegeix V8 i complexitat; un 986 ofereix motor central i sensacions de conducció més modernes.
+No és per a qui vol estalviar ajornant les corretges o el Variocam, ni per a qui paga un sobrepreu de Club Sport sense veure els codis. Un 944 S2 s'hi acosta per arquitectura i té un altre cost; un 928 hi afegeix un V8 i complexitat; un 986 ofereix motor central i un tacte més modern.
 
 ## Treballs relacionats
 
