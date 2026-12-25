@@ -40,9 +40,11 @@ export function iniciarEventos(): void {
     const a = (e.target as Element)?.closest?.('a');
     if (!a) return;
     const href = a.getAttribute('href') ?? '';
+    // Que boton de la ficha se ha pulsado: el del hero, el de la barra...
+    const lugar = a.dataset.lugar;
 
     if (href.startsWith('tel:')) {
-      evento('click_telefono', { ...contexto(), telefono: href.slice(4) });
+      evento('click_telefono', { ...contexto(), telefono: href.slice(4), lugar });
     } else if (href.startsWith('mailto:')) {
       evento('click_email', { ...contexto(), destino: href.slice(7) });
     } else if (/wa\.me|api\.whatsapp\.com/.test(href)) {
@@ -50,7 +52,7 @@ export function iniciarEventos(): void {
     } else if (a.classList.contains('cta')) {
       // El CTA de una ficha es la senal de intencion mas fuerte del sitio
       evento(contexto().coche ? 'solicitar_info_coche' : 'click_cta',
-             { ...contexto(), texto: a.textContent?.trim().slice(0, 40) });
+             { ...contexto(), texto: a.textContent?.trim().slice(0, 40), lugar });
     } else if (a.classList.contains('car-card')) {
       evento('ver_ficha_coche', {
         coche: a.getAttribute('href')?.split('/').pop(),

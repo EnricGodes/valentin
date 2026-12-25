@@ -2774,6 +2774,28 @@ body.sin-scroll { overflow: hidden; }
   .hero--ficha .hero-scroll { display: none; }
 }
 
+/* ── Contacto en las fichas: boton del hero y barra de movil ───────────────
+   La barra va por debajo del menu (100) y del aviso de cookies (200), y no
+   se pinta mientras el aviso esta abierto. */
+.barra-ficha { display: none; }
+@media (max-width: 960px) {
+  .barra-ficha {
+    position: fixed; inset: auto 0 0 0; z-index: 90;
+    display: flex; gap: 10px;
+    padding: 12px var(--pad-lateral) calc(12px + env(safe-area-inset-bottom));
+    background: var(--negro); border-top: 1px solid var(--linea-bronce);
+    visibility: hidden; transform: translateY(100%);
+    transition: transform 0.35s var(--ease), visibility 0.35s;
+  }
+  .barra-ficha.visible { visibility: visible; transform: none; }
+  .barra-ficha .cta {
+    flex: 1; margin-top: 0; padding: 16px 10px; text-align: center;
+    letter-spacing: 0.12em; white-space: nowrap;
+  }
+  body:has(#cookies:not([hidden])) .barra-ficha { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .barra-ficha { transition: none; } }
+
 /* ── Texto de lectura en movil: 17 px como minimo ─────────────────────────
    El tamaño del cuerpo (--t-cuerpo, el de la entradilla de servicios de la
    home) es el suelo de todo texto que se lee en el telefono: parrafos,

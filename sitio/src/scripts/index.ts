@@ -11,6 +11,7 @@ import { iniciarCalculadoraIms } from './calculadora-ims.ts';
 import { iniciarEvaluadorBoreScoring } from './evaluador-bore-scoring.ts';
 import { iniciarTarifas } from './tarifas.ts';
 import { iniciarMenu } from './menu.ts';
+import { iniciarBarraFicha } from './barra-ficha.ts';
 
 /**
  * Arranque unico del sitio. Cada modulo comprueba por su cuenta si tiene algo
@@ -32,6 +33,7 @@ function iniciar(): void {
   iniciarEvaluadorBoreScoring();
   iniciarTarifas();
   iniciarMenu();
+  iniciarBarraFicha();
 }
 
 iniciar();

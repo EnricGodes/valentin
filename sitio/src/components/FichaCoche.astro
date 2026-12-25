@@ -6,10 +6,15 @@ import Hero from './Hero.astro';
 import Galeria from './Galeria.astro';
 import Estadisticas from './Estadisticas.astro';
 import type { Coche } from '../datos/coche';
+import { CENTROS } from '../datos/centros';
 
 interface Props { coche: Coche; idioma: Idioma; }
 const { coche: c, idioma } = Astro.props;
 const t = traductor(idioma);
+/* Solo los disponibles piden contacto arriba y en la barra: un reservado o un
+   vendido ya avisa de su estado y no invita a preguntar por el. */
+const disponible = c.catalogo?.estado === 'disponible' && !c.cierre.aviso;
+const telefono = CENTROS.find((x) => x.rutaId === 'barcelona')!.telHref;
 /** Los textos editoriales llevan enfasis (<strong>, <em>, <br>) que es parte
     del contenido, no del markup: se extrajeron tal cual del original. */
 ---
@@ -23,7 +28,20 @@ const t = traductor(idioma);
   precioLabel={c.hero.precioLabel}
   scrollLabel={c.hero.scrollLabel || t('scroll')}
   clase="hero--ficha"
-/>
+>
+  {disponible && (
+    <a slot="accion" class="cta hero-cta" href="#contacto" data-lugar="hero">{t('cta.interesa')}</a>
+  )}
+</Hero>
+
+{/* En movil el formulario queda a unas veinte pantallas del titulo: la barra
+    lo tiene siempre a un toque. La muestra y la esconde barra-ficha.ts. */}
+{disponible && (
+  <div class="barra-ficha" data-barra-ficha>
+    <a class="cta" href="#contacto" data-lugar="barra">{t('cta.interesa')}</a>
+    <a class="cta cta--linea" href={`tel:${telefono}`} data-lugar="barra">{t('cta.llamar')}</a>
+  </div>
+)}
 
 {/* ── Historia ── */}
 <section class="seccion" id="historia">

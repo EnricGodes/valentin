@@ -47,6 +47,7 @@ const reveal = sinReveal ? '' : ' reveal';
       (subtitulo ? `<em>${subtitulo}</em>` : '') + titulo
     } />
     {claim && <p class={`hero-claim${reveal}`}>{claim}</p>}
+    <slot name="accion" />
   </div>
 
   {precio && (

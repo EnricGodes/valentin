@@ -176,7 +176,7 @@ const motivos = [
       aviso.dataset.estado = clave;
     };
 
-    /* Embudo del formulario: empezar, enviar con campos sin rellenar, fallo
+    /* Embudo del formulario: verlo, empezar, enviar con campos sin rellenar, fallo
        del envio y envio correcto. Sirve para saber si la gente ni empieza,
        lo deja a medias o intenta enviarlo y no puede. */
     const base = () => ({
@@ -185,6 +185,18 @@ const motivos = [
       ruta:   location.pathname,
       tipo_pagina: document.body.dataset.tipoPagina,
     });
+    /* El formulario ha entrado en pantalla: separa a quien no llega hasta el
+       de quien llega y no escribe. Se mira el primer campo, no la seccion. */
+    const primero = form.querySelector('.campo');
+    if (primero) {
+      const visto = new IntersectionObserver((entradas) => {
+        if (!entradas.some((e) => e.isIntersecting)) return;
+        visto.disconnect();
+        evento('formulario_visto', base());
+      });
+      visto.observe(primero);
+    }
+
     let empezado = false;
     const alEmpezar = (e: Event) => {
       const campo = e.target as HTMLInputElement;

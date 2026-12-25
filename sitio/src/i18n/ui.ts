@@ -24,6 +24,8 @@ export const UI = {
   'estado.reservado':  { es: 'Reservado', en: 'Reserved', fr: 'Réservé', it: 'Riservato', de: 'Reserviert', ca: 'Reservat' },
   'estado.vendido':    { es: 'Vendido', en: 'Sold', fr: 'Vendu', it: 'Venduta', de: 'Verkauft', ca: 'Venut' },
   'cta.info':        { es: 'Más información', en: 'Enquire', fr: 'Plus d’informations', it: 'Maggiori informazioni', de: 'Mehr erfahren', ca: 'Més informació' },
+  'cta.interesa':    { es: 'Me interesa', en: 'I’m interested', fr: 'Ça m’intéresse', it: 'Mi interessa', de: 'Ich habe Interesse', ca: 'M’interessa' },
+  'cta.llamar':      { es: 'Llamar', en: 'Call', fr: 'Appeler', it: 'Chiama', de: 'Anrufen', ca: 'Trucar' },
   'cta.ficha':       { es: 'Ver ficha', en: 'View details', fr: 'Voir la fiche', it: 'Vedi scheda', de: 'Details ansehen', ca: 'Veure fitxa' },
 
   'post.fecha':      { es: 'Fecha', en: 'Date', fr: 'Date', it: 'Data', de: 'Datum', ca: 'Data' },
